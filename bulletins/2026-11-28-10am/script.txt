@@ -1,0 +1,86 @@
+// Gumshoe script format: see README.md
+# title: Saturday 10 AM Update, Nov 28
+# description: The Saturday ten o'clock update from Gumshoe News Radio for November 28, 2026: Branchburg, New Jersey weather for the next 24 hours; the Supreme Court gets ready to hear its biggest gun case in years, and first test results after the Iowa lead azide detonation; Taiwan's final local election results, a tribunal rejects Argentina's bid to stop Falklands oil drilling, and updates from Gaza, Yemen and Ukraine; Tesla moves to buy assets of a German machine maker for Optimus as its Texas Cybercab roster passes a thousand; UK lawmakers demand Anthropic's unredacted METR safety report; a cyber incident takes down UK benefits services, Telegram warns iPhone users to update, and a disputed Kenyan government data leak; your X feed; power restoration, another storm Monday and Small Business Saturday in Somerville; and a medical student who helped a stranger get home to Micronesia. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning, and welcome to the ten o'clock update from Gumshoe News Radio. It's Saturday, November twenty-eighth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. No markets on a Saturday, but Tesla is shopping in Germany, and there's a lot happening in AI policy.
+[ava] First, the weather in Branchburg New Jersey for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Branchburg, NJ (api.weather.gov), retrieved Nov 28 at airtime
+
+## US News | sting=us
+// Story 1: SCOTUS assault weapons case preview
+[ava] Story one. On Wednesday the Supreme Court hears arguments in what could be its most consequential gun case in years. The justices will decide whether bans on AR-15 style rifles violate the Second Amendment. The cases challenge Connecticut's ban, which the state widened after the Sandy Hook school shooting in twenty twelve, and a similar ordinance in Cook County Illinois. Eleven states and Washington DC currently prohibit these rifles.
+[ava] The challengers, backed by the Trump administration, argue that rifles owned by tens of millions of Americans are in common use and so can't be banned under the court's own precedents. Connecticut argues governments have always been allowed to restrict unusually dangerous weapons, and says AR-15 style rifles were used in twelve of the seventeen deadliest mass shootings since twenty twelve. Two appeals courts upheld the bans. Nicole Hockley, whose six-year-old son Dylan was killed at Sandy Hook, told Reuters that striking down the law would feel like saying his life didn't matter. A Connecticut gun shop owner countered that banning one platform doesn't stop bad actors. A ruling is expected by the end of June.
+> source: Reuters via Investing.com, "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban" (Nov 28); AP, "The Supreme Court will decide whether assault weapons bans violate the Second Amendment" (Nov 28); SCOTUSblog (Nov 2026)
+
+// Story 2: Iowa lead azide tests; Sunday travel
+[ava] Story two. Some reassuring news from southeastern Iowa. The EPA says the first lab results after the Army blew up nearly five tons of aging lead azide on Wednesday show no rise in lead. In about eighty-eight percent of the samples analyzed so far, lead in soil, water and drinking supplies was no higher than before the blast. Air monitors read zero for thirty straight hours. More results are still coming, and some residents remain skeptical of the government's transparency.
+[ava] And if you're heading home from the holiday, tomorrow is expected to be the busiest day of Thanksgiving week. TSA expects more than three million travelers at checkpoints, close to last year's all-time record.
+> source: Reuters via Internazionale, "First soil, water tests after Iowa lead-azide blast show negligible contamination, EPA says" (Nov 28); AP, "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa" (Nov 28); US EPA news release (Nov 28); TSA press release (Nov 24)
+
+## International | sting=world
+// Story 3: Taiwan final results
+[ava] Story three. Final results are in from Taiwan's local elections, and it's a split decision. Of the six largest cities, each major party won three. The opposition Nationalist Party, the KMT, held Taipei, Taoyuan and New Taipei, the island's most populous city, where Lee Shu-chuan beat ruling party lawmaker Su Chiao-hui by under three points. The governing Democratic Progressive Party held Tainan and Kaohsiung and picked off Taichung, the night's only big-city flip. There, Ho Hsin-chun defeated the KMT's Johnny Chiang, who conceded and apologized to supporters.
+[ava] Analysts say losing Taichung complicates things for its outgoing KMT mayor Lu Shiow-yen, seen as a possible presidential contender in twenty twenty-eight. Results become official on December fourth.
+> source: Focus Taiwan/CNA, "KMT's Lee wins New Taipei mayoral race, extends party's rule" (Nov 28); Taiwan News, "KMT's Johnny Chiang concedes Taichung race to DPP's Ho Hsin-chun" (Nov 28); Lianhe Zaobao (Nov 28); Nikkei Asia (Nov 28); EBC News (Nov 28)
+
+// Story 4: Falklands oil ruling
+[ava] Story four. An international tribunal has rejected Argentina's bid to halt oil drilling off the Falkland Islands. The International Tribunal for the Law of the Sea voted eighteen to three against Argentina's request to pause the Sea Lion project, which holds an estimated one point seven billion barrels. The judges said Argentina's claims couldn't be decided without ruling on who owns the islands, and that's not a question for this court.
+[ava] Britain's government said Buenos Aires must respect the islanders' right to determine their own future. President Javier Milei answered that this is not the final word and that the islands are Argentine. Argentina says it never asked the court to rule on sovereignty, and it announced sanctions on five unnamed people involved in the project.
+> source: BBC News, "Argentina's bid to stop Falklands oil drilling rejected" (Nov 28); AP, "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands" (Nov 28); ITLOS press release (Nov 28)
+
+// Story 5: Gaza MSF strike; Yemen strikes; Ukraine
+[ava] Story five. In Gaza, Doctors Without Borders says it is devastated and outraged after an Israeli strike killed two of its watchmen outside a clinic in Gaza City late Friday. The group says the site was clearly marked and its location was known to the Israeli military. Israel's military confirmed the strike but said the two men were Hamas militants posing as aid workers, naming one as an artillery commander. It gave no evidence.
+[ava] In Yemen, the Houthis say an airstrike in Sanaa wounded at least fifteen people, and another set a power plant on fire in the Red Sea city of Mokha. Houthi-run media blamed Saudi aircraft. That hasn't been independently confirmed.
+[ava] And in Ukraine, Russia's Defense Ministry says it struck a substation in Kyiv and a thermal power plant in the surrounding region. Kyiv hasn't confirmed that. Russian-installed officials in occupied Zaporizhzhia say a Ukrainian drone hit a hospital vehicle, killing a nurse and a driver.
+> source: Reuters via NBC News, "MSF charity condemns Israeli strike that killed two staff outside Gaza clinic" (Nov 28); AP Mideast roundup (Nov 28); Times of Israel (Nov 28); France 24 Ukraine live blog with Reuters and AFP (Nov 28)
+
+## Technology | sting=tech
+// Story 6: Tesla EMAG; Cybercab roster
+[andrew] Story six, technology. Tesla is making a move in Germany. The country's competition regulator now lists a filing for Tesla to acquire assets of the EMAG Group, a struggling machine tool maker near Stuttgart. German media report that about two hundred twenty EMAG workers would move to Tesla. Neither company has commented, and the price and scope haven't been disclosed.
+[andrew] The likely reason is Optimus. EMAG already sells machines that make the tiny precision gears inside robot joints, and a humanoid robot needs dozens of them. Those parts are a known bottleneck for scaling up production.
+[andrew] Meanwhile in Texas, Tesla registered a record two hundred eighty-five Cybercabs on Thanksgiving alone, according to state data tracked by Tesla watchers. That puts more than eleven hundred Cybercabs on its Texas robotaxi roster. Keep in mind registrations aren't the same as cars giving rides.
+> source: EV Kurier, "Tesla meldet Erwerb bei EMAG an: Kartellamt prüft den Einstieg" (Nov 27); Bundeskartellamt merger list via Finanznachrichten (Nov 27); t-online (Nov 2026); The Robotaxi Report, "Tesla adds a record 285 Cybercabs to its Texas roster" (Nov 26); Not a Tesla App (Nov 26)
+
+## Artificial Intelligence | sting=ai
+// Story 7: UK Parliament demands unredacted METR report; HFE benchmark
+[andrew] Story seven. British lawmakers want to see what Anthropic blacked out. Liam Byrne, who chairs the House of Commons business and technology committee, has written to Anthropic's UK head asking for the full unredacted version of a safety report by the outside evaluator METR. That report looked at how fast AI is speeding up Anthropic's own research. METR said there's a substantial risk that pace could increase by a factor of one point three to three. But it also said Anthropic redacted most of what it called the most informative evidence, so the public has to take the evaluators' word for it. Byrne wants the material and an explanation by December fourth. Anthropic hasn't publicly responded. Companies often redact such reports to protect security details or trade secrets.
+[andrew] And a reality check from Google DeepMind. Its new benchmark, called Humanity's First Exam, skips the hard math and asks simple everyday questions, then checks whether a model gets them right every time. Even leaders like GPT six point two Astra still slip when asked to get the same thing right over and over.
+> source: The Decoder, "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence" (Nov 28); UK Parliament committee letter (Nov 27); Google DeepMind blog, "Humanity's First Exam: Testing LLM reliability" (Nov 24); The Decoder (Nov 28)
+
+## Cybersecurity | sting=cyber
+// Story 8: DWP cyber incident; Telegram iOS warning; Kenya eCitizen claim
+[ava] Story eight, cybersecurity. In Britain, nearly all online pension and benefits services are still down after what the Department for Work and Pensions calls a serious cyber incident. The department pulled them offline late Thursday as a precaution. The government says payments will continue as normal, it doesn't believe personal data was taken, and claimants won't be penalized for missed deadlines. It hasn't said whether hackers were involved.
+[ava] Here's one for your own phone. Telegram is sending alerts to users on older versions of iOS, urging them to update. Its founder Pavel Durov claims iPhone users are being hacked on a massive scale and that just opening a website can be enough. He didn't name any specific flaw, and Apple hasn't said any recent bug is being actively exploited. Still, updating is cheap insurance.
+[ava] And in Kenya, a hacking group says it stole data on thirty-two million people from the government's eCitizen portal and has started leaking it. The platform's operator disputes that, noting the site has only about thirteen and a half million accounts. The government is investigating and hasn't confirmed a breach.
+> source: BBC News, "Pensions and benefits services still down after 'cyber incident'" (Nov 28); GOV.UK (Nov 27); 9to5Mac, "Telegram issues security warning to iPhone users running older iOS versions" (Nov 28); Pavel Durov on X (Nov 27); Daily Nation (Nov 2026); Techweez (Nov 26); Tuko (Nov 2026)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Investor Gavin Baker weighed in on Leopold Aschenbrenner's investor letter. He says the key assumption is that a few frontier labs end up with real pricing power. If instead the model layer stays competitive, he argues, AI gets priced closer to cost, and the winners are chip and compute suppliers, customers and big companies with distribution.
+[ava] Kim Monismus sat down with GitHub's chief operating officer Kyle Daigle, who says he's stopped chasing the perfect prompt for his coding agents. Instead he checks and grades their work like a pilot's preflight checklist. As he put it, I don't need to trust them.
+[ava] Autoblog reports Toyota's first range-extended electric vehicle will carry the Highlander name.
+[ava] Sheel Mohnot shared a fun fact for the whiskey shelf. Bulleit, Angel's Envy, Templeton and Redemption rye all come from the same giant distillery in Indiana with the same recipe of ninety-five percent rye. The differences come down to aging, finishing and proof.
+[ava] And developer Simon Sarris says his Camera Nocta app has finally earned back the cost of the iPhone he bought to build it. Well, before App Store fees.
+> source: Harry's X feed, Nov 28 (@GavinSBaker, @kimmonismus, @therealautoblog, @pitdesi, @simonsarris)
+
+## Local News & Events | sting=local
+// Story 10: JCP&L; Monday storm; Somerville Small Business Saturday; Bridgewater tree lighting
+[ava] Story ten, local news. JCP&L says about ten thousand customers are still without power, down from twenty-eight thousand earlier this morning. Crews restored nearly a hundred thousand in the last day. The utility expects to finish most areas by eleven thirty tonight, and the hardest-hit spots at the Shore and in northern Hunterdon and Warren counties by late Sunday.
+[ava] Worth knowing, another storm is headed our way. Rain moves in Sunday night, and Monday could bring gusts up to forty-five miles an hour, especially in northwest New Jersey and along the coast. Keep your phone charged.
+[ava] Today is Small Business Saturday, and downtown Somerville is going big from eleven to five. More than fifty-five shops have deals, plus live music on Division Street, bingo, raffles and free gift wrapping. And Bridgewater lights its Christmas tree Monday at six at the Municipal Complex on Commons Way, with hot chocolate, music and Santa.
+> source: WRNJ Radio, "JCP&L restores power to more than 280,000 customers after storm; 10,000 outages remain" (Nov 28); NJ.com, "A calm Saturday before another storm could bring 45 mph winds" (Nov 28); MyCentralJersey, "Somerville goes big for Small Business Saturday with deals, music" (Nov 23); Bridgewater Patch, "Bridgewater To Host Christmas Tree Lighting" (Nov 20)
+
+## Uplifting Story | sting=feel
+// Story 11: Pohnpei homecoming
+[ava] And finally, story eleven. Richelle Alfonso is a third-year medical student at the University of Hawaii, working her last day at a Honolulu clinic for people experiencing homelessness. Her patient was Emilio George, a man in his seventies who had come from the Micronesian island of Pohnpei to live with family, but ended up on the street.
+[ava] When she learned where he was from, she greeted him in his own language. He was stunned. She's from Pohnpei too. And it turned out he knew her family, even her great-grandfather, and told her stories about relatives she'd never met.
+[ava] Alfonso found a shelter program that covers half the cost of a flight home. George couldn't afford the other eight hundred dollars, so she started calling people on Pohnpei. Her family and others chipped in. Last week she drove him to the airport, and her relatives met him on the other end for a surprise reunion with his family, just in time for Thanksgiving. Med school is hard, she said, but moments like that make it worth it.
+> source: Honolulu Star-Advertiser, "Chance encounter at Iwilei homeless clinic leads to emotional homecoming" (Nov 28)
+
+## Close | sting=close
+[ava] That's your Saturday ten o'clock update. I'm Ava.
+[andrew] And I'm Andrew. If you're shopping small today, enjoy it.
+[ava] Have a great Saturday, and we'll talk again at one.
