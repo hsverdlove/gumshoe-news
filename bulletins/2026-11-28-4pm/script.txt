@@ -1,0 +1,77 @@
+// Gumshoe script format: see README.md
+# title: Saturday 4 PM Update, Nov 28
+# description: The Saturday four o'clock update from Gumshoe News Radio for November 28, 2026: Branchburg, New Jersey weather for the next 24 hours; a strong aftershock rattles Los Angeles again, and the US military disables another ship trying to run the Iran blockade; Myanmar airstrikes hit a wedding and a market, Canada's Supreme Court upholds Quebec's secularism law, and Ukraine limits reporting on strike damage; OpenAI countersues Apple; the president's "Super Intelligence" push and a bold investor letter on AI; hackers breach the Air Force's Cloud One platform and an AI code reviewer misses an attack at Todoist; your X feed; a library account breach, a Sunday holiday art show and a shelter cat looking for a home; and two Hilo friends hug for 38 hours. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, and welcome to the four o'clock update from Gumshoe News Radio. It's Saturday, November twenty-eighth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. The ground in Los Angeles still isn't quite settled, so we'll start there.
+[ava] First, the weather in Branchburg New Jersey for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Branchburg, NJ (api.weather.gov), retrieved Nov 28 at airtime
+
+## US News | sting=us
+// Story 1: Los Angeles aftershock update
+[ava] Story one. Los Angeles got a second jolt this afternoon. At eleven forty-one Pacific time, about two hours after this morning's magnitude five point oh quake, a strong aftershock of about four point six hit in nearly the same spot off Manhattan Beach. Phones across the region got ShakeAlert warnings, and the fire department went back into earthquake mode to survey the city.
+[ava] So far there are still no reports of injuries or structural damage. Some broken windows were reported at LAX, and the city's water and power utility says service hasn't been affected. Caltech seismologists say the sequence is continuing, with more than a dozen aftershocks so far. Most future quakes should be smaller, but they warn a stronger one can't be ruled out in the coming days.
+> source: Los Angeles Fire Department, Earthquake Mode Incident INC#0770 (Nov 28); NBC Los Angeles live updates and Caltech Seismo Lab statement (Nov 28); Weather.com, "Two earthquakes within hours shake the city of Los Angeles" (Nov 28); New York Post (Nov 28)
+
+// Story 2: Pacific Archer disabled in Iran blockade
+[andrew] Story two. The US military says it disabled another ship trying to break the naval blockade of Iranian ports. Central Command says an aircraft fired precision munitions at the stern of the Palau-flagged cargo ship Pacific Archer in the Gulf of Oman on Thursday, knocking out its propulsion. It says the civilian crew was unharmed.
+[andrew] By the AP's count, that's at least the fifteenth vessel disabled since the blockade began in the spring, and the sixth since it resumed this summer. The administration says the blockade keeps pressure on Iran during the conflict. Critics of the blockade argue that firing on merchant ships risks escalation and adds to shipping and energy costs.
+> source: AP, "US military says it disabled another ship that tried to breach naval blockade on Iranian ports" (Nov 28); US Central Command statement (Nov 27)
+
+## International | sting=world
+// Story 3: Myanmar airstrikes
+[ava] Story three. In Myanmar, airstrikes by the military killed at least thirty people today, according to witnesses and rescuers. A strike on a wedding in Moe Bye district in the northeast killed twenty-one people, including five children, and wounded more than forty. An aid group leader says a second bomb fell after rescuers arrived. In western Rakhine state, a strike on a market in the town of Mrauk-U killed nine.
+[ava] The opposition's exiled government says another twenty-nine people died Thursday in an attack on a school and monastery in central Myanmar, nine of them resistance fighters. The military hasn't commented. It usually says it targets armed groups. The strikes come nine days after the International Court of Justice ruled Myanmar committed genocide against the Rohingya, a ruling the government says it won't fully follow.
+> source: Al Jazeera and AFP, "Dozens reported killed in series of Myanmar air attacks" (Nov 28); AFP, "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar" (Nov 28); BBC (Nov 28)
+
+// Story 4: Canada Bill 21 ruling; Ukraine reporting decree
+[ava] Story four. Canada's Supreme Court has upheld Quebec's secularism law, known as Bill 21. The law bars teachers, police officers, government lawyers and other public employees from wearing religious symbols such as hijabs, turbans and kippahs on the job. The court ruled that Quebec validly used the notwithstanding clause, which lets governments override some Charter rights. Supporters, including Quebec's government, call it a win for state neutrality. Critics, including religious minority groups, say it pushes people of faith, especially Muslim women, out of public jobs. Four of the seven judges said the law does infringe on rights, but that the override shields it. The court struck down one piece, which would have barred elected members of Quebec's legislature from wearing face coverings.
+[ava] And in Ukraine, President Zelensky signed a decree today ordering a ban on media reports about damage to power and utility sites and how long repairs will take. Officials say those details help Russia aim its next strikes. The tradeoff is that Ukrainians may get less information about outages and repairs as winter sets in.
+> source: Supreme Court of Canada, English Montreal School Board v. Quebec (Attorney General), 2026 SCC 41 (Nov 27); CBC News (Nov 27); BBC (Nov 28); JURIST (Nov 28); Kyiv Independent, "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks" (Nov 28); Decree No. 1151/2026 (Nov 28)
+
+## Technology | sting=tech
+// Story 5: OpenAI countersues Apple
+[andrew] Story five, technology. OpenAI is suing Apple back. This summer Apple sued OpenAI, alleging that OpenAI's hardware team asked job candidates to bring Apple components to interviews and coached them on dodging security. A court has already ordered OpenAI to stop using Apple's confidential information. Now OpenAI's countersuit in federal court in California says Apple pressured suppliers not to work with OpenAI as it moved into devices, used broad employment rules to keep engineers from leaving, and took some of OpenAI's own trade secrets.
+[andrew] Apple calls it a transparent attempt to distract from its own case. It's quite a turn for two companies that teamed up in twenty twenty-four to put ChatGPT inside Siri. Now they're rivals racing to build the next AI gadget.
+> source: TechCrunch, "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'" (Nov 28); Reuters, "OpenAI countersues Apple for stealing trade secrets" (Nov 27); BBC (Nov 28); Financial Times via Reuters (Nov 27)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Super Intelligence push; Aschenbrenner letter
+[andrew] Story six. President Trump posted today that Fox News host Shannon Bream keeps saying artificial intelligence when it should be Super Intelligence, and that SEC Chairman Paul Atkins will soon make that term mandatory. Some context. The president's September executive order tells only federal executive agencies to use Super Intelligence, and legally it means the same thing as AI. Nobody outside government has to change anything, and the SEC is an independent agency that hasn't announced any rule. Today is also the order's sixty-day deadline for the White House science office to propose a legal definition. Supporters say the old word makes the technology sound fake. Critics call it branding.
+[andrew] And a letter making the rounds among investors. Leopold Aschenbrenner, the former OpenAI researcher who runs the Situational Awareness fund, put out a hundred sixty-seven page letter. It predicts AI labs could pass a trillion dollars in annual revenue by the end of twenty twenty-seven, and that next year could pack in about three years of progress. He also reported the fund lost sixty-five percent in the third quarter, though it's still up about eighty-eight percent for the year. Skeptics, including investor Gavin Baker, argue competition will spread the gains more widely than a few labs.
+> source: Mediaite, "Donald Trump Skewers Fox News Host For Failing To Use His Moniker For Artificial Intelligence" (Nov 28); Executive Order 14434, "Inaugurating the Era of Super Intelligence" (Sept 29); Omcircle AI Radar explainer (Oct 11); Situational Awareness LP, Letter 5 (Nov 24); Bloomberg via WSJ, "Situational Awareness Lost 65% in Wild Third Quarter" (Nov 26); Dealroom News (Nov 28); posts on X by Gavin Baker (Nov 28)
+
+## Cybersecurity | sting=cyber
+// Story 7: Air Force Cloud One breach; Todoist AI reviewer
+[ava] Story seven, cybersecurity. Hackers broke into the Air Force's Cloud One platform. That's the shared cloud system that hosts military apps for personnel, payroll, logistics and maintenance, and it supports about seven hundred fifty thousand users. Reuters first reported that the attackers used an unidentified software flaw to reach the system's control layer, and that the intrusion was found during an upgrade. It's not known who did it, how long they were inside, or whether data was taken. The Pentagon hasn't directly denied the breach, but says its systems are safe and mission-critical operations continue, and the AP reports critical parts weren't affected. It's the latest in a string of reported federal intrusions this month, including at the FBI, the CIA and the Treasury.
+[ava] And a lesson for companies using AI to review code. The task app Todoist says an attacker used a stolen credential to get into its systems a week ago and took email addresses and older password hashes for about six percent of users. Chief executive Amir Salihefendic now says the attacker's code changes, which plainly sent data out, sailed past the company's AI code reviewer. Todoist has added a separate check for that, and says affected users have been notified and their passwords reset.
+> source: Reuters, "Hackers breach US Air Force flagship Cloud One computing platform" (Nov 27); Federal News Network (Nov 27); AFP, "US military says cyber systems secure after reports of Air Force hack" (Nov 28); AP (Nov 28); BleepingComputer (Nov 27); Todoist, "Security incident in November 2026" (updated Nov 26); Amir Salihefendic on X (Nov 2026); i10x News (Nov 2026)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. A post from the developer poteto drew more than five thousand likes. The advice: your prompts to AI coding tools should feel a little delusional. Ask it to make the code a hundred times faster, delete half the codebase without breaking anything, or turn every bug you've ever fixed into a test.
+[ava] Pieter Levels, who posts as levelsio, wondered why newly built hotels always seemed to give him a great stay. He checked the data, and says the hotels built in the last five years really are the highest rated.
+[ava] Devon Eriksen recalled open source pioneer Eric Raymond telling him that open models were destined to dominate AI, and walked through why he found that reasoning convincing.
+[ava] Tansu Yegen shared a clip from Japan of passengers waiting in neat lines and boarding a train so smoothly it looks choreographed.
+[ava] And the history account twenty-five years ago live reminded everyone that on this day in two thousand one, the major credit agencies cut Enron to junk. The company filed for bankruptcy four days later.
+> source: Harry's X feed, Nov 28 (@poteto, @levelsio, @Devon_Eriksen_, @TansuYegen, @25YearsAgoLive)
+
+## Local News & Events | sting=local
+// Story 9: PILLAR library breach; Somerville Arts show; Ace the cat
+[ava] Story nine, local news. If you have a library card at Bernards Township or another library in the Pillar network, it's time to change your PIN. Pillar says hackers got patron data through two outside vendors earlier this month, including names, addresses, emails, phone numbers and library card numbers. It doesn't believe passwords or borrowing history were taken. After you reset it, you'll need to sign in again to apps like Libby and Hoopla.
+[ava] For something festive tomorrow, Somerville Arts holds its holiday art show at Verve Restaurant on East Main Street in Somerville, from eleven to five. More than fifteen local artists will be selling original work, admission is free, and it benefits the group. Tomorrow should be mostly sunny before rain moves in late at night.
+[ava] And over at the Somerset Regional Animal Shelter in Bridgewater, a nearly three-year-old black cat named Ace has been waiting for a home for five hundred thirty-four days. Visiting hours are noon to three thirty daily.
+> source: Pillar Libraries, "Cybersecurity Incident, November 2026" (Nov 19); Basking Ridge Patch, "Bernards Township Library Urges PIN Changes After PILLAR Reports Potential Cybersecurity Breach" (Nov 2026); Visit Somerset County NJ, "Somerville Arts Holiday Art Show"; County Brief Somerset (Nov 26); Bridgewater Patch, "Somerset Regional Animal Shelter Seeks Home For Ace After 534 Days In Care" (Nov 2026)
+
+## Uplifting Story | sting=feel
+// Story 10: Hilo 38-hour hug
+[ava] And finally, story ten. In Hilo Hawaii, two friends spent Thanksgiving and Black Friday in one very long hug. Hayley Monday and Cassie Gault are next-door neighbors and coworkers at a local charter school. They started hugging at seven Thanksgiving morning in Liliuokalani Gardens and didn't let go for thirty-eight hours, standing the whole time with no sleep. They got five minutes each hour to eat, stretch and use the bathroom.
+[ava] Friends fed them snacks and passed them drinks through straws. Overnight, they saved up their breaks to walk to Monday's apartment and kept hugging there. Around seven thirty Friday night, they passed the old unofficial record of about thirty-six and a half hours, set in London in twenty eighteen, and finished at nine to a cheering crowd. They did it to raise money for a family services group and the island's humane society. Monday said they were on top of the world. The first thing waiting for them afterward was a chicken Caesar salad.
+> source: Big Island Now, "Hilo friends finish epic 38-hour embrace to set new 'unofficial' world record for longest hug" (Nov 28)
+
+## Close | sting=close
+[ava] That's your Saturday four o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Enjoy your Saturday evening.
+[ava] We'll be back tomorrow morning.
