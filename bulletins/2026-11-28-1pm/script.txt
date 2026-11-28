@@ -1,0 +1,80 @@
+// Gumshoe script format: see README.md
+# title: Saturday 1 PM Update, Nov 28
+# description: The Saturday one o'clock update from Gumshoe News Radio for November 28, 2026: Branchburg, New Jersey weather for the next 24 hours; a magnitude 5.0 earthquake rattles the Los Angeles coast, and regulators close United Fidelity Bank in the biggest US bank failure since 2024; Spain votes Sunday with the right favored, more than 1,100 migrants reach Crete and Gavdos in two days, and Lebanon floats a plan to keep some UN peacekeeper tasks; Musk says Google wants more SpaceX computing power; Terence Tao on "Big Math" and a $110 million seed round for robot brains; a data breach hits 500,000 Hong Kong construction workers, AFP's news platform stays dark, and an actively exploited Xen Orchestra flaw; your X feed; power restoration, a Sunday holiday lights celebration and the Somerville library plan; and Badlands bighorn sheep make a comeback. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, and welcome to the one o'clock update from Gumshoe News Radio. It's Saturday, November twenty-eighth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. We've got an earthquake in Southern California and a big bank failure to start.
+[ava] First, the weather in Branchburg New Jersey for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Branchburg, NJ (api.weather.gov), retrieved Nov 28 at airtime
+
+## US News | sting=us
+// Story 1: Manhattan Beach earthquake
+[ava] Story one. An earthquake shook the Los Angeles area this morning. It hit at nine thirty Pacific time, twelve thirty here, centered about four miles off the coast of Manhattan Beach and about seven miles deep. Early estimates ranged from four point seven to five point two. The US Geological Survey now puts it at magnitude five point oh. Shaking was felt along the coast and across the region. Several small aftershocks followed, the largest a three point oh.
+[ava] So far there are no reports of injuries or damage, and the USGS lists it at its lowest alert level, green, meaning little damage is expected. There's no tsunami threat. Officials say aftershocks are possible over the next few days.
+> source: US Geological Survey event page ci41581136 (Nov 28); CBS Los Angeles, "Los Angeles hit by 5.0 magnitude earthquake, tremors felt down coastline" (Nov 28); NBC Los Angeles (Nov 28); ABC7 Los Angeles (Nov 28)
+
+// Story 2: United Fidelity Bank failure
+[andrew] Story two. Federal regulators shut down United Fidelity Bank of Evansville Indiana Friday evening. It's the biggest US bank failure since twenty twenty-four. The Comptroller of the Currency said the bank was in unsafe or unsound condition and likely couldn't meet its depositors' demands. The bank had about five point nine billion dollars in assets and five point four billion in deposits.
+[andrew] Customers should see little disruption. First Citizens Bank is taking over substantially all deposits and assets, and United Fidelity's twenty-two branches in Indiana, Illinois, Florida, Colorado and the US Virgin Islands reopen as First Citizens branches this weekend. Debit cards, checks and direct deposits keep working. The FDIC estimates the failure will cost its deposit insurance fund about one point eight billion dollars. That fund is paid for by bank fees, not taxpayers. Regulators haven't detailed what went wrong.
+> source: FDIC press release, "First-Citizens Bank & Trust Company Assumes Substantially All Deposits and Purchases Substantially All Assets of United Fidelity Bank, fsb" (Nov 27); OCC News Release 2026-106 (Nov 27); AP, "United Fidelity Bank seized in biggest US bank failure since 2024" (Nov 28)
+
+## International | sting=world
+// Story 3: Spain election eve
+[ava] Story three. Spain votes tomorrow in a snap general election, and today is the legally mandated day of reflection, so no campaigning is allowed. Prime Minister Pedro Sánchez spent it exercising with family. Conservative leader Alberto Núñez Feijóo made a low-key visit to the North African enclave of Ceuta.
+[ava] The final polls, published before a legal blackout last Monday, put Feijóo's People's Party around thirty-one percent, Sánchez's Socialists around twenty-nine, and the hard-right Vox about eighteen. Nearly every pollster projected that the People's Party and Vox together would win a majority. But Sánchez's Socialists gained ground through the campaign, and Spanish polls have underestimated the left in recent general elections. Sánchez is asking voters for a progressive majority. Feijóo is campaigning on change.
+> source: Euronews, "Spain heads into decisive election as campaigning falls silent" (Nov 28); El País, election polling average (Nov 24) and reflection-day live coverage (Nov 28); Reuters, "Spain's right set to win majority despite Socialist gains, polls show" (Nov 23); MercoPress (Nov 28)
+
+// Story 4: Greece migrant arrivals; Lebanon UNIFIL
+[ava] Story four. Greece says more than eleven hundred migrants reached the islands of Crete and Gavdos between Friday morning and Saturday afternoon, most of them on boats from eastern Libya. In one rescue off Gavdos, two people were found unconscious and later died, and forty-one were brought to safety. More than twenty-three thousand people have landed on Crete and nearby islands this year. The International Organization for Migration says search and rescue hasn't kept up. Greece is pushing tougher policies, including backing a proposed return hub in Rwanda for rejected asylum seekers. Human rights groups oppose that plan.
+[ava] And in Lebanon, Prime Minister Nawaf Salam told the Associated Press that France is drafting a UN Security Council resolution to keep some of the work of the UN peacekeeping force UNIFIL going after its mandate ends December thirty-first. That includes mine clearing and escorting aid convoys. He said US officials are open to the idea. France hasn't commented publicly.
+> source: AP, "More than 1,100 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead" (Nov 28); Euronews (Nov 28); Kathimerini (Nov 28); AP Exclusive, "Lebanon's prime minister says a proposal is underway to have UN peacekeepers stay on" (Nov 27); Times of Israel (Nov 27)
+
+## Technology | sting=tech
+// Story 5: Google wants more SpaceX compute
+[andrew] Story five, technology. Elon Musk posted this morning that Google wants to rent more computing power from SpaceX. He gave no details, and neither company commented to Reuters. Google already pays SpaceX about nine hundred twenty million dollars a month for cloud computing under a deal that runs through June twenty twenty-nine, covering about a hundred ten thousand Nvidia chips. Anthropic also rents SpaceX computing.
+[andrew] SpaceX is growing fast here. It's expanding its Colossus two supercomputer in Memphis and plans to spend more than seventy-four billion dollars on new campuses at Starbase in Texas and in Cochise County Arizona. Musk also took a dig at the big cloud companies, calling them hyposcalers for building too slowly. Of course, for now Google is choosing to rent from SpaceX rather than wait on its own data centers.
+> source: Reuters via Investing.com, "Musk says Google is interested in renting more computing capacity from SpaceX" (Nov 28); Elon Musk on X (Nov 28); SpaceX regulatory filings (June 2026)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Terence Tao on Big Math; Embo seed round
+[andrew] Story six. One of the world's top mathematicians, Terence Tao, says AI is about to change how math gets done. On the New York Times Hard Fork podcast, he predicted an era of Big Math, like Big Science, where large teams of humans and AI map thousands of problems at once, and even graduate students lead ambitious projects. But he also had sharp words for the big AI companies. He says their models now solve open problems but can't explain their own proofs, and he called those proofs toxic waste, a byproduct of training that companies dump with minimal cleanup. He's also critical of AI-written papers flooding journals. His hope is that AI delivers the first awful solution, and people turn it into real understanding. Supporters counter that a correct proof checked by a machine is still progress.
+[andrew] And money keeps pouring into robot brains. A startup called Embo raised a hundred ten million dollars in seed funding led by Andreessen Horowitz, with Khosla Ventures, DST Global and Nvidia joining. It trains a world model on internet video to learn how objects behave, then has robots practice in simulation before learning from a real humanoid fleet. That's a huge seed round for a company that hasn't shipped a product.
+> source: The Decoder, Terence Tao on Hard Fork (Nov 28); The Decoder, "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots" (Nov 28); Embo, "Introducing Embo" (Nov 2026); Andreessen Horowitz, "Investing in Embo" (Nov 2026)
+
+## Cybersecurity | sting=cyber
+// Story 7: Hong Kong CIC app breach; AFP Forum; Xen Orchestra KEV
+[ava] Story seven, cybersecurity. In Hong Kong, the Construction Industry Council took its worker app offline after someone got into its server. The data of about half a million registered construction workers may be exposed, including names, birth dates and ID numbers. The council says no financial data was involved. It has called police and outside forensic experts and says it will notify workers.
+[ava] The French news agency AFP says AFP Forum, the platform news outlets use to download its stories, photos and video, remains offline after a cyberattack early Thursday. AFP hasn't said who was behind it or whether any data was taken, and subscribers are getting content through backup channels.
+[ava] And if you run Xen Orchestra to manage virtual machines, today was CISA's deadline for federal agencies to patch an actively exploited flaw. It lets an attacker log in as an administrator with a blank token. The fix is in versions six point nine point two and six point ten point one. Anyone exposed should also check for signs of earlier break-ins, because patching alone won't remove an attacker who's already in.
+> source: RTHK, "App breach may expose 500,000 construction workers" (Nov 28); CIC press statement (Nov 28); The Record, "Cyberattack disrupts global news distribution platform at France's AFP" (Nov 27); Al Jazeera (Nov 27); CISA, "CISA Adds 10 Known Exploited Vulnerabilities to Catalog" (Nov 25); Vates security advisory VSA-2026-062 (Nov 2026)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Benji Taylor of X's product team says the team is exploring an undo refresh button. If the feed jumps and you lose the post you were reading, one tap would take you back. He asked what other quality of life fixes people want, and the post drew well over a thousand likes.
+[ava] Tesla owner mikepat seven eleven posted a clip of FSD version fifteen steering itself out of a makeshift grass parking lot at a Christmas tree farm. No lines and no curbs, which is exactly the kind of place self-driving software used to struggle.
+[ava] Rob Henderson shared a striking stat on television. Top network shows averaged twenty-two episodes a season for twenty years through the early two thousands, then slipped to eighteen. In the streaming era, the average season is down to nine.
+[ava] Variety reports Hunger Games Sunrise on the Reaping is still number one at the box office, with twenty-two and a half million dollars on Friday. The new comedy Focker-In-Law took in ten and a half million.
+[ava] Trung Phan joked that he gave all his AI shopping agents the same Black Friday prompt, find the biggest discount and buy it, and now owns twenty-four flatscreen TVs. That one's a gag, but it's a fair warning about giving agents your credit card.
+[ava] And Naval offered a thought for the weekend. What I create, I remember. What I consume, I forget.
+> source: Harry's X feed, Nov 28 (@benjitaylor, @mikepat711, @robkhenderson, @Variety, @TrungTPhan, @naval)
+
+## Local News & Events | sting=local
+// Story 9: Outages; Raritan Township holiday lights; Somerville library
+[ava] Story nine, local news. JCP&L says about ten thousand customers are still in the dark across its territory, and it still expects most of them back by eleven thirty tonight, with the hardest-hit areas, including northern Hunterdon County, by late Sunday. After Thursday's storm, about a hundred eighty-eight thousand New Jersey customers lost power at the peak.
+[ava] For something festive just over the Hunterdon line, Raritan Township holds its annual holiday lights celebration tomorrow at five at the municipal building on Municipal Drive in Flemington. It's weather permitting with no rain date, and the rain isn't expected until later tomorrow night, so it should be fine.
+[ava] And in Somerville, there's movement on the West End Avenue library branch, closed since July. The county library commission sent Mayor Brian Gallagher a plan to reopen it. That includes sealing off the basement, which has had water problems for decades, building new accessible staff space and cleaning the restrooms twice a day. The borough hasn't signed off yet, and a new acting library director starts Wednesday.
+> source: WRNJ Radio, "JCP&L restores power to more than 280,000 customers after storm; 10,000 outages remain" (Nov 28); NJ.com power outage tracker (Nov 28); Raritan Township, "Annual Holiday Lights Celebration - 11/29 @ 5 pm" (Oct 28); Bridgewater Patch, "Plan Proposed To Reopen Somerville Library Branch" (Nov 24); County Brief Somerset (Nov 26)
+
+## Uplifting Story | sting=feel
+// Story 10: Badlands bighorn sheep comeback
+[ava] And finally, story ten. Out in South Dakota, Badlands National Park is bringing its bighorn sheep back from the brink. In twenty twenty-one the park had more than three hundred fifty of them. Then a pneumonia outbreak, picked up from contact with domestic sheep and goats, killed about eighty-five percent. There's no vaccine and no treatment, and survivors can keep spreading it for years.
+[ava] So the park's team captured every bighorn left, tested each one, and fitted it with a collar. Over three or four years they removed the animals still carrying the disease. Now the north part of the park is clear, and only three carriers remain in the south.
+[ava] The herd is down to a little over fifty animals. But here's the hopeful part. Every lamb born in the park so far has survived past the critical ninety-day mark. Wildlife biologist Eddie Childers, who's worked there since the nineties, says he's put his life into keeping these bighorns alive, and he can't wait for visitors to watch the big rams butting heads by the road again.
+> source: South Dakota Public Broadcasting via MPR News, "Badlands National Park rebuilding bighorn sheep population after pneumonia outbreak" (Nov 28)
+
+## Close | sting=close
+[ava] That's your Saturday one o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Enjoy the rest of your Saturday.
+[ava] We'll talk again at four.
