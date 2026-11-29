@@ -1,0 +1,81 @@
+// Gumshoe script format: see README.md
+# title: Sunday 4 PM Update, Nov 29
+# description: The Sunday 4 p.m. update from Gumshoe News Radio for November 29, 2026: Londonderry, New Hampshire weather through tomorrow; Republicans fight over the party's future as Trump and Vance hit the links, and a deadly shooting outside Philadelphia's Christmas Village; Spain's conservatives and the far right head for a majority; Sweden's Centre Party hands Ulf Kristersson a second term and Iran's rial sinks again; SpaceX plugs Colossus 2 into the TVA grid and Britain is left without a national supercomputer; an unconfirmed claim about Anthropic and code-breaking math; 42 attorneys general try to stop Character.AI from auctioning private chats; your X feed; a UNH student killed in Vermont and holiday lights in Londonderry; and a puppy named Toast who sniffed out a gas leak. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Sunday, November twenty-ninth, and this is the four o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Markets are still closed, so I'll have a quick crypto check in the tech segment.
+[ava] First, the weather in Londonderry New Hampshire, through this time tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Nov 29 at airtime
+
+## US News | sting=us
+// Story 1: GOP future fight; Trump-Vance golf
+[ava] Story one. President Trump and Vice President JD Vance played a round of golf together this morning in West Palm Beach. The White House didn't say what they discussed. AP calls it a rare pairing. It's the first time Vance is known to have joined Trump in Florida since early January, and it comes ahead of a week of congressional scrutiny over their role in getting Nvidia's Jensen Huang reinstated.
+[ava] The backdrop is a growing fight inside the Republican Party after this month's midterm losses. Steve Bannon calls it a civil war and says the future is populism. Vance has pointed to the Iran war as the main reason Republicans lost, which has frustrated the president. Former New Jersey governor Chris Christie says anyone from the current administration would lose badly in twenty twenty-eight, and he accuses Vance, Ron DeSantis and Ted Cruz of turning on the war only after it became unpopular.
+[ava] Trump's defenders push back. Wisconsin congressman Derrick Van Orden, who lost his seat, says he's disgusted by Republicans criticizing the president over the war. And the New York Times notes Trump has come back from political lows before, including after the twenty twenty-two midterms. An early test comes in January, when the party picks its national chair.
+> source: AP, "Vance joins Trump for a rare round of golf in Florida ahead of a week focused on Nvidia" (Nov 29); New York Times via Philadelphia Inquirer, "GOP faces 'civil war' over MAGA movement's future after midterm wipeout" (Nov 29)
+
+// Story 2: Philadelphia Christmas Village shooting; travel
+[ava] Story two. In Philadelphia, police say a man armed with a knife tried to rob a group of people near the Christmas Village holiday market at Love Park last night, shortly after the market closed. A twenty-one-year-old in the group, who has a license to carry, shot him once. The forty-five-year-old man died at the hospital. Police say it appears to be self-defense and the shooter is cooperating, but the district attorney will decide whether it was legally justified.
+[ava] And for anyone still on the road, the storm system that brought severe weather to the South today is moving toward the East Coast tonight. The National Weather Service expects rain and thunderstorms across the East into Monday, and TSA expected about seventeen point six million passengers over the holiday week.
+> source: CBS Philadelphia, "Man with knife shot, killed near Philadelphia's Christmas Village, police say" (Nov 29, 12:26 p.m. ET); Philadelphia Inquirer (Nov 29); AP, "Thanksgiving travel weekend ends with foul weather in the forecast in some areas" (Nov 29)
+
+## International | sting=world
+// Story 3: Spain results
+[ava] Story three. In Spain, the right looks set to take power. With about half the vote counted, the conservative People's Party leads with about one hundred thirty-three seats. Prime Minister Pedro Sánchez's Socialists have about one hundred eighteen. The far-right Vox party is the big gainer, up about seventeen seats to around fifty. Together the People's Party and Vox are above the one hundred seventy-six seats needed for a majority. These are provisional numbers and seats can still shift as the count goes on.
+[ava] Turnout is about seventy-nine percent, up nearly nine points on twenty twenty-three. People's Party leader Alberto Núñez Feijóo is expected to need Vox to govern. That would bring the far right into Spain's national government, which worries the left. Vox wants a hard line on immigration and will push for real influence in any deal. The right says voters were fed up with soaring housing costs and the cost of living under Sánchez.
+> source: Spanish Interior Ministry provisional results via RTVE and El País (Nov 29); The Guardian, "Spanish general election 2026: live results" (Nov 29, 49.9% counted); AP (Nov 29)
+
+// Story 4: Sweden Centre Party backs Kristersson; Iran rial
+[ava] Story four. Sweden is about to have a government, almost three months after its election. The Centre Party voted today to join a four-party center-right coalition under Prime Minister Ulf Kristersson. Parliament votes tomorrow, and under Swedish rules he wins unless a majority votes against him. The far-right Sweden Democrats won't be in the cabinet, and say they won't block him. But the government would hold just one hundred thirty-six of three hundred forty-nine seats, so it will need their votes to pass some laws. The Centre Party had promised voters not to depend on the Sweden Democrats. Left Party leader Nooshi Dadgostar called today's decision a betrayal.
+[ava] And in Iran, the currency hit another record low today. AP says exchange shops are trading the dollar at three million rials. The official rate is about one point nine six million. Iran's economy is under heavy strain from the American naval blockade of its ports during the war.
+> source: AFP via The Local Sweden, "Sweden's outgoing PM secures key backing from Centre Party" (Nov 29); SVT Nyheter (Nov 29); Sveriges riksdag (Nov 24); AP, "Iran's currency hits another record low, and other Mideast news" (Nov 29)
+
+## Technology | sting=tech
+// Story 5: Colossus 2 TVA hookup; ARCHER2 shutdown; crypto
+[andrew] Story five, technology. Elon Musk says SpaceX is connecting its Colossus 2 AI data center in the Memphis area to the Tennessee Valley Authority grid at five hundred thousand volts. He says that will add almost a gigawatt of power. He didn't give a date for full capacity. For scale, SpaceX's own filings put the two Colossus 2 clusters at about four hundred thirty megawatts of computing load. SpaceX is also building its own power nearby, and regulators in Southaven Mississippi upheld the permit for its forty-one-turbine gas plant earlier this month.
+[andrew] Britain is going the other way. The Telegraph reports that its national supercomputer, ARCHER2, was shut down this month after five years of service, before its replacement was ready. The new machine won't arrive until early twenty twenty-eight, so the UK has no flagship national supercomputer for the first time in thirty-two years. Researchers can still use smaller systems, including the Isambard-AI machine in Bristol.
+[andrew] In crypto, Bitcoin is near sixty thousand two hundred dollars, up about one and a half percent in the past day. Ether is around sixteen hundred sixty.
+> source: Elon Musk on X (Nov 29); Tesla North, "SpaceX's Colossus 2 Is Set to Gain Nearly a Gigawatt of Power" (Nov 29); The Telegraph, "Britain's national supercomputer shut down after funding cut" (Nov 29); ARCHER2, "End of Service" (Nov 20); CoinGecko spot prices (Nov 29, about 3:55 p.m. ET)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Unverified Anthropic cryptanalysis claim
+[andrew] Story six, artificial intelligence. There's a new twist in the rumor we've been following about AI and encryption. This afternoon Andrew Curran, who closely tracks AI labs, posted that Anthropic has made a major breakthrough in theoretical cryptanalysis. He says it was presented on November seventeenth at an invitation-only workshop at MIT on lattice cryptography, with government cryptographers from NIST on the program. According to posts on X, Elon Musk says he's heard the rumors too.
+[andrew] Treat this as unconfirmed. Anthropic hasn't announced anything and there's no paper. The workshop's public agenda lists talks on using AI to probe lattice math, but no results. Theoretical also doesn't mean practical. What's on the record is smaller. In July, Anthropic showed its model weakening a post-quantum signature candidate called HAWK, which isn't in use. In September, an Anthropic engineer factored an older RSA challenge number with standard methods, and said today's twenty forty-eight bit keys are not affected.
+[andrew] Skeptics are loud. Signal founder Moxie Marlinspike said he'd be surprised if language models broke RSA. Longtime Bitcoin developers say even a big math result wouldn't instantly crack wallets. And Coinbase says it sees no practical break of blockchain signatures.
+> source: @AndrewCurran_ on X (Nov 29); @moxie on X (Nov 29); Lattice Frontier Workshop program, latticefrontier.org; Anthropic, "Discovering cryptographic weaknesses with Claude" (Jul 28); Quantum Observer, "Stephen Weis Factors RSA-896 With Claude on Idle GPUs" (Sep 19, updated Nov 12)
+
+## Cybersecurity | sting=cyber
+// Story 7: Character.AI chat auction; Boston Scientific breach
+[ava] Story seven, cybersecurity and privacy. On Tuesday, bankrupt chatbot company Character.AI plans to auction its assets, including chat histories from more than twenty-one million American accounts. More than two million of those belong to minors. Forty-two state attorneys general, including New Hampshire's, have asked the bankruptcy court in Delaware to block or restrict the sale. They say the company promised users their data wouldn't be sold, and a buyer wouldn't have to honor deletion requests or privacy settings. The only bidder disclosed so far is a company formed in Delaware two weeks ago. Character.AI says user information will stay protected under its privacy policy. A court hearing on the sale is set for later this week.
+[ava] And Boston Scientific is notifying almost a hundred seventy-eight thousand people after a voice-phishing attack. Someone talked their way into the company's cloud business apps in May and took names, birth dates, medical and insurance details and some government ID numbers. The company says Social Security numbers, financial data and its connected medical devices weren't affected.
+> source: TechCrunch, "Character.AI's plan to auction off users' private chats challenged by state AGs" (Nov 25); California Attorney General press release (Nov 2026); Colorado Attorney General objection filing (Nov 2026); BleepingComputer, "New Boston Scientific data breach exposes personal, medical info" (Nov 27); Breach News (Nov 2026)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Elon Musk says X is fixing a bug that double-counted how long people watched videos on iPhones. He says the fix should mean less video slop in your timeline.
+[ava] Variety reports The Hunger Games: Sunrise on the Reaping has hit about four hundred nineteen million dollars worldwide in ten days. That's already more than the entire run of the last prequel, The Ballad of Songbirds and Snakes.
+[ava] PicturesFoIder noted that Rey Mysterio will retire. The WWE legend's final match is set for June twelfth, twenty twenty-seven, in Mexico City. And they shared a free browser game that's going viral, where all you do is pet six different horses, rub their noses and scratch behind their ears.
+[ava] Jesse Peltan posted that solar now generates more electricity than hydropower in China, and argued it's growing faster than every other source combined.
+[ava] And Mike P, mikepat711, shared a clip of Tesla's FSD version fifteen carefully stopping for a cat. His verdict is that it's locked in on kitty safety.
+> source: Harry's X feed, Nov 29 (@elonmusk, @Variety, @PicturesFoIder, @JessePeltan, @mikepat711); Variety, "'Hunger Games' Box Office: 'Sunrise on the Reaping' Beats 'Ballad of Songbirds and Snakes' Entire Run" (Nov 29); WWE, "Rey Mysterio announces final match on June 12 in Mexico City" (Nov 28)
+
+## Local News & Events | sting=local
+// Story 9: UNH student killed; Tour of Lights; Rotary; Currier; Patriots
+[ava] Story nine, local news. A University of New Hampshire student was killed in a crash in northern Vermont on Thanksgiving morning. Police in St. Albans say eighteen-year-old Donovin Rathburn was a passenger in a car that hit a tree. The eighteen-year-old driver was cited for driving under the influence with death resulting, and is due in court tomorrow.
+[ava] On a brighter note, if you plan to light up your house this year, Londonderry Recreation wants you for the seventh annual Southern New Hampshire Tour of Lights. Register your home by Tuesday. The list of homes comes out Friday, and the lights stay up through Christmas. Every registered Londonderry home goes into a drawing for a local restaurant gift card.
+[ava] Next Sunday at three, the Londonderry Rotary Club hosts its holiday afternoon on the Town Common, with chili, cocoa, kids' crafts, Christmas trees for sale and photos with Santa and Mrs. Claus from four to five thirty. In Manchester, the Currier Museum's Galleries of Trees opens Wednesday, with each tree inspired by a book from New Hampshire's own Tomie dePaola.
+[ava] And the Patriots kicked off against the Chargers in Los Angeles at five past four, in what AP calls a battle of backup quarterbacks.
+> source: WMUR, "University of New Hampshire student killed in Vermont crash on Thanksgiving morning, police say" (Nov 29); Londonderry Recreation Department, "Southern NH Tour of Lights"; Rotary Club of Londonderry NH; 5AM Manchester (Nov 29); WMUR/AP, "Patriots-Chargers is battle of backup QBs" (Nov 29)
+
+## Uplifting Story | sting=feel
+// Story 10: Toast the puppy
+[ava] And finally, story ten. In Vancouver, Washington, Noelle Fluman took her dogs into the yard on Thanksgiving evening. Her ten-week-old puggle, Toast, walked up to the old gas meter and jumped back like something had hit him in the face. She says he's not a shy puppy at all, so she took a closer look. She heard hissing, smelled gas and called nine one one.
+[ava] Crews shut off the gas within minutes, and the utility found a hole in the meter and replaced it. Fluman lost her fifteen-year-old dog Kona in July, and she now believes Kona sent Toast her way. Her puggle group online has already given him a nickname: the Brave Little Toaster.
+> source: KPTV via WMUR, "'Brave Little Toaster': 10-week-old puppy discovers gas leak" (Nov 29)
+
+## Close | sting=close
+[ava] That's your Sunday four o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Enjoy the rest of your weekend.
+[ava] We'll be back with the full forecast tomorrow morning.
