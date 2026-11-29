@@ -496,3 +496,4 @@ if __name__ == "__main__":
         if a.dry_run: sys.exit(0)
     prune(a.keep_hours); build_feed()
     if a.publish: publish(f"Bulletin {slug}")
+PRONUNCIATIONS += [(re.compile(r"\bKavukcuoglu\b"), "Kah-vook-choo-oh-loo"), (re.compile(r"\bTolyatti\b"), "Tol-yah-tee"), (re.compile(r"\bNizhnekamsk\b"), "Nizh-nyeh-kamsk"), (re.compile(r"\bRas Isa\b"), "Rahs Ee-sah"), (re.compile(r"\bKearney\b"), "Kar-nee"), (re.compile(r"\bHeinemeier\b"), "Hine-uh-my-er"), (re.compile(r"\bSawara\b"), "Sah-wah-rah"), (re.compile(r"\bPFAS\b"), "P-fass"), (re.compile(r"\bAmadey\b"), "Am-uh-day"), (re.compile(r"\bJardine\b"), "Jar-deen"), (re.compile(r"\bLiberman\b"), "Lee-ber-man"), (re.compile(r"\bLauzon\b"), "Law-zon")]

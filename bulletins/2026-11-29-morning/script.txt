@@ -1,0 +1,83 @@
+// Gumshoe script format: see README.md
+# title: Sunday Morning, Nov 29
+# description: The Sunday morning bulletin from Gumshoe News Radio for November 29, 2026: Londonderry, New Hampshire weather with the full seven-day forecast; Beach Boys co-founder Mike Love dies at 85, and storms could snarl the busiest travel day of the holiday; Netanyahu offers rival Gadi Eisenkot the first turn as prime minister; Pakistan sends troops to Saudi Arabia as Iran claims more tankers hit mines near Hormuz; another night of massive Ukrainian drone strikes in Russia, and Spain votes; a report that Iran used Starlink against US forces; DeepMind's chief credits self-improving AI for Google's Gemini run; a College Board breach in the middle of financial aid season and two trojanized Windows utilities; your X feed; a heartbreaking two-point loss for the Lancers, the town's legal budget and a PFAS update; and a state trooper who shared Thanksgiving dinner with a stranger. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Sunday, November twenty-ninth, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Markets are closed, so no markets chapter today. And welcome home to Londonderry.
+[ava] First, the weather in Londonderry New Hampshire, with the full seven-day forecast.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Nov 29 at airtime
+
+## US News | sting=us
+// Story 1: Mike Love dies
+[ava] Story one. Mike Love, co-founder and longtime lead singer of the Beach Boys, has died at eighty-five. His publicist says he died Saturday evening at home in Malibu, surrounded by family. No cause has been announced.
+[ava] Love formed the band in Hawthorne California in nineteen sixty-one with his cousins Brian, Carl and Dennis Wilson and their friend Al Jardine. He was the lead voice on California Girls and helped write hits like I Get Around and Help Me Rhonda. The Beach Boys sold more than a hundred million records and were inducted into the Rock and Roll Hall of Fame in nineteen eighty-eight, and Love remained the band's mainstay for more than six decades. Al Jardine is now the last surviving founding member.
+> source: NBC Los Angeles, "Beach Boys singer and co-founder Mike Love dies in Malibu" (Nov 28); AP, "Mike Love, co-founder of Beach Boys and lead singer of 'California Girls,' has died at 85" (Nov 29); Billboard (Nov 29)
+
+// Story 2: Holiday return travel; Louisville shooting
+[ava] Story two. If you or family are flying home today, plan for delays. The TSA expects to screen more than three million people, making this the busiest day of the Thanksgiving travel period. Showers and some thunderstorms will soak much of the East ahead of a cold front, which could slow flights out of hubs like Chicago O'Hare, Cincinnati and Atlanta. Another Pacific storm could bring delays to San Francisco this afternoon. Rain and wind build here in the Northeast tonight into Monday.
+[ava] And in Louisville Kentucky, police are looking for whoever opened fire at a private birthday party at the Mellwood Art Center late Friday night. Seven people were shot, including two teenagers. All are expected to survive. No arrests have been made.
+> source: TSA, "TSA Is Ready for Thanksgiving Passenger Volumes" (Nov 24); Weather.com, "Post-Thanksgiving travel: Storms threaten millions heading home" (Nov 29, 5:50 a.m. ET); Louisville Courier Journal, "7 injured in late-night shooting at Mellwood Art Center" (Nov 28); NBC Chicago (Nov 28)
+
+## International | sting=world
+// Story 3: Netanyahu offers Eisenkot first turn as PM
+[ava] Story three. A major shift in Israel. Prime Minister Benjamin Netanyahu, who has been running a caretaker government since an inconclusive October election, says he would let his rival, former military chief Gadi Eisenkot, serve first as prime minister in a rotating unity government. Netanyahu would start as alternate prime minister. He cited what he called an existential threat to Israel. The two men met for about two hours this morning at military headquarters in Tel Aviv.
+[ava] Eisenkot has until December sixth to form a government and has struggled to build an anti-Netanyahu coalition, which would need support from Arab-led parties. Former prime minister Naftali Bennett welcomed the offer. Skeptics, including Avigdor Liberman, call it a political maneuver, and a Likud source told Haaretz that Netanyahu wants to delay Eisenkot taking office for security reasons. Eisenkot says he'll judge Likud's seriousness within twenty-four hours.
+> source: Reuters, "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot" (Nov 28); NBC News, "Israel's Netanyahu and Eisenkot hold talks in push for a unity government" (Nov 29, 6:34 a.m. ET); BBC (Nov 29); Ynet (Nov 28); Haaretz (Nov 29); AP (Nov 29)
+
+// Story 4: Pakistan troops to Saudi; Hormuz mine claims
+[ava] Story four. Pakistan says it has sent troops to Saudi Arabia to help defend the kingdom against stepped-up Houthi missile and drone attacks from Yemen. It's acting under a defense pact with Saudi Arabia and Turkey that treats an attack on one as an attack on all. Pakistan didn't say how many troops. Egypt says it is also strengthening its forces there. Today Saudi Arabia struck Yemen's Red Sea port of Ras Isa, and the Houthis threatened to hit Jeddah and other Saudi ports in response.
+[ava] Meanwhile Iran's Revolutionary Guards claim two more oil tankers hit sea mines in the Strait of Hormuz this morning, including a supertanker carrying more than two million barrels that they say exploded near Oman's port of Khasab. That claim hasn't been independently verified. In earlier incidents, British maritime authorities have described tanker hits as strikes from unknown projectiles, not mines.
+> source: The National, "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'" (Nov 29); AP (Nov 29); Anadolu Agency, "Iran says 2 'violating' oil tankers hit sea mines" (Nov 29); Reuters via Devdiscourse (Nov 29); Marine Insight (Nov 2026)
+
+// Story 5: Ukraine drone strikes; Spain votes
+[ava] Story five. For a second straight night, Russia says it shot down more than a thousand Ukrainian drones, this time across seventeen regions. Ukrainian drones set a chemical plant on fire in Tolyatti that makes ingredients for missile fuel, and also hit the petrochemical hub of Nizhnekamsk, more than seven hundred miles from Ukraine. Russian strikes killed at least three people in Ukraine.
+[ava] And Spain is voting today in a snap national election widely seen as a referendum on Prime Minister Pedro Sánchez. Polls show his Socialists trailing the combined support of the conservative People's Party and the far-right Vox. Most polls close at two o'clock our time, with results this afternoon.
+> source: AP, "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again" (Nov 29); Kyiv Post, "Drones Strike Russian Rocket Fuel Chemical Plant in Tolyatti, Nizhnekamsk" (Nov 29); United24 Media (Nov 29); AP, "Spaniards vote in an election dominated by housing issues and potential far-right gains" (Nov 29)
+
+## Technology | sting=tech
+// Story 6: Iran used Starlink, per WaPo; TSMC groundbreaking ahead
+[andrew] Story six, technology. The Washington Post reports that Iran used SpaceX's Starlink satellite internet early in the war, to communicate and oversee drone attacks after the US knocked out its usual networks. The Post cites a classified report shared with Defense Secretary Pete Hegseth. A Pentagon spokesperson says they're not aware such a report exists. According to the Post, Musk was furious when he learned of it in March, and was also upset that the Pentagon was using a cheaper version of Starshield, the military-grade service, for its own drone operations. SpaceX then tightened Starlink sales and paused a reseller program. It's not clear whether Starlink played a role in the March first drone strike in Kuwait that killed six US service members.
+[andrew] Looking ahead to this week, President Trump is set to break ground on Friday at TSMC's next chip factory expansion in Phoenix. The administration projects more than twenty-one thousand direct and indirect jobs once it's complete.
+> source: TechCrunch, "Iran reportedly used Starlink in military operations against U.S." (Nov 28); The Washington Post via Techmeme (Nov 28); Fortune (Nov 28); Fox Business, "Trump to break ground on TSMC's Phoenix chip expansion" (Nov 2026); AP, "Trump heads to Arizona next week" (Nov 2026)
+
+## Artificial Intelligence | sting=ai
+// Story 7: DeepMind chief on self-improving AI; Sakana's Sawara
+[andrew] Story seven, artificial intelligence. Google DeepMind's chief, Koray Kavukcuoglu, told the Financial Times that Google's recent leap in Gemini models, four new versions in just a few months, comes from advances in recursive self-improvement, meaning AI systems helping to build better AI. He says Google will never fully give up human oversight of that process, and that the mid-priced Gemini four Neon model is setting daily usage records. In a podcast last week he was more measured, saying AI agents now control part of DeepMind's compute to run their own experiments, but the lab is still far from a fully self-improving loop. Skeptics note that every lab has reason to talk up its momentum.
+[andrew] And in Japan, Sakana AI chief executive David Ha told TechCrunch the startup will start training its own foundation model, called Sawara, this month, with a smaller version due early next year. He says Japan wants home-grown AI for defense, cybersecurity and manufacturing, though it'll keep using American systems too.
+> source: Financial Times via Techmeme, Koray Kavukcuoglu interview (Nov 29); MLQ.ai, "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run" (Nov 29); The Decoder (Nov 25); TechCrunch, "Sakana AI's CEO says its homegrown models are about more than Japan's national security" (Nov 28)
+
+## Cybersecurity | sting=cyber
+// Story 8: College Board breach; Q-Dir and DesktopOK trojanized; Amadey disruption
+[ava] Story eight, cybersecurity. College Board, which runs the SAT and the CSS Profile financial aid form, confirmed a breach after students reported unexpected password changes on Thanksgiving. It says attackers used AI tools to find a flaw in a sign-up page, reached account and financial aid systems, and saw names and email addresses. A separate vendor that stores financial aid information was also breached, and it's not yet known what was taken there. College Board says test scores weren't touched. New sign-ups and the CSS Profile are paused, password resets are coming, and it says it's working with families on deadlines, some as early as Tuesday. If you know a high school senior, have them check their account.
+[ava] Also, the official download site for two free Windows tools, the Q-Dir file manager and DesktopOK, was tampered with to deliver a remote-access trojan, including through updates. Researchers say anyone who recently installed or updated them should treat the PC as compromised. And Australia's signals agency says it got into the backend of the Amadey malware operation and cut its operators off from about a hundred eighty thousand infected computers worldwide.
+> source: BleepingComputer, "College Board confirms data breach after unauthorized password changes" (Nov 28); BleepingComputer, "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT" (Nov 28); AhnLab ASEC (Nov 2026); The Hacker News, "Australia Gets Into Amadey Malware Backend" (Nov 29)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Elon Musk posted that the Tesla Model Y is the best-selling car on Earth. Industry tallies from Focus2move back that up for January through September, putting the Model Y ahead of the Toyota Corolla and the Ford F-Series.
+[ava] David Heinemeier Hansson, who posts as dhh, celebrated his Omarchy Linux setup now installing as fast as a Formula One pit stop. His next goal is McLaren's record stop of one point eight seconds.
+[ava] Variety shared that director David Fincher says The Further Mis-Adventures of Cliff Booth might be his last movie, because his priorities have changed. He stopped short of saying it definitely will be.
+[ava] The account Interesting AF shared the story of a gamer in a rural Dominican town who spent nearly a week downloading GTA Six over very slow internet, then proudly posted that he'd finished his first mission.
+[ava] And Engineering Feed offered a life tip with more than a thousand likes. When writing a professional email, don't fill in the recipient's address until you've finished the whole message.
+> source: Harry's X feed, Nov 28-29 (@elonmusk, @dhh, @Variety, @interesting_aIl, @engineers_feed); Focus2move world car market ranking (2026); Variety, "David Fincher Says 'Cliff Booth' Could Be His Last Film" (Nov 2026)
+
+## Local News & Events | sting=local
+// Story 10: Lancers fall 26-24; legal budget; PFAS update; Milford Festival of Trees
+[ava] Story ten, local news. A heartbreaker for the Londonderry Lancers. Bishop Guertin beat Londonderry twenty-six to twenty-four in yesterday's Division One state football championship in Nashua, finishing a perfect season with the Cardinals' first ever Division One title. The Lancers led twenty-four to twenty late in the third quarter on touchdown passes from Sully Daron to Owen Crafts and Jackson Rao, but Bishop Guertin answered with a go-ahead touchdown, then stopped Londonderry on fourth down. It's the Lancers' fourth loss in a title game in five years, and Coach Jimmy Lauzon said he couldn't be more proud of his team.
+[ava] At Town Hall, the council is weighing more than doubling the legal budget to four hundred twenty thousand dollars next year. Staff say legal costs have run over budget every year since twenty twenty-one, and the main hourly rate jumped from two ninety to three seventy-five. No decision yet.
+[ava] At a recent state meeting on PFAS contamination tied to the former Saint-Gobain plant in Merrimack, officials said nearly three hundred people in the Londonderry area are still on bottled water, and groundwater testing continues twice a year.
+[ava] And if you want some holiday spirit today, Milford's Festival of Trees runs from ten to two at the First Congregational Church Parish House, with tree and gift basket raffles benefiting SHARE Outreach.
+> source: Nashua Ink Link, "'We're state champions!': Bishop Guertin football knockoff Londonderry to complete perfect season" (Nov 28); WMUR, "Bishop Guertin wins first Division I football championship" (Nov 28); Londonderry Times, "Proposed Legal Budget Doubled for Coming Year" (Nov 28); Londonderry Times, "State Regulators Hold PFAS Public Meeting" (Nov 28); WMUR, "Annual festival of trees underway in Milford" (Nov 28)
+
+## Uplifting Story | sting=feel
+// Story 11: Trooper shares Thanksgiving dinner
+[ava] And finally, story eleven. On Thanksgiving in Claiborne County Tennessee, State Trooper Skyler Kearney was on patrol when he spotted a man he often sees around town, walking alone along the highway in the rain. He pulled over and asked if he had somewhere to go or a home-cooked meal waiting. The man said no.
+[ava] Kearney worried he wouldn't find him again later, so he stopped at a nearby church that was serving hot food. The volunteers handed him several plates and drinks, no questions asked. He brought them back, the two sat under an awning in a parking lot, and they ate Thanksgiving dinner together and talked about life for half an hour. A photo of the moment has been shared thousands of times. Kearney says he wasn't looking for attention, and hopes it inspires people to look out for their neighbors.
+> source: WVLT via KY3/Gray News, "'Really special': Trooper shares Thanksgiving meal with man seen walking alone in the rain" (Nov 28)
+
+## Close | sting=close
+[ava] That's your Sunday morning bulletin. I'm Ava.
+[andrew] And I'm Andrew. Safe travels to everyone heading home today.
+[ava] Have a great Sunday, and we'll talk again at ten.
