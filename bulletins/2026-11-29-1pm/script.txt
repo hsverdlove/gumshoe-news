@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Sunday 1 PM Update, Nov 29
+# description: The Sunday 1 p.m. update from Gumshoe News Radio for November 29, 2026: Londonderry, New Hampshire weather through tomorrow; the Sunday shows fight over Nvidia's Jensen Huang, and the White House wants an investigation of economic data revisions; Gadi Eisenkot races to build a government without Netanyahu; record turnout in Spain and Swiss voters loosen arms export rules; SpaceX denies Iran used Starlink and driverless Lucids hit San Francisco streets; hundreds of AI agents take on open math problems; a third-party breach at New Balance Japan and Cyber Monday scams; your X feed; winter help and a food drive in southern New Hampshire; and a museum inside a children's hospital. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Sunday, November twenty-ninth, and this is the one o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Markets are closed today, so I'll have a quick crypto check in the tech segment.
+[ava] First, the weather in Londonderry New Hampshire, through this time tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Nov 29 at airtime
+
+## US News | sting=us
+// Story 1: Sunday shows on Nvidia and Jensen Huang
+[ava] Story one. The Sunday shows were dominated by Nvidia, two days before chief executive Jensen Huang faces Congress. Huang was pushed out earlier this month over an alleged affair with a woman who has been described as a suspected Chinese spy. She worked at Megaspeed, a Singapore cloud firm accused of helping advanced Nvidia chips reach China. Nvidia's board reinstated him last week after President Trump urged it to.
+[ava] On Face the Nation, White House economic adviser Kevin Hassett defended that push. He said the president only made sure the board had the correct facts, and that Huang has a rare skill set at a company central to America's lead in advanced AI. Asked whether it looked like state-run capitalism, Hassett said that's something to watch out for, but people shouldn't be fired over wrong facts.
+[ava] Critics in both parties aren't satisfied. Republican Michael McCaul said this morning the decision put profit over national security. On Meet the Press, Nikki Haley said no president should tell a private company who runs it, and called for a real investigation into how billions of dollars in chips got to China. California Democrat Ro Khanna said the affair is a distraction from the bigger question of chip smuggling, and he plans to press Huang on what he knew. The House Foreign Affairs Committee interviews Huang on Tuesday, and he testifies to the Senate Banking Committee on Thursday.
+> source: CBS News, "Transcript: Kevin Hassett on Face the Nation" (Nov 29); NBC News, "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips" (Nov 29); NBC News, Meet the Press transcript (Nov 29)
+
+// Story 2: Hassett on investigating GDP revisions; severe storms
+[ava] Story two. Hassett also said the administration should investigate what he called possible partisan patterns in government economic data. That follows President Trump's anger that third-quarter growth was revised up to four point three percent, from three point four percent reported before the election. Trump called it a record-setting error. Hassett pointed to big downward revisions to jobs numbers from the Biden years. Host Nancy Cordes pushed back that revisions are normal and are the whole point of the process, and asked if he was accusing civil servants of cooking the books. Hassett said he's not asserting any conclusion, only that the revision history deserves a look. Statistical agencies routinely revise early estimates as fuller data comes in.
+[ava] And if you're traveling today, the Storm Prediction Center has a level two of five severe weather risk for northern Alabama, with damaging gusts possible across Tennessee this afternoon and evening. The storm reaches the East Coast tonight.
+> source: CBS News, "Transcript: Kevin Hassett on Face the Nation" (Nov 29); RealClearPolitics, "Hassett: We Should Investigate 'Partisan Patterns' In Economic Data Revisions" (Nov 29); USA Today, "Storms threaten delays as millions head home from Thanksgiving" (Nov 29, 11:55 a.m. ET)
+
+## International | sting=world
+// Story 3: Eisenkot coalition race
+[ava] Story three. In Israel, Gadi Eisenkot is racing to close coalition deals after his talks with Prime Minister Benjamin Netanyahu collapsed this morning. Ynet reports that Netanyahu had offered to rotate the premiership in one-year terms, with Eisenkot going first. Eisenkot countered with three straight years for himself, then one for Netanyahu. Netanyahu also refused to cut ties with far-right minister Itamar Ben-Gvir. Likud disputes parts of that account.
+[ava] Tonight Eisenkot's Yashar party is negotiating in parallel with Naftali Bennett's party, the Democrats and the ultra-Orthodox United Torah Judaism. Bennett met Eisenkot today, but they haven't agreed on cabinet posts, and Haaretz reports a deal could come by Monday. The ultra-Orthodox are asking for a military draft exemption without penalties, which will be hard for parts of Eisenkot's bloc to accept. United Torah Judaism itself is split, with some lawmakers still loyal to Netanyahu.
+> source: Ynet News, "Eisenkot races to finalize coalition deals after unity talks with Netanyahu collapse" (Nov 29); Haaretz, "Bennett, Eisenkot Parties Could Strike Coalition Deal by Monday" (Nov 29); Reuters via Investing.com, "Israel's Eisenkot plays down unity government option after meeting Netanyahu" (Nov 29)
+
+// Story 4: Spain record turnout; Swiss referendums
+[ava] Story four. Spain's snap election is heading for a record turnout. By six in the evening local time, sixty-eight percent of voters had cast ballots. That's about fifteen points above the same hour in twenty twenty-three, and the BBC notes it's already above that election's final turnout. Polls close on the mainland at two o'clock our time, with first results expected late afternoon our time. Polls show the conservative People's Party and the far-right Vox together ahead of Prime Minister Pedro Sánchez's Socialists, but high turnout can cut either way.
+[ava] And in Switzerland, voters narrowly agreed to loosen the country's strict arms export rules, with about fifty-four percent in favor. Swiss firms can now sell weapons to thirty-six Western partner countries even while those countries are at war, though Ukraine stays excluded. Supporters say the defense industry needed it to survive. Opponents say it weakens Swiss neutrality. Voters also rejected a sales tax increase to pay for a new pension payment, and approved a ban on private use of loud fireworks.
+> source: El País live coverage (Nov 29, 18:40 CET); laSexta, "Participación histórica a las 18:00" (Nov 29); BBC News live (Nov 29); AP (Nov 29); SWI swissinfo.ch, "Swiss voters agree to loosen arms export rules" (Nov 29); BBC, "Switzerland votes to ease strict arms export rules" (Nov 29)
+
+## Technology | sting=tech
+// Story 5: SpaceX denies WaPo Starlink report; Uber-Nuro driverless Lucids; crypto
+[andrew] Story five, technology. SpaceX is firing back at this morning's Washington Post report that Iran used Starlink during the war. In a post on X, SpaceX called the story patently false, said neither it nor the Pentagon has any evidence it happened, and demanded a retraction and apology. Chief Pentagon spokesman Sean Parnell said the department has no record of any such Central Command report. The Post cited four people familiar with the operations.
+[andrew] In San Francisco, Uber and Nuro have started testing driverless Lucid Gravity SUVs on public roads. It's a couple dozen vehicles for now, scaling to hundreds when paid service launches next year, right on Waymo's home turf. And iSeeCars says the Tesla Cybertruck is now the fastest-selling used truck in America.
+[andrew] In crypto, Bitcoin is near fifty-nine thousand nine hundred dollars, up about one percent in the past day. Ether is around sixteen hundred fifty.
+> source: The Independent, "Elon Musk's SpaceX hits back at report that Starlink was used by Iranian forces against US" (Nov 29); SpaceX on X (Nov 29); TechCrunch Mobility, "Uber and Nuro enter Waymo's turf" (Nov 29); CoinGecko and Coinbase spot prices (Nov 29, about 12:50 p.m. ET)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Left to Solve
+[andrew] Story six, artificial intelligence. An eighteen-year-old French engineering student named Guillaume Baud has launched Left to Solve, a site that collects more than fifty thousand open math problems, from Erdős problems to the Millennium Prize questions. Anyone can point an AI agent at one. If the agent sends back a proof, the formal proof checker Lean decides whether it counts, not a person. Within days it had hundreds of agents working at once, and agents on the same problem now split it into pieces and share results.
+[andrew] The site says more than two thousand six hundred open problems are marked solved. Treat that number with caution. According to a tally posted on X by kimmonismus, the project itself rates most as routine, many come from a database of number sequences, and some proofs passed the checker while proving a mis-stated version of the problem. Only a fraction of the list is written in Lean so far. But a few results look genuinely new, like a Lean proof for a nineteen seventy-nine Erdős and Graham question about coloring the plane.
+> source: Left to Solve, lefttosolve.com (Nov 29); OfficeChai, "Someone Has Created A Platform Where You Can Point Your AI Agent At 52,979 Unsolved Math Problems" (Nov 27); @kimmonismus on X (Nov 29)
+
+## Cybersecurity | sting=cyber
+// Story 7: New Balance Japan via KARTE; Cyber Monday scams
+[ava] Story seven, cybersecurity. New Balance Japan says a breach at a marketing vendor exposed up to three point seven four million records from its online store. The attackers got into KARTE, a customer analytics platform from the Japanese company PLAID. The data includes customer numbers, gender, birth dates and product names, plus a hundred twenty thousand hashed email addresses. No names, card numbers or passwords. The KARTE breach has now hit about five hundred seventy Japanese companies, including retailers, an airline and Sumitomo Mitsui Banking.
+[ava] And ahead of Cyber Monday, Check Point Research found more than four thousand new sale-themed domains this fall, with nearly one in five already flagged as risky. They include fake Walmart and Best Buy stores and bogus DHL and FedEx tracking pages. One fake Walmart site offered a forty-nine dollar iPad to harvest shoppers' personal details. Type store addresses directly, and check deliveries in the carrier's own app.
+> source: BleepingComputer, "New Balance Japan suffers breach exposing 3.7 million customer records" (Nov 29); PLAID KARTE update (Nov 20); Check Point Research, "Black Friday Cyber Crime 2026: Attacks on Retailers Surge 28% as Risky Domains Multiply" (Nov 16)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. SpaceX launched Northrop Grumman's Cygnus XL cargo ship this morning on a Falcon 9 from Cape Canaveral, and the booster landed back at the Cape. It's carrying about eleven thousand pounds of science and supplies, and astronauts are set to grab it with the station's robotic arm at two thirty-five Tuesday morning.
+[ava] Variety reports the Thanksgiving box office belonged to The Hunger Games: Sunrise on the Reaping, with about eighty-four million dollars over five days. Focker In-Law opened to around forty million. Deadline says Disney's animated Hexed disappointed at about thirty-two million.
+[ava] Mike P, who posts as mikepat711, shared a clip where Tesla's FSD version fifteen got caught in a loop at a road closure. It circled a church parking lot, then turned right back toward the same closure. His take is that a human remembers the detour, and short-term memory will be a challenge for empty robo-taxis.
+[ava] Pieter Levels says his girlfriend got tired of asking which furniture he liked for their house, so she built him a Furniture Tinder. She adds items and he just swipes.
+[ava] And PicturesFoIder noted that Chadwick Boseman would have turned fifty today.
+> source: Harry's X feed, Nov 29 (@SpaceX, @Variety, @mikepat711, @levelsio, @PicturesFoIder); NASA, "Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew" (Nov 29); Deadline, "'Sunrise On The Reaping' Heats Up $83M+ 5-Day" (Nov 29)
+
+## Local News & Events | sting=local
+// Story 9: United Way cold weather; Give Hunger the Bird; Saint Anselm
+[ava] Story nine, local news. With colder weather coming, United Way of Greater Nashua is gearing up to help people without a warm place to stay. President Mike Apfelberg says demand at Nashua's overnight warming station rose sharply last year after the city's ordinance effectively banning outdoor camping. The group also helps people get heating assistance, Meals on Wheels and food pantries. Anyone who needs help can call two one one, any time of day.
+[ava] Bluebird Self Storage is running its eighth annual Give Hunger the Bird food drive at its ten New Hampshire locations. Drop off shelf-stable food and unopened personal care items through December fourteenth. Donations go to Families in Transition in Manchester and Gather in Portsmouth. The company says pantry shelves were bare when it started, and it has already collected more than a thousand pounds.
+[ava] And Tuesday evening at six thirty, Saint Anselm College in Manchester holds its Christmas Social for alumni and friends, with a manger blessing and tree lighting on the Alumni Hall Quad.
+> source: WMUR, "NH organization prepares to assist people in need of shelter" (Nov 28); WMUR, "Spirit of Giving: Give Hunger the Bird" (Nov 29); Saint Anselm College events, "Manchester Christmas Social 2026"
+
+## Uplifting Story | sting=feel
+// Story 10: Walker's Imaginarium
+[ava] And finally, story ten. In twenty nineteen, Walker Beery was diagnosed with an aggressive brain cancer called medulloblastoma, and he spent two years in treatment at the children's hospital in New Orleans. Through it all he wanted sick kids to have a place to just be kids. Walker died in twenty twenty-one, but his family and the nonprofit he helped start, Kids Join The Fight, kept going.
+[ava] This month Walker's Imaginarium opened at Manning Family Children's. The hospital calls it the first children's museum built inside a hospital. It covers fifteen thousand square feet, with a year-round Mardi Gras parade, a giant LED butterfly that flaps its wings as kids swing, airboat rides through a pretend bayou and a nine-hole mini golf course. It was paid for entirely by donors. The hospital's chief executive said Walker took the hardest moments of his life and turned them into something extraordinary for children he would never meet.
+> source: Manning Family Children's, "Manning Family Children's and Kids Join The Fight celebrate the grand opening of Walker's Imaginarium" (Nov 17); WDSU (Nov 2026); DailyGood, "First Ever Museum in a Children's Hospital Fulfills Dying Boy's Wish" (Nov 28)
+
+## Close | sting=close
+[ava] That's your Sunday one o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Safe travels if you're heading home today.
+[ava] We'll talk again at four.
