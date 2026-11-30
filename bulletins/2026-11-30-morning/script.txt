@@ -1,0 +1,93 @@
+// Gumshoe script format: see README.md
+# title: Monday Morning, Nov 30
+# description: The Monday morning bulletin from Gumshoe News Radio for November 30, 2026: Londonderry, New Hampshire weather with the full seven-day forecast; a magnitude 7.4 earthquake shakes Alaska's Aleutian Islands without a damaging tsunami, and the Fort Hood gunman makes a last bid to stop his execution; Pedro Sánchez quits as Socialist leader after Spain's right wins a majority; Israel clears the first international troops for Gaza, Duterte pleads not guilty at the ICC and Congo's Ebola toll passes six thousand; futures rise to close out a rough November as a report says Tesla and SpaceX are nearing a merger; Nvidia opens its Washington conference without its CEO on stage as the Dutch push back on a US chip bill; Google apologizes for a viral account ban and OpenAI claims a disproof of a famous math conjecture; easyDNS and RuneScape breaches; your X feed; a tax rate vote, four Lancers headed to college and a Patriots rout; and a Luxembourg tourist rescued by New Yorkers. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Monday, November thirtieth, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. It's the last trading day of November, so we have a full markets chapter, and some news for Tesla holders.
+[ava] First, the weather in Londonderry New Hampshire, with the full seven-day forecast.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Nov 30 at airtime
+
+## US News | sting=us
+// Story 1: Alaska M7.4 earthquake
+[ava] Story one. A powerful magnitude seven point four earthquake struck in the Bering Sea near Alaska's far western Aleutian Islands last night, just after six o'clock Alaska time, or ten o'clock our time. It was shallow, about six miles deep, and centered near uninhabited Buldir Island.
+[ava] A tsunami warning went out for the Aleutian and Pribilof Islands. It was downgraded to an advisory about an hour later and canceled within two hours, with no destructive tsunami recorded. There was never a threat to Hawaii, British Columbia or the West Coast. No damage or injuries have been reported.
+[ava] Posts on X claiming tsunami sirens sounded in Washington state weren't backed by the warning centers, which never put the West Coast under any alert.
+> source: AP, "A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn't cause a tsunami" (Nov 30); BBC, "Powerful Alaska earthquake prompts brief tsunami warning" (Nov 30); ABC News (Nov 29); US Tsunami Warning Centers, message #2 (Nov 30, 03:45 UTC)
+
+// Story 2: Hasan stay hearing
+[ava] Story two. Former Army Major Nidal Hasan, who killed thirteen people in the twenty oh-nine shooting at Fort Hood Texas, is due in a federal courtroom in Kansas City Kansas at eleven this morning our time. He's asking Judge Tony Mattivi to delay his execution by firing squad, set for Thursday at Fort Hood. It would be the US military's first execution since nineteen sixty-one.
+[ava] Hasan, representing himself, says he needs time to file a habeas petition arguing his military trial violated his rights. The Justice Department calls his claims meritless, says he has had many years of appeals, and notes he hasn't actually filed the petition.
+> source: AP, "Fort Hood gunman goes to court in a last-minute bid to stop US military's first execution in decades" (Nov 30); NPR, "Fort Hood shooter seeks to delay execution with last-minute legal challenge" (Nov 30); Hasan v. Sergent, D. Kan. docket 5:26-cv-03460 (CourtListener)
+
+## International | sting=world
+// Story 3: Sánchez resigns as PSOE leader
+[ava] Story three. Spain's Prime Minister Pedro Sánchez resigned this morning as leader of the Socialist Party, after losing Sunday's snap election. He also says he won't take his seat in parliament. He stays on as caretaker prime minister until a new government is formed.
+[ava] The conservative People's Party won one hundred thirty-two of three hundred fifty seats and the hard-right Vox fifty-two, together well above a majority. The Socialists held one hundred sixteen, but their left-wing partners collapsed.
+[ava] People's Party leader Alberto Núñez Feijóo now has to negotiate with Vox leader Santiago Abascal, and it isn't settled whether Vox would join the cabinet or back him from outside. Supporters say voters punished the government over housing and migration. Critics worry about bringing a hard-right party into power.
+> source: AP, "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss" (Nov 30); BBC News live, "Pedro Sánchez resigns as Socialist Party leader" (Nov 30); DW, "Spain's conservatives win with far-right Vox key to majority" (Nov 30); Bloomberg (Nov 30)
+
+// Story 4: Gaza stabilization force; Duterte
+[ava] Story four. Under pressure from the White House, Israel's security cabinet has approved a first deployment of the International Stabilization Force into Gaza. The first troops are expected from Morocco and Uganda, possibly in January. Israel says the force's one mission is to disarm Hamas. Hamas says it's committed to disarmament but wants a genuine ceasefire, pointing to near-daily Israeli strikes. Israel says Hamas is rearming.
+[ava] And in The Hague, former Philippine president Rodrigo Duterte pleaded not guilty to three counts of crimes against humanity as his International Criminal Court trial opened. Prosecutors say his drug war killed thousands. His defense says the killings don't meet the legal bar for that charge.
+> source: Axios, "Under pressure from U.S., Israel approves Gaza peace force deployment" (Nov 29); The Times of Israel (Nov 29); AP, "Hamas urges real ceasefire in Gaza and repeats commitment to disarm" (Nov 30); AFP, "Duterte pleads not guilty at start of blockbuster ICC trial" (Nov 30); Reuters (Nov 30)
+
+// Story 5: Ebola in Congo
+[ava] Story five. The Ebola outbreak in eastern Congo has now killed more than six thousand people since May, out of more than twelve thousand recorded cases. Officials say attacks on health workers, including a clinic set on fire in Beni, are slowing the response.
+> source: AP, "Deaths in Congo's Ebola outbreak reach 6,000 as health workers endure attacks" (Nov 30); Africanews (Nov 30); Euronews (Nov 30)
+
+## Markets | sting=markets
+// Story 6: Markets
+[andrew] Story six, markets. Stock futures are up this morning as the AI rebound continues. Nasdaq one hundred futures are up close to one percent, S and P five hundred futures about half a percent, and Dow futures about two tenths. In Asia, South Korea's Kospi jumped almost five percent and Japan's Nikkei nearly two.
+[andrew] On Friday's half-day session, the Dow rose one point two percent to fifty thousand seven hundred seventy-five, the S and P five hundred rose one point six percent to seven thousand two hundred ninety-seven, and the Nasdaq gained two point three percent to twenty-four thousand one hundred thirty. It was the S and P's best week since April of last year. AMD rose four and a half percent Friday and Tesla five. Even so, all three indexes are on track for November losses, the Nasdaq down about five percent.
+[andrew] In premarket trading, memory and chip stocks are higher again, with Micron up about five percent and AMD and Broadcom up about two. Nvidia is slightly lower.
+[andrew] The big news for Tesla holders: the Wall Street Journal reports Tesla and SpaceX are nearing an all-stock merger that could be agreed by year-end or early next year. It would be the largest deal ever. The sticking point is the exchange ratio. Investors think Tesla holders would need a premium of twenty percent or more, about three point six SpaceX shares per Tesla share at Friday's prices. Approval needs a majority of all Tesla shares outstanding, and no terms are announced. Tesla is up about two percent premarket, and its annual meeting is Thursday.
+[andrew] In bonds, the ten-year Treasury yield is steady at four point nine three percent and the two-year is at four point seven two. The dollar index is near one oh four. US crude is up about one percent to eighty-four twenty, but headed for a drop of about twenty percent this month, after OPEC plus kept quotas unchanged Sunday. Gold is near thirty-six hundred seventy-five an ounce, and Bitcoin is near fifty-nine thousand six hundred.
+[andrew] Today brings the Chicago PMI. This week: job openings Tuesday, Jensen Huang's public Senate hearing Thursday, and earnings from Marvell, Salesforce and Okta. Friday's jobs report is expected to show about ninety thousand jobs added, and markets fully expect the Fed to raise rates by a quarter point on December ninth.
+> source: CNBC, "Nasdaq futures rise as Wall Street tries to build on last week's bounce" (Nov 30, 5:21 a.m. ET); Yahoo Finance (Nov 30, 6:27 a.m. ET); Reuters via Investing.com, "Wall St futures rise as AI trade steadies" (Nov 30) and "Wall Street ends higher as battered AI stocks gain" (Nov 27); Strong Tower Advisors market recap (Nov 27); CNBC, "Stocks making the biggest moves premarket" (Nov 30); Stock Analysis / The Wall Street Journal, "SpaceX and Tesla near all-stock merger" (Nov 30); CNBC, Treasury yields (Nov 30); CNBC, "Oil prices set for first monthly decline since June" (Nov 30); Exa/Yahoo BTC-USD (Nov 30)
+
+## Technology | sting=tech
+// Story 7: Nvidia GTC DC without Huang; ASML and the MATCH Act
+[andrew] Story seven, technology. Nvidia's GTC conference opens in Washington today, running through Thursday, with a hole in the program. Jensen Huang was supposed to give tomorrow's keynote, but he'll be in closed-door interviews with House committees about his relationship with a woman US officials suspect was a Chinese spy. Nvidia executive Ian Buck takes the stage instead.
+[andrew] Also in chips, the Netherlands says it will push back on a bipartisan bill in Congress called the MATCH Act. It would force allies like the Netherlands and Japan to tighten their own export controls on chipmaking tools sold to China, or face direct US restrictions, including on ASML's lithography machines. Dutch officials call that an attack on their sovereignty. Supporters in Congress say allies' looser rules leave a gap that helps China's chip industry.
+> source: The Motley Fool, "How to Size Up Nvidia as GTC Opens in Washington" (Nov 29); CNBC, "Jensen Huang to face Congress the same day as Nvidia GTC" (Nov 24); NVIDIA GTC Washington, D.C. (Nov 30-Dec 3); Reuters via Investing.com, "Netherlands will ask Washington not to enforce MATCH Act" (Nov 26); Bloomberg (Nov 26)
+
+## Artificial Intelligence | sting=ai
+// Story 8: Google account ban flap; OpenAI Hirsch disproof
+[andrew] Story eight, artificial intelligence. Google spent the weekend in damage control after a developer posted that his Google account was banned while he was verifying his identity in Antigravity, Google's AI coding app. Other developers said they'd keep Gemini away from their main accounts. Google now says the suspension was a mistake by its anti-hijacking systems, not related to AI use, and the account was restored. Sundar Pichai says that starting tomorrow Google is expanding text message verification so people can clear up suspensions in seconds. Critics note most people can't get a quick fix through a viral post.
+[andrew] And OpenAI has posted papers claiming to disprove the polynomial Hirsch conjecture, a decades-old question about the shape of linear programming problems. Gil Kalai, a mathematician who has worked on the problem for decades, called the main paper well written, and its central statements were checked in the Lean proof language. But none of it is peer reviewed, and OpenAI itself cautions some unformalized parts could have problems.
+> source: Android Authority, "Google responds to viral account ban with a promise to make account recovery easier" (Nov 29); 9to5Google (Nov 29); Sundar Pichai on X (Nov 30); Vibe Math Lab, "Gil Kalai announces 'The polynomial Hirsch conjecture is false'" (Nov 29); Gil Kalai's blog (Nov 28); OpenAI math repository on GitHub (Nov 24)
+
+## Cybersecurity | sting=cyber
+// Story 9: easyDNS breach; Jagex/RuneScape
+[ava] Story nine, cybersecurity. Canadian domain registrar easyDNS says hackers broke into its Amazon Web Services account last week, through an internal monitoring system. They took customers' AWS keys, personal details for about a hundred thousand users, and unsalted password hashes for about twenty-nine thousand easyMail mailboxes. Card numbers weren't taken. Customers should rotate any AWS keys stored there and change easyMail passwords.
+[ava] And Jagex, maker of RuneScape and Old School RuneScape, says attackers may have taken players' email addresses, hashed passwords and authenticator data. It reset all authentication tokens and is telling players to change passwords and turn two-factor authentication back on. If you have a gamer at home, pass that along, and watch for phishing.
+> source: BleepingComputer, "easyDNS data breach exposes customer personal info, AWS keys" (Nov 30); BleepingComputer, "RuneScape dev discloses breach, warns players to change passwords" (Nov 30)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. SpaceX launched a Falcon 9 last night from Vandenberg in California carrying classified Space Force data network satellites. The booster, on its twenty-seventh flight, landed on the droneship Of Course I Still Love You.
+[ava] Bill Ackman posted a long market take. He argues index funds shrink the pool of freely traded shares, so leveraged quant funds drive daily swings. He predicts the Fed hikes on December ninth but sounds less hawkish, and that stocks rally into year-end. He calls it, in his words, a fool's errand to predict, and plenty of strategists warn the rebound could fade.
+[ava] David Heinemeier Hansson says he finally got deep sleep working on Linux on an Asus laptop, drawing just a sixth of a watt overnight, about two weeks of standby. He credits Google's Gemini Neon with helping crack it.
+[ava] And Interesting AF shared the origin of the stethoscope. In eighteen sixteen, French doctor René Laennec felt awkward pressing his ear to a woman's chest, rolled up some paper instead, and found he could hear the heart better.
+> source: Harry's X feed, Nov 29-30 (@SpaceX, @BillAckman, @dhh, @interesting_aIl); Spaceflight Now (Nov 28-29); SpaceX, USSF-380 mission page
+
+## Local News & Events | sting=local
+// Story 11: Tax rate; NLI signings; Patriots; tree lighting
+[ava] Story eleven, local news. December tax bills are coming, and the town's share of the rate is expected at about three eighty-six per thousand dollars of value. The Town Council voted three to two against using money from its eight point three million dollar fund balance to lower it. A million dollars would have saved a seven hundred thousand dollar home about ninety-eight dollars. The majority wants that money kept for emergencies and March warrant articles.
+[ava] Four Londonderry High athletes signed national letters of intent. Shannon Crowley is headed to Assumption for softball, Molly Leone to UNH for lacrosse, Summer Butler to Southern New Hampshire University for lacrosse, and Gemma Murray to Le Moyne for basketball.
+[ava] The Patriots bounced back last night, routing the Chargers thirty-five to ten in Los Angeles. Rhamondre Stevenson scored four touchdowns, and backup quarterback Tommy DeVito threw two. New England is six and five, and hosts the Bills on Sunday.
+[ava] And mark your calendar. The town tree lighting is Sunday afternoon at three on the Town Common, with chili, cocoa, kids' crafts and Santa.
+> source: Londonderry Times, "Council Votes Not to Use Fund Balance to Reduce Tax Rate" (Nov 22); Londonderry Times, "Four Lancers Celebrate College Commitments at NLI Signing" (Nov 28); AP via CBS Sports, "Rhamondre Stevenson's 4 TDs power Patriots in blowout of Chargers" (Nov 29); Rotary Club of Londonderry NH, tree lighting announcement
+
+## Uplifting Story | sting=feel
+// Story 12: Luxembourg tourist and the delayed Macy's parade
+[ava] And finally, story twelve. Aurélie Ferreira flew from Luxembourg to the United States for the first time, just to see the hundredth Macy's Thanksgiving Day Parade. Then the storm pushed the parade to Saturday, and she learned the news live on camera from a WABC reporter.
+[ava] The reporter asked New Yorkers for help on social media, and they delivered. Someone found her a hotel room, a restaurant and a bakery fed her, and two strangers gave her their parade tickets for a close-up view. She grew up watching Miracle on Thirty-Fourth Street, and said she cried, then laughed. Her words: "In Luxembourg this could not have happened at all."
+> source: WABC, "New Yorkers help Luxembourg tourist attend delayed Macy's Thanksgiving Day parade" (Nov 29)
+
+## Close | sting=close
+[ava] That's your Monday morning bulletin. I'm Ava.
+[andrew] And I'm Andrew. Happy Cyber Monday, and watch for the opening bell.
+[ava] Have a great Monday, and we'll talk again at ten.
