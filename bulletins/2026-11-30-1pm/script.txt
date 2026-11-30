@@ -1,0 +1,81 @@
+// Gumshoe script format: see README.md
+# title: Monday 1 PM Update, Nov 30
+# description: The Monday 1 p.m. update from Gumshoe News Radio for November 30, 2026: Londonderry, New Hampshire weather through tomorrow; Fort Hood gunman Nidal Hasan makes his case for a stay, a judge signals the Tate brothers stay jailed, and Southern California braces for a dangerous storm; officials say Netanyahu backed off an Iran strike without US support, Lavrov rules out a ceasefire during talks, and thousands of migrants reach Crete; tech and cybersecurity stocks lead a midday rally as Anthropic jumps and bond yields climb; Nvidia weighs a board overhaul, China curbs exports of advanced legged robots and Meta settles with the EU; Britain's prime minister warns AI is at a tipping point while Reuters reports Anthropic's post-quantum announcement is near; an AI-enabled hack on Britain's benefits agency; your X feed; Londonderry's Town Council takes up fire engines tonight and a high-stakes vote for New Hampshire secretary of state; and London cabbies give sick kids a Christmas lights tour. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's one o'clock on Monday, November thirtieth, and this is the one o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Tech and cybersecurity stocks are leading at midday, and the cryptography story has taken another turn.
+[ava] First, the weather in Londonderry New Hampshire, through this time tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Nov 30 at airtime
+
+## US News | sting=us
+// Story 1: Hasan stay hearing
+[ava] Story one. Nidal Hasan, the former Army psychiatrist who killed thirteen people at Fort Hood in two thousand nine, appeared in person this morning before federal Judge Anthony Mattivi in Kansas City Kansas. He's asking for a stay of his execution by firing squad, set for Thursday, so he can file a habeas petition challenging his conviction. The ACLU is helping him and argues he deserves a chance at federal review. Government lawyers call it a last-minute delay tactic, noting he hasn't actually filed that petition and that the Supreme Court declined his case last year. As of airtime the court docket showed no ruling. It would be the US military's first execution in more than sixty years, and some survivors say they want no more delays.
+> source: ABC News, "Fort Hood shooter Nidal Hasan due in court in bid to delay execution" (Nov 30); AP (Nov 30); CourtListener docket, Hasan v. Sergent, D. Kan. (updated Nov 30, 11:43 a.m.); 254 Texas Insider summary of KXXV, KCTV and CBS Austin reporting (Nov 29)
+
+// Story 2: Tate brothers; Southern California storm
+[ava] Story two. In Miami, a federal judge signaled that Andrew and Tristan Tate will stay in jail while they fight extradition to Britain on rape and human trafficking charges. Judge Melissa Damian said there was more than enough evidence that the brothers are flight risks, though she hasn't formally ruled. Their lawyers argue that putting the burden on them to prove otherwise is unconstitutional. The Tates deny the charges, and their final extradition hearings are set for mid-January.
+[ava] And Southern California is bracing for a powerful storm tomorrow. Forecasters warn of life-threatening flash flooding and mudslides, with a flood watch across much of the region from Santa Barbara to San Diego. Evacuation warnings take effect at six tonight for burn-scar areas including the Palisades and Malibu.
+> source: The Guardian / Reuters, "US judge delivers blow to Tate brothers' push for release from jail" (Nov 30); AP (Nov 30); ABC7 Los Angeles live updates (Nov 30); LAFD evacuation warning (Nov 29); KTLA (Nov 30)
+
+## International | sting=world
+// Story 3: Netanyahu backed off Iran strike
+[ava] Story three, an update on Iran. AP reports, citing officials from two Middle Eastern countries, that Prime Minister Benjamin Netanyahu sought US permission to strike Iran this week and was discouraged by the Trump administration. One regional official said Israel was a step away from launching. Netanyahu reportedly said Israel would act alone but asked for help defending against any counterattack, and met resistance. US officials have urged Israel to wait until a new government is formed. Netanyahu's supporters say Iran's alleged chemical weapons work can't wait, while critics argue a renewed war could help him stay in power. President Trump was expected to meet his national security team on Iran today, and there's been no readout so far.
+> source: AP, "Netanyahu backed off from striking Iran this week after failing to get US support, officials say" (Nov 30); Axios (Nov 30)
+
+// Story 4: Lavrov; Crete migrant arrivals
+[ava] Story four. Russian Foreign Minister Sergei Lavrov wrote in the newspaper Vedomosti that Russia won't pause the fighting in Ukraine during peace talks of any kind, arguing a ceasefire would only let Kyiv rearm. He invited European envoys to Moscow, but said Europe must first spell out its goals. European governments counter that a ceasefire is the necessary first step and that Moscow is stalling while it keeps up attacks.
+[ava] In Greece, more than three thousand two hundred migrants reached the island of Crete in four days, the coast guard says, in what the migration minister called the most difficult influx of the year. Storms have stranded people on cliffs on the small island of Gavdos, where rescuers are rappelling down to reach them, and ferry bans are keeping crowded shelters from emptying.
+> source: bne IntelliNews, "Russia's Lavrov tells Europe to explain its goals before it gets a seat at Ukraine talks" (Nov 30); RIA Novosti (Nov 30); Xinhua (Nov 30); eKathimerini, "More than 3,200 migrants reach Crete in four days" (Nov 30); BBC (Nov 30)
+
+## Markets | sting=markets
+// Story 5: Midday markets
+[andrew] Story five, markets at midday. Tech is carrying the day again. Around noon the Nasdaq was up about one percent, the S and P five hundred up about half a percent near seven thousand three hundred forty, and the Dow up slightly near fifty thousand nine hundred. Chip stocks are up about three percent as a group, with Micron up roughly eight percent. Even with today's gains, all three indexes are set for monthly losses.
+[andrew] Anthropic is up about ten percent near one hundred one dollars, after its CEO said the company will wait fourteen days before using any newly trained frontier model to help build the next one. Nvidia has flipped to a gain of about one percent. Cybersecurity is the standout sector. Palo Alto Networks is up about eleven percent, Cloudflare nearly ten, Zscaler about eight, and CrowdStrike seven, on a day full of headlines about AI-enabled hacking. Zscaler, remember, is being acquired by CrowdStrike in an all-stock deal.
+[andrew] For Tesla holders, Tesla is up a bit more than two percent near four hundred nine dollars on the merger report with SpaceX. On the downside, consumer staples are falling as traders reach for risk. General Mills and Keurig Dr Pepper are down four to five percent, and Bath and Body Works and Dick's Sporting Goods are off more than seven percent after Black Friday. Adobe now expects Cyber Monday online spending of up to fifteen point seven billion dollars, which would be a record.
+[andrew] Bond yields are climbing. The ten-year Treasury is near four point nine seven percent and the two-year near four point seven seven, as traders fully price in a Fed rate hike next week. US crude is up about half a percent near eighty-three dollars, gold is near thirty-six hundred fifty, and Bitcoin is just above fifty-nine thousand.
+> source: Reuters via Investing.com, "Wall St rises as AI rebound continues, though November losses loom" (Nov 30, 11:54 a.m. ET); Il Sole 24 Ore Radiocor, "US midday shares higher as tech rallies" (Nov 30); AP (Nov 30, noon ET); CNBC, "Stocks making the biggest moves Monday" (Nov 30, 12:34 p.m. ET); Investing.com quotes (Nov 30); CNBC, "Treasury yields rise on final November trading day" (Nov 30); ForexR New York session brief (Nov 30); Reuters, Adobe Cyber Monday forecast (Nov 30)
+
+## Technology | sting=tech
+// Story 6: Nvidia board; China robot export controls; Meta EU
+[andrew] Story six, technology. Nvidia is weighing sweeping changes to its board of directors, either adding new members or replacing current ones, Semafor reports. That's the same board that accepted Jensen Huang's resignation on November twelfth and then voted to bring him back eleven days later. Critics say the reversal raised doubts about the board's independence. Nvidia hasn't commented, and Huang meets House lawmakers behind closed doors tomorrow.
+[andrew] China says it will require export licenses for certain advanced legged robots starting December twenty-ninth, along with key joints and specialized software, citing national security. Some analysts see it as a response to new US rules on remote access to AI computing.
+[andrew] And Meta has avoided fines under the European Union's Digital Services Act by agreeing to binding changes. Facebook and Instagram users in the EU will be able to report illegal content in two clicks, and to explain and attach evidence when they appeal a takedown. Meta has four months to make the changes.
+> source: Semafor via Investing.com, "Nvidia weighs sweeping board changes amid governance scrutiny" (Nov 30); Hindustan Times (Nov 30); China Ministry of Commerce announcement No. 63 of 2026; Bloomberg (Nov 30); Geopolitechs (Nov 30); European Commission, "Commission accepts Meta's commitments under the DSA" (Nov 30); Politico Europe (Nov 30)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Burnham AI warning; Anthropic post-quantum announcement
+[andrew] Story seven, artificial intelligence. British Prime Minister Andy Burnham told a parliamentary committee today that AI is at a tipping point where it could become a technology that causes significant harm. He read from a letter by the UK's AI Security Institute warning that AI companies are already using AI to build newer models, and that this could speed up toward systems improving themselves without human involvement. Burnham wants Britain's G20 presidency, which starts in December, to push four principles: human control, transparency about risks, independent verification and AI for good. Some security researchers say the evidence in the letter is thin, while supporters say governments need to move before the technology outruns them.
+[andrew] Meanwhile Reuters reports, citing three sources, that Anthropic will make an announcement about the security of post-quantum encryption, possibly as soon as today. Reuters couldn't confirm what the issue is. Two people who say they've seen the paper posted matching fingerprints of a title about quantum algorithms against certain lattices, which would not threaten encryption in use today without a powerful quantum computer. Until Anthropic publishes, the details remain unconfirmed.
+> source: The Guardian, "Burnham calls for global action on AI to avoid 'significant harm'" (Nov 30); GOV.UK, AI Security Institute letter to the Prime Minister (Nov 29); Reuters via Investing.com, "Anthropic plans announcement around the security of post-quantum encryption, sources say" (Nov 30); OfficeChai (Nov 30)
+
+## Cybersecurity | sting=cyber
+// Story 8: DWP AI-enabled hack; College Board update
+[ava] Story eight, cybersecurity. Burnham also said last week's cyberattack on Britain's Department for Work and Pensions, which handles benefits and pensions for millions, was enabled by AI tools, judging by the speed and nature of the activity. The department took many public systems offline as a precaution. Regular payments are continuing and there's no evidence yet that personal data was stolen, but new claims are disrupted. Burnham said more AI-assisted attacks were reported to Britain's National Cyber Security Centre in November than in the previous six months combined.
+[ava] Closer to home, a follow-up for families with college applicants. The College Board's CSS Profile financial aid service is still offline after what it calls an AI-assisted breach, and some aid deadlines fall tomorrow. The College Board says it's working with schools on extensions, so check with each school's financial aid office.
+> source: TechCrunch, "UK says cyberattack on welfare department was 'AI-enabled'" (Nov 30); The Guardian, "DWP hack was enabled by AI, Andy Burnham tells MPs" (Nov 30); GOV.UK, DWP service disruption notice; College Board security incident updates; BleepingComputer, "College Board confirms data breach after unauthorized password changes" (Nov 28)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety shared the first trailer for Star Wars Starfighter, with Ryan Gosling as a cocky rogue pilot named Kade Auberon, plus Amy Adams, Mia Goth and Matt Smith. Shawn Levy directs, and it hits theaters May twenty-eighth, the fiftieth anniversary weekend of the original Star Wars.
+[ava] Trung Phan pointed to Google's AI makeover of its famous homepage. The new desktop design adds a sidebar where you can pick up your recent AI searches, and he notes Google is promising proactive personal AI agents in Search next year.
+[ava] Pieter Levels, who posts as levelsio, vented that the wifi on his Emirates flight from Dubai to Singapore barely worked, and asked why the airline is taking until late twenty twenty-seven to install Starlink when many Qatar Airways planes already have it.
+[ava] And David Heinemeier Hansson, the creator of Ruby on Rails, showed off a new Razer Blade eighteen laptop with an Nvidia fifty-ninety, holding a normal fourteen-inch laptop beside it for scale. His verdict: a beast.
+> source: Harry's X feed, Nov 30 (@Variety, @TrungTPhan, @levelsio, @dhh); StarWars.com, "Star Wars: Starfighter Teaser Trailer and Poster Art" (Nov 30)
+
+## Local News & Events | sting=local
+// Story 10: Londonderry Town Council; Secretary of State race
+[ava] Story ten, local news. Londonderry's Town Council meets at six tonight. On the agenda is a public hearing on a water special assessment district agreement, and a proposal to withdraw seven hundred thousand dollars from the fire truck fund for two new fire engines. The Budget Committee continues department budget reviews tomorrow night, and the Planning Board meets Wednesday.
+[ava] In Concord, Secretary of State David Scanlan says he's closing the gap on his Democratic challenger, Hampton selectwoman Carleigh Beriont, who's seen as the favorite after Democrats won majorities in the legislature. Lawmakers choose the secretary of state, and the new House and Senate are sworn in Wednesday and will vote later that day. Scanlan argues voters wanted change in some areas but not in how New Hampshire runs elections.
+> source: Londonderry public meetings calendar (londonderry-nh.publick.org, Nov 30); WMUR, "NH Sec. of State claims to be closing gap on Democratic challenger as election looms" (Nov 30, 12:23 p.m.)
+
+## Uplifting Story | sting=feel
+// Story 11: London cabbies Christmas lights tour
+[ava] And finally, story eleven. In London, twenty-eight black cab drivers turned their taxis into festive sleighs, wrapped in tinsel and lights with a few antlers, to take young patients from Great Ormond Street children's hospital and their families on a tour of the city's Christmas lights. Organizer Lee McQueen came up with the idea after seeing how hard the holidays can be for families facing long hospital stays. One passenger was nine-year-old Lily-Grace, who has spent more than a hundred days in the hospital this year with a rare kidney condition. Each driver gave their cab to one family for the night, and a few got into a friendly contest over whose cab looked the most festive.
+> source: Good News Network, "London Cabbies Volunteer to Take Sick Children on Tour of the City's Christmas Lights" (Nov 30)
+
+## Close | sting=close
+[ava] That's your one o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Keep an eye out for that Anthropic announcement and the Hasan ruling.
+[ava] We'll talk again at four.
