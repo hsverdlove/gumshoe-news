@@ -74,6 +74,7 @@ PRONUNCIATIONS += [(re.compile(r"\bLiliuokalani\b"), "Lee-lee-oo-oh-kah-lah-nee"
 
 PRONUNCIATIONS += [(re.compile(r"\bKristersson\b"), "Kris-ter-shon"), (re.compile(r"\bDadgostar\b"), "Dad-go-star"), (re.compile(r"\bNooshi\b"), "Noo-shee"), (re.compile(r"\bMysterio\b"), "Miss-teh-ree-oh"), (re.compile(r"\bPeltan\b"), "Pel-tan"), (re.compile(r"\bTomie dePaola\b"), "Tommy deh-pow-la"), (re.compile(r"\bARCHER2\b"), "Archer 2"), (re.compile(r"\bIsambard\b"), "Iz-am-bard"), (re.compile(r"\bHAWK\b"), "Hawk"), (re.compile(r"\bmikepat711\b"), "mike pat seven eleven"), (re.compile(r"\bFluman\b"), "Floo-man"), (re.compile(r"\bRathburn\b"), "Rath-burn"), (re.compile(r"\bpuggle\b"), "pug-ul"), (re.compile(r"\bN\u00fa\u00f1ez\b"), "Noon-yez"), (re.compile(r"\bCharacter\.AI\b"), "Character A I")]
 PRONUNCIATIONS += [(re.compile(r"\bBuldir\b"), "Bool-deer"), (re.compile(r"\bAbascal\b"), "Ah-bahs-kahl"), (re.compile(r"\bN\u00fa\u00f1ez\b"), "Noon-yeth"), (re.compile(r"\bLaennec\b"), "Lay-neck"), (re.compile(r"\bRhamondre\b"), "Ruh-mon-dray"), (re.compile(r"\bKalai\b"), "Kah-lie"), (re.compile(r"\bJagex\b"), "Jay-gex"), (re.compile(r"\bLe Moyne\b"), "Luh Moyn"), (re.compile(r"\bAur\u00e9lie\b"), "Oh-ray-lee"), (re.compile(r"\bPichai\b"), "Pih-chai"), (re.compile(r"\bDuterte\b"), "Doo-tair-teh"), (re.compile(r"\beasyDNS\b"), "easy D N S"), (re.compile(r"\beasyMail\b"), "easy Mail")]
+PRONUNCIATIONS += [(re.compile(r"\bKobeissi\b"), "Ko-bay-see"), (re.compile(r"\bSarkozy\b"), "Sar-ko-zee"), (re.compile(r"\bGaddafi\b"), "Ga-dah-fee"), (re.compile(r"\bTarga\b"), "Tar-guh"), (re.compile(r"\bCrowther\b"), "Crow-thur"), (re.compile(r"\bLetsis\b"), "Let-sis"), (re.compile(r"\bPyrenees\b"), "Peer-uh-neez"), (re.compile(r"\bre:Invent\b"), "re-Invent"), (re.compile(r"\bReact2Keys\b"), "React to Keys"), (re.compile(r"\bReact2Shell\b"), "React to Shell")]
 # US states and DC, for City, ST expansion in spoken text.
 _STATE_ABBR = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
@@ -332,7 +333,7 @@ def nws_weather(loc):
         lines.append("Looking further ahead. " + " ".join(f"{x['name']}, {scrub_light_wind(x['shortForecast'].lower())}, high near {x['temperature']}." for x in rest))
         if "--dry-run" not in sys.argv: open(stamp, "w").write(today)
     else:
-        for x in per[:2]: lines.append(f"{x['name']}: {scrub_light_wind(x['detailedForecast'])}")
+        for x in per[:3]: lines.append(f"{x['name']}: {scrub_light_wind(x['detailedForecast'])}")  # today/tonight/tomorrow = full next 24h
     txt = scrub_light_wind(" ".join(lines).replace("mph", "miles an hour"))
     return txt, "NWS forecast for %s" % (loc.get("place") or "your location")
 

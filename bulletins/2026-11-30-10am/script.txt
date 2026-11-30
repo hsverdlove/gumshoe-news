@@ -1,0 +1,87 @@
+// Gumshoe script format: see README.md
+# title: Monday 10 AM Update, Nov 30
+# description: The Monday 10 a.m. update from Gumshoe News Radio for November 30, 2026: Londonderry, New Hampshire weather through tomorrow; the Supreme Court opens its December sitting and baseball braces for a lockout; Trump tells Israel to hold off on striking Iran, and a Paris court upholds Sarkozy's conviction; stocks open higher on the last day of a rough November as CLSA upgrades Tesla on merger hopes and Bitcoin heads for its worst month since 2022; AWS takes on Office, Apple signs news publishers for Siri and Nvidia overhauls its export compliance; Anthropic delays its next model and lays out rules for AI; a cryptographer says Anthropic's coming cryptography result is real but doesn't touch RSA or Bitcoin, plus the React2Keys credential theft; your X feed; a Nashua school bus crash and a hospital outage in Peterborough; and a stray puppy who picked her person. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Monday, November thirtieth, and this is the ten o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. The opening bell has rung, so we have the first moves, plus an update on the cryptography story we've been following.
+[ava] First, the weather in Londonderry New Hampshire, now through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Nov 30 at airtime
+
+## US News | sting=us
+// Story 1: Supreme Court December sitting
+[ava] Story one. The Supreme Court opened its December argument session at ten this morning. First up is a Title IX case brought by MaChelle Joseph, the former Georgia Tech women's basketball coach. She says she was fired in twenty nineteen for complaining that her team got fewer resources than the men's team. Georgia Tech says she was let go over alleged mistreatment of players and staff.
+[ava] The legal question is whether Title IX lets school employees sue for sex discrimination at all. A lower court said no, and that employees should use the workplace law, Title Seven, instead. The Trump administration backs the school, while women's sports groups back Joseph.
+[ava] On Wednesday the justices take up a closely watched challenge to bans on AR-15 style rifles, from Cook County Illinois.
+> source: SCOTUSblog, "The December oral argument session begins" (Nov 30); AP, "Women's basketball coach fired by Georgia Tech takes Title IX employment case to the Supreme Court" (Nov 30); Supreme Court December 2026 argument calendar
+
+// Story 2: MLB lockout looms
+[ava] Story two. Major League Baseball is on track for its second work stoppage in five years. The labor deal expires at eleven fifty-nine tomorrow night, and owners are expected to lock out the players just after midnight. The core fight is over a salary cap. Owners say it would help small-market teams compete, while the union says it would hold down pay. A lockout would freeze trades and signings, but no games are at risk yet.
+> source: AP, "MLB is expected to lock out its players while they fight over a salary cap. Here's what to know" (Nov 30); USA Today (Nov 17, Nov 29); Yahoo Sports, "MLB lockout watch" (Nov 30)
+
+## International | sting=world
+// Story 3: Trump on Israel and Iran
+[ava] Story three. President Trump told Axios last night that Israel shouldn't launch new strikes on Iran until it has a stable new government. Asked whether he had given Prime Minister Benjamin Netanyahu a green light, Trump said he had not. Netanyahu leads a caretaker government and has been pressing to resume strikes, pointing to what he says are Iranian chemical weapons efforts. Trump voiced doubt about how imminent that threat is.
+[ava] Semafor reports some senior administration officials worry Israel could strike on its own in the coming weeks. Trump meets his national security team on Iran today. US forces have been told to be ready to resume combat at any time, though Trump also says he's giving Iran a chance at a diplomatic way out.
+> source: Axios, "Trump to Axios: Israel shouldn't attack Iran before new government is formed" (Nov 30); Semafor, "Trump officials wary of Israel's next steps in Iran" (Nov 30); The Times of Israel (Nov 30)
+
+// Story 4: Sarkozy conviction upheld
+[ava] Story four. A Paris appeals court this morning upheld former French President Nicolas Sarkozy's conviction for criminal conspiracy, over efforts to get illegal campaign money from Muammar Gaddafi's Libya for his two thousand seven run. The court kept his five-year prison sentence, a hundred thousand euro fine and a five-year ban on holding office, but he was not ordered into custody right away. Sarkozy has always denied wrongdoing and can take one more appeal to France's highest court.
+> source: AP, "Paris court upholds Sarkozy's 5-year prison sentence in Libya funding case" (Nov 30); Al Jazeera (Nov 30); la Repubblica (Nov 30); Bloomberg (Nov 30)
+
+## Markets | sting=markets
+// Story 5: Markets at the open
+[andrew] Story five, markets. Stocks opened higher on the last trading day of November, extending last week's big rebound. Shortly before ten the Dow was up about two tenths to four tenths of a percent near fifty-one thousand, the S and P five hundred up about six tenths at seven thousand three hundred forty-five, and the Nasdaq up close to nine tenths. Even so, the month is a loser. The Nasdaq is down about four percent for November, the S and P about three and the Dow almost two.
+[andrew] AI stocks are leading again. Micron is up about five percent, and Anthropic is up around five percent, back above its eighty-three dollar IPO price. Nvidia is down about one percent ahead of Jensen Huang's hearings in Congress tomorrow and Thursday. The biggest mover is Summit Therapeutics, up more than seventy percent on late-stage lung cancer trial results.
+[andrew] For Tesla holders, an update on this morning's merger report. Tesla is up about one and a half percent, near four hundred six dollars, while SpaceX is down about two. The broker CLSA upgraded Tesla to outperform and raised its target to five hundred twenty dollars, assuming Tesla holders get a thirty-five percent premium, or four SpaceX shares per Tesla share. That's CLSA's assumption, not announced terms. The Journal also notes a deal would likely draw scrutiny in Europe and in China, where SpaceX's military work could raise concerns.
+[andrew] The ten-year Treasury yield is little changed at four point nine three percent, and the two-year is up slightly at four point seven three. US crude is near eighty-four dollars, with Brent near ninety-five and headed for a monthly drop of about twenty percent. Gold is near thirty-six hundred sixty dollars an ounce. Bitcoin is just above fifty-nine thousand dollars, on track for a twenty-three percent drop in November, its worst month since June of twenty twenty-two.
+[andrew] Just out, the Chicago purchasing managers index rose to fifty-seven point four, its third straight month of growth and stronger than forecasts around fifty-five. Tomorrow brings the ISM manufacturing survey and job openings, and Friday's jobs report is expected to show about ninety thousand jobs added with unemployment at four point one percent. A strong number would firm up bets on a Fed rate hike on December ninth.
+> source: CNBC, "Nasdaq rises led by Tesla and Anthropic, building on last week's tech comeback" (Nov 30, 9:42 a.m. ET); CNBC, "Stocks making the biggest moves Monday" (Nov 30); Exa market data for DJI, SPX, TSLA, BTC (Nov 30, ~9:50 a.m. ET); Business Upturn (Nov 30, 9:35 a.m. ET); Reuters via Investing.com (Nov 30); The Wall Street Journal (Nov 29); CNBC, "Treasury yields mixed on final November trading day" (Nov 30); Moneycontrol Commodity Corner (Nov 30); Trade Pattern Lab daily briefing (Nov 30); MNI, "Chicago Business Barometer expanded to 57.4 in November" (Nov 30)
+
+## Technology | sting=tech
+// Story 6: AWS Quick office apps; Apple Siri news deals; Nvidia compliance
+[andrew] Story six, technology. Amazon Web Services is taking aim at Microsoft Office and Google Docs. On the eve of its re:Invent conference in Las Vegas, AWS unveiled AI-native documents, spreadsheets and presentations inside AWS Quick, its AI work assistant, where the AI edits the same file you do and asks you to approve changes. They roll out in preview in December and January. A Gartner analyst says big companies won't drop Microsoft or Google anytime soon, though small businesses might.
+[andrew] Apple announced paid deals with news publishers including the AP, the BBC, CNN, The Washington Post and USA Today, so that the new Siri AI can pull in their reporting with links back to the source. Siri AI is still in beta and isn't available in the European Union for now.
+[andrew] And Nvidia, under scrutiny in Washington, announced an expanded export compliance program. Overseas cloud providers will be required to use a tool that verifies where their Nvidia chips are, to fight smuggling. Nvidia is also adding a chief compliance officer and a new national security team that reports to Huang. Critics in Congress will want to see whether that goes far enough.
+> source: GeekWire, "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, spreadsheets and slides" (Nov 30); Apple Newsroom, "Apple partners with news organizations to expand access to news content in Siri AI responses" (Nov 30); NVIDIA Newsroom, "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs" (Nov 30)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Amodei essay and Anthropic training delay
+[andrew] Story seven, artificial intelligence. Anthropic CEO Dario Amodei published a new essay this morning, a sequel to his September piece arguing AI progress should be paced so safety can keep up. He says Anthropic delayed pretraining of its next frontier model by at least six weeks, from November to January, to improve security and alignment. He also says Anthropic has held back the general release of new frontier models until its misuse filters are good enough, and has moved more than a hundred researchers to safety and security work.
+[andrew] Amodei proposes five principles for federal law: risk assessments, mandatory outside testing with power to block releases, embedded evaluators with employee-like access, a sixty to ninety day waiting period before a much stronger model can be used to build the next one, and limits on the pace of the frontier. He says pausing AI entirely is neither doable nor desirable.
+[andrew] Critics argue such rules could face constitutional challenges and would favor big incumbents like Anthropic, and some doubt every lab would comply. Supporters say binding rules are the only way to make safety stick industry-wide.
+> source: Dario Amodei, "We Must Pace the Frontier, Part 2" (darioamodei.com, Nov 30); Axios, "Anthropic CEO reveals training delay, calls for AI guardrails in new essay" (Nov 30); Financial Times (Nov 30); Techmeme roundup (Nov 30)
+
+## Cybersecurity | sting=cyber
+// Story 8: Crypto result update; React2Keys
+[ava] Story eight, cybersecurity, with an update on the cryptography rumors. Applied cryptographer Nadim Kobeissi says he has seen the cryptography research Anthropic plans to publish this week, likely within twenty-four hours. In his words, yes, there is a result, and yes, it's very significant. But he says it does not involve RSA, the encryption behind much of the web, and he doesn't believe it affects Bitcoin or Ethereum as they work today.
+[ava] A researcher posted what may be the paper's title, and its digital fingerprint matches one Kobeissi shared, which The Block independently checked. The title points to quantum algorithms against certain lattices. That's the math family behind the new post-quantum encryption standards, so the result would matter for future planning, but it would need a powerful quantum computer and doesn't threaten what's deployed today. Anthropic hasn't confirmed anything, so treat the details as unverified until the paper is out.
+[ava] Separately, researchers at CloudSEK say an AI-automated campaign they call React2Keys stole more than fifty thousand credentials from nineteen thousand servers at about four hundred organizations earlier this month. It exploited the React2Shell flaw in unpatched React and Next.js servers. If your team runs those, patch and rotate every secret.
+> source: The Block, "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum" (Nov 30); Crypto Briefing, "Researcher hashes hint Anthropic's next paper targets lattice cryptography" (Nov 30); CyberScoop (Nov 29); BleepingComputer, "AI-powered React2Keys campaign steals secrets from 400 organizations" (Nov 30); CloudSEK, React2Keys report (Nov 2026)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Electric CyberFarmer marked Cybertruck launch day. Three years ago today Tesla delivered the first Cybertrucks, and the post he shared runs through what came since, from steer-by-wire to Full Self-Driving, with a plea of save the Cybertruck.
+[ava] Alex Patrascu wished ChatGPT a happy fourth birthday. OpenAI launched it on November thirtieth, twenty twenty-two.
+[ava] Chubby, who posts as kimmonismus, interviewed GitHub's chief operating officer Kyle Daigle. Years ago GitHub found developers acted on a robot's critical code review faster than a colleague's. Now, Daigle says, pull requests written by AI agents get a far more skeptical reception.
+[ava] And World of Engineering shared a fun one. NASA's Crawler-Transporter Two, which hauls rockets to the launch pad at Kennedy, weighs about six point six five million pounds, enough for Guinness to call it the heaviest self-powered vehicle. The four-mile trip to the pad takes eight to twelve hours at about one mile an hour.
+> source: Harry's X feed, Nov 30 (@rhensing, @maxescu, @kimmonismus, @engineers_feed)
+
+## Local News & Events | sting=local
+// Story 10: Nashua bus crash; Monadnock hospital; Festival of Trees
+[ava] Story ten, local news. A school bus with five students aboard crashed this morning on the Route One-Eleven overpass at Exit Five in Nashua. Police say the driver and one student went to the hospital with very minor injuries.
+[ava] In Peterborough, Monadnock Community Hospital is still recovering from what it calls a cyber incident that began twenty days ago. Phones and online billing are back, but outpatient lab visits, radiology appointments and major elective surgeries are still being postponed. The hospital says it will contact affected patients.
+[ava] And if you're looking for something festive tonight, the Southern New Hampshire Festival of Trees is open from five to nine on the Village Green in Pelham.
+> source: WMUR, "Student, driver taken to hospital after school bus crash in Nashua" (Nov 30, 9:02 a.m.); WMUR, "Investigation continues into disruptive 'cyber incident' at Monadnock Community Hospital" (Nov 30); Daily Nashua, things to do (Nov 30)
+
+## Uplifting Story | sting=feel
+// Story 11: Nova the puppy
+[ava] And finally, story eleven. Eighteen-year-old Roman Letsis was working at his dad's used car shop in Wichita Falls Texas when a dirty stray puppy walked in the open door, went straight to his desk and hopped onto his lap. The family took her home that night.
+[ava] The next day she was very sick. With no vet open nearby, father and son drove about a hundred miles to an emergency clinic, where she tested positive for parvovirus, which is usually fatal untreated. Josh Letsis paid about four thousand dollars for her care. Roman promised that if she pulled through he'd adopt her. She did. Her name is Nova, and she now greets customers at the shop, and some people stop by just to meet her.
+> source: The Washington Post via The Seattle Times, "A stray puppy hopped onto a car salesman's lap. It may have saved her life" (Nov 29); KAUZ
+
+## Close | sting=close
+[ava] That's your ten o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Watch for that Anthropic paper, and enjoy Cyber Monday.
+[ava] We'll talk again at one.
