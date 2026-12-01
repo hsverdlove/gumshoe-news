@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 10 AM Update, Dec 1
+# description: The Tuesday 10 a.m. update from Gumshoe News Radio for December 1, 2026: New York City weather through tomorrow; Senate Democrats vote on Chuck Schumer's leadership, the storm reaches Southern California, and the FAA chief faces questions on last month's ground stop; Russia's attack on Kyiv damages the British ambassador's residence, and Washington warns US companies about risks in China; stocks open mixed as the AI rebound continues; Jensen Huang's opening statement to House investigators; Nvidia's Nemotron 4 open models; a breach at Japan's biggest power company and an urgent CISA patch order; your X feed; New York school budget cuts and Londonderry holiday lights; and an orphaned walrus calf finds a home. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Tuesday, December first, and this is the ten o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. The opening bell has rung, Jensen Huang is answering questions on Capitol Hill, and Japan's biggest power company has been hacked.
+[ava] First, the weather here in New York City through tomorrow.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 1 at airtime
+
+## US News | sting=us
+// Story 1: Senate Democratic leadership vote; Miller's lame-duck push
+[ava] Story one. Senate Democrats are voting behind closed doors this morning on who will lead them when they take the majority in January. Chuck Schumer is defending his job against Maryland's Chris Van Hollen. Van Hollen, backed by Bernie Sanders, is pitching stronger committees, a freshman in leadership, staying out of primaries, and a debate on filibuster reform. Schumer's camp counts far more public commitments, and twenty-eight votes are needed to win. We'll have the result when it's announced.
+[ava] On the other side, Stephen Miller, in his first interview as White House chief of staff, urged Republicans to work nights and weekends in the lame-duck session to confirm judges and Cabinet picks, fund the government and pass the bipartisan permitting bill before January third. Critics call that a rush to lock in priorities before losing control; supporters say it's simply finishing the work.
+> source: AP live updates, "Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader" (Dec 1); NBC News (Dec 1); Politico (Dec 1); Fox News, Hannity interview with Stephen Miller (Nov 30)
+
+// Story 2: SoCal storm arrives; FAA hearing; Hasan
+[ava] Story two. The storm we told you about this morning has arrived. AP reports heavy rain began pounding Southern California today, with three to six inches forecast for Los Angeles, Ventura and southern Santa Barbara counties and two to four in San Diego. Burn-scar neighborhoods are most at risk of mud and debris flows, and officials are telling people to stay away from creeks and off the roads.
+[ava] In Washington, FAA Administrator Bryan Bedford goes before a House aviation subcommittee today, his first testimony since the November thirteenth nationwide ground stop that halted flights for more than four hours. Lawmakers are expected to press him on what failed and on the pace of the air traffic control modernization.
+[ava] And on the Nidal Hasan case, the Justice Department has signaled it will fight the judge's stay all the way to the Supreme Court if needed to keep Thursday's execution on track.
+> source: AP, "Storm starts pounding Southern California with potential for deadly flash flooding" (Dec 1); USA Today (Dec 1); House Transportation and Infrastructure Committee hearing notice; UPI (Nov 25); AP (Dec 1); The Guardian, First Thing (Dec 1)
+
+## International | sting=world
+// Story 3: Kyiv attack update
+[ava] Story three. The toll from today's Russian attack on Ukraine has risen to six dead, five in Kyiv and one in Zaporizhzhia, with dozens hurt. Shrapnel also damaged the residence of the British ambassador in Kyiv. Prime Minister Andy Burnham called the strike reckless and said all staff are safe, and Foreign Secretary Ed Miliband is summoning Russia's envoy in London. Ukraine's air force says Russia fired one hundred five drones and forty missiles since last night, and it brought down most of the drones and cruise missiles. Moscow says it targets military and energy sites.
+> source: AP, "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles" (Dec 1); ABC News, "British ambassador to Ukraine's home in Kyiv damaged by Russian shrapnel" (Dec 1); GOV.UK, PM statement on attack on Kyiv (Dec 1)
+
+// Story 4: US warns businesses on China
+[ava] Story four. The State Department has issued an unusually blunt warning to American companies operating in China. It says new decrees from Beijing have sharply worsened the business climate, exposing US firms to asset seizures, punishment for complying with US law, travel restrictions and weaker protection for chip design secrets. Beijing has generally argued its rules defend its own security against US sanctions. Separately, a Commerce rule now restricts overseas data centers from renting advanced US computing power to China-linked companies.
+> source: US Department of State, "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China" (Nov 30); Federal Register, "Addressing Remote Access to Advanced Semiconductors" (Nov 19); The Guardian (Dec 1)
+
+## Markets | sting=markets
+// Story 5: Markets at the open
+[andrew] Story five, markets at the open. It's a mixed start to December. At the bell the S and P five hundred rose about a third of a percent to around seven thousand three hundred sixty-eight, and the Nasdaq rose about a third of a percent to around twenty-four thousand five hundred sixty-six, as AI stocks keep recovering from November's selloff. The Dow slipped about fifty points, or a tenth of a percent, to around fifty thousand seven hundred seventy.
+[andrew] Oil and Treasury yields are still the headwinds, with Brent near ninety-two dollars after the Hormuz mine attacks and the ten-year yield near five percent.
+[andrew] At ten o'clock come the ISM manufacturing survey, expected near fifty-five, and October job openings, expected just under seven and a half million. Those numbers land just after this update, and we'll have them at one.
+[andrew] After the close, Marvell, Okta and MongoDB report.
+> source: Reuters via Devdiscourse, "US STOCKS SNAPSHOT-S&P 500, Nasdaq open higher as AI stocks continue to recover" (Dec 1); MarketWatch live (Dec 1); Investing.com (Nov 30)
+
+## Technology | sting=tech
+// Story 6: Huang's opening statement; Nvidia board
+[andrew] Story six, technology. Nvidia's Jensen Huang arrived at the Capitol before eight thirty for his closed-door, under-oath interview with the House Foreign Affairs Committee and the China select committee. In his opening statement, released by CBS News, he said he never gave confidential or sensitive information to Alice Huang, the former Megaspeed executive suspected of being a Chinese spy. He also said Nvidia has not sold restricted chips to any customer it believed was diverting them to China, and that to his knowledge Megaspeed did not divert chips. He again admitted the affair and said he takes full responsibility. Democrats are pushing for a public hearing instead, and reports say Nvidia is considering a board overhaul after the ouster and reinstatement drama.
+> source: CBS News, "Read Jensen Huang's opening statement from his closed-door congressional hearing" (Dec 1); ABC News, "Cross-party bickering precedes Nvidia CEO Jensen Huang's interview on the Hill" (Dec 1); The Guardian (Dec 1); House Foreign Affairs Committee media advisory
+
+## Artificial Intelligence | sting=ai
+// Story 7: Nemotron 4
+[andrew] Story seven, artificial intelligence. On the same day, Nvidia announced Nemotron 4, its newest open-weight model for coding and AI agents, plus open models for biotech, self-driving cars, robots and data analysis. A larger Super version is due early next year. Nvidia calls open models a long-term commitment and says it's the biggest contributor of models and data to Hugging Face, which it agreed in September to buy for nearly thirteen billion dollars. Open models are cheaper and can run privately, though critics note they're also easier to misuse.
+> source: CNBC, "Nvidia announces Nemotron 4 open models with Huang back as CEO" (Dec 1); NVIDIA Newsroom (Dec 1)
+
+## Cybersecurity | sting=cyber
+// Story 8: JERA breach; CISA HFS order; Entra CAPTCHA
+[ava] Story eight, cybersecurity. JERA, Japan's largest power generator, which produces about a third of the country's electricity, says hackers broke into its network and stole data, including business partner information and some email addresses. It says power plants and supply weren't affected. That follows a breach at South Korea's main utility last week.
+[ava] CISA has ordered federal agencies to patch an actively exploited flaw in Rejetto HFS, a free self-hosted file server, by Thursday. A weak random number generator lets attackers forge admin logins and take over the server.
+[ava] And Microsoft is adding CAPTCHA checks for some text and voice sign-in codes in Entra ID to stop automated fraud, ahead of retiring those methods for work accounts in February.
+> source: BleepingComputer, "Japan's largest power company JERA hacked, operations unaffected" (Dec 1); BleepingComputer, "CISA orders federal agencies to patch HFS servers by Thursday" (Dec 1); BleepingComputer, "Microsoft rolls out Entra ID MFA checks to block automated fraud" (Dec 1)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety says HBO's Harry Potter series will premiere its first two episodes on Christmas Day, at three in the morning Eastern, simultaneously around the world on HBO and HBO Max.
+[ava] Mike Pat posted that he got a red-screen strikeout for ignoring the attention nag on Full Self-Driving version fifteen, but this time it let him re-engage without parking first.
+[ava] And Pieter Levels says publishing is getting easy fast: Claude Code now hands him a shareable link for whatever he builds, with full websites and apps a single link away.
+> source: Harry's X feed, Dec 1 (@Variety, @mikepat711, @levelsio)
+
+## Local News & Events | sting=local
+// Story 10: NYC school budget; Londonderry holiday events
+[ava] Story ten, local news. Gothamist reports, citing three people familiar with the plan, that Mayor Mamdani's administration is preparing budget cuts for New York public schools with shrinking enrollment, possibly phased in. City Hall says it has no updates to share. Former Mayor Adams tried similar cuts and reversed them after an outcry.
+[ava] Back in Londonderry, the Southern New Hampshire Tour of Lights publishes its list of participating homes on Friday, with displays running through Christmas. And Santa arrives by helicopter at the Aviation Museum of New Hampshire on Saturday, December twelfth.
+> source: Gothamist, "Mamdani administration plans NYC school budget cuts as enrollment shrinks, sources say" (Dec 1); Town of Londonderry Recreation, Southern NH Tour of Lights; Aviation Museum of N.H., "Santa to visit Aviation Museum by helicopter"
+
+## Uplifting Story | sting=feel
+// Story 11: Annautaq the walrus
+[ava] And finally, story eleven. In September a storm scattered a herd of walruses on a remote beach in northern Alaska. A US Geological Survey biologist, Tony Fischbach, and a college intern, Violet Anniskett, were collecting samples from dead walruses when they found a live calf between two of the carcasses. For nearly four days they chased off gulls, watched for polar bears, and carried him half a mile to an old shelter until a boat could reach them. The local Iñupiaq community agreed to the rescue on one condition: they would name him. Anniskett chose Annautaq, meaning axe, after her father's Iñupiaq name. Orphaned calves can't survive alone, so after rehab at the Alaska SeaLife Center, Annautaq flew four thousand miles to SeaWorld Orlando. He's gaining weight and has made a friend, another rescued calf named Uki.
+> source: EarthSky, "Walrus calf rescued in Alaska finds a new home" (Dec 1); Smithsonian Magazine; Parks Magic (Nov 13)
+
+## Close | sting=close
+[ava] That's your ten o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Watch for the Senate Democrats' vote, anything that leaks from Jensen Huang's session, and Marvell after the bell.
+[ava] Talk to you at one.
