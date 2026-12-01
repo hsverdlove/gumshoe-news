@@ -1,0 +1,85 @@
+// Gumshoe script format: see README.md
+# title: Tuesday Morning, Dec 1
+# description: The Tuesday morning bulletin from Gumshoe News Radio for December 1, 2026: New York City weather with the full seven-day forecast; a judge halts the Fort Hood gunman's execution and Southern California braces for a rare high-risk flood storm; tankers hit mines near the Strait of Hormuz as Israel's Gadi Eisenkot speaks with President Trump, Russia strikes Kyiv in daylight and Estonia shuts its Russian border, and Kim Jong Un makes his first state visit to China; futures extend the AI rebound as oil and yields climb ahead of ISM and job openings data; Jensen Huang heads to Capitol Hill amid talk of a US stake in Nvidia; Anthropic publishes its lattice papers while OpenAI struggles to close a funding round; CISA warns of AI attack agents and Canada's export permit system is breached; your X feed; New York's new streets plan, the Rockefeller Center tree lighting and a Londonderry budget note; and two small-town neighbors who beat terminal cancer together. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Tuesday, December first, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Futures are up to start December, Jensen Huang goes to Capitol Hill today, and Anthropic's cryptography papers are finally out.
+[ava] First, the weather here in New York City, with the full seven-day forecast.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 1 at airtime
+
+## US News | sting=us
+// Story 1: Hasan stay granted
+[ava] Story one. Fort Hood gunman Nidal Hasan will not face a firing squad on Thursday. Last night federal judge Anthony Mattivi in Kansas granted a stay of execution in a twenty-three page order. He gave Hasan until June first of next year to file a habeas petition, and the stay lasts until the court rules on it. The judge found Hasan hadn't delayed, and called one claim worth hearing: that the president and the Secretary of War exerted unlawful command influence over approving the sentence. He said the firm deadline respects victims' families, who have waited seventeen years. Prosecutors had said they'd appeal any stay quickly.
+> source: US District Court for the District of Kansas, order in Hasan v. Sergent (Nov 30); AP, "Judge pauses Nidal Hasan's execution" (Nov 30); Washington Post (Nov 30); NPR (Nov 30); ABC News (Nov 30)
+
+// Story 2: Southern California storm
+[ava] Story two. Southern California faces its biggest rain event in nearly a year, with a rare level four of four flood risk from Santa Barbara through Los Angeles today and up to ten inches possible in the mountains. About two hundred fifteen properties in wildfire burn scars, including the Palisades, are under evacuation orders through Wednesday morning, and Los Angeles Mayor Karen Bass has declared an emergency and urged people to stay off the roads.
+> source: ABC News, "SoCal bracing for life-threatening flooding as some areas ordered to evacuate" (Nov 30); NBC News live updates (Dec 1); Los Angeles Times (Nov 30); AP News Summary (Dec 1, 5:33 a.m. ET)
+
+## International | sting=world
+// Story 3: Hormuz mines; Eisenkot-Trump call
+[ava] Story three, the Middle East. Iran's Revolutionary Guard navy says three tankers exploded after hitting naval mines north of Oman's Musandam Peninsula, near the Strait of Hormuz. Iran says they used a route it considers unauthorized, and its navy commander warned of new actions at sea against the US blockade. Britain's maritime agency reported two more ships hit by unknown projectiles in the same area.
+[ava] On the diplomatic side, Israel's Gadi Eisenkot, who is trying to form a new government by Sunday, spoke with President Trump by phone for the first time. His office says they discussed Iran, disarming Hamas and expanding the Abraham Accords. The president told Axios that Israel shouldn't strike Iran before a new government forms, while Benjamin Netanyahu's camp argues the threat can't wait.
+> source: Al Jazeera live, "IRGC says 3 tankers struck by naval mines off Oman's coast" (Dec 1); Straits Times (Dec 1); Infomarine, UKMTO reports (Dec 1); Arab News and Dawn on Khamis Mushait (Dec 1); Al Jazeera with AFP and Reuters, "Israel's Eisenkot speaks with Trump" (Dec 1); Axios (Nov 30); AP (Dec 1)
+
+// Story 4: Kyiv daytime strike; Estonia border
+[ava] Story four. Russia launched a rare daytime missile and drone attack on Kyiv and other Ukrainian cities this morning, shortly after President Zelenskyy warned it was coming and police closed the bridges over the Dnipro. Kyiv's mayor Vitali Klitschko says four people were killed and more than twenty wounded in the capital, with a hospital and a university building among those damaged. It came a day after Zelenskyy discussed security guarantees with NATO's top commander in Kyiv.
+[ava] And Estonia has closed all its road border crossings with Russia for at least six months. Officials blame Russian military intelligence for a foiled arson plot against a drone maker. Moscow denies running sabotage in Europe.
+> source: Al Jazeera with Reuters, "Russian daytime attacks kill four people in Ukraine's capital" (Dec 1); AP (Dec 1); Kyiv Post (Dec 1); ERR News, "Estonia closes land border crossing points with Russia" (Dec 1); Estonian government (Dec 1); AP (Dec 1)
+
+// Story 5: Kim in Beijing
+[ava] Story five. North Korea's Kim Jong Un arrived in Beijing by armored train for his first formal state visit to China. Xi Jinping welcomed him at the Great Hall of the People, and the two held about two hours of talks. No details have been released.
+> source: AP, "Kim Jong Un meets Xi as he begins his first state visit to China" (Dec 1); ABC Australia (Dec 1); Kyodo News (Dec 1)
+
+## Markets | sting=markets
+// Story 6: Markets premarket
+[andrew] Story six, markets. The AI rebound is extending into December, but more slowly. As of about six this morning, S and P five hundred futures were up about half a percent, Nasdaq one hundred futures up about three-quarters of a percent, and Dow futures up about a fifth of a percent.
+[andrew] A recap of Monday. The Nasdaq jumped about one and a half percent to near twenty-four thousand four hundred eighty, the S and P rose about two-thirds of a percent to about seven thousand three hundred forty-five, and the Dow added a tenth of a percent to about fifty thousand eight hundred twenty. Still, the S and P lost about three percent in November and the Nasdaq nearly four.
+[andrew] Premarket movers. Nvidia is higher after Semafor reported that President Trump is seriously weighing a government stake in the company, more on that in tech. Crypto stocks are jumping with Bitcoin, led by Strategy, Robinhood and Coinbase. And for SpaceX watchers, Bloomberg reports the company was cut from a Pentagon Golden Dome contest to build software for space-based missile interceptors after missing a first milestone.
+[andrew] The headwinds are oil and yields. Brent crude is up nearly two percent to around ninety-two dollars on the Hormuz attacks, with US crude near eighty-four. The ten-year Treasury yield is up about three basis points to around four point nine eight percent, and the two-year is near four point seven seven. Traders put roughly ninety-five percent odds on a quarter-point Fed rate hike on December ninth. Gold is near three thousand six hundred fifty, and Bitcoin is up more than three percent to about sixty-one thousand.
+[andrew] The calendar. At ten Eastern come the ISM manufacturing survey, expected to ease slightly to fifty-five point two, and October job openings, expected below seven and a half million. After the close, Marvell Technology, Okta and MongoDB report, with Marvell a key read on custom AI chips. Friday brings the November jobs report.
+> source: Markets Insider premarket (Dec 1, 6:00 a.m. ET); Reuters via Investing.com, "Wall St futures gain as AI stocks extend recovery" (Dec 1); Bloomberg via swissinfo, "Tech Stocks' Rebound Slows as Oil and Yields Rise" (Dec 1); Invezz, "5 things to know before Wall Street opens" (Dec 1); Yahoo Finance live (Dec 1); MetaCap closing data (Nov 30); Bloomberg Law, "SpaceX Among Firms Removed From Key Part of Trump's Golden Dome" (Dec 1); Corgano markets board (Dec 1)
+
+## Technology | sting=tech
+// Story 7: Huang on the Hill; Nvidia stake
+[andrew] Story seven, technology. Nvidia's reinstated CEO Jensen Huang sits for a closed-door interview with three House committees today. Lawmakers want to probe the security risks of his acknowledged affair with a suspected Chinese spy, and whether Nvidia chips have reached China illegally. He testifies publicly before the Senate Banking Committee on Thursday. Meanwhile Semafor, citing senior White House officials, reports that President Trump has floated the US government taking an equity stake in Nvidia, though he hasn't raised it with the company. Supporters call it a return for taxpayers; critics see a conflict for a regulator.
+> source: AP News Summary (Dec 1); Semafor, "Trump serious about Nvidia stake as White House monitors Huang" (Dec 1); Reuters via Investing.com (Dec 1)
+
+## Artificial Intelligence | sting=ai
+// Story 8: Anthropic lattice papers published; OpenAI funding and crypto policy
+[andrew] Story eight, artificial intelligence. Anthropic has now published its lattice cryptography work: four theoretical papers, with machine-checked proofs, that it says were discovered by an internal research version of Claude. The headline result is a quantum algorithm that attacks the math behind ML-KEM and ML-DSA, the government's new post-quantum encryption standards. But Anthropic's own title calls the algorithms galactic, meaning fast only in theory and far too slow for real key sizes. An independent panel of cryptographers says the attack would need vastly more computing than existing ones, and recommends that organizations keep migrating to post-quantum encryption.
+[andrew] Meanwhile the Financial Times reports OpenAI is struggling to close a scaled-back twenty billion dollar funding round at a one point two five trillion dollar valuation, as investors question its cash burn and as Anthropic's public listing draws money away. OpenAI hasn't commented.
+> source: Anthropic, formal-math repository, "Galactic quasi-polynomial quantum algorithms for integral and module lattices" (Nov 30); Crypto Briefing (Nov 30); Incidenture (Dec 1); Le VPN (Dec 1); Financial Times via Reuters (Dec 1); The Next Web (Dec 1)
+
+## Cybersecurity | sting=cyber
+// Story 9: CISA AI attack agents; Canada NEXCOL; Google Authenticator
+[ava] Story nine, cybersecurity. CISA warned that attackers are using AI-driven offensive tool kits, including ones called ARTEX, PentAGI and HexStrike, against federal agencies, state and local governments and critical infrastructure. The agency says the tools don't invent new techniques but make intrusions faster and broader.
+[ava] In Canada, Global Affairs says hackers breached NEXCOL, the system that processes military and strategic export permits, in what it suspects was an AI-assisted attack. Ottawa hasn't said whether data was stolen.
+[ava] And a heads-up for iPhone users: BleepingComputer reports a new Google Authenticator update crashes on launch on iOS twenty-seven, locking some people out of their two-factor codes. Hold off on that update if you can.
+> source: CISA, "Defending Against Malicious Use of Agentic Offensive Frameworks" (Nov 30); BleepingComputer, "CISA warns of hackers using AI tools to target federal agencies" (Dec 1); Global Affairs Canada statement (Nov 30); The Hacker News (Dec 1); AP (Dec 1); BleepingComputer, "New Google Authenticator update locks iOS 27 users out of accounts" (Nov 30)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Variety reports a court in Florence has ordered Netflix to pay Italy's culture ministry more than four hundred thousand euros over a joke about Michelangelo's David in the twenty nineteen Ryan Reynolds movie Six Underground. Netflix plans to appeal.
+[ava] The Interesting All account noted that Rockstar says its next game won't take another eight years, since the tools and team built for Grand Theft Auto Six should speed things up.
+[ava] And D H H says Omarchy four point six lands this week, promising better performance, battery life and local AI, after he processed close to six hundred pull requests in two weeks.
+> source: Harry's X feed, Nov 30-Dec 1 (@Variety, @interesting_aIl, @dhh)
+
+## Local News & Events | sting=local
+// Story 11: NYC streets plan; tree lighting; Londonderry legal budget
+[ava] Story eleven, local news, starting here in New York. Mayor Mamdani's administration released a five-year streets plan today. It targets one million daily bike trips by twenty thirty-one, up from about six hundred sixty thousand now, plus two hundred fifty new school streets, five low-traffic neighborhoods, and average bus speeds of ten miles an hour by twenty thirty-six. Supporters like that it measures results, not lane miles; critics of past projects worry about lost parking and loading space.
+[ava] Tomorrow night is the Rockefeller Center Christmas tree lighting, from seven to ten.
+[ava] And back home in Londonderry, the Town Council is weighing a legal services budget of four hundred twenty thousand dollars, up from two hundred thousand, citing higher attorney rates, six union contract negotiations and ongoing litigation. The Lancers play for the Division One football title on Saturday.
+> source: Streetsblog NYC, "Mayor Mamdani's 'Streets Master Plan' Is Here" (Dec 1); Rockefeller Center events listing; Londonderry Times, "Proposed Legal Budget Doubled for Coming Year" (Nov 28); Derry News (Nov 2026); Union Leader (Nov 2026)
+
+## Uplifting Story | sting=feel
+// Story 12: Meeniyan transplant neighbors
+[ava] And finally, story twelve. In Meeniyan, a farming town of about eight hundred people two hours from Melbourne Australia, Mitchell Snow was told his bowel cancer had spread to his liver and couldn't be cured. His surgeon refused to give up. In twenty twenty-three he became the first person in Australia to get a liver transplant for that kind of cancer. A few hundred meters down the road, Amanda Calder, a dairy farmer's wife and mom of four, was diagnosed with the same disease while thirty-three weeks pregnant. The woman at the local post office knew them both and passed along Amanda's number. Mitch texted the next day, and Amanda became the country's second patient. Both are now cancer free. Both say they owe everything to their organ donors and those donors' families.
+> source: ABC News Australia, "The Australian-first transplant that helped two neighbours beat terminal cancer" (Dec 1)
+
+## Close | sting=close
+[ava] That's your Tuesday morning bulletin. I'm Ava.
+[andrew] And I'm Andrew. Watch the ten o'clock economic data, what comes out of Jensen Huang's closed-door session, and Marvell after the bell.
+[ava] Have a great day.
