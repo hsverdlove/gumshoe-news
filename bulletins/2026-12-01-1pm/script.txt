@@ -1,0 +1,86 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 1 PM Update, Dec 1
+# description: The Tuesday 1 p.m. update from Gumshoe News Radio for December 1, 2026: New York City weather through tomorrow; Chuck Schumer easily wins another term as Senate Democratic leader, water rescues in Southern California's storm, and economists warn the US population may shrink this year; Sir Michael Caine dies at 93, Iran says three tankers hit mines near Hormuz as oil jumps, and Gadi Eisenkot signs a key coalition deal with Naftali Bennett; stocks climb to two-week highs at midday after strong job openings and factory data; President Trump backs Jensen Huang's account as Nvidia teams up with Cerebras; OpenAI brings its cyber models to Amazon and Google DeepMind releases CellGemma; hackers hit a popular WordPress plugin; your X feed; a second arrest in a Brooklyn subway beating; and Oklahoma City officers stock a hungry family's fridge. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's one o'clock on Tuesday, December first, and this is the one o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Stocks are at two-week highs, oil is jumping again, and we've lost one of the great film stars.
+[ava] First, the weather here in New York City through this time tomorrow.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 1 at airtime
+
+## US News | sting=us
+// Story 1: Schumer wins leadership vote
+[ava] Story one. We have the result we promised you at ten. Senate Democrats reelected Chuck Schumer as their leader, and he'll become majority leader in January. The secret ballot was thirty-eight to twelve over Maryland's Chris Van Hollen, according to people familiar with the count cited by AP. Massachusetts Senator Ed Markey said he voted for Van Hollen so the caucus had a choice, and urged Democrats to unify. Progressive groups had pushed for new leadership, while Schumer's supporters point to his role in flipping nine seats to win back the Senate. Schumer also told reporters the caucus will soon discuss the filibuster at length. President Trump said Democrats want to make deals and so does he, noting he holds the veto.
+> source: AP, "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen" (Dec 1); Washington Post (Dec 1); Boston Globe, "Markey votes for Van Hollen as Senate Majority leader" (Dec 1); TheBlaze video of Schumer remarks on X (Dec 1); White House Rapid Response video of President Trump on X (Dec 1)
+
+// Story 2: SoCal storm rescues; Hasan appeal; population
+[ava] Story two. The Southern California storm is now causing water rescues. AP reports two people were pulled out after a tractor-trailer fell from a freeway bridge into fast-moving water, and in Santa Clarita people were rescued after being trapped on an island in a swollen river. Evacuation orders cover parts of Los Angeles, Ventura and Orange counties, and officials are urging people to stay home.
+[ava] On the Nidal Hasan case, the federal appeals court in Denver has not yet ruled on the Justice Department's emergency request to lift the stay, so Thursday's execution remains on hold for now.
+[ava] And a new paper from economists at the Brookings Institution and the American Enterprise Institute estimates that between three hundred forty thousand and eight hundred ninety thousand more people will leave the US than arrive this year, mostly because far fewer people are coming in. At the midpoint, that would mean the population shrinks slightly this year for the first time in more than a century. The authors say that puts more pressure on productivity to drive growth. Supporters of tighter immigration argue fewer arrivals ease pressure on housing and wages. The Census Bureau's official estimate is due December seventeenth.
+> source: AP, "Storm pounding Southern California with heavy rains and causing water rescues" (Dec 1); KTLA (Dec 1); CBS Los Angeles live updates (Dec 1); Washington Post (Dec 1); CourtListener, Tenth Circuit docket (Dec 1); Axios, "America's population may already be shrinking" (Dec 1); Census Bureau upcoming releases
+
+## International | sting=world
+// Story 3: Michael Caine dies
+[ava] Story three, and sad news from London. Sir Michael Caine has died at ninety-three. His family says he died peacefully at home this morning, surrounded by his wife Shakira, his children and grandchildren. Born Maurice Micklewhite, the son of a fish-market porter, Caine served in the Korean War before becoming a defining face of nineteen-sixties Britain in Zulu, The Ipcress File, Alfie and The Italian Job. He made more than a hundred films over eight decades, won two Oscars, for Hannah and Her Sisters and The Cider House Rules, and found a new generation of fans as Alfred in Christopher Nolan's Batman films. No cause of death was given.
+> source: AP, "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93" (Dec 1); The Guardian, "Michael Caine, icon of British cinema, dies aged 93" (Dec 1); BBC News live (Dec 1); Variety (Dec 1)
+
+// Story 4: Hormuz escalation
+[ava] Story four. Since this morning, Iran's Revolutionary Guards say a third tanker hit a mine and caught fire in the southern Strait of Hormuz, after two others near Oman's Khasab port. The Guards say the ships were using an unauthorized route; the claims couldn't be independently verified, and there's no word on crews. Iran's parliament speaker, Mohammad Bagher Ghalibaf, warned that if Iran is blocked from exporting oil, no one else in the Gulf will export either. Iran wants the US naval blockade lifted before reopening the strait, and its foreign minister says indirect talks have stalled. President Trump said Iran is not doing well and the US can end this whenever it wants, but wants a long-term end.
+> source: The National, "Oil up nearly 5% on supply concerns amid rising regional tension" (Dec 1); Anadolu Agency (Dec 1); Middle East Eye (Dec 1); White House Rapid Response video on X (Dec 1)
+
+// Story 5: Israel coalition; Kim-Xi; Azerbaijan
+[ava] Story five. In Israel, Gadi Eisenkot signed a coalition agreement with Naftali Bennett's party and says he is close to forming a government to replace Benjamin Netanyahu's. The bloc still needs support from Arab-led or ultra-Orthodox parties to reach a sixty-one seat majority.
+[ava] In Beijing, Xi Jinping and Kim Jong Un wrapped up talks pledging closer ties in trade, tourism and infrastructure. Public accounts made no mention of North Korea's nuclear weapons, a notable omission given Beijing's past support for denuclearization.
+[ava] And at the White House, President Trump and Azerbaijan's President Ilham Aliyev signed a strategic partnership charter, and Mr. Trump moved to permanently end limits on US aid to Azerbaijan that Congress imposed in the nineties over its conflict with Armenia. Supporters say last year's US-brokered peace deal made those limits obsolete, while some Armenian-American groups have long opposed lifting them.
+> source: AP, "After key deal, Gadi Eisenkot says he's close to forming new Israeli government" (Dec 1); Al Jazeera (Dec 1); Xinhua, "Xi holds talks with Kim" (Dec 1); Korea Herald (Dec 2 local); News.az and Trend (Dec 1); RFE/RL, "Trump Deepens US Ties With Azerbaijan" (Dec 1)
+
+## Markets | sting=markets
+// Story 6: Markets at midday
+[andrew] Story six, markets at midday. Stocks have climbed to roughly two-week highs. Near noon the S and P five hundred was up about eight tenths of a percent, back above seventy-four hundred for the first time since November nineteenth. The Nasdaq was up more than one percent near twenty-four thousand seven hundred sixty, and the Dow was up about a third of a percent, just above fifty-one thousand.
+[andrew] Chips lead the way. Nvidia is up more than three percent, still about a third below its October record, and AMD, Broadcom and Intel are all up around three to four percent. Energy is the best sector as oil jumps nearly five percent, with Brent near ninety-five dollars. Bloom Energy is up about seventeen percent on a report that SpaceX will use its fuel cells at a Texas AI data center. Amazon is down about one percent after announcing plans to raise thirteen billion dollars in convertible notes. Bitcoin is up more than three percent.
+[andrew] The ten o'clock numbers both beat forecasts. October job openings rose to seven point seven four million, the most since May of twenty twenty-four, though hiring and quits slipped. The ISM manufacturing index held at fifty-five point four, its eleventh straight month of growth, with new orders and hiring up and the prices gauge easing to seventy point two. The flip side: strong data keeps a rate hike in play. Traders have almost fully priced in a hike at next week's Fed meeting, and the ten-year yield is near five point oh five percent.
+[andrew] After the close, Marvell, Okta and MongoDB report, and Friday brings the November jobs report.
+> source: Reuters via Devdiscourse, "US STOCKS-Wall St climbs to two-week highs as bruised AI trade steadies" (Dec 1); TipRanks/The Fly, "Midday Fly By" (Dec 1); The Motley Fool, "Stock Market Midday, Dec. 1" (Dec 1); CNBC, "Job openings rose in October to highest level in more than two years" (Dec 1); ISM November 2026 Manufacturing PMI report via PR Newswire (Dec 1); Anadolu Agency (Dec 1)
+
+## Technology | sting=tech
+// Story 7: Huang session; Trump; Cerebras
+[andrew] Story seven, technology. Jensen Huang's closed-door session with House investigators was expected to run up to six hours. Committee chairman Brian Mast had said Americans deserve answers about Huang's relationship with a possible Chinese intelligence asset, and Democrats again called for a public hearing. President Trump, though, said he read Huang's statement and it sounded very truthful, calling him a great gentleman. Nvidia's finance chief, Colette Kress, told an investor conference the company's growth plans remain intact despite new export rules and the leadership turmoil.
+[andrew] Nvidia also announced a multiyear deal with chipmaker Cerebras to speed up AI agents. Nvidia racks process the prompt and Cerebras's giant wafer-sized chips generate the answer, with Nvidia software coordinating the two. Cerebras stock jumped about twenty-five percent.
+> source: AP, "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy" (Dec 1); ABC News via WBAL (Dec 1); White House Rapid Response video on X (Dec 1); Reuters via Devdiscourse (Dec 1); Cerebras press release, "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference" (Dec 1); The Next Web (Dec 1)
+
+## Artificial Intelligence | sting=ai
+// Story 8: OpenAI on AWS; CellGemma
+[andrew] Story eight, artificial intelligence. At Amazon's re:Invent conference, OpenAI and AWS expanded their partnership. Eligible AWS customers can now use OpenAI's GPT-6 Cyber models on Amazon Bedrock to hunt for exploitable flaws in their own systems, and OpenAI is offering up to twenty-five million dollars in credits to essential-services companies. JPMorgan Chase is among the early users. AWS chief Matt Garman also unveiled Greenlight, a system for enforcing rules on AI agents from outside the model. The same tools that help defenders find holes could help attackers, which is why access is limited to vetted customers.
+[andrew] And Google DeepMind released CellGemma, a free open model that predicts how human cells respond to drugs and gene changes, small enough to run on a single workstation. In lab tests with academic partners, drugs it picked made resistant thyroid cancer cells vulnerable to CAR T immune therapy. It's early, lab-dish work, not a treatment.
+> source: OpenAI, "OpenAI and AWS expand partnership at re:Invent" (Dec 1); AWS What's New (Dec 1); SiliconANGLE (Dec 1); tbreak, "AWS re:Invent 2026 keynote: key announcements" (Dec 1); Google DeepMind blog, "CellGemma" (Dec 1)
+
+## Cybersecurity | sting=cyber
+// Story 9: WP Rocket; Joomla
+[ava] Story nine, cybersecurity. Hackers are exploiting a critical flaw in WP Rocket, a popular WordPress caching plugin used on more than five million sites. It lets attackers with no login plant and run code, on sites that turned on two common speed features. Patchstack says attacks started November twenty-fifth and grew to tens of thousands of attempts a day. The fix is version three point two four point two, but updating won't remove files attackers already planted, so site owners should check for unexpected PHP files.
+[ava] Joomla has also issued an urgent security update for a core flaw, so admins should move to version six point two point two or five point four point twelve.
+> source: The Hacker News, "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution" (Dec 1); BleepingComputer (Dec 1); SecurityWeek (Dec 1); The Hacker News on X, Joomla advisory (Dec 1)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. David Heinemeier Hansson says he worked with Nvidia to bring his Omarchy Linux setup to RTX Spark laptops, with hand-picked models for running AI locally.
+[ava] The AI watcher known as kimmonismus highlighted Embo, a startup from Danijar Hafner, the researcher behind DeepMind's Dreamer models. It released Cortex, a thirty-five billion parameter robot brain that has a humanoid doing more than forty chores on its own.
+[ava] John Konrad says that after tens of thousands of miles on Full Self-Driving, including a cross-country drive, he has just one complaint: it shouldn't swerve for rats, and that includes pigeons.
+[ava] And Variety reports Disney Plus has launched full Hulu integration, including more than a hundred live TV channels.
+> source: Harry's X feed, Dec 1 (@dhh, @kimmonismus, @johnkonrad, @Variety)
+
+## Local News & Events | sting=local
+// Story 11: Brooklyn subway arrest; youth detention probe
+[ava] Story eleven, local news. Police have arrested a seventeen-year-old in last week's beating on a Brooklyn D train platform near Fort Hamilton Parkway that left a forty-two-year-old restaurant chef on life support. He's charged with attempted murder and assault, joining a twelve-year-old arrested Friday, and police are still looking for a woman seen in photos. The victim's family says he suffered a devastating brain injury.
+[ava] And New York's attorney general is opening an investigation into the city's youth detention system after a fifteen-year-old died in custody.
+> source: Gothamist, "17-year-old arrested in Brooklyn subway attack that left a man on life support, NYPD says" (Dec 1); NBC New York (Dec 1); Gothamist, "NY attorney general to investigate NYC youth detention after 15-year-old dies in custody" (Dec 1)
+
+## Uplifting Story | sting=feel
+// Story 12: OKC officers feed a family
+[ava] And finally, story twelve. Last week in Oklahoma City, a twelve-year-old girl called nine one one. It wasn't a crash or a break-in. Her family was out of food. Her mom, raising six kids alone, had just lost her job, and the girl hadn't eaten since the day before. Officers found no reason to remove anyone, just a family that was hungry. So officers from two shifts pooled their own money. One brought a hot meal right away, and others filled carts at Walmart. It took numerous officers carrying bags to stock the fridge. Supervisors are now helping the mom apply for food assistance. The department says the best help can start with a knock on a neighbor's door and asking, are you okay?
+> source: TODAY, "A Girl Called 911 Because Her Family Was Hungry. Then the Officers Arrived" (Dec 1); Oklahoma City Police Department on Facebook
+
+## Close | sting=close
+[ava] That's your one o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Watch for anything from the Huang session, oil and Hormuz, and Marvell, Okta and MongoDB after the bell.
+[ava] Talk to you at four.
