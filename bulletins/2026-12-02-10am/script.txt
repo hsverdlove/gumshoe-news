@@ -1,0 +1,83 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 10 AM Update, Dec 2
+# description: The Wednesday 10 a.m. update from Gumshoe News Radio for December 2, 2026: New York City weather through tomorrow; the Iran war funding fight ahead of the December 11 shutdown deadline as the permitting overhaul heads to the president, and California's storm moves east; a daytime Russian drone attack on Kyiv that hit near the German embassy, the UAE quits the Sudan peace group, and Pope Leo condemns settler attacks on West Bank churches; stocks open mixed as Nvidia and chip stocks slide and the ten-year yield holds above five percent; Chinese tech giants shift Nvidia budgets to domestic chips; Bernie Sanders calls AI a national emergency; the Django4Shell flaw and Britain's Universal Credit back online; your X feed; a Queens police shooting, the Kips Bay AMC wind-down and Londonderry budget cuts; and the world's largest wildlife crossing opens in Los Angeles. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Wednesday, December second, and this is the ten o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. The bell has rung, chip stocks are under pressure again, and there's a new Russian drone attack on Kyiv.
+[ava] First, the weather here in New York City through tomorrow.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 2 at airtime
+
+## US News | sting=us
+// Story 1: Iran funding fight / shutdown deadline; permitting bill to Trump
+[ava] Story one. Congress has until December eleventh to fund the government, and the sticking point is now Iran. With their leadership race behind them, Senate Democrats have proposed barring money for offensive operations against Iran, including the US naval blockade, while still allowing defensive action. Republicans say that version won't fly, and Senator Lisa Murkowski says the White House won't accept it. But she and Josh Hawley say some limits aren't off the table if the president's hands aren't tied, and a deal could pair them with the extra Pentagon money the administration wants.
+[ava] Meanwhile the big permitting overhaul is headed to President Trump's desk after the House passed it last night, two hundred forty-nine to one hundred seventy-six. It speeds reviews for pipelines, power lines and housing, limits court challenges, and makes data centers pay for their own grid upgrades. Backers from the Chamber of Commerce to the AFL-CIO say it will speed up building; environmental groups and many Democrats say it guts bedrock protections.
+> source: Semafor, "Iran spending fight heats up ahead of shutdown deadline" (Dec 2); Politico (Dec 2); The Hill (Dec 2); Roll Call, "Permitting overhaul package on way to Trump's desk" (Dec 1)
+
+// Story 2: California storm moves east; SCOTUS underway
+[ava] Story two. The storm that drenched Southern California has moved east, and the flash flood threat now shifts to the Southwest. California's flood watches have expired, but officials warn that soaked hillsides and burn scars can still give way in mudslides and debris flows. Part of the seven-ten freeway in Long Beach has reopened after severe flooding.
+[ava] And at the Supreme Court, arguments in the AR-15 ban cases we previewed this morning are getting underway now.
+> source: The Weather Channel, "Flash flood threat shifts from California to Southwest" (Dec 2); USA Today (Dec 2); KTLA (Dec 2); AP live updates, "Supreme Court weighs bans on AR-15-style weapons" (Dec 2)
+
+## International | sting=world
+// Story 3: Kyiv daytime drone attack; German embassy
+[ava] Story three. Russia has been hitting Kyiv with drones since midday local time. Mayor Vitali Klitschko says at least four people are dead and more than a dozen hurt, three of them killed at an infrastructure site. Around four in the afternoon in Kyiv, a drone struck near the entrance to the German embassy in the city center, across from the National Opera. Klitschko says debris landed on the road and cars caught fire in a nearby lot. There's no word yet on casualties or damage to the embassy itself. Moscow says it targets only military and energy sites.
+> source: Ukrainska Pravda (Dec 2); Kyiv Post, "Russian Drone Attack Kills at Least 4 in Kyiv" (Dec 2); Reuters via Devdiscourse, "Russian drone attack on Kyiv kills three people, wounds five, mayor says" (Dec 2); UA.NEWS (Dec 2)
+
+// Story 4: UAE quits Sudan Quad; Pope on West Bank churches
+[ava] Story four. The United Arab Emirates has quit the US-led Quad group trying to end Sudan's war, with Saudi Arabia and Egypt. Abu Dhabi says the group couldn't agree on its push for an immediate ceasefire and a civilian-led government, and it will stick to humanitarian aid. The UAE is widely accused of backing the paramilitary Rapid Support Forces, which it denies. Washington is urging a ceasefire.
+[ava] And Pope Leo used his weekly audience to condemn what he called racist and anti-Christian attacks by Israeli settlers on two churches and a monastery in the West Bank. It's rare language for this pope. The attacks also drew a rare unanimous outcry from Israeli politicians. Israel says it has dismantled six settler outposts and its military is hunting those responsible.
+> source: AP, "United Arab Emirates quits US-led Sudan peace group, citing lack of consensus as war grinds on" (Dec 2); UAE Ministry of Foreign Affairs (Dec 2); Al Jazeera (Dec 2); AP, "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian" (Dec 2); Reuters via Al Jazeera (Dec 2)
+
+## Markets | sting=markets
+// Story 5: Markets at the open
+[andrew] Story five, markets at the open. It's a split market. The Dow is up roughly two to three hundred points, back above fifty-one thousand. The S and P five hundred is down about a tenth of a percent near seven thousand three hundred ninety, and the Nasdaq is off about half a percent near twenty-four thousand seven hundred. That puts a three-day winning streak at risk.
+[andrew] Chips are the drag. Nvidia is down about three percent after lawmakers accused Jensen Huang of willful blindness on chip smuggling. AMD and Broadcom are lower, and the semiconductor ETF fell about two percent before the bell. Marvell is down six to seven percent despite beating estimates and raising guidance, on worries about its Lumentum deal. Astera Labs is down about ten percent after Marvell's CEO said big customers have shifted to Ethernet for scale-up networking. Credo is down about eleven percent on its margin outlook.
+[andrew] In software, GitLab is up nearly thirty percent on accelerating growth, while MongoDB is down about eleven. Okta, a Zscaler peer in security, is down about eight percent on a soft fourth-quarter forecast.
+[andrew] Health care and energy are holding the market up. Moderna, Merck and Amgen are higher, and Chevron and Exxon are up about one percent.
+[andrew] Rates. The ten-year Treasury yield is near five point oh six percent and the two-year near four point eight six. ADP says private employers added seventy-six thousand jobs in November, right on forecast. Traders see more than a ninety percent chance of a quarter-point Fed hike next Wednesday, with about a nine percent chance of a half point.
+[andrew] Brent crude is near ninety-six dollars and US crude near eighty-seven and a half, up about one percent on the Hormuz tanker attacks. Gold is near three thousand six hundred forty-five, and Bitcoin has slipped just under sixty thousand.
+[andrew] Still to come. Salesforce and Snowflake report after the close. Tomorrow brings the ISM services survey and Jensen Huang's public Senate hearing, and Friday is the jobs report, expected near eighty-six thousand. And Tesla shareholders, your proxy votes for tomorrow's annual meeting are due by eleven fifty-nine tonight Eastern.
+> source: Reuters via StreetInsider, "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus" (Dec 2, 9:34 a.m. ET); Yahoo Finance live (Dec 2, 9:45 a.m. ET); AP, "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed" (Dec 2); CNBC, "Stocks making the biggest moves Wednesday" (Dec 2); Investing.com, "Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks" (Dec 2); CNBC, "10-year Treasury yield holds above 5%" (Dec 2); ADP National Employment Report (Dec 2); Hyperdash morning market overview (Dec 2); Tesla DEFA14A proxy filing (Nov 17)
+
+## Technology | sting=tech
+// Story 6: Tencent, Alibaba, ByteDance shift Nvidia budgets
+[andrew] Story six, technology. Reuters reports that Tencent, Alibaba and ByteDance are moving part of their twenty twenty-seven Nvidia budgets to Chinese chips, after Washington cut off their access to Nvidia computing rented in overseas data centers. Four people familiar with the plans say Tencent is weighing shifting up to half of its Nvidia spending, which one source put at about four point two billion dollars, with Huawei and Tencent-backed Enflame the likely winners. Enflame's shares jumped twenty percent. Alibaba is leaning on its own T-Head chips, and ByteDance on its own designs plus Huawei and Cambricon. The catch is that China can't build enough advanced chips, and executives warn the switch could slow its AI progress. None of the companies commented.
+> source: Reuters via Investing.com, "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say" (Dec 2); South China Morning Post (Dec 2); TrendForce (Dec 2)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Sanders AI national emergency; Gemini in Android Auto
+[andrew] Story seven, artificial intelligence. Senator Bernie Sanders plans to declare AI a national emergency on the Senate floor today. In remarks shared with Axios, he cites warnings from AI pioneers Geoffrey Hinton and Yoshua Bengio and industry leaders including Dario Amodei and Elon Musk that humans could lose control of the technology. He plans to reintroduce a bill next year to pause advanced AI development and ban superintelligence. Supporters say voters made their AI worries clear in the midterms. Critics, including much of the industry, argue a pause would hand the lead to China and choke off gains in medicine and productivity.
+[andrew] On the product side, Google's December Android update lets Gemini in Android Auto summarize your Gmail and reschedule meetings, hands-free.
+> source: Axios, "Exclusive: Bernie Sanders to declare AI a national emergency" (Dec 2); Office of Sen. Bernie Sanders, Ban Artificial Superintelligence Act; Google blog, "December Android Drop 2026" (Dec 2); 9to5Google (Dec 2)
+
+## Cybersecurity | sting=cyber
+// Story 8: Django4Shell; DWP Universal Credit back
+[ava] Story eight, cybersecurity. If you run Django sites, patch today. The project released versions six point one point four, six point oh point eleven and five point two point twenty to fix seven flaws. The worst, nicknamed Django4Shell, lets an attacker write files on the server and potentially run code through GeoDjango's raster field, which is reachable by default through the admin and model forms. Django rates it high, while the researcher scores it critical.
+[ava] And in Britain, the Universal Credit benefits website is back online six days after a cyberattack on the Department for Work and Pensions. Pension and disability claim services are still disrupted, but payments have continued, and officials say there's no evidence data was taken.
+> source: Django Project, "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20" (Dec 2); The Hacker News, "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation" (Dec 2); CVE-2026-124827 record; BBC News, "Universal Credit back online six days after cyber attack hit DWP" (Dec 2); The Guardian (Dec 2)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety reports Spotify Wrapped is out. Bad Bunny is the world's top artist for a record fifth time. In the US, Drake is the top artist, Ella Langley's Choosin' Texas is the top song, and Joe Rogan has the number one podcast again.
+[ava] David Heinemeier Hansson is celebrating Fortnite on Linux. Epic's new Linux beta works with his Omarchy setup once secure boot is turned on, and he says the release candidate ships today.
+[ava] And levelsio found Dutch pepernoten cookies in Singapore, and learned they eat a close cousin there for the holidays too.
+> source: Harry's X feed, Dec 2 (@Variety, @dhh, @levelsio); Spotify Newsroom, "2026 Wrapped" (Dec 2); GamingOnLinux, "Fortnite arrives on Linux in Beta" (Dec 2)
+
+## Local News & Events | sting=local
+// Story 10: Queens police shooting; Kips Bay AMC; Londonderry budget cuts
+[ava] Story ten, local news, starting here in New York. Police shot and wounded a fifty-seven-year-old man in Whitestone, Queens, late last night. The NYPD says he barricaded himself in an apartment with a gun and fired at officers. He was hit in the shoulder and is in stable condition, no officers were hurt, and the department is investigating.
+[ava] The Kips Bay AMC has started closing down floor by floor ahead of its last night on January third. NYU Langone bought the site, and neighbors who fought to save Manhattan's only East Side IMAX say they aren't giving up.
+[ava] And back in Londonderry, after new tax bills landed, the Town Council asked every department to go back and find cuts in next year's budget. One councilor said his own bill rose more than four thousand three hundred dollars.
+> source: Gothamist, "Queens standoff ends with a 57-year-old man shot by police, NYPD says" (Dec 2); Washington Square News, "Kips Bay AMC theater shuts down first floor" (Dec 2); The New England Signal, "Londonderry councilors tell departments to cut budgets as tax bills climb" (Dec 1)
+
+## Uplifting Story | sting=feel
+// Story 11: Wallis Annenberg Wildlife Crossing opens
+[ava] And finally, story eleven. Today in Los Angeles the world's largest wildlife crossing officially opens. The Wallis Annenberg Wildlife Crossing is a planted bridge over ten lanes of the one-oh-one freeway, which carries about three hundred thousand cars a day. Cars have killed sixty mountain lions in the area since two thousand two, and the cats in the Santa Monica Mountains have been so cut off that a study warned they could vanish within fifty years. Even before the ribbon-cutting, cameras caught coyotes crossing on the very first night, and a raccoon, lizards, monarch butterflies and ten kinds of birds have since been spotted. Beth Pratt, who spent nearly fifteen years raising the money, says it's a path to safety the wildlife are already using.
+> source: National Geographic, "To Save These L.A. Mountain Lions, They Built the World's Largest Wildlife Crossing" (Dec 2); City of Agoura Hills, "Wallis Annenberg Wildlife Crossing to Open on December 2, 2026"; MyNewsLA (Dec 1)
+
+## Close | sting=close
+[ava] That's your ten o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Watch for a ruling in the Hasan case this afternoon, Bernie Sanders on the Senate floor, and Salesforce after the bell.
+[ava] Talk to you at one.
