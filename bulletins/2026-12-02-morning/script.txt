@@ -1,0 +1,89 @@
+// Gumshoe script format: see README.md
+# title: Wednesday Morning, Dec 2
+# description: The Wednesday morning bulletin from Gumshoe News Radio for December 2, 2026: New York City weather with the full seven-day forecast; Warren Buffett dies at 96; the House passes a second Epstein files bill 419 to 4 as the Nidal Hasan appeal nears a ruling; the Supreme Court hears the AR-15 ban cases and California's storm turns deadly; a Russian strike on a Kharkiv bus station and Poland's call for NATO to hit threats earlier; Iran threatens Gulf oil exports as more tanker claims emerge, and Gadi Eisenkot nears a new Israeli government; Nasdaq futures slip as the AI trade pauses and yields top five percent; lawmakers say Jensen Huang acknowledged chip diversion to China; DeepSeek opens up its code for Huawei chips; Microsoft details a thirteen-minute AI-assisted break-in and the FBI launches Countershift; your X feed; JFK's new Terminal 6, the Upper West Side owl case, tonight's tree lighting and a Londonderry water plan; and a young Bulldogs fan's big surprise. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Wednesday, December second, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. The investing world lost its most famous voice overnight, and the AI rally is taking a breather this morning.
+[ava] First, the weather here in New York City, with the full seven-day forecast.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 2 at airtime
+
+## US News | sting=us
+// Story 1: Warren Buffett dies
+[ava] Story one. Warren Buffett has died at ninety-six. Berkshire Hathaway says he passed away peacefully on Tuesday. Buffett took over a failing New England textile mill in nineteen sixty-five and built it into a conglomerate worth more than a trillion dollars, home to Geico, Duracell and Dairy Queen. He handed the chief executive job to Greg Abel in January and stepped down as chairman in September. He gave away at least sixty-six billion dollars and left plans for his three children to give the rest of his Berkshire stock to charity. His son Howard, now chairman, says the company is in excellent hands, and Abel wrote that Buffett wanted to be remembered as a teacher.
+> source: Berkshire Hathaway, "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus" (Dec 1); AP, "Warren Buffett, Berkshire Hathaway's 'Oracle of Omaha' and billionaire philanthropist, dies at 96" (Dec 1); The Guardian (Dec 1); ABC News (Dec 1); CNBC, "Investing world mourns the loss of Warren Buffett" (Dec 2)
+
+// Story 2: Epstein bill passes; Hasan appeal
+[ava] Story two. The House passed Thomas Massie's second Epstein files bill last night, four hundred nineteen to four. It would let state attorneys general, survivors and members of Congress sue the Justice Department over Epstein records they say are wrongly withheld. The department says it has released what the law requires and held back material to protect victims. The bill now goes to the Senate.
+[ava] And the Nidal Hasan execution, set for tomorrow at Fort Hood, remains on hold. The Justice Department's final filing to the appeals court in Denver is due at one this afternoon Eastern, and a ruling could come any time after that.
+> source: Office of the Clerk, US House, Roll Call 333 on H.R. 185 (Dec 1); ABC News, "House overwhelmingly passes 2nd Epstein files transparency bill" (Dec 1); Roll Call (Dec 1); AP (Dec 1); Tenth Circuit docket, Hasan v. Sergent, No. 26-3250, via CourtListener (Dec 1); appellee's response in opposition to motion to vacate stay (Dec 1)
+
+// Story 3: Supreme Court AR-15 cases; California storm
+[ava] Story three. The Supreme Court hears arguments this morning on whether states can ban AR-15-style rifles. The challenges target bans in Connecticut and Cook County, Illinois. Gun owners, backed by the Trump administration, argue any firearm in common use is protected; the states say these are dangerous and unusual weapons. About ten states including New York have similar laws, and a ruling is due by June.
+[ava] Out west, the Southern California storm has turned deadly. Thousand Oaks recorded more than ten inches of rain, and a seventy-two-year-old man is presumed dead after a debris flow swept into his home in Lake Sherwood in Ventura County.
+> source: NBC News, "Supreme Court hears major gun cases challenging bans on AR-15s" (Dec 2); AP (Dec 2); Supreme Court day call (Dec 2); KTLA, "Southern California rain totals surge past 10 inches in some areas" (Dec 2); ABC7 Los Angeles (Dec 2); Los Angeles Times (Dec 2)
+
+## International | sting=world
+// Story 4: Kharkiv bus station; Poland at NATO
+[ava] Story four. A Russian strike hit the central bus station in Kharkiv this morning as people waited to board, killing at least six and wounding twelve or more. The mayor says it was a Banderol, a jet-powered munition that's hard to intercept. President Zelenskyy called it terror for the sake of terror and urged tougher sanctions.
+[ava] At a NATO meeting in Brussels, Poland's foreign minister Radek Sikorski urged allies to consider destroying Russian missiles and drones before they reach Europe, after three Russian cruise missiles landed in Poland last month. Secretary of State Marco Rubio warned the war could spread in almost unimaginable ways.
+> source: AP, "A Russian strike on Kharkiv bus station kills 6 and wounds 12" (Dec 2); Kyiv Independent (Dec 2); Interfax-Ukraine (Dec 2); BBC News Ukrainian (Dec 2); AP, "Poland urges NATO to consider destroying Russian missiles and drones before they land in Europe" (Dec 2)
+
+// Story 5: Iran threat to Gulf oil; Eisenkot
+[ava] Story five, the Middle East. Iran's parliament speaker Mohammad Bagher Ghalibaf warned that if Iran can't export oil under the US blockade, nobody else in the Gulf will either, whether by ship, dock or pipeline. Iran's Revolutionary Guard now claims five tankers hit mines near the Strait of Hormuz since Tuesday. Those claims aren't independently confirmed, and maritime agencies have reported fewer incidents than Iran announces. Qatar says mediation continues.
+[ava] In Israel, Gadi Eisenkot appears close to forming a government that would unseat Benjamin Netanyahu, though his bloc holds only forty-eight of a hundred twenty seats and still needs outside support.
+> source: Al Jazeera with Reuters, "Iran threatens Gulf oil exports as Trump says he's not looking for a deal" (Dec 2); Reuters via Al Arabiya, "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz" (Dec 2); Iran International (Dec 2); AP, "Israeli opposition leader on the verge of forming new government" (Dec 2)
+
+## Markets | sting=markets
+// Story 6: Markets premarket
+[andrew] Story six, markets. The AI rebound is pausing. As of about six this morning Nasdaq one hundred futures were down about one percent, S and P five hundred futures down about three tenths, and Dow futures slightly higher.
+[andrew] On Tuesday the S and P rose eight tenths of a percent to seven thousand four hundred four, the Nasdaq gained one point three percent to about twenty-four thousand eight hundred, and the Dow added two tenths to just under fifty-one thousand, a third straight gain.
+[andrew] Premarket movers. Nvidia is down about two percent after Jensen Huang's long day with lawmakers, more on that in tech. AMD is off about four percent and CoreWeave about five. Marvell is down about eight percent despite raising its forecast, on worries about its pending Lumentum deal. Rocket Companies is up about six percent on joining the S and P five hundred.
+[andrew] Overnight, Japan and South Korea rose on chip stocks, Hong Kong slipped, and Europe is modestly higher.
+[andrew] Rates are the headwind. The ten-year Treasury yield is near five point oh seven percent and the two-year near four point eight five after strong factory and job openings data. The dollar is at a twenty-month high. Traders see about a ninety percent chance of a quarter-point Fed hike next Wednesday, with half-point odds doubling to about ten percent. Brent crude is near ninety-five fifty, gold near thirty-six hundred, and Bitcoin is just under sixty thousand.
+[andrew] Today's calendar. ADP private payrolls at eight fifteen Eastern, Macy's before the bell, and Salesforce and Snowflake after the close. Friday is the November jobs report. And for Tesla shareholders, online voting for Thursday's annual meeting closes at eleven fifty-nine tonight Eastern. The ballot covers three directors including Elon Musk, executive pay and the auditor. There's no SpaceX merger vote.
+> source: Reuters via Investing.com, "Nasdaq futures slip as AI rebound loses momentum" (Dec 2, 6:07 a.m. ET); Yahoo Finance live (Dec 2, 6:04 a.m. ET); AP, "How major US stock indexes fared Tuesday 12/1/2026" (Dec 1); CNBC markets (Dec 1); AP, "World stocks are mixed after a tech-led rebound on Wall Street" (Dec 2); Saxo, "Market Quick Take" (Dec 2); Tesla 2026 proxy statement (SEC filing); We Talk Tesla, "Tesla's December 3 Shareholder Ballot Has Three Items" (Dec 1)
+
+## Technology | sting=tech
+// Story 7: Huang testimony fallout
+[andrew] Story seven, technology. After nearly twelve hours of closed-door questioning, lawmakers from both parties say Jensen Huang shifted on chip smuggling. Representative Gregory Meeks, the top Democrat on Foreign Affairs, says Huang admitted under oath that some Nvidia chips were diverted to China, though Meeks also told Reuters Huang didn't specify whose chips. The Republican committee summary says Huang acknowledged reports of smuggling and called it a complex problem. Chairman Brian Mast accused him of willful blindness on national security. Huang says Nvidia followed all export laws and that he never believed Alice Huang was a spy, and the company says it will cooperate with any investigation. Nvidia's general counsel Tim Teter faces the committees today, and Huang testifies in public before the Senate Banking Committee tomorrow.
+> source: CNBC, "Jensen Huang says Nvidia chips reached China: Lawmakers" (Dec 2); House Foreign Affairs Committee, "Top Five Takeaways From Jensen Huang's Transcribed Interview" (Dec 1); The Telegraph (Dec 1); Economic Times with Reuters (Dec 2); AP (Dec 1)
+
+## Artificial Intelligence | sting=ai
+// Story 8: DeepSeek on Huawei Ascend
+[andrew] Story eight, artificial intelligence. China's DeepSeek has open-sourced the production code it uses to run its models on Huawei's Ascend chips. It's called DeepInfer, and DeepSeek says it's already serving heavy traffic for its V four point one Flash model on Huawei hardware. Software has been Nvidia's biggest moat, and Digitimes says this gives Ascend the CUDA-style tooling it lacked, just as Washington scrutinizes how Nvidia chips reached China. DeepSeek's performance figures haven't been independently tested.
+> source: South China Morning Post, "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny" (Dec 2); Caixin Global, "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips" (Dec 2); Digitimes, "DeepSeek hands Huawei's Ascend the CUDA-style tools it lacked" (Dec 2); Economic Observer (Dec 1)
+
+## Cybersecurity | sting=cyber
+// Story 9: Microsoft AI-assisted ISP intrusion; FBI Countershift; TZRat
+[ava] Story nine, cybersecurity. Microsoft detailed an AI-assisted break-in at an internet provider. Attackers were reading subscriber names, addresses and phone numbers about seven minutes after their first command, and had web shells on three more servers within thirteen minutes. It used CyberStrikeAI, a penetration testing platform since discontinued. Microsoft says the techniques were familiar but the pace was not.
+[ava] The FBI has launched Countershift, a ninety-day campaign with CISA and the NSA offering six steps against faster AI-driven attacks.
+[ava] And ESET found new Android spyware called TZRat that streams victims' screens live, records their lock screen PIN and can unlock the phone remotely. Be wary of apps asking for accessibility permissions.
+> source: Microsoft Threat Intelligence, "Threat actors use AI-assisted framework to target Linux systems" (Dec 1); The Hacker News, "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes" (Dec 2); Axios, "New FBI program targets AI-driven cyberattacks" (Nov 30); CyberScoop (Nov 30); ESET Research (Dec 1); Help Net Security, "TZRat Android malware turns on developer mode to spy on screens" (Dec 1)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. The Engineers Feed account flagged that NASA's Europa Clipper swings past Earth tomorrow for a gravity assist toward Jupiter, passing about two thousand miles up at three fourteen in the afternoon Eastern, west of Africa.
+[ava] Autoblog posted that BMW's first electric M3 debuts in January with about eight hundred thirty-eight horsepower from four motors.
+[ava] Variety reports the Berlin Film Festival will open in February with Zoma, a courtroom drama starring Leonie Benesch about who's responsible when artificial intelligence starts acting on its own.
+[ava] And levelsio shared that a friend is walking around Singapore with her MacBook open, just to keep Claude Code running.
+> source: Harry's X feed, Dec 2 (@engineers_feed, @therealautoblog, @Variety, @levelsio); NASA JPL, "NASA's Europa Clipper Zooming by Earth on Way to Jupiter's Icy Moon"; BMW Blog (Nov 25); Deadline (Dec 2)
+
+## Local News & Events | sting=local
+// Story 11: JFK Terminal 6; barn owls; tree lighting; Londonderry PFAS hookups
+[ava] Story eleven, local news, starting here in New York. JFK's new four point two billion dollar Terminal 6 opens its first four gates to travelers tomorrow,
+[ava] State officers have issued summonses after an Upper West Side water tower holding Manhattan's first known barn owl nest was torn apart. The building manager, management company and contractor are due in court December sixteenth.
+[ava] Tonight is the Rockefeller Center tree lighting. The tree lights just before ten, and streets around the plaza are closed all day.
+[ava] And back home in Londonderry, the town is proposing a way for about a hundred eighty homes with PFAS-contaminated wells to finance hookups to Pennichuck water. If sixty percent of owners sign on, residents could pay two thousand to thirty thousand dollars interest-free through their tax bills.
+> source: NBC New York, "First look at JFK Airport's brand new, $4.2 billion Terminal 6 set to open" (Dec 1); CBS New York, "Charges to be filed after barn owl nest was destroyed on Upper West Side" (Dec 1); NBC New York, "How to watch Rockefeller Center Christmas Tree lighting today" (Dec 2); New Hampshire Express, "Londonderry proposes financing for municipal water hookups for 180 PFAS-affected homes" (Dec 1)
+
+## Uplifting Story | sting=feel
+// Story 12: Michael Boswell SEC Championship tickets
+[ava] And finally, story twelve. Fourteen-year-old Michael Boswell of Georgia has spent three years fighting bone cancer, through chemo, surgery and the loss of his right leg. On Monday he went in for what he thought was a routine adjustment to his prosthetic. Instead, Dunkin' and Children's Healthcare of Atlanta surprised him with two tickets to Saturday's SEC Championship, Georgia against Texas. It's his first title game, and he's bringing his big brother, a Georgia student. His prediction: "I think we can get Texas."
+> source: Atlanta News First, "Young Georgia Bulldogs fan battling cancer gets surprise SEC Championship tickets" (Nov 30)
+
+## Close | sting=close
+[ava] That's your Wednesday morning bulletin. I'm Ava.
+[andrew] And I'm Andrew. Watch ADP at eight fifteen, a possible ruling in the Hasan case this afternoon, and Salesforce after the bell.
+[ava] Have a great day.

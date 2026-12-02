@@ -79,6 +79,7 @@ PRONUNCIATIONS += [(re.compile(r"\bKobeissi\b"), "Ko-bay-see"), (re.compile(r"\b
 PRONUNCIATIONS += [(re.compile(r"\bVedomosti\b"), "Veh-duh-most-ee"), (re.compile(r"\bAuberon\b"), "Oh-ber-on"), (re.compile(r"\bSemafor\b"), "Sem-uh-for"), (re.compile(r"\bBeriont\b"), "Bear-ee-ont"), (re.compile(r"\bKeurig\b"), "Kyoor-ig")]
 PRONUNCIATIONS += [(re.compile(r"\bMladenov\b"), "Mlah-deh-noff"), (re.compile(r"\bJeftovic\b"), "Jef-toe-vitch"), (re.compile(r"\bML-KEM\b"), "M L Kem"), (re.compile(r"\bTrojanPony\b"), "Trojan Pony"), (re.compile(r"\bLurcher\b"), "Ler-cher"), (re.compile(r"\beasyMail\b"), "easy Mail"), (re.compile(r"\bCygnus\b"), "Sig-nus")]
 PRONUNCIATIONS += [(re.compile(r"\bGroktimus\b"), "Grok-tie-mus"), (re.compile(r"\bTurturro\b"), "Tur-toor-oh"), (re.compile(r"\bJeon Do-yeon\b"), "Jun Doe-yun"), (re.compile(r"\bLibsyn\b"), "Lib-sin"), (re.compile(r"\bAcast\b"), "A-cast"), (re.compile(r"\bRyer\b"), "Rye-er"), (re.compile(r"\bMolesworth\b"), "Moles-worth"), (re.compile(r"\bKhanna\b"), "Kah-nuh")]
+PRONUNCIATIONS += [(re.compile(r"\bTZRat\b"), "T Z Rat"), (re.compile(r"\bESET\b"), "Ee-set"), (re.compile(r"\bCyberStrikeAI\b"), "Cyber Strike A I"), (re.compile(r"\bDeepInfer\b"), "Deep Infer"), (re.compile(r"\bBenesch\b"), "Ben-esh"), (re.compile(r"\bPennichuck\b"), "Penny-chuck"), (re.compile(r"\bBanderol\b"), "Ban-deh-roll")]
 # US states and DC, for City, ST expansion in spoken text.
 _STATE_ABBR = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
