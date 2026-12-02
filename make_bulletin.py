@@ -82,6 +82,7 @@ PRONUNCIATIONS += [(re.compile(r"\bGroktimus\b"), "Grok-tie-mus"), (re.compile(r
 PRONUNCIATIONS += [(re.compile(r"\bTZRat\b"), "T Z Rat"), (re.compile(r"\bESET\b"), "Ee-set"), (re.compile(r"\bCyberStrikeAI\b"), "Cyber Strike A I"), (re.compile(r"\bDeepInfer\b"), "Deep Infer"), (re.compile(r"\bBenesch\b"), "Ben-esh"), (re.compile(r"\bPennichuck\b"), "Penny-chuck"), (re.compile(r"\bBanderol\b"), "Ban-deh-roll")]
 PRONUNCIATIONS += [(re.compile(r"\bDjango4Shell\b"), "Jango for Shell"), (re.compile(r"\bGeoDjango\b"), "Geo Jango"), (re.compile(r"\bDjango\b"), "Jango"), (re.compile(r"\bpepernoten\b"), "pay-per-no-ten"), (re.compile(r"\bCambricon\b"), "Cam-bri-con"), (re.compile(r"\bLangone\b"), "Lan-gone"), (re.compile(r"\bT-Head\b"), "T Head"), (re.compile(r"\bMurkowski\b"), "Mur-cow-skee")]
 PRONUNCIATIONS += [(re.compile(r"\bBarnegat\b"), "Bar-nuh-gat"), (re.compile(r"\bPrelogar\b"), "Prel-uh-gar"), (re.compile(r"\bDirtyTesLa\b"), "Dirty Tesla"), (re.compile(r"\bMounjaro\b"), "Mown-jar-oh"), (re.compile(r"\bZepbound\b"), "Zep-bound")]
+PRONUNCIATIONS += [(re.compile(r"\bChaffee\b"), "Chay-fee"), (re.compile(r"\bH\u00fcller\b"), "Hew-ler"), (re.compile(r"\bMohnot\b"), "Moh-not"), (re.compile(r"\bMoynihan\b"), "Moy-nuh-han"), (re.compile(r"\bLutnick\b"), "Lut-nick"), (re.compile(r"\bMegaspeed\b"), "Mega-speed"), (re.compile(r"\bPatchstack\b"), "Patch-stack")]
 # US states and DC, for City, ST expansion in spoken text.
 _STATE_ABBR = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
