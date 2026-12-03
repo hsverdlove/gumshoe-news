@@ -89,6 +89,7 @@ PRONUNCIATIONS += [
     (re.compile(r"\bS\s*(?:&(?:amp;)?)\s*P(['’]s)?(?=500\b)", re.I), r"Essenpee\1 "),
     (re.compile(r"\bS\s*(?:&(?:amp;)?)\s*P(['’]s)?\b", re.I), r"Essenpee\1"),
 ]
+PRONUNCIATIONS += [(re.compile(r"\bWeslaco\b"), "Wes-lah-ko"), (re.compile(r"\bTucci\b"), "Too-chee"), (re.compile(r"\bMobLand\b"), "Mob Land"), (re.compile(r"\bReLeak\b"), "Re-leak"), (re.compile(r"\bFrontierCS\b"), "Frontier C S"), (re.compile(r"\bEl Ni[ñn]o\b"), "El Neen-yo"), (re.compile(r"\bAl Khair\b"), "Al Kair"), (re.compile(r"\bpoliticalmath\b"), "political math")]
 # US states and DC, for City, ST expansion in spoken text.
 _STATE_ABBR = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",

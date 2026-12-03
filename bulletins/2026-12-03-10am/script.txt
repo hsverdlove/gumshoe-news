@@ -1,0 +1,82 @@
+// Gumshoe script format: see README.md
+# title: Thursday 10 AM Update, Dec 3
+# description: The Thursday 10 a.m. update from Gumshoe News Radio for December 3, 2026: Londonderry weather through tomorrow; President Trump denies a report that he's sounding out replacements for Pete Hegseth, and a Gallup poll finds one in three Americans skipped care over cost; arson investigators probe fires at two South Texas mosques; Eisenkot's bid to unseat Netanyahu gets back on track as Bennett's own lawmakers break with him, and the UN says the strongest El Niño on record will last into 2027; stocks open lower as Bitcoin hits a two-year low on the encryption scare, while jobless claims fall to the lowest since 1969; Jensen Huang faces senators in public and the EU accuses Meta over scam ads; Claude tops a Berkeley benchmark that asks AI to beat published research, and Amazon releases an open coding model; Cloudflare moves up its post-quantum deadline and Britain bans ransom payments by public bodies; your X feed; a Londonderry hit-and-run and weekend holiday events; and a 79-year-old delivery driver who no longer has to work seven days a week. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Thursday, December third, and this is the ten o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Stocks are open and lower, Bitcoin is still sliding, and Jensen Huang is about to face the Senate Banking Committee.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 3 at airtime
+
+## US News | sting=us
+// Story 1: Trump denies Hegseth replacement report; Hasan and Epstein bill still pending
+[ava] Story one. President Trump is pushing back hard on a Washington Post report that he's been asking aides and allies who could replace Defense Secretary Pete Hegseth. The Post cited four people who said he polled friends over Thanksgiving, with names like CIA Director John Ratcliffe and Florida Governor Ron DeSantis coming up, though it wasn't clear he'd make a change. This morning the president called the report false and completely without merit, said the paper never asked him for comment, and said he's very happy with the job Hegseth is doing. The Pentagon says Hegseth plans to serve the full term, while critics in both parties have questioned his leadership for months.
+[ava] Two items we're still watching from this morning: the Supreme Court hasn't yet acted on Nidal Hasan's request to stop Saturday's execution, and the president still hasn't said whether he'll sign the second Epstein files bill.
+> source: The Washington Post, "Trump has asked allies about who could replace Hegseth at the Pentagon" (Dec 2); Trump on Truth Social (Dec 3, 8:08 a.m. ET); The Hill (Dec 3); Fox News (Dec 3); AP, "Fort Hood gunman asks Supreme Court to delay his execution" (Dec 3); NPR (Dec 3)
+
+// Story 2: Gallup care costs; Texas mosque fires
+[ava] Story two. A new West Health and Gallup survey finds about one in three Americans say they or someone in their household went without needed medical care in the previous three months because of cost. That's roughly eighty-seven million people, in a survey taken from May into July.
+[ava] And in South Texas, local, state and federal investigators are looking into fires at two mosques in the Rio Grande Valley. The Al Khair Islamic Society in Edinburg was destroyed and the Islamic center in Weslaco was damaged. Video shows a masked person trying to get into the Weslaco mosque before that fire. Officials haven't announced a cause or linked the two, and the Council on American-Islamic Relations has raised its reward to twenty thousand dollars.
+> source: Gallup, "Healthcare Costs Force One in Three Americans to Skip Needed Care" (Dec 3); AP (Dec 3); AP, "Fires at 2 Texas mosques prompt investigation and $20,000 reward" (Dec 3); KSAT (Dec 2); CAIR (Dec 2)
+
+## International | sting=world
+// Story 3: Eisenkot back on track
+[ava] Story three. Gadi Eisenkot's bid to replace Benjamin Netanyahu is back on track, a day after Naftali Bennett threw it into doubt. Bennett said he would not back a minority government relying on the Arab-led Joint List. This morning all six other lawmakers in his faction broke with him, saying they'll negotiate with Eisenkot directly. Eisenkot's bloc holds about forty-eight of the one hundred twenty seats to roughly forty-six for Netanyahu's camp, so he'd likely need Arab parties and the ultra-Orthodox United Torah Judaism to at least abstain in a confidence vote. Netanyahu's allies call that illegitimate; Eisenkot's backers say a majority is a majority. His deadline is Sunday.
+> source: Al Jazeera, "Six Israeli MPs defect from Bennett's party, enter talks with Eisenkot" (Dec 3); Reuters via Investing.com, "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag" (Dec 3); The Times of Israel (Dec 3); The Washington Post (Dec 3)
+
+// Story 4: WMO El Niño
+[ava] Story four. The UN's weather agency says the strongest El Niño since modern records began in nineteen fifty should peak this month or next and is almost certain to last through March, with an eighty percent chance it runs through May. That means more extreme heat, floods and drought worldwide well into next year.
+> source: World Meteorological Organization, "Record-breaking El Niño set to continue until at least March 2027" (Dec 3); AP (Dec 3); Al Jazeera (Dec 3)
+
+## In-depth Markets | sting=markets
+// Story 5: Markets at the open
+[andrew] Story five, markets. Stocks opened lower. At the bell the Dow was down about eight tenths of a percent near fifty thousand eight hundred fifty, the S&P 500 down six tenths near seven thousand three hundred fifty-seven, and the Nasdaq down about half a percent.
+[andrew] The big story is still crypto. Bitcoin fell as low as about fifty thousand nine hundred dollars, its lowest since August twenty twenty-four, and is trading around fifty-two to fifty-three thousand, down about eleven percent. More than two billion dollars in leveraged bets were liquidated. Strategy and Coinbase are down sharply, while cybersecurity names like Palo Alto Networks and Cloudflare are up. Traders stress there's no public evidence Bitcoin's cryptography has been broken, and Coinbase says the threat isn't imminent, though the timeline is uncertain.
+[andrew] Nvidia is down about three percent as Huang testifies.
+[andrew] On the economy, a surprise. Weekly jobless claims fell to one hundred eighty-one thousand, the lowest since May of nineteen sixty-nine and well under the one hundred ninety-five thousand expected, though the week included Thanksgiving, which can distort the numbers. But Challenger, Gray and Christmas says announced layoffs jumped to about seventy-five thousand in November, the most for any November since twenty twenty-two, with AI cited for about twenty-one thousand of them.
+[andrew] The ten-year Treasury yield edged down to about five point oh two percent after the claims number. Brent crude is near ninety dollars, lower even as Iran claims more tanker attacks. The ISM services survey is due at ten, expected near fifty-four and a half. Tesla's annual meeting starts at four Eastern, and tomorrow brings the November jobs report.
+> source: Reuters via Devdiscourse, "Wall St opens lower as Nvidia CEO Huang's Senate hearing looms" (Dec 3); Yahoo Finance live (Dec 3, 9:51 a.m. ET); CNBC, "Bitcoin plunges 13% as quantum security worries grow" (Dec 3); CoinDesk (Dec 3); AFP (Dec 3); CNBC Huang live updates (Dec 3); AP, "US unemployment claims tumble to 181,000, lowest since 1969" (Dec 3); Reuters via US News (Dec 3); Challenger, Gray & Christmas November 2026 report (Dec 3); CNBC, Treasury yields (Dec 3)
+
+## Technology | sting=tech
+// Story 6: Huang hearing underway; EU v Meta scam ads
+[andrew] Story six, technology. Jensen Huang's public Senate testimony is getting underway. In his written statement he says it's his belief Nvidia never sold restricted chips to any customer it thought would divert them to China, that he didn't believe Megaspeed was doing so, and that he never gave confidential information to Alice Huang. He's adding a chief compliance officer, a board export-control committee and a tool to spot smuggling.
+[andrew] Senators aren't convinced going in. Ranking Democrat Elizabeth Warren floated breaking up Nvidia and other tech giants. Republican Tom Cotton said Huang can't be both the indispensable genius of Nvidia and unaware of where his chips went. And Representative Gregory Meeks says Nvidia's top lawyer told House investigators that Alice Huang had asked Huang for a job. Nvidia says it has followed all US export rules.
+[andrew] And in Europe, regulators preliminarily found Meta in breach of the Digital Services Act for failing to protect Facebook and Instagram users from scam ads. A final ruling could mean a fine of up to six percent of global revenue. Meta firmly rejects the findings, saying it took down more than one hundred fifty-nine million scam ads in the past year, most before anyone reported them.
+> source: Jensen Huang written testimony, Senate Banking Committee (Dec 3); CNBC live updates, "Jensen Huang testimony" (Dec 3); Senate Banking Committee hearing notice (Dec 3); European Commission, "Commission preliminarily finds Meta in breach of the Digital Services Act" (Dec 3); CNA (Dec 3); DW (Dec 3)
+
+## Artificial Intelligence | sting=ai
+// Story 7: FrontierCS 2; Amazon Ergo; Claude on Apple Watch
+[andrew] Story seven, artificial intelligence. Berkeley researchers have a new test of whether AI can do real computer science research. FrontierCS 2 takes forty-eight published papers, deletes the code behind each paper's key idea, and gives an AI agent five hours to build something better. Claude Opus five point five, running in Claude Code, passed twenty-eight of the forty-eight. Two Gemini four models passed twenty-six each. No agent cracked sixteen of them, and the results still have to hold up outside a benchmark.
+[andrew] Amazon has released Ergo, an open-weights model built for coding and agent tasks. It's priced at a dollar per million input tokens on Amazon's Bedrock service and runs at more than four hundred tokens a second.
+> source: Berkeley AI Research blog, "Delete the Paper, Beat the Authors: Introducing FrontierCS 2" (Dec 2); AI Weekly (Dec 2); About Amazon, "Introducing Amazon Ergo" (Dec 2); AWS Bedrock model card, Amazon Ergo-1.0; The Neuron, "Everything That Happened in AI Today" (Dec 3)
+
+## Cybersecurity | sting=cyber
+// Story 8: Cloudflare 2027; UK ransom ban; ReLeak
+[ava] Story eight, cybersecurity. The encryption story took another turn overnight. Cloudflare chief executive Matthew Prince posted that his company was briefed on something that is a big deal, separate from what was announced this week, and that he can't share details yet. Asked what's affected, he said to assume anything that uses RSA or elliptic curve cryptography, the math behind most web security and Bitcoin. Cloudflare has moved its goal of being fully post-quantum up from twenty twenty-nine to twenty twenty-seven. Neither RSA nor elliptic curve has been publicly shown to be broken, federal agencies say there's no immediate widespread threat, and some in crypto accuse vague posts of fueling panic.
+[ava] Britain will ban hospitals, schools, councils and critical infrastructure operators from paying ransoms to hackers, a world first. Private companies will have to report attacks. Skeptics doubt it will deter gangs that pick victims by weakness, not sector.
+[ava] And researchers at Cato Networks showed three zero-click attacks, called ReLeak, that could make Microsoft 365 Copilot leak confidential email through a booby-trapped message nobody even opened. Microsoft has patched all three, and there's no sign they were used in the wild.
+> source: New York Post, "Cloudflare boss sends dire warning about future of cybersecurity" (Dec 3); CoinDesk (Dec 3); Bitcoin Magazine (Dec 3); Reuters, "Big Tech sounds encryption alarm" (Dec 3); Reuters, "'Don't panic': Cryptography experts urge action, not alarm" (Dec 3); BBC News, "Hospitals, schools and power plants to be banned from paying hacker ransoms" (Dec 3); GOV.UK (Dec 3); BleepingComputer, "Zero-Click attacks in Microsoft 365 Copilot enabled data theft" (Dec 3)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety reports Stanley Tucci is eyeing a role in season three of MobLand, the Paramount Plus crime drama with Tom Hardy, Helen Mirren and Pierce Brosnan. He's believed to be playing a villain.
+[ava] levelsio noted that Tailscale has added post-quantum encryption, one of several companies racing to show they're ready.
+[ava] And politicalmath shared a fun one. J R R Tolkien translated Beowulf in the nineteen twenties and kept it to himself for decades. His son Christopher finally published it in twenty fourteen.
+> source: Harry's X feed, Dec 3 (@Variety, @levelsio, @politicalmath); Variety, "Stanley Tucci Eyeing Role in 'MobLand' Season 3" (Dec 3); Tailscale changelog, v1.106.3 (Dec 2); HarperCollins, Beowulf: A Translation and Commentary (2014)
+
+## Local News & Events | sting=local
+// Story 10: Londonderry hit-and-run; events
+[ava] Story ten, local news here in Londonderry. Police are looking for the driver of a white GMC pickup after a hit-and-run near Mammoth Road and Litchfield Road. Police say the truck hit at least two cars, caught on a dashcam, before driving off. No one was hurt.
+[ava] Things to do. The Holly Jolly Journey light show in Litchfield runs tonight. Manchester lights its first downtown Christmas tree tomorrow at six in Stanton Plaza,. Saturday it's the Santa Claus Shuffle and the Manchester holiday parade, and the Irish Tenors play the Nashua Center for the Arts at seven thirty.
+> source: WMUR, "Dashcam video shows hit-and-run crash in Londonderry" (Dec 3); Daily Nashua (Dec 3); Manchester Ink Link, "The Weekender, Dec. 3-6" (Dec 3)
+
+## Uplifting Story | sting=feel
+// Story 11: DoorDash driver
+[ava] And finally, story eleven. On Thanksgiving, seventy-nine-year-old DoorDash driver Brian Patrick needed his cane to climb the steps to Diana Seo's door in Prosper Texas. He reminded her of her grandfather, so she added to his tip and posted her doorbell video to find him again. About eight million views later, her GoFundMe has raised more than one hundred nineteen thousand dollars from over four thousand people. He'd been delivering seven days a week because Social Security didn't cover his bills. Now he won't have to. It's changed my life, he says.
+> source: Good News Network, "Internet Raises over $119K for 79-year-old DoorDash Driver after Viral Video" (Dec 3); WFAA via Good News Network; ABC News via Good News Network
+
+## Close | sting=close
+[ava] That's your Thursday ten o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Still ahead today, the rest of Huang's testimony, the Tesla meeting at four, Europa Clipper's flyby at three fourteen, and any word from the Supreme Court on Hasan.
+[ava] We'll be back at one.
