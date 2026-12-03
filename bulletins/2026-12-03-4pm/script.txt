@@ -1,0 +1,85 @@
+// Gumshoe script format: see README.md
+# title: Thursday 4 PM Update, Dec 3
+# description: The Thursday 4 p.m. update from Gumshoe News Radio for December 3, 2026: Londonderry weather through tomorrow; the Supreme Court still weighs Nidal Hasan's plea as the Army readies Saturday's execution, and an Ohio recount after twenty-five hundred ballots went uncounted; Iran claims another tanker hit a mine in Hormuz as the Houthis claim the strike on Syrian officers, and Germany summons Russia's ambassador over a drone strike near its Kyiv embassy; a mixed close as AMD and cyber stocks soar while Bitcoin hits a two-year low, plus Tesla shareholders re-elect Robyn Denholm as she says there's no SpaceX merger agreement yet; Apple's App Store Awards and Google's Pillowfort; what we know about the AI discoveries behind the NSA encryption warning; a 21-year-old Linux firewall flaw; your X feed; a $26 million plan for the I-95 liquor stores and Manchester's holiday weekend; and Operation Blue Santa in New Zealand. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Thursday, December third, and this is the four o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. The closing bell has rung, Tesla's chair says there's no SpaceX deal yet, and we're learning more about the encryption warning that's rattled Bitcoin.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 3 at airtime
+
+## US News | sting=us
+// Story 1: Hasan update; Epstein bill
+[ava] Story one. The Supreme Court still hasn't ruled on Nidal Hasan's last-minute request to stop his execution. At Fort Hood the Army is preparing for its first firing squad execution since World War Two, set for one o'clock Central time Saturday. Families of the victims are traveling to Texas to witness it, while opponents of the death penalty are holding a vigil outside the post. Hasan killed thirteen people in the 2009 shooting.
+[ava] And the second Epstein files bill is still unsigned. If the president neither signs nor vetoes it within ten days, not counting Sundays, it becomes law without his signature while Congress is in session.
+> source: AP, "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal" (Dec 3); SCOTUSblog (Dec 3); NPR, "Bill to force the release of more files related to Jeffrey Epstein goes to Trump" (Dec 3)
+
+// Story 2: Ohio recount
+[ava] Story two. In Ohio, a recount is under way in Lucas County, home to Toledo, after election officials discovered that votes from two thousand five hundred sixty-seven ballots had been left out of the certified results. They were cast in the first two days of early in-person voting. Once they were added, Democrat David Fournier overtook Republican Edward Schimmel in the race for the forty-fourth Ohio House district, which had been called for Schimmel. Ohio's elections chief ordered the recount to settle it.
+> source: AP, "Recount begins in Ohio county where results from over 2,500 ballots went uncounted" (Dec 3)
+
+## International | sting=world
+// Story 3: Hormuz and the Houthis
+[ava] Story three. Iran's Revolutionary Guard says another tanker hit a sea mine and caught fire in the Strait of Hormuz today, one of several such claims this week. The ship wasn't named and the claim hasn't been independently confirmed. US Central Command says its blockade of Iranian shipping has now turned back one hundred sixty-three vessels. President Trump posted that the US is kicking the hell out of Iran without even using major force. Tehran says it will act if the blockade isn't lifted, though the Washington Post reports Iran has so far managed little more than slipping around its edges.
+[ava] Meanwhile Yemen's Houthis have now openly claimed the strike that killed Syria's navy commander and three other officers in Saudi Arabia, calling the Syrians mercenaries. Syria and Saudi Arabia had described the deaths as an accident during an exercise.
+> source: CBS News live updates, "Iran claims more tankers hitting sea mines in Strait of Hormuz" (Dec 3); Al Arabiya (Dec 3); The Washington Post, "Iran is testing the limits of Trump's blockade, but struggling to break through" (Dec 3)
+
+// Story 4: Germany summons Russian envoy
+[ava] Story four. Germany summoned Russia's ambassador today after a Russian drone hit parked cars across the street from the German embassy in Kyiv, setting them on fire and shattering the embassy's windows. Defense Minister Boris Pistorius called it dangerous, provocative and unacceptable. Germany is the second country this week to protest, after Britain. Austria and the Netherlands have also reported damage to their embassies. Moscow denies targeting diplomatic missions and blames Ukrainian air defenses for the damage.
+> source: Reuters, "Germany protests to Russian envoy over 'dangerous, provocative' attack near Kyiv embassy" (Dec 3)
+
+## In-depth Markets | sting=markets
+// Story 5: The close
+[andrew] Story five, markets at the close. A choppy, mixed finish. The Dow fell about a hundred points, or two tenths of a percent, to fifty-one thousand one hundred fifty-six, snapping a seven-day winning streak. The S&P 500 ended essentially flat near seven thousand four hundred six, and the Nasdaq gained about a third of a percent to twenty-four thousand seven hundred seventy-three.
+[andrew] Under the surface the moves were huge. Chips led again. AMD closed up about seven percent near four hundred ninety dollars, Micron rose about six after a Goldman upgrade, and the Philadelphia chip index was up close to three percent late in the day. Nvidia lagged, finishing down about three quarters of a percent near one hundred fifty and a half after Jensen Huang's three hours of testimony. Cybersecurity was the big winner on the encryption warnings. Palo Alto Networks and CrowdStrike each closed up roughly fourteen percent. Crypto was the big loser. Bitcoin hit a two-year low just under fifty-one thousand dollars and was recently near fifty-two and a half, down about eleven percent on the day. Strategy fell about fifteen and a half percent to around seventy-one dollars, and Coinbase was down about ten. Biogen jumped about nineteen percent on positive lupus trial results.
+[andrew] Elsewhere, the ten-year Treasury yield was little changed near five point oh seven percent. Oil fell about three percent, with US crude near eighty-four dollars a barrel despite the trouble in Hormuz. Gold jumped close to three percent to about three thousand seven hundred sixty dollars an ounce.
+[andrew] Looking ahead, tomorrow's November jobs report is expected to show about eighty-six thousand jobs added with unemployment near four point one percent. Futures markets put better than ninety percent odds on a quarter point rate hike at next Wednesday's Fed meeting, so the jobs number matters mostly for whether another hike follows in January.
+> source: Yahoo Finance closing quotes for the Dow, S&P 500, Nasdaq, NVDA, AMD, MSTR, TSLA and BTC (Dec 3, 4:02 p.m. ET); Reuters via Investing.com, "Wall Street mixed after senators grill Nvidia CEO" (Dec 3); Bloomberg via swissinfo, "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls" (Dec 3); AP (Dec 3); MarketWatch via Morningstar, "The Fed is ready to raise interest rates" (Dec 3); CME FedWatch via CME Lite Group (Dec 3)
+
+// Story 6: Tesla
+[andrew] Story six, Tesla. The stock closed essentially flat at about four hundred twenty-five dollars, and the annual meeting at Giga Texas got under way at four o'clock our time. Right at the top, chair Robyn Denholm confirmed that she's leading a special board committee weighing a possible combination with SpaceX, and that SpaceX has its own committee. While we are making progress, she said, we have not yet reached agreement, and we cannot guarantee that we will. She said neither she nor Elon Musk would take merger questions today. That's from her remarks on the livestream as widely quoted by people watching.
+[andrew] Then the votes. According to preliminary results announced at the meeting, as relayed by several people watching, shareholders re-elected Musk, Denholm and JB Straubel and approved the advisory vote on executive pay. Denholm's seat was the only contested one. Proxy advisers ISS and Glass Lewis had urged a vote against her over the board's response to last year's vote for annual director elections, and Tesla called that reasoning misguided. The margins weren't given. Official tallies are due in a filing within four business days.
+[andrew] Separately, Tesla has expanded its Austin robotaxi zone by about fifty-six percent to roughly six hundred ninety square miles, adding Round Rock Cedar Park Pflugerville and Leander.
+> source: Yahoo Finance TSLA close (Dec 3); Tesla 2026 proxy statement via SEC; Electrek, "Tesla meeting puts SpaceX merger negotiator Denholm to a vote" (Dec 2); Reuters via Investing.com, "Tesla shareholders set to meet as SpaceX merger talks loom" (Dec 3); Denholm remarks on the Tesla 2026 annual meeting livestream as quoted on X by Teslarati, Wall St Engine and others (Dec 3, about 4:08 p.m. ET); preliminary vote results as reported on X by Sawyer Merritt, Zero Hedge, FinancialJuice and others (Dec 3, about 4:15 p.m. ET); Robotaxi Tracker and Not a Tesla App, Austin Robotaxi expansion (Dec 2-3)
+
+## Technology | sting=tech
+// Story 7: App Store Awards; Pillowfort
+[andrew] Story seven, technology. Apple has named its App Store Awards for the year. iPhone app of the year is the creative photo app Not Boring Camera. Things 3 won on the Mac, and Letterboxd won on Apple TV. The top iPhone game is the block-breaker BALL x PIT, and PowerWash Simulator took Apple Arcade.
+[andrew] And Google Labs launched Pillowfort, an experimental tool built on Gemini 4 that lets you make playable 2D and 3D games from an idea or a hand drawn sketch. You can mark up the paused game on screen to show what to change, then share it or export the code. It's rolling out in the US and a handful of other countries for adults.
+> source: Apple Newsroom, "Apple reveals the winners of the 2026 App Store Awards" (Dec 3); Google blog, "Try Pillowfort, an experimental game creation tool" (Dec 3)
+
+## Artificial Intelligence | sting=ai
+// Story 8: What triggered the NSA encryption warning
+[andrew] Story eight, artificial intelligence. We know a bit more about what triggered yesterday's unusual NSA warning on encryption. The Financial Times reports that OpenAI and Anthropic each privately disclosed separate AI-driven discoveries about cryptography to the government. Those are not the same as Anthropic's published research on post-quantum math earlier this week. The exact findings remain secret. According to the FT's sources, they did not break RSA-2048, the encryption behind much of online banking and the web.
+[andrew] The messaging has been mixed. The NSA called it a significant threat. A joint statement from the NSA, CISA and the White House cyber office said there's no immediate and widespread danger. Cloudflare's Matthew Prince posted, do not ignore this. Britain's cyber agency says about seventy percent of UK internet traffic is already post-quantum protected and people shouldn't worry about their bank accounts. Elon Musk said he simply missed the request to add SpaceX to the industry statement.
+> source: Financial Times via Investing.com, "More details emerge on AI encryption discoveries behind NSA warning" (Dec 3); Reuters, "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears" (Dec 3); The Record, "Feds: AI firms disclosed 'recent discoveries' on cryptography" (Dec 2-3); NSA press release (Dec 2)
+
+## Cybersecurity | sting=cyber
+// Story 9: 21-year-old Linux firewall flaw
+[ava] Story nine, cybersecurity. A critical Linux bug that's been hiding for almost twenty-one years can let attackers sneak past firewall rules. It sits in the kernel's connection tracking code. Specially crafted IPv6 fragments can make the firewall think traffic is headed to one port, like DNS, when it's really delivered to another. Red Hat rates it critical, while Canonical calls it medium. It was found by a cryptographer at France's national cyber agency. Kernel patches are out and distributions are preparing updates. Until then, Red Hat suggests turning off IPv6 on systems that don't need it.
+> source: BleepingComputer, "Critical 21-year-old Linux flaw lets hackers bypass firewall rules" (Dec 3); Red Hat advisory for CVE-2026-139281
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Variety covered Chris Columbus getting his star on the Hollywood Walk of Fame. Emma Watson made a rare appearance, fighting back tears as she told him, I am who I am as an actor because of you. Macaulay Culkin was there too. Columbus said more than fifty producers turned down his Gremlins script before Steven Spielberg read it.
+[ava] Variety also reports YouTube will pay four hundred fifteen million dollars for the Oscars in a five year deal starting in 2029, far less than ABC has been paying.
+[ava] Benji Taylor posted that X is investing heavily in how content loads, and says the app should feel considerably smoother by the end of the month.
+[ava] And on today's Bitcoin slide, farzyness argued the fears are overblown. If Bitcoin is getting hacked, he wrote, everything is getting hacked, and Bitcoin would be the last thing to worry about.
+> source: Harry's X feed, Dec 3 (@Variety, @benjitaylor, @farzyness); Variety, "YouTube Will Pay $415 Million for Oscars Under Five-Year Rights Deal" (Dec 3)
+
+## Local News & Events | sting=local
+// Story 11: Liquor stores; Manchester events
+[ava] Story eleven, local news. The Executive Council has approved a thirty-five year lease and a twenty-six million dollar overhaul of the state liquor and wine outlets on I-95 in Hampton, after a long fight over who got the lease. Councilors asked why a group tied to the Common Man lost out. The Liquor Commission says it came down to the money committed to the project. Construction is expected to start next year.
+[ava] Things to do. Downtown Manchester lights its first Christmas tree at Stanton Plaza tomorrow at six. On Saturday the Santa Shuffle runs up Elm Street at three, followed at four by the thirty-eighth Manchester Holiday Parade, themed A Very Merry Manchester.
+> source: WMUR, "NH Executive Council approves I-95 liquor store redevelopment" (Dec 3); Manchester Ink Link, "The Weekender, Dec. 3-6" (Dec 3)
+
+## Uplifting Story | sting=feel
+// Story 12: Operation Blue Santa
+[ava] And finally, story twelve. In Taranaki, New Zealand, one hundred thirteen volunteers spent four hours in a warehouse yesterday turning pallets of pantry staples and Christmas treats into seven hundred holiday boxes for struggling families. It's called Operation Blue Santa, a partnership between a local charity and the police family harm team, and police officers are now delivering the boxes themselves. Some of the donors are single mothers helping other single mothers. The charity's manager says the families feel seen and valued. It's more than just the food, she says.
+> source: Taranaki Daily News via The Post, "Taranaki community rallies to pack 700 Christmas boxes in four hours" (Dec 3)
+
+## Close | sting=close
+[ava] That's your Thursday four o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Tomorrow brings the November jobs report, and we'll watch for the Supreme Court on Hasan and any merger news out of Tesla and SpaceX.
+[ava] We'll be back in the morning.

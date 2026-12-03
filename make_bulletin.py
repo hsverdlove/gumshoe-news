@@ -91,6 +91,7 @@ PRONUNCIATIONS += [
 ]
 PRONUNCIATIONS += [(re.compile(r"\bWeslaco\b"), "Wes-lah-ko"), (re.compile(r"\bTucci\b"), "Too-chee"), (re.compile(r"\bMobLand\b"), "Mob Land"), (re.compile(r"\bReLeak\b"), "Re-leak"), (re.compile(r"\bFrontierCS\b"), "Frontier C S"), (re.compile(r"\bEl Ni[ñn]o\b"), "El Neen-yo"), (re.compile(r"\bAl Khair\b"), "Al Kair"), (re.compile(r"\bpoliticalmath\b"), "political math")]
 PRONUNCIATIONS += [(re.compile(r"\bTeter\b"), "Tee-ter"), (re.compile(r"\bNetskope\b"), "Net-scope"), (re.compile(r"\bDenholm\b"), "Den-holm"), (re.compile(r"\bSauer\b"), "Sour"), (re.compile(r"\bRafah\b"), "Rah-fah"), (re.compile(r"\bKamen\b"), "Kay-men"), (re.compile(r"\b25YearsAgoLive\b"), "Twenty Five Years Ago Live"), (re.compile(r"\bChatGPTforce\b"), "Chat G P T force"), (re.compile(r"\bStraubel\b"), "Straw-bel")]
+PRONUNCIATIONS += [(re.compile(r"\bFournier\b"), "Forn-yay"), (re.compile(r"\bTaranaki\b"), "Tah-rah-nah-kee"), (re.compile(r"\bfarzyness\b"), "farzy-ness"), (re.compile(r"\bIPv6\b"), "I P v six"), (re.compile(r"\bBALL x PIT\b"), "Ball ex Pit"), (re.compile(r"\bSchimmel\b"), "Shim-ul"), (re.compile(r"\bPillowfort\b"), "Pillow-fort"), (re.compile(r"\bPflugerville\b"), "Floo-ger-ville")]
 # US states and DC, for City, ST expansion in spoken text.
 _STATE_ABBR = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
