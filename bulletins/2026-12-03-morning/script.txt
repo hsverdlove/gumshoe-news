@@ -1,0 +1,92 @@
+// Gumshoe script format: see README.md
+# title: Thursday Morning, Dec 3
+# description: The Thursday morning bulletin from Gumshoe News Radio for December 3, 2026: Londonderry weather with the full seven-day forecast; an appeals court clears Nidal Hasan's execution for Saturday as he turns to the Supreme Court, and the Epstein files bill still awaits the president; a watchdog finds deep cuts to ICE officer training; baseball's lockout begins and actor Chi McBride dies at 65; Iran claims another tanker hit a mine in the Strait of Hormuz; Russia strikes Kyiv in daylight again, Naftali Bennett complicates Gadi Eisenkot's coalition, and Nepal declares nearly four thousand flood victims dead; futures slip as Salesforce sinks, Snowflake jumps and Bitcoin plunges; Jensen Huang testifies in public and Europa Clipper swings past Earth; DeepMind claims a Gemini-assisted proof of a forty-year-old conjecture; tech giants back a faster move to post-quantum encryption, plus a Foxconn breach; your X feed; a Londonderry road study and holiday events; and a middle school coffee shop with five-star reviews. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Thursday, December third, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. It's a busy one. Jensen Huang testifies in public at ten, and Bitcoin is having a very rough morning.
+[ava] First, the weather here in Londonderry, with the full seven-day forecast.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 3 at airtime
+
+## US News | sting=us
+// Story 1: Hasan execution rescheduled; Epstein bill still unsigned
+[ava] Story one. The federal appeals court in Denver has cleared the way for the Army to execute Fort Hood gunman Nidal Hasan. The Tenth Circuit vacated a lower court's stay, saying Hasan hadn't shown a strong chance of winning his habeas claims. The Army then moved the firing squad execution from today to Saturday afternoon at Fort Hood, citing the court fight and travel for victims' families. Hasan's lawyers asked the Supreme Court late Wednesday to restore the stay. It would be the military's first execution since nineteen sixty-one.
+[ava] Still pending, the second Epstein files bill. The White House says it will review it, and the Justice Department calls it deeply flawed.
+> source: Tenth Circuit order, Hasan v. Sergent, No. 26-3250 (Dec 2) via CourtListener; CBS News, "Fort Hood shooter to be executed Saturday, Army says" (Dec 2); Stars and Stripes (Dec 2); ABC News (Dec 2); AP News in Brief (Dec 3); Supreme Court application No. 26A785 (Dec 2); NPR (Dec 3); BBC News (Dec 2)
+
+// Story 2: ICE training watchdog report
+[ava] Story two. The Homeland Security inspector general says ICE cut corners on training during its push to hire twelve thousand new officers. Deportation officers hired over the past year got up to forty-five percent less in-person basic training than earlier recruits, and one instructor called it a catastrophic failure. ICE agreed with all four recommendations and says on-the-job and follow-up training help fill the gaps. Supporters say the fast expansion was needed to carry out the president's deportation agenda.
+> source: AP, "Trump's ICE hiring surge came with steep cuts to officer training, watchdog finds" (Dec 2); DHS Office of Inspector General, OIG-27-04 (Dec 2026); Newsweek (Dec 2)
+
+// Story 3: MLB lockout; Chi McBride
+[ava] Story three. Major League Baseball is in a lockout. Owners locked out players Wednesday after the labor deal expired, freezing trades and signings. Owners want a salary cap starting in twenty twenty-eight and the union rejects any cap. No talks are scheduled, though Commissioner Rob Manfred says he's hopeful for next season.
+[ava] And actor Chi McBride has died at sixty-five. He starred in Boston Public, Pushing Daisies and Hawaii Five-0. No cause has been released.
+> source: MLB.com, "MLB lockout begins" (Dec 2); AP, "MLB locks out its players in salary cap fight" (Dec 2); ESPN (Dec 2); Los Angeles Times (Dec 2); CBS News (Dec 2); The Guardian (Dec 3)
+
+## International | sting=world
+// Story 4: Hormuz mine claim; Houthi missile over Riyadh
+[ava] Story four. Iran's Revolutionary Guard claims another oil tanker hit a sea mine and caught fire this morning in the Strait of Hormuz. It says the ship was on a southern route near Oman that US forces have been escorting tankers through. That's after four tankers it says were hit the day before. The claims aren't independently confirmed, but monitors counted at least seventeen tanker attacks in November. President Trump says the US no longer needs a deal and will keep its blockade as long as needed, while Iran says it has plans to break it.
+[ava] And debris from a Houthi missile intercepted over Riyadh injured four people.
+> source: CBS News live updates, "Iran claims more tankers hitting sea mines in Strait of Hormuz" (Dec 3); Iran International (Dec 3); Al Arabiya (Dec 3); The Straits Times (Dec 3); Kpler and UKMTO via CBS News (Dec 2); Saudi Civil Defense via CBS News (Dec 3)
+
+// Story 5: Kyiv daytime strikes; Eisenkot coalition
+[ava] Story five. Russia struck Kyiv in daylight for a second straight morning. A drone hit near a shopping mall, killing four and injuring at least twenty-nine, and five more died in the Zaporizhzhia region. Germany is summoning Russia's ambassador after Wednesday's damage to its embassy.
+[ava] In Israel, Gadi Eisenkot's bid to replace Benjamin Netanyahu hit a snag. Naftali Bennett says he won't join a minority government that depends on the Arab-led Joint List, saying some of its members side with Israel's enemies. The Joint List's leader called that racist incitement that only helps Netanyahu. Eisenkot's deadline is Sunday unless he gets an extension.
+> source: Politico Europe, "At least 9 killed, dozens injured in Ukraine as Russia ramps up daytime attacks" (Dec 3); CNA (Dec 3); Al Jazeera, "Israel's Bennett rejects an Eisenkot government backed by Arab parties" (Dec 3); Ynet (Dec 3); The Times of Israel (Dec 3)
+
+// Story 6: Nepal flood toll
+[ava] Story six. Nepal has formally declared three thousand nine hundred fifteen people dead who had been missing since the August glacial flood near the Tibet border. They include six hundred twenty-three foreigners, among them Americans. The toll is now more than five thousand three hundred, and the declaration lets families get death certificates for inheritance and aid.
+> source: BBC News, "Nepal confirms thousands more deaths from August floods" (Dec 3); AP (Dec 3); The Annapurna Express (Dec 3)
+
+## In-depth Markets | sting=markets
+// Story 7: Markets premarket
+[andrew] Story seven, markets. Futures are lower. As of about six thirty this morning S&P 500 futures were down about seven tenths of a percent, Nasdaq one hundred futures about six tenths, and Dow futures about seven tenths.
+[andrew] Wednesday the Dow rose six tenths of a percent, the S&P 500 was flat at seven thousand four hundred one, and the Nasdaq fell about half a percent as Nvidia dragged on chips.
+[andrew] Earnings after the bell set the tone. Salesforce is down about eleven percent premarket. Its quarter beat estimates, but its forecast for this quarter fell short, feeding worries that AI is squeezing traditional software. Snowflake is up about eight percent after product revenue grew forty-five percent and it raised its outlook.
+[andrew] The big mover is crypto. Bitcoin is down about eleven percent to around fifty-three thousand dollars, its lowest since August twenty twenty-four. Analysts point to rate-hike fears plus new warnings about encryption, more on that in cybersecurity. Strategy, formerly MicroStrategy, is down about sixteen percent. Cybersecurity and quantum stocks like CrowdStrike and IonQ are up six to ten percent.
+[andrew] Rates and commodities. The ten-year Treasury yield is around five point oh two percent and the two-year four point eight two. The dollar is at its highest since March of last year. Fed futures price about a ninety-one percent chance of a quarter-point hike next Wednesday, with the rest on a half point. Brent crude is down about one and a half percent near ninety-three seventy on a US inventory build. Gold is near thirty-seven hundred, and South Korea's Kospi rose about three percent.
+[andrew] Today's calendar. Jobless claims at eight thirty Eastern, expected around one hundred ninety-five thousand, and the ISM services survey at ten. Tesla's annual meeting starts at four Eastern, with Elon Musk and two other directors up for election plus an advisory pay vote. Tomorrow is the November jobs report.
+> source: Yahoo Finance live, "Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing" (Dec 3, 6:34 a.m. ET); AP, "How major US stock indexes fared Wednesday 12/2/2026" (Dec 2); Investing.com with Reuters, "Huang to make public testimony; Salesforce shares slide" (Dec 3); TECHi premarket data (Dec 3); Benzinga (Dec 3); CNBC, "Bitcoin plunges 11% as quantum security worries grow" (Dec 3); Benzinga, "Strategy stock sinks 16%" (Dec 3); Reuters, "Morning Bid" (Dec 3); Reuters via Investing.com, oil (Dec 3); XTB and TipRanks economic calendars (Dec 3); Tesla 2026 proxy statement
+
+## Technology | sting=tech
+// Story 8: Huang public testimony; Europa Clipper flyby
+[andrew] Story eight, technology. Nvidia's Jensen Huang faces the Senate Banking Committee at ten this morning, his first public testimony in the chip diversion saga. His prepared statement softens one line. Earlier this week he said Megaspeed did not divert chips to China to the best of his knowledge. Now he'll say he did not believe it was, but wants to get to the bottom of new reports. He'll flatly deny giving confidential information to former Megaspeed executive Alice Huang, and says Nvidia's security chief will now report directly to him. The Justice Department has subpoenaed Nvidia as a witness in its smuggling probe. Nvidia says it has complied with all US export rules.
+[andrew] And a space note. NASA's Europa Clipper swings past Earth this afternoon, coming within about two thousand miles of the surface west of Africa at three fourteen Eastern. The gravity boost sends it toward Jupiter, where it arrives in twenty thirty to study whether the ocean under Europa's ice could support life.
+> source: NBC News, "Jensen Huang to testify he 'never provided sensitive or confidential information'" (Dec 2); CNBC (Dec 3); Senate Banking Committee hearing notice (Dec 3); ABC News, "Nvidia subpoenaed by Justice Department" (Dec 2); Reuters, "Morning Bid" (Dec 3); AP (Dec 3); NASA JPL, "NASA's Europa Clipper Zooming by Earth on Way to Jupiter's Icy Moon" (Nov 25)
+
+## Artificial Intelligence | sting=ai
+// Story 9: DeepMind Cohen-Lenstra claim; OpenAI Dots
+[andrew] Story nine, artificial intelligence. Google DeepMind says its Gemini 4 agent system helped mathematician Carlo Pagano prove a piece of the Cohen-Lenstra heuristics, a number theory prediction from nineteen eighty-four. DeepMind says the main results were checked in the Lean proof assistant, but that code hasn't been posted yet, so outside mathematicians can't verify it. It's another sign AI labs are racing to show their models can do original math.
+[andrew] And Semafor reports OpenAI is bringing its Dots personal assistant to its cheapest paid tier, to win consumers before rivals do.
+> source: AI Frontier Post, "DeepMind says Gemini 4 agents proved the 1984 Cohen-Lenstra 5-torsion conjecture, but the Lean code isn't public yet" (Dec 3); MLQ.ai (Dec 3); Vibe Math Lab (Dec 3); Semafor (Dec 2)
+
+## Cybersecurity | sting=cyber
+// Story 10: Joint post-quantum statement; Foxconn breach; CISA HFS deadline
+[ava] Story ten, cybersecurity. Eight big tech companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, issued a joint statement backing the US government's call to speed up the move to post-quantum encryption standards. It follows Wednesday's warning from the NSA and CISA that AI labs have disclosed discoveries affecting some cryptography in use, though the agencies stressed there's no immediate or widespread threat. Anthropic's Claude found a theoretical quantum attack on the new post-quantum standards, and outside cryptographers call it wildly impractical at real key sizes. Their advice is to keep migrating. Crypto traders were less calm.
+[ava] Also, iPhone assembler Foxconn confirmed a server breach after a group called WhiteArmor claimed it stole employee and supplier records and demanded fifteen million dollars. Foxconn says operations are normal.
+> source: Anthropic, "Joint statement on transition to post-quantum cryptography" (Dec 2); AP, "Tech companies back US call to upgrade encryption systems" (Dec 3); CISA, "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities" (Dec 2); The Hacker News, "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical" (Dec 1); CNBC (Dec 3); BleepingComputer, "Foxconn confirms security breach after hackers demand $15 million" (Dec 2)
+
+## From Your X Feed | sting=x
+// Story 11: X feed
+[ava] Story eleven, from your X feed. Dune Part Three had its world premiere in Hollywood last night, a day late because of the California storm. Variety posted Anya Taylor-Joy saying she's congratulated co-star Robert Pattinson on landing the role of James Bond. The film opens December eighteenth.
+[ava] For Tesla owners, DirtyTesLa posted that full self-driving version fifteen point oh point two is downloading now, with no visible changes in the release notes.
+[ava] And engineers feed shared a fact for your next flight. Runway numbers come from compass headings. Runway twenty-seven points two hundred seventy degrees, due west.
+> source: Harry's X feed, Dec 2-3 (@Variety, @DirtyTesLa, @engineers_feed); Variety (Dec 2); Deadline (Dec 2)
+
+## Local News & Events | sting=local
+// Story 12: Londonderry road study; Pelham dispatch; holiday events
+[ava] Story twelve, local news here in Londonderry. A new study of the town's roads finds pavement in generally fair shape, but consultants Kimley-Horn recommend spending up to two and a half million dollars a year for several years to get roads to a better standard. The town spends about one point six five million on paving this year, and next year's proposal is lower as councilors push for budget cuts.
+[ava] The town has also extended its fire dispatch agreement with Pelham through twenty thirty.
+[ava] Things to do. Pelham's Festival of Trees is open tonight from five to nine. Liberty House in Manchester hosts a free Christmas tree jubilee until six to support veterans. And Saturday brings the Manchester holiday parade on Elm Street.
+> source: Eagle-Tribune, "Road study calls for big spending" (Dec 3); Union Leader via Beloud, "Londonderry extends Pelham fire dispatch deal through 2030" (Dec 2); Daily Nashua (Dec 3); 5AM Manchester (Dec 3)
+
+## Uplifting Story | sting=feel
+// Story 13: Londonderry Middle School Storm Coffee Shop
+[ava] And finally, story thirteen, right here in town. Students in Londonderry Middle School's special education program have opened their own coffee shop. It's called the Storm Coffee Shop, and every other week they serve coffee, tea and hot chocolate to the school. Teacher Kelsey Derhak got the idea on social media. The head baristas are Charlotte and Corey, and Corey says customers give them five-star reviews. It's really about life skills and confidence. Charlotte's mom says the family wasn't sure what the future held, and only learned days ago that she's the shop's manager.
+> source: WMUR, "Londonderry Middle School opens student-run coffee shop for special education program" (Dec 3)
+
+## Close | sting=close
+[ava] That's your Thursday morning bulletin. I'm Ava.
+[andrew] And I'm Andrew. Today, watch Huang's testimony at ten, the ISM services number, the Tesla meeting this afternoon, and any word from the Supreme Court on Hasan.
+[ava] Have a great Thursday.
