@@ -90,6 +90,7 @@ PRONUNCIATIONS += [
     (re.compile(r"\bS\s*(?:&(?:amp;)?)\s*P(['’]s)?\b", re.I), r"Essenpee\1"),
 ]
 PRONUNCIATIONS += [(re.compile(r"\bWeslaco\b"), "Wes-lah-ko"), (re.compile(r"\bTucci\b"), "Too-chee"), (re.compile(r"\bMobLand\b"), "Mob Land"), (re.compile(r"\bReLeak\b"), "Re-leak"), (re.compile(r"\bFrontierCS\b"), "Frontier C S"), (re.compile(r"\bEl Ni[ñn]o\b"), "El Neen-yo"), (re.compile(r"\bAl Khair\b"), "Al Kair"), (re.compile(r"\bpoliticalmath\b"), "political math")]
+PRONUNCIATIONS += [(re.compile(r"\bTeter\b"), "Tee-ter"), (re.compile(r"\bNetskope\b"), "Net-scope"), (re.compile(r"\bDenholm\b"), "Den-holm"), (re.compile(r"\bSauer\b"), "Sour"), (re.compile(r"\bRafah\b"), "Rah-fah"), (re.compile(r"\bKamen\b"), "Kay-men"), (re.compile(r"\b25YearsAgoLive\b"), "Twenty Five Years Ago Live"), (re.compile(r"\bChatGPTforce\b"), "Chat G P T force"), (re.compile(r"\bStraubel\b"), "Straw-bel")]
 # US states and DC, for City, ST expansion in spoken text.
 _STATE_ABBR = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",

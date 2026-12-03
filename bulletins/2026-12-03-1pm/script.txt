@@ -1,0 +1,82 @@
+// Gumshoe script format: see README.md
+# title: Thursday 1 PM Update, Dec 3
+# description: The Thursday 1 p.m. update from Gumshoe News Radio for December 3, 2026: Londonderry weather through tomorrow; President Trump signs the big bipartisan permitting overhaul as tribes and environmental groups object, and the government urges the Supreme Court to let Nidal Hasan's execution go ahead; Syria's navy commander is killed in Saudi Arabia amid dueling accounts, and a US general says five hundred peacekeepers could reach Gaza within two months; stocks turn mixed at midday as chips rally, services beat and Bitcoin stays near fifty-three thousand, with a CNBC report that Tesla and SpaceX aim to announce a merger by Christmas; what Jensen Huang actually told the Senate, and the president's defense of him; MiniMax builds a giant model for Huawei chips and Salesforce plugs into ChatGPT; a ransomware gang claims a big Nvidia data theft; your X feed; a Windham school bus crash and weekend events; and the rope bridges saving Costa Rica's sloths. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Thursday, December third, and this is the one o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Jensen Huang has wrapped up a rough morning on Capitol Hill, chip stocks are rallying anyway, and Tesla shareholders meet at four.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 3 at airtime
+
+## US News | sting=us
+// Story 1: Permitting overhaul signing
+[ava] Story one. President Trump is set to sign the Bipartisan American Affordability and Jobs Act this afternoon at the Interior Department. It's the biggest change to federal permitting in years. The bill shortens environmental reviews, gives Washington more power over interstate power lines and limits when projects can be challenged in court. It was written by Republican senators Shelley Moore Capito and Mike Lee with Democrats Martin Heinrich and Sheldon Whitehouse, and drew forty-six House Democrats and fourteen Senate Democrats.
+[ava] The White House says it could unlock one and a half trillion dollars in energy investment and lower power bills, though that's the administration's own estimate. Critics, including tribal groups and some Democrats, say it weakens bedrock environmental laws and protections for sacred sites. This morning the Senate passed a fix by unanimous consent to narrow one of those historic preservation exemptions. It still needs the House, and tribal groups say it doesn't go far enough.
+> source: AP, "Trump will sign a bill to speed up permitting for energy projects, promising $1.5T in investment" (Dec 3); Politico Pro, "Trump will sign permitting bill into law Thursday" (Dec 2); Reuters via Yahoo News (Dec 2); The Hill, "Senate passes tweaks to BAAJA with eye on alleviating tribal concerns" (Dec 3); NTD (Dec 2)
+
+// Story 2: Hasan at the Supreme Court; Epstein bill
+[ava] Story two. The Trump administration is urging the Supreme Court to let Saturday's execution of Fort Hood gunman Nidal Hasan go forward. In a filing this morning, Solicitor General John Sauer called Hasan's last-minute appeal an abuse of the judicial process, noting he waited about twenty months after his appeals ran out. Hasan's lawyers at the ACLU argue he'd be the first federal or military prisoner in the modern era executed without a chance at a first habeas review with a lawyer. The justices haven't ruled. The firing squad execution is set for one o'clock Central time Saturday at Fort Hood.
+[ava] And the second Epstein files bill is still on the president's desk. The White House says it will review it but hasn't committed to signing. It passed the House four hundred nineteen to four and the Senate unanimously.
+> source: SCOTUSblog, "Fort Hood shooter asks Supreme Court to put his execution on hold" (Dec 3); ABC News (Dec 3); NBC News (Dec 3); AP (Dec 3); Washington Examiner, "Trump won't say if he will sign Epstein bill" (Dec 3); NPR (Dec 3)
+
+## International | sting=world
+// Story 3: Syrian navy commander killed in Saudi Arabia
+[ava] Story three. Syria's navy commander, Major General Mohammed al-Saud, and three other Syrian officers have been killed at a Saudi naval base. Syria and Saudi Arabia call it an accident during a joint naval exercise and have formed a joint investigation. But the AP cites Syrian and regional officials who say Yemen's Houthi rebels were responsible, and Houthi-linked officials say they struck camps in southern Saudi Arabia. Neither account has been independently confirmed. Syrian troops are in the kingdom under a defense deal signed last month, as Saudi Arabia faces Houthi attacks.
+> source: AP, "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say" (Dec 3); Al Jazeera, "Four Syrian soldiers killed in 'military exercise' in Saudi Arabia" (Dec 3); Arab News (Dec 3); Türkiye Today (Dec 3)
+
+// Story 4: Gaza stabilization force; Eisenkot
+[ava] Story four. The American general commanding the new International Stabilization Force for Gaza says up to five hundred troops could deploy within sixty days. Major General Jasper Jeffers says they'll start by building a base in Rafah and securing roads, with troops from countries including Morocco Kosovo and Albania. President Trump's Gaza plan remains stalled, though. Israel says it won't withdraw until Hamas disarms, and Hamas says it won't disarm until Israel leaves.
+[ava] In Israel, Gadi Eisenkot's coalition talks with the ultra-Orthodox party United Torah Judaism resumed today, with reports of progress on a framework to keep much of the seminary students' military exemption. That's a sore point for many Israelis. His deadline is Sunday, with Hanukkah starting tomorrow evening.
+> source: Al Jazeera, "Five hundred international troops to deploy to Gaza 'within two months'" (Dec 3); AP, "A US general says 500 troops could deploy to Gaza within 60 days" (Dec 3); Arab News (Dec 3); AFP via France 24, "Eisenkot races ahead in Israel PM bid after torpedo attempt backfires" (Dec 3); The Washington Post (Dec 3)
+
+## In-depth Markets | sting=markets
+// Story 5: Midday markets
+[andrew] Story five, markets at midday. Stocks clawed back most of their opening losses. Around twelve thirty the Dow was down about three tenths of a percent near fifty-one thousand one hundred. The S&P 500 was up about a tenth near seven thousand four hundred ten, and the Nasdaq up about half a percent near twenty-four thousand eight hundred.
+[andrew] Chips are leading. The Philadelphia semiconductor index is up more than four percent and AMD is up six to seven percent. Analysts say some investors are rotating away from Nvidia while it's under scrutiny, and AMD is also riding a bullish growth forecast. Nvidia itself swung from down almost four percent to roughly flat. Cybersecurity stocks keep surging on the encryption scare. Palo Alto Networks is up about sixteen percent and Netskope nearly thirty after strong earnings. Software is weak, with Salesforce down eight to nine percent on soft guidance.
+[andrew] Bitcoin is steady but still down about ten percent today near fifty-three thousand dollars. Strategy, the big Bitcoin holder, is down about fourteen percent.
+[andrew] The economy keeps surprising to the upside. The ISM services index came in at fifty-five point eight, well above the fifty-four and a half expected and the strongest since February. The ten-year yield is about five point oh seven percent. Gold is up more than two percent near three thousand seven hundred seventy dollars, and oil is down about one and a half percent.
+[andrew] Now Tesla. Shares are up almost one percent near four hundred twenty-eight dollars after CNBC's David Faber reported that Tesla and SpaceX are in heated talks and aiming to announce a merger before Christmas. Neither company commented, and no terms are set. The exchange ratio is the big question. Today's four o'clock annual meeting in Austin is not a merger vote. Shareholders will vote on board seats for Elon Musk, JB Straubel and chair Robyn Denholm, who's leading the merger talks. Proxy advisers ISS and Glass Lewis recommend voting against her. Tomorrow brings the November jobs report, and the Fed meets next Wednesday.
+> source: STL.News, "Stock Market Update – December 3, 2026, at 12:30 PM ET" (Dec 3); Benzinga, "Gold Gains Over 2%; ISM Services PMI Rises In November" (Dec 3, 12:23 p.m. ET); Reuters via Investing.com, "Chips lift Nasdaq in choppy trade" (Dec 3); The Motley Fool, "Stock Market Today, Dec. 3" (Dec 3); Investing.com, "Why is Advanced Micro Devices stock rallying today?" (Dec 3); CNBC, "Strategy stock falls as bitcoin slides on quantum fears" (Dec 3); CNBC, "Tesla and SpaceX aiming to announce merger by Christmas, sources say" (Dec 3); Electrek (Dec 2); Reuters via Investing.com, "Tesla shareholders set to meet as SpaceX merger talks loom" (Dec 3)
+
+## Technology | sting=tech
+// Story 6: What Huang told the Senate; Trump's post
+[andrew] Story six, technology. So what did Jensen Huang actually say under oath? For the first time publicly, he conceded that Nvidia chips have likely been smuggled into China. He pointed to one case he knows of, where employees at a system maker diverted servers with Nvidia chips inside, and he blamed a huge and complex supply chain. He said Nvidia cut off Megaspeed in June of last year after it resisted inspections of its equipment. That call was made by general counsel Tim Teter, and Huang said he learned of it later.
+[andrew] The sharpest moment came from Republican John Kennedy, who asked whether his relationship with Alice Huang raised any red flags. No red flags, Huang answered, before adding that he should have been more careful. Democrat Elizabeth Warren accused him of misleading the public and investors. Huang maintains Nvidia never knowingly sold restricted chips to anyone diverting them.
+[andrew] Midway through, President Trump posted that the investigation should be strong and tough. But if nothing important is found, he wrote, Huang must be allowed to get back to work, calling him the Babe Ruth of chips. He also attacked Warren and Senator Richard Blumenthal by name. Senators of both parties say the issue is national security, not politics.
+> source: AP, "Jensen Huang concedes that Nvidia chips have been smuggled during bruising, combative Senate hearing" (Dec 3); CNBC live updates, "Jensen Huang testimony" (Dec 3, 12:37 p.m. ET); TechCrunch, "Huang explains why Nvidia banned Megaspeed in June 2025" (Dec 3); The Hill, "John Kennedy grills Nvidia CEO Jensen Huang" (Dec 3); Trump on Truth Social (Dec 3); The Hill, "President Trump fires off lengthy post amid heated Jensen Huang hearing" (Dec 3)
+
+## Artificial Intelligence | sting=ai
+// Story 7: MiniMax M4 on Huawei chips; ChatGPTforce
+[andrew] Story seven, artificial intelligence. Speaking of chips and China, Shanghai's MiniMax has unveiled M4, a giant model with two point seven four trillion parameters, built to run on Huawei's Ascend chips instead of Nvidia's. MiniMax says it tops other open models on twenty-seven of thirty benchmarks and serves it faster on Huawei hardware than a rival does on Nvidia's best. Those are the company's own claims, the weights aren't out yet, and reviewers say it still trails the top American closed models. MiniMax's stock jumped about nineteen percent.
+[andrew] And Salesforce and OpenAI launched ChatGPTforce, which lets ChatGPT users pull Salesforce data, update customer records and hand off tasks to OpenAI agents, while keeping Salesforce's permissions in place.
+> source: MiniMax Research, "MiniMax M4: The Intelligence Frontier Under Compute Constraints" (Dec 3); Unite.AI (Dec 3); The Next Web, "MiniMax shares jump 19% as its M4 model targets Huawei's AI chips" (Dec 3); AI Weekly (Dec 3); Salesforce, "Salesforce and OpenAI Introduce ChatGPTforce" (Dec 2)
+
+## Cybersecurity | sting=cyber
+// Story 8: INC Ransom claims Nvidia data; Accenture
+[ava] Story eight, cybersecurity. On a tough day for Nvidia, the ransomware gang INC Ransom claims it stole about six hundred fifty gigabytes of the company's data. It says that includes design files, firmware and roadmap material on the next-generation Vera Rubin platform. The gang posted twenty-five screenshots, some stamped Nvidia Confidential, and gave the company twenty-one days. Nvidia hasn't confirmed a breach, and a researcher who reviewed the screenshots says some appear tied to a hardware supplier.
+[ava] The same gang hit Accenture this week. Accenture says it's limited to one environment serving a single client, which screenshots suggest may be a Massachusetts state health insurance marketplace.
+> source: Cybernews, "Nvidia hit by hackers: INC Ransom claims massive theft of 650 GB" (Dec 3); SecurityWeek, "Accenture Responds to INC Ransomware Group's Data Theft Claims" (Dec 3)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety reports Olivia Rodrigo says she's ready to hit pause once her eighty-six-date Unraveled world tour wraps. I honestly really want to take a break, she says.
+[ava] levelsio shared a quick way to check whether your SSH connections are already post-quantum. Run it in verbose mode and look for M L K E M in the key exchange line.
+[ava] And twenty-five years ago today, 25YearsAgoLive reminds us, inventor Dean Kamen unveiled the Segway on Good Morning America after months of hype about a mystery invention.
+> source: Harry's X feed, Dec 3 (@Variety, @levelsio, @25YearsAgoLive); Variety (Dec 3); OpenSSH release notes on mlkem768x25519-sha256 key exchange
+
+## Local News & Events | sting=local
+// Story 10: Windham bus crash; events
+[ava] Story ten, local news. Next door in Windham, a school bus with four students aboard collided with a pickup truck on Range Road this morning. Police say no one was hurt. Part of the road was closed while they investigated.
+[ava] Things to do. Pelham's Festival of Trees is on the Village Green tonight from five to nine. Liberty House in Manchester holds its free Christmas Tree Jubilee until six to support New Hampshire veterans. And tomorrow night at seven thirty, the Vienna Boys Choir brings Christmas in Vienna to the Nashua Center for the Arts.
+> source: WMUR, "Windham school bus involved in minor crash; no injuries reported, police said" (Dec 3); Daily Nashua (Dec 3); Nashua Center for the Arts holiday lineup via Nashua Independent
+
+## Uplifting Story | sting=feel
+// Story 11: Sloth rope bridges
+[ava] And finally, story eleven. Sloths can't jump, so even a gap of a few feet between trees can force one down to the ground, where cars, power lines and dogs are waiting. On Costa Rica's Caribbean coast, the Sloth Conservation Foundation has strung about four hundred ten simple rope bridges between trees. Cameras on some of them have recorded more than twenty-two thousand wildlife crossings. The long-term goal is for newly planted trees to grow close enough that the ropes aren't needed. It's the cumulative power of many individual actions, she says. That's what gives her hope.
+> source: The Optimist Daily, "410 rope bridges for sloths are reconnecting Costa Rica's canopy" (Dec 3); Sloth Conservation Foundation
+
+## Close | sting=close
+[ava] That's your Thursday one o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Still ahead, Europa Clipper's swing past Earth at three fourteen, the Tesla meeting at four, and any word from the Supreme Court on Hasan.
+[ava] We'll be back at four.
