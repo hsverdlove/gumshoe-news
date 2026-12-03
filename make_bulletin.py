@@ -83,6 +83,11 @@ PRONUNCIATIONS += [(re.compile(r"\bTZRat\b"), "T Z Rat"), (re.compile(r"\bESET\b
 PRONUNCIATIONS += [(re.compile(r"\bDjango4Shell\b"), "Jango for Shell"), (re.compile(r"\bGeoDjango\b"), "Geo Jango"), (re.compile(r"\bDjango\b"), "Jango"), (re.compile(r"\bpepernoten\b"), "pay-per-no-ten"), (re.compile(r"\bCambricon\b"), "Cam-bri-con"), (re.compile(r"\bLangone\b"), "Lan-gone"), (re.compile(r"\bT-Head\b"), "T Head"), (re.compile(r"\bMurkowski\b"), "Mur-cow-skee")]
 PRONUNCIATIONS += [(re.compile(r"\bBarnegat\b"), "Bar-nuh-gat"), (re.compile(r"\bPrelogar\b"), "Prel-uh-gar"), (re.compile(r"\bDirtyTesLa\b"), "Dirty Tesla"), (re.compile(r"\bMounjaro\b"), "Mown-jar-oh"), (re.compile(r"\bZepbound\b"), "Zep-bound")]
 PRONUNCIATIONS += [(re.compile(r"\bChaffee\b"), "Chay-fee"), (re.compile(r"\bH\u00fcller\b"), "Hew-ler"), (re.compile(r"\bMohnot\b"), "Moh-not"), (re.compile(r"\bMoynihan\b"), "Moy-nuh-han"), (re.compile(r"\bLutnick\b"), "Lut-nick"), (re.compile(r"\bMegaspeed\b"), "Mega-speed"), (re.compile(r"\bPatchstack\b"), "Patch-stack")]
+# S&P: edge-tts pauses after S ("S, and P"). Essenpee is the quick ess-en-pee Americans say.
+PRONUNCIATIONS += [
+    (re.compile(r"\bS\s*(?:&(?:amp;)?)\s*P(['’]s)?(?=500\b)", re.I), r"Essenpee\1 "),
+    (re.compile(r"\bS\s*(?:&(?:amp;)?)\s*P(['’]s)?\b", re.I), r"Essenpee\1"),
+]
 # US states and DC, for City, ST expansion in spoken text.
 _STATE_ABBR = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",

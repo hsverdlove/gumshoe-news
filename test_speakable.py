@@ -117,7 +117,7 @@ class SpeakableTests(unittest.TestCase):
         s = speakable("He said Fetterman may be, in his words, looking for an exit ramp.")
         self.assertIn("may be, in his words, looking", s)
         s = speakable("Ukraine's foreign minister, Andrii Sybiha, mocked Putin today.")
-        self.assertIn("foreign minister, Andrii", s)
+        self.assertIn("foreign minister, Ahn-dree", s)
         self.assertIn(", mocked Putin", s)
         s = speakable("After meetings in Manila, he's due in Shenzhen, China, for the Asia-Pacific summit.")
         self.assertIn("China, for", s)
@@ -127,6 +127,21 @@ class SpeakableTests(unittest.TestCase):
         s = speakable("A system in Amarillo, Texas, that was upgraded about three weeks ago then started doing the same thing.")
         self.assertIn("Texas, that was upgraded", s)
         self.assertNotIn(", Texas,", s)
+
+
+    def test_snp_respelling(self):
+        # S&P / S&amp;P / S & P -> Essenpee (quick ess-en-pee, no pause after S)
+        self.assertEqual(speakable("The S&P 500 rose."), "The Essenpee 500 rose.")
+        self.assertEqual(speakable("and the S&P closed at a record."), "And the Essenpee closed at a record.")
+        self.assertEqual(speakable("S&amp;P 500"), "Essenpee 500")
+        self.assertEqual(speakable("S & P futures"), "Essenpee futures")
+        self.assertEqual(speakable("S &amp; P"), "Essenpee")
+        self.assertEqual(speakable("S&P500"), "Essenpee 500")
+        self.assertIn("Essenpee's first", speakable("the S&P's first winning week"))
+        # other ampersands stay put
+        self.assertEqual(speakable("AT&T and R&D rose."), "AT&T and R&D rose.")
+        self.assertEqual(speakable("AT&amp;T held steady."), "AT&amp;T held steady.")
+        self.assertNotIn("Essenpee", speakable("AT&T and R&D rose."))
 
     def test_verb_list_still_softened(self):
         # 1-2 word items with and: "seawalls, streets and walls" would drop; verb-led items should stay
