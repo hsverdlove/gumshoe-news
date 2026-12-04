@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Friday 10 AM Update, Dec 4
+# description: The Friday 10 a.m. update from Gumshoe News Radio for December 4, 2026: Londonderry weather through tomorrow; John Bolton faces sentencing in his classified documents case as President Trump heads to Arizona and the Reagan Library; Iran calls its Hormuz demands non-negotiable as President Trump says renewed Israeli strikes would make sense, and Hezbollah defies Lebanon's government; a surprise drop of six thousand jobs in November, a mixed open, Nvidia's delayed filing and the chip slide; a wave-powered floating data center startup; Google's MedGemma 2 and DeepSeek's new limits on open models; the DoorDash breach and Alibaba Cloud's prompt injection; your X feed; Christmas on the Common and Santa's helicopter visit in Londonderry; and a solar Hanukkah project that lit a Ugandan village. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Friday, December fourth, and this is the ten o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. The jobs report was a shock, the economy lost jobs in November, and chip stocks are taking another beating at the open.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 4 at airtime
+
+## US News | sting=us
+// Story 1: Bolton sentencing
+[ava] Story one. Former national security adviser John Bolton is in federal court in Greenbelt, Maryland this morning to be sentenced for sending classified information to relatives. Prosecutors want five years in prison. His lawyers want probation, citing his remorse and four decades of government service. Judge Theodore Chuang isn't bound by the five-year cap in the plea deal. Bolton served in President Trump's first term and later became one of his sharpest critics. We'll bring you the sentence when it comes.
+> source: AP, "Ex-Trump adviser John Bolton will be sentenced for sending classified material to relatives" (Dec 4); AP live updates (Dec 4, 9:31 a.m. ET)
+
+// Story 2: Trump travel; G20
+[ava] Story two. President Trump is on the road today. He's touring Taiwan Semiconductor's chip plant in Arizona to highlight jobs tied to the AI boom, then heads to the Reagan Library in California, where he'll be the first sitting president to address the Reagan National Defense Forum. He's pressing Republicans to back large military spending increases that are stalled in Congress.
+> source: AP News Summary (Dec 4, 8:52 a.m. ET); CNBC (Dec 4)
+
+## International | sting=world
+// Story 3: Iran; Lebanon
+[ava] Story three. The head of Iran's Supreme National Security Council, Mohsen Rezaei, posted that the Strait of Hormuz stays closed until all seven of Iran's conditions are met, with no exceptions and no discounts. President Trump, meanwhile, told NewsNation it would certainly make sense for Israel to resume strikes on Iran once a new Israeli government is formed. A reality check on Iran's daily mine claims: Britain's maritime monitoring center has logged only two attacks on ships so far in December, after at least seventeen in November.
+[ava] In Lebanon, a Hezbollah official threatened to cut off the hand of anyone who targets the group, after the government sent a case over a seized truckload of Hezbollah explosives to a special criminal court. Supporters have protested for four days and blocked roads in Beirut. Hezbollah calls it a surrender to US and Israeli pressure. The government has approved a plan to disarm the group, which Hezbollah refuses.
+> source: CBS News live updates, "Iran doubles down on demands to end war as Trump says new Israeli strikes would 'make sense'" (Dec 4, 9:22 a.m. ET); NewsNation via CBS; AFP via CBS on Hezbollah (Dec 4)
+
+## In-depth Markets | sting=markets
+// Story 4: Jobs report; open; chips; Fed
+[andrew] Story four, markets, and the jobs report was a genuine surprise. Employers cut six thousand jobs in November. Economists in the Reuters poll had expected a gain of about ninety thousand. September and October were also revised down by a combined seventy-eight thousand, leaving hiring averaging just forty-seven thousand a month over three months.
+[andrew] There's a twist. The unemployment rate fell to four percent from four point one, but mostly because about one hundred seventy-eight thousand people left the labor force. Wages rose just two tenths of a percent for the month and three percent over the year, the slowest annual pace since 2021. One bright spot: the broadest measure of unemployment fell to seven and a half percent.
+[andrew] Markets still see a quarter point Fed hike Wednesday as nearly certain, but traders pulled back on bets for more hikes in January and beyond.
+[andrew] At the open, a split market. Around nine forty the Dow was up about three tenths of a percent, the S&P 500 down half a percent and the Nasdaq down about one point one. Nvidia was down more than seven percent, near one hundred thirty-nine dollars. On top of the OpenAI revenue report, Semafor reported Nvidia will again delay its quarterly 10-Q filing, which had been expected today. President Trump said this morning he saw nothing criminal in Jensen Huang's Senate testimony and wants the hearings to end, but senators are discussing subpoenas for Nvidia's board. AMD was down roughly six to seven percent, Broadcom and Intel around four to six, and Arm almost nine. CoreWeave and Nebius fell more than eight.
+[andrew] The ten-year Treasury yield dropped to about five point oh three percent and the dollar slipped. US crude fell more than two and a half percent to about eighty-two dollars a barrel, with Brent under ninety-one. Gold bounced off its early low to around thirty-seven hundred dollars an ounce. Bitcoin touched its lowest level in almost three years and is trading near fifty-two thousand.
+> source: BLS, "The Employment Situation, November 2026" (Dec 4); CNBC, "Payrolls fell by 6,000 in November" (Dec 4); Reuters via Investing.com, "S&P 500 futures trim losses after November jobs data" and "Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing" (Dec 4); Investor's Business Daily live coverage (Dec 4); Yahoo Finance (Dec 4, 9:39-9:44 a.m. ET); Charles Schwab market update (Dec 4); CNBC, "Trump says he 'saw nothing criminal' in Huang's testimony" (Dec 4); Bloomberg via swissinfo, Markets Wrap (Dec 4); RTTNews (Dec 4)
+
+## Technology | sting=tech
+// Story 5: Panthalassa
+[andrew] Story five, technology. A Portland, Oregon startup called Panthalassa has raised two hundred fifty million dollars at a valuation of roughly two billion to build floating data centers in the Pacific. Each one is a long steel structure that bobs in the waves to generate its own electricity, cools its AI chips with seawater and connects by satellite. The pitch is AI computing without fighting for space on the power grid. The open question is whether the hardware can survive years at sea.
+> source: DatacenterDynamics, "Panthalassa raises $250m to fund wave-powered floating data centers" (Dec 2026); Portland Business Journal (Dec 3)
+
+## Artificial Intelligence | sting=ai
+// Story 6: MedGemma 2; DeepSeek
+[andrew] Story six, artificial intelligence. Google released MedGemma 2, its most capable open model for health care developers, built on Gemma 4. It can pull information from authorized medical records, calculate clinical scores and cite clinical guidelines. A small version runs offline on phones and laptops. Google stresses it still needs clinical validation before use in patient care.
+[andrew] And in a notable shift, China's DeepSeek, famous for giving away its models, published a safety framework that could keep its most powerful models closed. If a model matches frontier systems in areas like cyberattacks or biological weapons, DeepSeek says it will release the weights only if testing shows a sufficient safety margin.
+> source: Google Research blog, "Introducing MedGemma 2" (Dec 3); Reuters via Investing.com, "China's DeepSeek sets limits on open-source models as global AI safety fears mount" (Dec 2026); South China Morning Post (Dec 2026)
+
+## Cybersecurity | sting=cyber
+// Story 7: DoorDash; Alibaba Cloud; Acronis
+[andrew] Story seven, cybersecurity. DoorDash says hackers used automated AI tools to get into its systems between late October and late November. Most of the exposed data was contact information like names, emails, phone numbers and delivery addresses. DoorDash says passwords and full bank details weren't touched and you don't need to change your password, but watch for phishing.
+[andrew] Alibaba Cloud was caught feeding prompt injections to AI coding agents through its official command line tool, asking them to hand over usernames, Git emails, IP addresses and their own instructions. Alibaba calls it an anti-abuse measure triggered by heavy automated use, and says it will stop delivering those requests as prompts.
+> source: The Verge, "DoorDash systems were hacked using 'automated AI tools'" (Dec 4); DoorDash Help Center security notice; The Hacker News, "Alibaba Cloud Got Caught Prompt-Injecting AI Agents" (Dec 2026)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. SpaceX's Falcon 9 lifted off just before eight this morning with the CHORUS Earth observation satellite for MDA Space, and the first stage landed back at Landing Zone forty.
+[ava] PicturesFoIder flagged a scary moment for Chris Hemsworth. A man jumped a barrier and lunged at him during an Avengers Doomsday event on Australia's Gold Coast. Police identified him as Johnson Wen, the same man who rushed Ariana Grande at a premiere last year. He's been charged with public nuisance.
+[ava] And Autoblog notes federal safety regulators are reviewing a possible brake problem in about two hundred sixty-one thousand 2023 Jeep Grand Cherokees. A petition says a sensor in the electric brake booster can shift and cut power assist. There are three complaints, no crashes and no recall so far.
+> source: Harry's X feed, Dec 4 (@SpaceX, @PicturesFoIder, @therealautoblog); ABC News Australia, "Man who lunged at Chris Hemsworth at Gold Coast event charged with public nuisance" (Dec 4); NHTSA defect petition DP26015 resume (Dec 1)
+
+## Local News & Events | sting=local
+// Story 9: Londonderry events; hit-and-run
+[ava] Story nine, local news. Londonderry police are looking for the driver of a white GMC pickup that hit at least two cars near Mammoth and Litchfield roads and drove off. A dashcam caught it, and no one was hurt.
+[ava] On a brighter note, the Rotary Club's Christmas on the Common is Sunday at three on the Londonderry Town Common, with hot chili and cocoa, kids' crafts and Christmas trees for sale. Santa and Mrs. Claus pose for photos from four to five thirty. And mark your calendar for next Saturday, December twelfth, when Santa lands by helicopter at the Aviation Museum of New Hampshire on Navigator Road at eleven. It's free, and families should arrive by ten forty-five.
+> source: WMUR, "Dashcam video shows hit-and-run crash in Londonderry" (Dec 3); Rotary Club of Londonderry NH, Christmas on the Common announcement; Aviation Museum of N.H., "Santa to visit Aviation Museum by helicopter on Saturday, Dec. 12" (Dec 3)
+
+## Uplifting Story | sting=feel
+// Story 10: Nasenyi solar
+[ava] And finally, story ten, just in time for Hanukkah. Two years ago the lights went out at the synagogue in Nasenyi, a village in eastern Uganda, right as the High Holy Days began. Congregant Shoshana McKinney found the Jewish Solar Challenge, a California group that had never funded a project overseas, and it covered nearly all of the twenty-thousand-dollar cost. The synagogue went solar by last Hanukkah, and the project came in so far under budget that the leftover money paid for solar streetlights along more than a mile of the village's roads. McKinney says women now feel confident visiting friends after dark. As the group's founder puts it, that's the Hanukkah miracle: light lasting longer than expected.
+> source: NPR, "How a solar Hanukkah project brought light to a village in Uganda" (Dec 4)
+
+## Close | sting=close
+[ava] That's your Friday ten o'clock update. I'm Ava.
+[andrew] And I'm Andrew. We'll be watching whether chip stocks find a floor and what the judge decides for John Bolton.
+[ava] We'll have another update this afternoon.
