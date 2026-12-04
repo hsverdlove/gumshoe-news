@@ -1,0 +1,71 @@
+// Gumshoe script format: see README.md
+# title: Friday 1 PM Update, Dec 4
+# description: The Friday 1 p.m. update from Gumshoe News Radio for December 4, 2026: Londonderry weather through tomorrow; John Bolton's sentencing hearing runs long as the judge questions leniency for top officials; a judge lets the Kennedy Center close for renovations; leaflets over Havana, Putin skips the G20 in Florida, South Korea cuts Yoon Suk Yeol's sentence, and a tanker fire off the UAE; a midday split market as AI stocks sink while most stocks rise; Chrome's cheaper auto browse and Google's Pillowfort game tool; Amazon's open Ergo coding model; an exploited Acronis backup flaw; your X feed; weekend holiday events near Londonderry; and a kindergarten's runaway gingerbread man. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Friday, December fourth, and this is the one o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Chip stocks are still sliding at midday, but here's the twist: most stocks are actually up.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 4 at airtime
+
+## US News | sting=us
+// Story 1: Bolton hearing update
+[ava] Story one. John Bolton's sentencing hearing in Greenbelt, Maryland is running long, and there's no sentence yet. Judge Theodore Chuang pushed back on the idea that letters from high-ranking officials justify leniency, asking whether senior officials get treated too favorably compared with rank-and-file people who go to prison for similar crimes. He said he was playing devil's advocate. Defense lawyer Abbe Lowell asked for one to two years of probation. He argued Iran has tried to kill Bolton and could target him in prison, and he pointed to what he called the administration's targeting of the president's critics. Prosecutors are seeking five years. We'll bring you the outcome when the judge rules.
+> source: New York Post live updates, "John Bolton sentencing" (Dec 4, about 12:40 p.m. ET); AP News Summary (Dec 4, 11:30 a.m. ET)
+
+// Story 2: Kennedy Center ruling
+[ava] Story two. A federal judge in Washington will let the Kennedy Center close its main building for two years of renovations. Judge Christopher Cooper found the board, now controlled by President Trump's appointees, properly considered a detailed project plan before voting in September. Lawmakers who sued had argued the closure was rushed. The rest of his earlier order stays in place, including the bar on adding President Trump's name to the building.
+> source: CBS News, "Judge allows Kennedy Center's main building to temporarily close for 2 years for renovations" (Dec 4); Bloomberg Law (Dec 4)
+
+## International | sting=world
+// Story 3: Havana leaflets; G20; Yoon; Fujairah tanker
+[ava] Story three, around the world. A small plane flew over central Havana this morning and dropped leaflets near the Capitol building calling for free elections, free speech and religious freedom in Cuba. A man online has claimed responsibility, but his identity and where the plane came from haven't been confirmed.
+[ava] President Trump says he doesn't expect Vladimir Putin at the G20 summit he's hosting at his Doral resort near Miami on December fourteenth and fifteenth. The Kremlin confirmed Foreign Minister Sergei Lavrov will lead Russia's delegation instead.
+[ava] In South Korea, an appeals court cut former President Yoon Suk Yeol's sentence in the North Korea drone case from thirty years to twenty-three. The court still found the drone flights over Pyongyang were meant to provoke the North and create a pretext for martial law.
+[ava] And a tanker anchored off Fujairah in the United Arab Emirates caught fire in its engine room late this morning our time. Three crew members were hurt and evacuated. The cause is unconfirmed, and there's no sign so far that it's tied to the attacks on shipping near the Strait of Hormuz.
+> source: Miami Herald, "Small plane flies over Havana dropping anti-government leaflets near Capitol" (Dec 4); AP, "Plane drops leaflets over Havana calling for free elections"; AP, "Trump says he doesn't expect Putin to attend Florida G20 summit" (Dec 4); TASS (Dec 4); Korea Herald, "Ex-President Yoon gets reduced sentence of 23 years in appellate trial" (Dec 4); UKMTO Warning 230-26 (Dec 4); Arab News (Dec 4)
+
+## In-depth Markets | sting=markets
+// Story 4: Midday markets
+[andrew] Story four, markets at midday. Around noon the Dow was down about a tenth of a percent near fifty-one thousand eighty. The S&P 500 was down about one percent near seventy-three hundred thirty, and the Nasdaq was down about one point eight percent. But as AP points out, the majority of US stocks are rising. This is a sell-off concentrated in the biggest AI names.
+[andrew] Nvidia is the heaviest weight. Its deadline to file its quarterly report is five thirty this afternoon, and Semafor reports it will likely miss it. People familiar with the matter told Semafor the company needs extra risk disclosures on regulatory issues. Nvidia hasn't delayed a filing like this since 2006. AMD is also down sharply. Nebius fell about twelve percent after a research report on delays at one of its data center sites, where neighbors had sued over noisy gas generators.
+[andrew] The weak jobs report is pulling yields lower. The ten-year Treasury is around five point oh one percent. US crude is near eighty-three dollars a barrel and Brent about ninety point six. Gold has climbed to roughly thirty-seven seventy-five an ounce. Bitcoin slipped to around fifty thousand seven hundred. Traders still expect the Fed to raise rates a quarter point next Wednesday.
+> source: TipRanks/The Fly, "Midday Fly By" (Dec 4); AP, "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise" (Dec 4); Semafor via @semafor on X (Dec 4); Motley Fool midday report (Dec 4, 12:20 p.m. ET); Hyperdash midday overview (Dec 4); X News summary of SemiAnalysis report on Nebius (Dec 4)
+
+## Technology | sting=tech
+// Story 5: Chrome auto browse; Threads; Pillowfort
+[andrew] Story five, technology. Google is bringing Chrome's AI auto browse feature, which can click through websites and complete tasks for you, to its cheaper AI Plus plan at four ninety-nine a month. Threads is testing automatic English translation for Chinese, Japanese and Korean posts in the US. And Google unveiled Pillowfort, an experimental tool built on Gemini 4 that lets people build and publish simple 2D and 3D games by working back and forth with AI.
+> source: The Verge, "Chrome's AI-powered auto browse tool is now more affordable" (Dec 4); The Verge, "Threads is getting automatic translation, too" (Dec 4); The Verge, "Google has a new game-making tool for co-creation with AI" (Dec 2026)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Amazon Ergo
+[andrew] Story six, artificial intelligence. Amazon's new open-weights coding model, Ergo, is getting early praise from developers since its launch on Tuesday. It's a very large model that only uses a small slice of itself for each word, which keeps it fast and cheap. Amazon says it leads all US open-weight models on seven coding benchmarks, scoring seventy-four percent on the DeepSWE bug-fixing test. On Amazon's Bedrock service it costs a dollar per million input tokens. The weights are free to download from Hugging Face.
+> source: Amazon, "Introducing Amazon Ergo" (Dec 1); AWS Bedrock model card, Amazon Ergo-1.0; Hugging Face, Amazon-FMR/Ergo
+
+## Cybersecurity | sting=cyber
+// Story 7: Acronis
+[andrew] Story seven, cybersecurity. If you run websites on cPanel or Plesk servers with the Acronis Backup plugin, patch now. Attackers are exploiting a flaw that lets them pull sensitive information without logging in. Acronis calls the attacks limited and targeted. CISA added it to its list of known exploited bugs, giving federal agencies until December seventeenth to fix it. Acronis says users on the newest 1.9.4 version should roll back to the patched 1.9.3 build until a fix arrives.
+> source: BleepingComputer, "Hackers exploit new Acronis Backup vulnerability in the wild" (Dec 2026); CISA, "CISA Adds One Known Exploited Vulnerability to Catalog" (Dec 3); Acronis advisory SEC-12645
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Variety reports Christopher Nolan's The Odyssey set an all-time Critics Choice Awards record with nineteen nominations, topping Barbie's eighteen. That includes Best Picture and Best Actor for Matt Damon.
+[ava] Calvin Coolidge's account flagged a strange theft. A former NASA contractor and Air Force reservist, twenty-eight-year-old Christopher Garcia, pleaded guilty to stealing a wheel from NASA's VIPER moon rover project, valued at more than forty thousand dollars, and listing it on Facebook Marketplace for two thousand. He's due to be sentenced in February.
+[ava] And Interesting As Heck notes Take-Two may have tipped its hand on Grand Theft Auto six for PC. Its copyright takedowns against unofficial PC ports mention its own commercial release, though there's still no date.
+> source: Harry's X feed, Dec 4 (@Variety, @TheCalvinCooli1, @interesting_aIl); Deadline, "The Odyssey earns record-breaking 19 nominations" (Dec 2026); AP, "Former NASA contractor admits to stealing lunar rover wheel" (Dec 2026); NASA OIG
+
+## Local News & Events | sting=local
+// Story 9: Weekend events
+[ava] Story nine, local. Rain moves in tonight into Saturday morning, so plan around it. Next door in Windham, the annual tree lighting is Saturday from two fifteen to four forty-five on the Town Common, with Santa photos, cocoa, music and a bonfire. On Sunday, LaBelle Winery in Derry hosts a Holiday Pops concert. And WMUR's Spirit of Giving toy drive is collecting new, unwrapped toys for New Hampshire kids this season.
+> source: WMUR weekend forecast (Dec 4); Union Leader holiday events guide; C21 McLennan, Windham NH Holiday Events 2026; LaBelle Winery holiday events; WMUR, "How to help: New Hampshire Toy Drive 2026"
+
+## Uplifting Story | sting=feel
+// Story 10: Gingerbread Jerry
+[ava] And finally, story ten. In Pilot Grove, Missouri, teacher Stacey Young's kindergarten class baked a gingerbread man named Jerry. One morning he was gone, leaving a note that he was off to explore. Young asked businesses and teams to help, and now letters arrive almost daily saying where Jerry has been: the Kentucky Derby Museum, a reindeer ranch in Fairbanks, Alaska, and even the bridge of a ship off Arctic Norway. More than fifty letters so far. When one arrives, the red flag goes up on the class mailbox, and the kids track his trip on a map. Turns out you really can't catch him.
+> source: Good News Network, "After Classroom's Gingerbread Man Escapes, Dozens of Letters Arrive Showing Where He's Been" (Dec 4)
+
+## Close | sting=close
+[ava] That's your Friday one o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Watch for whether Nvidia files by five thirty, and for John Bolton's sentence.
+[ava] We'll have another update this afternoon.
