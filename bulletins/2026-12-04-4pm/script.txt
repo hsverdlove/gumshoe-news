@@ -1,0 +1,73 @@
+// Gumshoe script format: see README.md
+# title: Friday 4 PM Update, Dec 4
+# description: The Friday 4 p.m. update from Gumshoe News Radio for December 4, 2026: Londonderry weather through tomorrow; John Bolton gets six months in prison; the Supreme Court clears the way for Nidal Hasan's execution; four deputies shot in a Texas hostage standoff; Haitian and Salvadoran forces take a gang stronghold, Lagarde offered the World Economic Forum job, and no shipping carbon deal; stocks slide into the close as Nvidia misses its filing deadline and bitcoin drops below fifty thousand; King Charles and tech leaders publish AI principles; a lawsuit over the Paramount payroll data breach; your X feed; Londonderry's dispatch deal and weekend Santa visits; and a Massachusetts golf course turning back into wetland. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Friday, December fourth, and this is the four o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Nvidia did not file by its deadline, and tech stocks took another beating into the close.
+[ava] We'll get there. First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 4 at airtime
+
+## US News | sting=us
+// Story 1: Bolton sentenced
+[ava] Story one. John Bolton has been sentenced to six months in prison. Judge Theodore Chuang in Greenbelt, Maryland called probation insufficient, saying, quote, we cannot have two sets of rules. The former national security adviser pleaded guilty in June to keeping notes from classified meetings on a home computer and emailing them to his wife and daughter. Prosecutors say a hacker with suspected ties to Iran got into the AOL account he used. None of the classified material ended up in his memoir. Bolton told the court he had erred seriously and was profoundly sorry. The sentence is far below the five years the Justice Department wanted, but more than the probation or home confinement the defense asked for.
+[ava] Within minutes, President Trump posted that Bolton did not serve the country well, and when you don't, this is what should happen. Bolton's supporters have called the prosecution political payback against a critic. The judge said the case stood apart because Bolton worked directly for the president, a hostile foreign power got access to the material, and he had a profit motive.
+> source: AP, "Ex-Trump national security adviser Bolton gets 6 months in prison" (Dec 4); The Guardian, "John Bolton sentenced to six months in prison" (Dec 4); The New York Times (Dec 4, 2:07 p.m. ET)
+
+// Story 2: Hasan; Texas standoff
+[ava] Story two. The Supreme Court has refused to halt the execution of former Army Major Nidal Hasan. That clears the way for a firing squad at Fort Hood on Saturday for the 2009 attack that killed thirteen people. It would be the US military's first execution since 1961. His lawyers argued he'd be the first person executed by federal or military authorities in the modern era without a chance to challenge his sentence in federal district court. The court's brief order gave no reason, which is common for emergency requests.
+[ava] And north of Houston, four Montgomery County deputies were shot this morning when they forced their way into a home near Conroe where a man on parole for aggravated kidnapping was holding a woman and three children. Two deputies needed surgery and were in serious condition this afternoon. A fifth was saved by his body armor. An eighteen-year-old in the home had a superficial wound. Deputies killed the gunman, forty-five-year-old Buck Caples.
+> source: AP, "Supreme Court refuses to halt Hasan execution" (Dec 4); KHOU, "Who is Buck Caples?" (Dec 4); Fox 26 Houston (Dec 4)
+
+## International | sting=world
+// Story 3: Haiti; Lagarde; IMO; Lebanon
+[ava] Story three, around the world. In Haiti, local security forces and troops from El Salvador have secured a power plant and the coast guard headquarters in Carrefour, a big coastal suburb of Port-au-Prince that gangs have controlled for more than two years. Salvadoran President Nayib Bukele called it an early win for his military intervention. It sits on the key highway to southern Haiti.
+[ava] Christine Lagarde, who leaves the European Central Bank in February, has been offered the job of leading the World Economic Forum, subject to a review by the bank's ethics committee.
+[ava] UN shipping talks ended today without a deal on a carbon price for ships. That pushes any such system to 2029 at the earliest. The delay began last year under pressure from the United States.
+[ava] And in Lebanon, Reuters reports Parliament Speaker Nabih Berri has distanced himself from his longtime ally Hezbollah as the government toughens its stance on disarmament. Sources say Washington and Riyadh stepped up pressure on him, including a threat of US sanctions.
+> source: Reuters World News Summary (Dec 4): Haiti and El Salvador forces secure base near Port-au-Prince; UN shipping agency talks end without carbon price deal; Top ally distances himself from Lebanon's Hezbollah; AP, "Lagarde offered job leading World Economic Forum" (Dec 4)
+
+## In-depth Markets | sting=markets
+// Story 4: Late-session markets
+[andrew] Story four, markets in the final minutes of trading. The selloff deepened this afternoon. Just before four, the S&P 500 was down about one and a half percent near seventy-two ninety-five. The Nasdaq was off about two and a half percent, and the Dow was down about seven-tenths of a percent near fifty thousand eight hundred. Small caps held up better, and the VIX fear gauge jumped about twenty percent to just over twenty-two.
+[andrew] Technology was the worst sector, down more than three percent. Communication services, consumer staples and health care were up. Nvidia fell more than eight percent to around one thirty-eight. It did miss today's deadline for its quarterly report and says the filing will come in the coming weeks. Chief Financial Officer Colette Kress said it's close to done while risk reviews continue. A UBS analyst said management tied the delay to an independent board investigation involving CEO Jensen Huang. Nvidia can file a notice that extends the deadline to December ninth. Cerebras fell about seventeen percent. SentinelOne jumped about twenty percent.
+[andrew] Bitcoin broke below fifty thousand dollars for the first time since August 2024, trading near forty-nine thousand. Coverage ties part of the drop to fears that new AI and quantum advances could weaken the encryption crypto depends on. Bonds rallied after the weak jobs report, with the ten-year yield down to about five point oh two percent. Gold is up about one percent near thirty-eight hundred ten, and US crude is down about one and a half percent near eighty-three dollars. Next week's big event is the Fed meeting, where traders still expect a quarter-point rate hike.
+> source: MetaCap market data (Dec 4, 3:49 p.m. ET); WSJ live coverage, "Nvidia shares lead renewed slide in tech shares" (Dec 4, 1:47 p.m. ET); EconoTimes, "Nvidia says fiscal third-quarter filing will follow Dec. 4 deadline" (Dec 4); BeInCrypto, "Bitcoin crashes below $50,000" (Dec 4); Reuters via Jerusalem Post, "Bitcoin falls near $50,000 as AI, quantum threaten cryptocurrency's encryption" (Dec 4)
+
+## Technology | sting=tech
+// Story 5: Commodore, Sonos, WhatsApp
+[andrew] Story five, technology, quickly. Commodore launched a mobile phone service in the US and UK for its retro flip phone. Sonos added iPhone home screen widgets to its app for your recent tracks and favorites. And WhatsApp is testing a layout that puts status updates at the top of the chats screen, the way Instagram shows stories. The change is rolling out to some users first.
+> source: The Verge, Gadgets (Dec 4): Commodore Mobile launch; The Verge, "Sonos adds iPhone home screen widgets to its iOS app" (Dec 4); X News summary, "WhatsApp moves status updates to top of chats" (Dec 4)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Dumfries House Principles
+[andrew] Story six, artificial intelligence. King Charles hosted a reception at Buckingham Palace today for the Dumfries House Principles, ten voluntary principles for building and using AI. They came out of a private summit the King held in September with leaders including Jensen Huang and Demis Hassabis, and people from Google DeepMind, Nvidia, OpenAI, An-thropic, Microsoft and Amazon helped write them. They say AI should serve people and the environment, humans must stay accountable for the highest-stakes decisions, and caution at the frontier is common sense. They are not regulation. The King warned there is little time to lose in keeping AI safe.
+> source: The Next Web, "King Charles's AI summit produces 10 principles for human-centred AI" (Dec 4); ITV News, "King warns 'little time to lose'" (Dec 4); Reuters, "King Charles and tech giants set out principles for human-centred AI" (Dec 4)
+
+## Cybersecurity | sting=cyber
+// Story 7: Paramount Skydance breach lawsuit
+[andrew] Story seven, cybersecurity. Paramount Skydance is being sued by a former CBS News IT manager over a data breach. A cybercrime group called Inception says it stole about forty-eight thousand payroll and pension records, including Social Security numbers, home addresses and financial details. The lawsuit says the leak also included a directory of about ninety-nine thousand Paramount employees, plus Social Security numbers of entertainment talent stored in plain text. If you've worked for CBS or Paramount, watch your credit.
+> source: Bloomberg Law, "Skydance Sued by Ex-CBS IT Worker After Payroll Data Breach" (Dec 4); Variety via X (Dec 4)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. The Everyday Astronaut posted that Starship hardware is officially headed to Florida for the first Starship launch from Kennedy Space Center. One tracking site estimates early next year at the soonest. The next test flight from Texas is reportedly targeted no earlier than December sixteenth.
+[ava] Calvin Coolidge's account flagged a college football surprise. Ohio State has opted out of a bowl game this year. On3 reports the eight-and-four Buckeyes would likely have gone to the Citrus Bowl, possibly against Alabama, after missing the playoff despite routing Michigan forty-five to nothing.
+[ava] And Lee Robinson posted that Grok Bot now has an Apple Health connector.
+> source: Harry's X feed, Dec 4 (@Erdayastronaut, @TheCalvinCooli1, @leerob); Starship Desk flight tracker (Dec 4); On3, "Ohio State opts out of its bowl game" (Dec 4)
+
+## Local News & Events | sting=local
+// Story 9: Pelham dispatch; Santa; Storm Coffee
+[ava] Story nine, local. The Town Council renewed Londonderry's deal to handle fire and ambulance dispatch for Pelham through mid-2030. Pelham's payments rise from about ninety-nine thousand dollars a year to about one hundred seven thousand by the end, and Pelham crews stay first to respond. Londonderry tight end Davis Magarian signed with the University of Rhode Island. For families, Santa photos and donuts are at The Social HQ Studio on Sunday, and a free sensory-friendly Santa party is at Stepping Stones Pediatric Therapy on December twelfth. And Londonderry Middle School students are running their own Storm Coffee Shop, with donations going back to their program.
+> source: Union Leader via Londonderry Patch AM (Dec 3); URI Athletics, "Football Announces 16 Newcomers on Signing Day"; Eagle-Tribune, "Where to see Santa in Southern NH"; WMUR, Londonderry Middle School coffee shop
+
+## Uplifting Story | sting=feel
+// Story 10: Pine Grove rewilding
+[ava] And finally, story ten. In Northampton, Massachusetts, an old golf course is turning back into the wetland it used to be. Pine Grove was a golf course from the 1960s until 2020. Now state crews have pulled out a failed culvert and built structures that copy beaver dams, to slow the water and invite real beavers to move in. The brook reopened to visitors in July. A two point eight million dollar state grant will remove an old dam and two more culverts, add boardwalks and an accessible trail, and plant more than seven thousand trees and shrubs. Turns out the best way to fix a water hazard is to let it win.
+> source: Good News Network, "Massachusetts Golf Course Is Becoming a Wetland Wonderland with $2.8 Million for Rewilding" (Dec 3)
+
+## Close | sting=close
+[ava] That's your Friday four o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Watch for Nvidia's next move on that filing, and next week's Fed meeting.
+[ava] Have a great Friday evening.
