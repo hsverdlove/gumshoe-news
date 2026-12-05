@@ -1,0 +1,81 @@
+// Gumshoe script format: see README.md
+# title: Saturday 4 PM Update, Dec 5
+# description: The Saturday 4 p.m. update from Gumshoe News Radio for December 5, 2026: Londonderry weather through tomorrow; the Army executes Nidal Hasan by firing squad at Fort Hood, hundreds march in Brooklyn after a chef dies from a subway beating, and Indiana reports its first measles death; Iran claims five tankers exploded in the Strait of Hormuz as Houthi rebels hit a Saudi port, and Gambia votes; bitcoin slips again as Glassnode logs record realized losses; YouTube stops paying subscription money for fully AI songs; OpenAI and Anthropic confirm they found the cryptography weaknesses behind this week's government warning; unpatched Zimbra email flaws; your X feed; a missing Boston University student is found safe in New Hampshire and a big Londonderry industrial sale; and a Vietnamese grandfather who pulled a stranger off the tracks and found it was his old friend. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Saturday, December fifth, and this is the four o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Two AI labs went on the record today about that encryption warning, and we'll get to it.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 5 at airtime
+
+## US News | sting=us
+// Story 1: Hasan executed
+[ava] Story one. The Army has executed Nidal Hasan. A firing squad put the former Army psychiatrist to death at Fort Hood, Texas, at seventeen minutes past two Eastern this afternoon, at the base where he killed thirteen people and wounded more than thirty in 2009. An Army spokesman confirmed the death. It's the first military execution since 1961 and the first by firing squad since World War Two.
+[ava] The AP reports thirteen volunteer soldiers took aim, four of them with live rounds, and that the Supreme Court turned down a final appeal only about ten minutes before the scheduled time. Around seventy witnesses attended, including survivors and victims' relatives, along with reporters from Reuters and Fox News. Defense Secretary Pete Hegseth had posted this morning that it would be justice. Hasan's public defender called it a barbaric and politicized spectacle, saying the government killed him before any civilian court could review his case.
+> source: Reuters via Kansas City Star, "US Army executes Fort Hood shooter Nidal Hasan by firing squad" (Dec 5, 2:38 p.m.); Newsweek via MSN, "Pete Hegseth's blunt message on Nidal Hasan's execution" (Dec 5); AP via MassLive, "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood" (Dec 5); CNN (Dec 5); NBC News (Dec 5); Stars and Stripes (Dec 5)
+
+// Story 2: Brooklyn subway chef
+[ava] Story two. In New York, hundreds marched in Brooklyn today for Jacky Jie Cai Liang, a forty-two-year-old chef and Chinese immigrant who died Friday, nine days after a beating on a subway platform in Sunset Park. Police say he was harassed on a D train the night before Thanksgiving after an eleven-hour restaurant shift, then followed onto the platform and stomped. Two boys, twelve and seventeen, and a fifteen-year-old girl are charged with attempted murder, and prosecutors are expected to seek murder charges. One video appears to show Liang throwing a punch first, but the district attorney says he's certain Liang acted in self-defense. His family is calling for justice and safer subways.
+> source: CBS News and ABC News via Newser, "Teens Fatally Attack Man on NYC Subway: DA" (Dec 5); PBS, "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged" (Dec 5); MSN, "Brooklyn rally against subway violence planned after fatal attack" (Dec 5)
+
+// Story 3: Indiana measles death
+[ava] And measles has now claimed a life in Indiana. The state health department says a DeKalb County resident died of congenital measles, passed from mother to baby during pregnancy. It's Indiana's first measles death in an outbreak of three hundred fifty cases, and it follows a similar infant death in Wisconsin this week. The CDC put out a national health advisory Friday, urging doctors to make sure patients, especially pregnant women, are up to date on the MMR vaccine. Nearly seven thousand cases have been confirmed this year, and ninety-seven percent were in people who were unvaccinated or whose status is unknown.
+> source: The Guardian, "Indiana reports state's first measles-related death amid ongoing outbreak" (Dec 5); WLKY (Dec 5); WLWT (Dec 5); CDC health advisory (Dec 4)
+
+## International | sting=world
+// Story 4: Hormuz tankers; Houthi strike; F-16 update
+[ava] Story four, around the world. Iran's Revolutionary Guard navy claims five oil tankers exploded and caught fire in the Strait of Hormuz during ship-to-ship transfers, on what it called unauthorized routes. State TV aired footage of burning ships. The AP could not verify the footage or the cause, and Iran has blamed similar blasts on mines before.
+[ava] Next door, Saudi Arabia says a Houthi ballistic missile hit a pier at its Farasan port in the Red Sea, causing limited damage and no injuries, and it promised a response. The Houthis say they were retaliating for Saudi strikes, and their health ministry says two people were killed in Yemen today.
+[ava] And on Friday's downed F-16, Air and Space Forces Magazine reports the initial US review points to friendly fire from another American jet. That matches Iran's claim, though CBS earlier cited a US official saying a surface-to-air missile was suspected. Central Command says the cause is still under investigation.
+> source: AP via MSN, "Iran claims 5 oil tankers have exploded, and other Mideast news" (Dec 5); Air & Space Forces Magazine, "American Friendly Fire Believed Responsible for Downed F-16 Near Iran" (Dec 5); CBS News (Dec 5); Samaa TV (Dec 5)
+
+// Story 5: Gambia votes
+[ava] In West Africa, polls have closed in Gambia, where voters drop marbles into drums instead of marking ballots. President Adama Barrow is favored to win a third term, though critics point to stalled democratic reforms and a shortage of jobs that pushes many young Gambians onto dangerous boats to Europe. Isatou Touray is among his challengers. Results are expected in the next day or two.
+> source: AP via Boston Globe, "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term" (Dec 5); Reuters, "Incumbent Barrow seeks third term as Gambia votes for president" (Dec 5)
+
+## Markets | sting=markets
+// Story 6: Crypto afternoon
+[andrew] Story six, markets. Stocks are closed, and crypto gave back its midday bounce. Bitcoin is near forty-three thousand one hundred dollars, down about ten percent in a day, and ether is around thirteen hundred fifteen, down about fourteen percent.
+[andrew] Glassnode says bitcoin holders locked in a record five billion dollars in realized losses on Friday, topping Thursday's record of four billion. That measures coins that moved at a loss, not confirmed sales. And Michael Burry of Big Short fame called bitcoin rat poison, borrowing Charlie Munger's line, and blamed panic over the encryption news. Bulls argue the cryptography can be upgraded before any real attack.
+> source: CoinGecko price data (retrieved Dec 5, 3:48 p.m. ET); The Defiant, "Bitcoin's Realized Losses Hit Record $5B, Glassnode Says" (Dec 5); Crypto Briefing, "Michael Burry labels Bitcoin 'rat poison'" (Dec 5); TheStreet (Dec 5)
+
+## Technology | sting=tech
+// Story 7: YouTube AI music; Apple Wallet Connecticut
+[andrew] Story seven, technology. YouTube says songs that are fully made by AI will no longer get a share of subscription money from YouTube Premium and YouTube Music. Its reasoning is that when fans pay for music, the money should go to the people who make it. Songs that only use some AI aren't affected, and the policy says nothing about ad revenue. YouTube is also adding a tool that lets artists find AI copies of their voices and ask for removal.
+[andrew] And closer to home, MacRumors reports Connecticut residents will be able to put their driver's license in Apple Wallet starting next year.
+> source: TechCrunch, "YouTube says it's cutting off 'fully AI' tracks from subscription payouts" (Dec 5); Variety (Dec 5); MacRumors, "Apple Wallet Driver's Licenses Coming to These U.S. States" (Dec 5)
+
+## Artificial Intelligence | sting=ai
+// Story 8: OpenAI and Anthropic confirm crypto findings
+[andrew] Story eight, artificial intelligence. OpenAI and Anthropic confirmed today that they are the labs behind Wednesday's government warning on encryption. In a joint statement, they say their researchers separately found weaknesses in some of the cryptography the internet relies on while testing unreleased AI models. The flaws are in the underlying math and have always existed, they said.
+[andrew] They say the newer post-quantum standards from NIST are untouched and there's no immediate threat to the public. Both companies plan to move their own systems to post-quantum encryption in the first half of 2027, years ahead of schedule. They're keeping their methods secret and adding safeguards so their models won't help anyone build attacks. What they didn't say is which algorithms are affected or what an attack would cost. Skeptics note that Cloudflare's chief executive had already called it a big deal earlier this week.
+> source: The Hacker News, "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing" (Dec 5); Bitcoin Magazine, "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat" (Dec 5); NSA press release (Dec 2)
+
+## Cybersecurity | sting=cyber
+// Story 9: Zimbra flaws
+[andrew] Story nine, cybersecurity. If your company runs its own Zimbra email server, take note. Rapid7 detailed nine flaws in the Zimbra suite, and five still have no public fix. The worst lets an attacker who hijacks a mailbox keep a hidden back door, so changing the password and logging everyone out doesn't end the access. Rapid7 says admins should update, check each mailbox for unexpected log in as grants, and not stop at a password reset if they suspect a break-in. No attacks have been reported yet, but proof-of-concept code is public.
+> source: The Hacker News, "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets" (Dec 4); Rapid7 research (Dec 2026)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. SpaceX was counting down to a Falcon 9 launch from California late this afternoon carrying the NROL-132 spy satellite mission for the National Reconnaissance Office and the Space Force, with good weather in the forecast.
+[ava] Variety reports Marlyne Barrett, an original cast member of Chicago Med, died today after a brief illness. She was forty-eight. The Calvin Coolidge Project posted conference title results. Wake Forest beat Miami thirty-four to thirty-one for the ACC championship, and Toledo edged Buffalo seventeen to sixteen for the MAC title. And World of Engineering explained that button battery names are a code. In CR2032, the C means lithium, the R means round, and the numbers mean twenty millimeters wide and three point two thick.
+> source: Harry's X feed, Dec 5 (@SpaceX, @Variety, @TheCalvinCooli1, @engineers_feed); Variety, "Marlyne Barrett, 'Chicago Med' Actor, Dies at 48" (Dec 5)
+
+## Local News & Events | sting=local
+// Story 11: BU student found; Londonderry industrial sale; weekend
+[ava] Story eleven, local. A missing Boston University student has been found safe in New Hampshire. BU police say nineteen-year-old Christian Alexander Rodriguez, missing since November thirtieth, was found today. Police say he was acting on his own and nothing suspicious was involved, and the family is asking for privacy.
+[ava] In Londonderry, a Morgan Stanley real estate fund has bought three warehouses on Delta Drive and Aviation Drive for forty-three point three million dollars. The buildings near the airport total about one hundred seventy-five thousand square feet and are fully leased.
+[ava] Tomorrow looks like the better day of the weekend. Christmas with the Cows runs in Canterbury from eleven to five, and LaBelle's LightsFest in Derry starts at four thirty. WMUR says rain returns late Sunday night, so expect a soggy Monday morning commute.
+> source: WMUR, "Boston University student reported missing has been found safe in New Hampshire" (Dec 5, 3:51 p.m.); Boston Real Estate Times, "JLL Arranges $43.3 Million Sale of Three-Building Industrial Portfolio in Londonderry, N.H." (Dec 4); Granite Post, "7 things to do in New Hampshire this weekend" (Dec 3); WMUR, "Some sun Saturday; impact weather in NH Monday" (Dec 5)
+
+## Uplifting Story | sting=feel
+// Story 12: Vietnam train rescue
+[ava] And finally, story twelve. In Da Nang, Vietnam, fifty-nine-year-old Than Nhon was taking his grandson to school on Wednesday when he saw a man lying unconscious on the railway tracks, with a twelve-car train bearing down. He jumped off his motorbike and dragged the man clear seconds before the train went by. Only then did he realize it was Nguyen Dinh Dinh, a lifelong friend who had crashed into the crossing gate. Dinh got away with cuts and a swollen leg. Than Nhon says it was just a reflex and he only got scared when he watched the video. Vietnam's president is awarding him the Medal of Courage.
+> source: People, "Man Accidentally Drives onto Train Tracks and His Lifelong Friend Unknowingly Rescues Him" (Dec 5); The New York Times (Dec 2026); Lao Dong, "President awards the Medal of Courage to Mr. Than Nhon" (Dec 5)
+
+## Close | sting=close
+[ava] That's your four o'clock update. I'm Ava.
+[andrew] And I'm Andrew. Enjoy your Saturday evening.
+[ava] We'll see you in the morning.
