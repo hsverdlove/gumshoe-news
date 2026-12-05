@@ -1,0 +1,81 @@
+// Gumshoe script format: see README.md
+# title: Saturday Morning, Dec 5
+# description: The Saturday morning bulletin from Gumshoe News Radio for December 5, 2026: Londonderry weather with the full seven-day forecast; the Army prepares to execute Nidal Hasan by firing squad this afternoon, and Mike Waltz is named White House press secretary; a US F-16 goes down near the Strait of Hormuz and its pilot is pulled out by a drone boat, Russia strikes Kyiv and a Dnipro dam town, and Gadi Eisenkot rejects Netanyahu's unity offer; a weekly markets wrap as chip stocks erase the week's gains, bitcoin plunges toward forty-two thousand overnight, and the Fed and inflation data loom; TSMC breaks ground on a fifth Arizona plant and Chamberlain rewrites its data terms; OpenAI claims to have disproved the smooth four-dimensional Poincare conjecture; China-linked hackers tied to FBI and CIA intrusions and an OpenEMR exploitation wave; your X feed; a cancer-therapy plant coming to Londonderry and weekend holiday events; and an astronaut running the Memphis marathon in orbit. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Saturday, December fifth, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. It was a rough night for bitcoin, and we'll wrap up the week on Wall Street.
+[ava] First, the weather here in Londonderry, with the full seven-day outlook.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 5 at airtime
+
+## US News | sting=us
+// Story 1: Hasan execution today
+[ava] Story one. The Army plans to execute former Major Nidal Hasan by firing squad at Fort Hood this afternoon, scheduled for one o'clock Central time, two o'clock here. Hasan killed thirteen people and wounded more than thirty in the 2009 attack on the Texas base. It would be the military's first execution since 1961 and its first by firing squad since World War Two.
+[ava] The Supreme Court turned down his last emergency request Friday with no noted dissents, and AP reports a federal court in Kansas refused a final request for a pause early this morning. His ACLU lawyers say he's being denied normal habeas review. The Justice Department says he waited until days before his original date to file. About seventy victims' relatives and some survivors are expected to attend.
+> source: AP News Summary (Dec 5, 6:00 a.m. ET); ABC News, "Attorneys for Fort Hood shooter Nidal Hasan file habeas petition after Supreme Court declines to halt execution" (Dec 4); Reuters via Detroit News, "Supreme Court won't halt Fort Hood shooter's execution" (Dec 4)
+
+// Story 2: Waltz press secretary; Billie Holiday pardon
+[ava] Story two. President Trump says UN Ambassador Mike Waltz will be the next White House press secretary, starting January first. The president called him highly respected. Critics point to last year, when Waltz left his national security adviser job after accidentally adding a journalist to a Signal chat about military strikes. Also, the Justice Department confirmed a posthumous pardon for jazz great Billie Holiday for a 1947 drug conviction.
+> source: AP, "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary" (Dec 4); Politico, "Waltz to become White House press secretary" (Dec 5); AP, "Trump grants posthumous pardon to celebrated singer Billie Holiday" (Dec 4)
+
+## International | sting=world
+// Story 3: F-16 down near Hormuz; Iran drone-boat claim
+[ava] Story three, around the world. A US Air Force F-16 went down near the Strait of Hormuz on Friday. The pilot ejected near the coast of Oman and climbed aboard an unmanned American drone boat, a Saronic Corsair, before rescue helicopters picked him up. Central Command says he is in good condition and the cause is under investigation. A US official told CBS the jet was likely hit by a surface-to-air missile. President Trump said it could have been hit or could have had a mechanical problem. Iran gave conflicting accounts, with one outlet saying its air defenses shot it down and the armed forces blaming American friendly fire.
+[ava] Overnight, Iran's Revolutionary Guard navy claimed it captured a US unmanned surface vessel in the strait. Iranian state media showed photos of a beached craft. That claim has not been confirmed, and there was no US comment as of this morning.
+> source: Reuters, "US F-16 pilot in good condition after fighter downed near Iran, US military says" (Dec 5); BBC News, "Pilot rescued after US fighter jet downed in Strait of Hormuz" (Dec 4-5); Air & Space Forces Magazine (Dec 4); IRNA and Mehr News, "IRGC Navy seizes US unmanned vessel in Strait of Hormuz" (Dec 5); Malay Mail (Dec 5)
+
+// Story 4: Ukraine; Israel
+[ava] In Ukraine, President Zelenskyy says Russian strikes overnight killed four people in Kyiv and Kaniv. He says all twenty-five cruise missiles and most of one hundred twenty-three drones were shot down, but ballistic missiles got through, and he renewed his plea for more Patriot interceptors. In Kaniv, a dam that carries the town's only road across the Dnipro was damaged and closed to traffic. Russia says it hit military and transport targets.
+[ava] And in Israel, Gadi Eisenkot rejected Benjamin Netanyahu's last-minute offer of a unity government with a rotating premiership. Eisenkot's mandate runs through Sunday, and he can ask President Herzog for more time. He says he'll present a government next week, with a broad majority if he can, and a narrower emergency government if not.
+> source: Al Jazeera and Reuters, "At least four people killed in Russian attack on Ukraine" (Dec 5); AFP via Al-Monitor, "Eisenkot promises new Israel government next week, rejecting Netanyahu" (Dec 4)
+
+## In-depth Markets | sting=markets
+// Story 5: Weekly wrap
+[andrew] Story five, our weekly markets wrap. A Friday selloff in AI stocks wiped out the week's gains. The S&P 500 fell one and a half percent Friday to seventy-two ninety-seven, flat for the week. The Nasdaq dropped almost two and a half percent but still eked out a gain of two-tenths of a percent on the week. The Dow lost three hundred ninety-six points to about fifty thousand seven sixty, also flat. Small caps held up best.
+[andrew] The damage was in chips, with the semiconductor index down more than six percent Friday. Nvidia, Broadcom and AMD each lost about eight percent and Oracle more than nine. Health care and staples rose. After the close, House committees released Jensen Huang's closed-door interview transcript, counting more than two hundred answers of I don't know or I don't recall. He also stopped short of repeating past denials that Nvidia chips were smuggled into China.
+[andrew] The ten-year Treasury yield ended near five point oh two percent, up nine basis points on the week. Gold rose about five percent for the week, and Brent crude fell about four.
+[andrew] Bitcoin had a brutal night. It fell as low as about forty-one thousand seven hundred dollars and was near forty-four thousand this morning, down roughly thirteen percent in a day. About two point two billion dollars of leveraged bets were wiped out, and spot bitcoin ETFs lost about one and a quarter billion over two days. Quantum-computing fears are part of the story, though there's been no compromise of the bitcoin network.
+[andrew] Next week, the Fed's last meeting of the year ends Wednesday, and futures put the odds of a quarter-point rate hike at about ninety-five percent. November consumer prices follow on Thursday. Broadcom, Adobe and Costco report.
+> source: MLQ.ai, "Nasdaq falls 2.4% as Nvidia sinks 8%, erasing the S&P 500's weekly gain" (Dec 4); Schwab Market Edge daily update (Dec 4); Globicus, "Markets on December 4, 2026" (Dec 4); Investopedia markets news (Dec 4); AP, Huang interview transcript (Dec 4); NBC News, "Highlights from Jensen Huang's House testimony" (Dec 4); AP, November jobs (Dec 4); crypto.news, "Bitcoin rebounds from below $42,000" (Dec 5, 9:37 a.m. UTC); Bitcoin Bagger daily wrap (Dec 5); Schaeffer's, "The Week Ahead: Fed Meeting, Broadcom Earnings" (Dec 3); CME FedWatch via MLQ.ai
+
+## Technology | sting=tech
+// Story 6: TSMC; Chamberlain
+[andrew] Story six, technology. TSMC broke ground on its fifth chip plant in Phoenix on Friday, with President Trump, Tim Cook, Lisa Su, Hock Tan and Qualcomm's Cristiano Amon on hand. Cook said the Arizona plants will make more than one hundred million chips for Apple this year, and TSMC plans its more advanced three-nanometer chips there in the second half of 2027.
+[andrew] And if you have a LiftMaster or myQ garage door opener, read the fine print. Chamberlain, which makes most garage openers in the US, is rewriting its terms of service on January sixth. The Verge reports the new terms give the company a perpetual, irrevocable right to user data that it can sublicense, and say it may use that data to train AI.
+> source: The Verge, "TSMC breaks ground on fifth Arizona chipmaking plant" (Dec 4); CNBC, "TSMC Arizona groundbreaking" (Dec 4); The Verge, "Chamberlain is giving itself a permanent license to your data and may use it to train AI" (Dec 4)
+
+## Artificial Intelligence | sting=ai
+// Story 7: OpenAI Poincare claim
+[andrew] Story seven, artificial intelligence, and it's a big claim. OpenAI says an unreleased internal model has disproved the smooth four-dimensional Poincare conjecture, one of the best-known open problems in topology. OpenAI posted six papers overnight saying it found exotic four-dimensional spheres that pass every topological test for a sphere but can't be smoothly turned into the real thing.
+[andrew] Now the caution. No independent mathematician had publicly checked the work as of this morning, and OpenAI itself warns some results could have issues. A computer-checkable proof was included, but it uses a different argument from the papers, and OpenAI's notes say it wasn't actually run before posting. If it holds up, it would settle the last open case of the Poincare problem.
+> source: MLQ.ai, "OpenAI posts a claimed disproof of the smooth 4D Poincare conjecture" (Dec 5); i10X News, "OpenAI Claims Smooth 4D Poincare Disproof: What Its Lean Proof Covers" (Dec 5); OfficeChai (Dec 5); openai/math repository, family 381
+
+## Cybersecurity | sting=cyber
+// Story 8: China-linked agency hacks; OpenEMR
+[andrew] Story eight, cybersecurity. The New York Times reports US officials believe hackers tied to China are most likely behind a string of recent intrusions at several federal agencies, including the FBI and the CIA, and that they were aided by AI tools. Officials haven't publicly named a group or said what was taken.
+[andrew] And if you work with a medical practice, VulnCheck says attackers began exploiting eight flaws in OpenEMR, a free health records system used by an estimated one hundred thousand providers, within a day of disclosure. They stole database credentials and planted web shells. Patches are out, so update now.
+> source: The New York Times, "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies" (Dec 4); Reuters, "Chinese-linked hackers said to have hacked several US agencies, NYT reports" (Dec 4); Israel.com summary of NYT report (Dec 4); CyberScoop, "Attackers move swiftly to exploit flaws in OpenEMR" (Dec 4); The Hacker News on X (Dec 5)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Teortaxes flagged a space first. China's Tianwen-2 probe touched down on the tiny asteroid Kamo'oalewa this morning Beijing time and grabbed its first samples. China's space agency says it's the smallest body anyone has ever sampled, a rock spinning about once every twenty-eight minutes. The capsule is due back on Earth in late 2027, which would make China the third country to return asteroid samples, after Japan and the US.
+[ava] Calvin Coolidge's account posted the college football thriller of the night. Second-ranked Utah came back from nineteen points down to beat Texas Tech thirty-four to thirty-three in the final Big 12 title game, on a touchdown pass with two seconds left. The Utes are thirteen and oh and the only unbeaten team in the country.
+> source: Harry's X feed, Dec 5 (@teortaxesTex, @TheCalvinCooli1); Global Times and China Daily, Tianwen-2 first sampling (Dec 5); MLQ.ai (Dec 5); CBS Sports via AP, "Utah rallies past Texas Tech on late TD to win Big 12 title" (Dec 5); ESPN box score
+
+## Local News & Events | sting=local
+// Story 10: Alpha Tau; Tour of Lights; weekend events
+[ava] Story ten, local. A cancer-therapy company is coming to Londonderry. Alpha Tau Medical has signed a binding deal to buy a forty-two-thousand-square-foot building on Delta Drive for seven million dollars and turn it into a manufacturing plant for its investigational radiation therapy, Alpha DaRT. The sale is expected to close in January.
+[ava] Londonderry is part of this year's Southern New Hampshire Tour of Lights, a free self-guided drive past decorated homes in nine towns. Homes are asked to keep their lights on from tonight through Christmas.
+[ava] For the weekend, the New Hampshire Coin and Currency Expo wraps up today at the DoubleTree in downtown Manchester. Christmas in Whoville runs until two at the Chester Public Library, with pictures with Santa. And Deerfield's Church Street Christmas Market runs from four to seven tonight, with more than thirty farmers and artisans and a bonfire.
+> source: Alpha Tau Medical press release, "Alpha Tau Enters Into Agreement to Purchase 42,000 Sq. Ft. Building in New Hampshire" (Dec 3); Londonderry Patch AM (Dec 5); Southern NH Vibe, holiday events listings (checked Dec 1); New Hampshire Coin and Currency Expo, show hours
+
+## Uplifting Story | sting=feel
+// Story 11: Anil Menon space marathon
+[ava] And finally, story eleven. While thousands line up for the St. Jude Memphis Marathon this morning, one runner is two hundred fifty miles up. NASA astronaut Anil Menon plans to run all twenty-six point two miles on the space station's treadmill, strapped down by a harness and bungee cords. It's the third marathon ever run aboard the station. Menon says the hard things are where he learns the most.
+> source: AP via phys.org, "NASA astronaut gears up to run a marathon on the space station" (Dec 5); Anil Menon (@astro_anil) on X (Dec 4)
+
+## Close | sting=close
+[ava] That's your Saturday morning bulletin. I'm Ava.
+[andrew] And I'm Andrew. Next week, keep an eye on the Fed on Wednesday and inflation on Thursday.
+[ava] Enjoy your Saturday.
