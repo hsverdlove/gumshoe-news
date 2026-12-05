@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Saturday 1 PM Update, Dec 5
+# description: The Saturday 1 p.m. update from Gumshoe News Radio for December 5, 2026: Londonderry weather through tomorrow; Nidal Hasan's last appeals fail ahead of his 2 p.m. Eastern firing squad execution, Democrats use next week's shutdown deadline to press for limits on the Iran war, and a second child dies of measles in New York; Pakistan says a mining camp siege is over with eight hostages dead, and Russia kills four in Zaporizhzhia as NBC reports the Pentagon is holding up sixty ally-funded Patriot interceptors; bitcoin bounces as Willy Woo sells most of his coins and Trump Media meets a margin call; eBay bans AI chatbot toys; an OpenAI paper quietly cracked a decades-old computer science problem; the FBI warns of AI-automated cyberattacks and DoorDash discloses a breach; your X feed; New Hampshire's new secretary of state defies the DNC calendar and gas prices fall; and an Army private's night out before Pearl Harbor. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Saturday, December fifth, and this is the one o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Bitcoin has clawed back some ground since this morning, and we'll get to that.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 5 at airtime
+
+## US News | sting=us
+// Story 1: Hasan execution status
+[ava] Story one. Nidal Hasan's final legal bids have failed. After the Supreme Court refused to step in Friday, his lawyers filed a last-minute habeas petition in Kansas. Judge Anthony Mattivi denied it early this morning, saying Hasan hadn't shown a significant chance of success, and the Tenth Circuit appeals court also turned him down today. The Army is set to carry out the firing squad execution at Fort Hood at two o'clock Eastern this afternoon, with around seventy witnesses including survivors and victims' relatives.
+[ava] It would be the first military execution since 1961. Retired Staff Sergeant Alonzo Lunsford, who was shot seven times in 2009, says he will attend to help the families close the chapter. The ACLU, which represents Hasan, says the government is rushing to execute him before any federal court has reviewed his case. We'll have the outcome at four.
+> source: CNN, "Fort Hood shooter Nidal Hasan's execution set for Saturday after last-ditch legal plea is denied" (Dec 5); Reuters, "US Army prepares to execute Fort Hood shooter Nidal Hasan" (Dec 5); AP Top News (Dec 5, 12:50 p.m. ET); Death Penalty Information Center (Dec 5); Stars and Stripes (Dec 4); ACLU statement (Dec 4)
+
+// Story 2: Shutdown and Iran war funding
+[ava] Story two. Congress has until next Friday to keep the government open, and Senate Democrats are using that deadline to try to limit the war with Iran. A plan from Senators Tammy Duckworth, Tim Kaine and Jeff Merkley would bar money for offensive operations against Iran, including the port blockade, unless Congress authorizes them, while allowing defensive operations and escorts through the Strait of Hormuz. In return, Democrats would approve some money to restock munitions.
+[ava] Some Republicans are open to it. Josh Hawley called it pretty sensible, and Majority Leader John Thune hopes for a deal this weekend, though he says the blockade language creates a lot of heartburn. Others, like Bernie Moreno, warn it would signal handcuffs on the military. The president has called the war defensive, and he would have to sign off on any limits.
+> source: AP, "Democrats see new leverage to restrict Trump's war in Iran as a possible government shutdown looms" (Dec 5); Yahoo News, "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding" (Dec 4)
+
+// Story 3: Measles death in New York
+[ava] And a second child has died of measles in New York this year. Seneca County health officials say the child was not vaccinated. The county, in the Finger Lakes, is the center of an outbreak spreading through Amish and Mennonite communities, with about one hundred sixty cases there. Before this year, New York hadn't recorded a measles death in thirty years. Governor Kathy Hochul extended the state's disaster emergency and is letting licensed midwives give the measles vaccine. Nationally, cases are at their highest since 1991.
+> source: The New York Times, "A Second Child in New York Dies After Contracting Measles" (Dec 4); Forbes (Dec 4); PIX11, "Second child dies in NY measles outbreak; Hochul extends disaster emergency" (Dec 5); CNY Central (Dec 4)
+
+## International | sting=world
+// Story 4: Reko Diq siege ends
+[ava] Story four, around the world. In Pakistan, the government says a hostage siege at the Reko Diq copper and gold mining camp in Balochistan is over. Officials say security forces killed all seven gunmen, but not before the attackers killed eight hostages, three foreign employees and five Pakistani civilians. A Pakistani soldier also died. More than nine hundred workers were rescued earlier. Australia had confirmed two of its citizens were among those seized, and the foreign victims haven't been identified. A Baloch separatist group claimed the attack on the project, which is run by Canada's Barrick.
+> source: AP, "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died" (Dec 5); Reuters, "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued" (Dec 5); CNA (Dec 5); Al Jazeera (Dec 5)
+
+// Story 5: Zaporizhzhia; Patriot hold
+[ava] In Ukraine, a Russian strike on a residential neighborhood in Zaporizhzhia this afternoon killed four people and partly destroyed two residential buildings. Earlier, drones hit near the city's new holiday tree, wounding five, including two small children.
+[ava] And NBC News reports that Defense Secretary Pete Hegseth is holding up about sixty Patriot interceptors for Ukraine, the kind needed against ballistic missiles, even though European allies already paid for them. Sources told NBC they don't know why. The Pentagon declined to comment. NBC notes US forces could need more interceptors if fighting with Iran resumes.
+> source: Kyiv Post, "Death Toll From Russian Strike on Zaporizhzhia's Shevchenkivskyi District Rises to 4" (Dec 5); Interfax-Ukraine (Dec 5); Ukrainska Pravda (Dec 5); NBC News via Kyiv Post, "Hegseth Holding Up Transfer of 60 Ally-Funded Patriot Missiles to Ukraine" (Dec 5)
+
+## Markets | sting=markets
+// Story 6: Crypto weekend
+[andrew] Story six, markets. Stocks are closed, so crypto has the stage again. Bitcoin has bounced from this morning's low near forty-one thousand to about forty-four thousand six hundred, still down roughly eleven percent in a day. Ether is near thirteen hundred seventy.
+[andrew] Two stories show the strain. Willy Woo, a well-known on-chain analyst who was bullish as recently as September, told subscribers he sold eighty percent of his bitcoin, citing the risk that AI speeds up attacks on bitcoin's cryptography. He says it's a personal call and he hopes he's wrong. And Reuters reports Trump Media sent twenty-five million dollars to Blockchain dot com to meet a margin call on a two-hundred-million-dollar bitcoin-backed loan it took out just last week. On the other side, Michael Saylor of Strategy brushed off the selloff with a two-word post, déjà FUD, meaning fear, uncertainty and doubt.
+> source: CoinGecko price data (retrieved Dec 5, 12:52 p.m. ET); BeInCrypto, "Bitcoin Bull Willy Woo Sells 80% of His Holdings" (Dec 5); The Block citing Reuters, "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call" (Dec 4); Bitcoin Magazine (Dec 4)
+
+## Technology | sting=tech
+// Story 7: eBay AI toys
+[andrew] Story seven, technology. eBay says it will ban sales of children's toys that connect to AI chatbots, worldwide. The move follows an NBC News investigation and independent tests that found some of these toys giving inappropriate or violent answers. Amazon has already delisted many of them, and New York and California are moving to pause sales. Wired says AI toys are close to extinction this Christmas, with some makers pivoting to products for older adults instead.
+> source: NBC News, "eBay bans sale of AI toys following NBC News investigation" (Dec 4); Mashable, "eBay prohibits sale of AI chatbot toys" (Dec 4); Bloomberg Law (Dec 4); Wired, "AI Kids Toys Are Close to Extinction This Christmas" (Dec 2026)
+
+## Artificial Intelligence | sting=ai
+// Story 8: OpenAI hidden circuit bound
+[andrew] Story eight, artificial intelligence. This one's for the math fans. New Scientist reports that an AI-written paper OpenAI posted in late November, about the cost of multiplying matrices, quietly contains the answer to a much harder problem. Computer scientists Or Zamir at Tel Aviv University and Ryan Williams at MIT noticed that a step in the proof gives a lower bound on Boolean circuits, a kind of result researchers have chased since the 1970s. Williams called it really a major advance. The striking part is that nobody at OpenAI appears to have noticed. Outside readers flagged it within hours, and a developer in Sweden published a checked version within two days. OpenAI hadn't answered the magazine.
+> source: New Scientist, "OpenAI solved a huge problem in computer science and didn't even notice" (Dec 4); AI Weekly (Dec 5); Pasquale Pillitteri, "OpenAI matrix preprint hides a circuit lower bound it never announced" (Dec 2026)
+
+## Cybersecurity | sting=cyber
+// Story 9: FBI PSA; DoorDash
+[andrew] Story nine, cybersecurity. The FBI put out a public warning today that attackers are using what it calls super intelligence tools to automate break-ins, from scouting targets to stealing data, with little human involvement. It says these campaigns have hit governments, police agencies and critical infrastructure since at least October. Signs include sudden bursts of traffic, rapid-fire login attempts and password spraying. The FBI's advice is to defend at machine speed, meaning automatically revoking stolen credentials and isolating hacked systems.
+[andrew] And if you use DoorDash, watch for scam emails and texts. The company says intruders using automated AI tools got into its systems in November and accessed names, email addresses, phone numbers and delivery addresses. It says passwords and payment details weren't taken, and you don't need to change your password.
+> source: FBI IC3, "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector" (Alert I-120526-PSA, Dec 5); TokenPost (Dec 5); SecurityWeek (Dec 2026); DoorDash breach notice via AI News Briefing (Dec 5)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. SpaceX posted a Super Heavy booster lying on its side inside the Starbase Gigabay, getting ready for a trip to Florida. Space watchers say it's Booster 24, headed by barge to Kennedy Space Center's pad 39A, the first Super Heavy ever shipped east, which would make Starship a two-coast program as soon as next year.
+[ava] Trung Phan noted that bitcoin's slide has pushed its total market value below Berkshire Hathaway's. And Variety reports the new Hunger Games movie, Sunrise on the Reaping, held on to first place at the box office Friday with six point four million dollars, ahead of the opening of Violent Night 2.
+> source: Harry's X feed, Dec 5 (@SpaceX, @TrungTPhan, @Variety); Dima Zeniuk on X (Dec 4); Variety, "Hunger Games: Sunrise on the Reaping Remains No. 1" (Dec 5)
+
+## Local News & Events | sting=local
+// Story 11: Beriont; gas; Palace show
+[ava] Story eleven, local. New Hampshire's incoming secretary of state, Democrat Carleigh Beriont, says she won't follow her own party's 2028 calendar, which puts South Carolina and Nevada ahead of New Hampshire. She says state law requires New Hampshire to go first and the primary doesn't belong to the parties. That echoes her Republican predecessor David Scanlan, though in 2024 the DNC refused to count delegates from New Hampshire's early primary.
+[ava] Some relief at the pump. The average for regular in New Hampshire is three sixty-four a gallon, down eleven cents in a week. And if you want a holiday show today, the Palace Theatre in Manchester has A Christmas Carol at two this afternoon, and again tomorrow at two.
+> source: The Hill, "Incoming New Hampshire secretary of state says she won't follow DNC's 2028 primary calendar" (Dec 5); The Pulse of NH, "NH News Briefs 12-5-2026" (Dec 5); Southern NH Vibe holiday listings (Dec 2026)
+
+## Uplifting Story | sting=feel
+// Story 12: Pearl Harbor night out
+[ava] And finally, story twelve. Monday marks eighty-five years since Pearl Harbor. Army private Seymour Rosenthal kept a photo of himself at twenty-three, sitting on a wall outside a Waikiki hotel, feet dangling over the sand. His sons later learned it was taken December sixth, 1941. He stayed out late with friends that night, slept in at Hickam Field and skipped breakfast the next morning, when the attack hit the base and the mess hall. His family believes that night out saved his life. He went home to New Jersey, raised a family and rarely talked about the war. Now his sons plan to retrace his steps in Hawaii for the anniversary.
+> source: AP via Atlanta Journal-Constitution, "A night out before the Pearl Harbor attack 85 years ago may have saved an Army private's life" (Dec 5); Boston Globe (Dec 5)
+
+## Close | sting=close
+[ava] That's your one o'clock update. I'm Ava.
+[andrew] And I'm Andrew. We'll be back at four with the latest from Fort Hood.
+[ava] Enjoy your afternoon.
