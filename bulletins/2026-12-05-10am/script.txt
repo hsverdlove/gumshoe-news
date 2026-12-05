@@ -1,0 +1,75 @@
+// Gumshoe script format: see README.md
+# title: Saturday 10 AM Update, Dec 5
+# description: The Saturday 10 a.m. update from Gumshoe News Radio for December 5, 2026: Londonderry weather through tomorrow; Luigi Mangione asks for no more than twenty-five years and apologizes to Brian Thompson's family, and a Minnesota police chief is killed confronting car thieves outside his Minneapolis home; a truck fire in a Chinese highway tunnel kills twenty-six, and the head of MI6 says more than six hundred thousand Russian troops have died in Ukraine; bitcoin sets a new low near forty-one thousand as Standard Chartered cuts its targets; Honda picks a forty-nine-year-old engineer as its next president and Jensen Huang faces a classified House hearing next week; Cognition raises three billion dollars at a seventy-eight billion valuation; attackers exploit Veeam backup console flaws; your X feed; New Hampshire revenues beat forecasts, warm weather delays ski openings and a Derry holiday market; and a low-cost HIV prevention shot reaches Africa. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Saturday, December fifth, and this is the ten o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Bitcoin found a new low after our last bulletin, and we'll get to that.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 5 at airtime
+
+## US News | sting=us
+// Story 1: Mangione sentencing memo
+[ava] Story one. Luigi Mangione is asking a federal judge to sentence him to no more than twenty-five years in prison for killing UnitedHealthcare chief executive Brian Thompson. His lawyers filed an eighty-one-page memo this morning arguing that years of severe back pain after a 2022 surfing accident pushed him from suicidal despair to violence. They say the word pain shows up more than five hundred times in his journals and messages.
+[ava] In a short letter to Judge Margaret Garnett, Mangione apologized to Thompson's family and wrote that he is not a hero and that any admiration directed at him is misplaced. Prosecutors are seeking life without parole. Mangione pleaded guilty in August to federal stalking charges and will be sentenced December eighteenth.
+> source: Gothamist, "Luigi Mangione asks for 25-year sentence; lawyers argue chronic pain drove him to kill" (Dec 5, 8:54 a.m. ET); Reuters via Straits Times, "Luigi Mangione asks US judge for no more than 25-year sentence" (Dec 5)
+
+// Story 2: Elko New Market chief killed
+[ava] Story two. In Minnesota, the police chief of the small city of Elko New Market was shot and killed while off duty outside his Minneapolis home. Investigators say fifty-five-year-old Craig Bell confronted people breaking into vehicles early Friday and was hit in an exchange of gunfire. Two men are in custody, one of them wounded, and police say they are looking for more suspects. Three stolen vehicles were recovered nearby. Governor Tim Walz ordered flags lowered and called Bell a hero. Colleagues describe him as the department's longest-serving officer, who joined police work in mid-career to serve his community.
+> source: MPR News, "Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody" (updated Dec 5, 8:28 a.m. ET); Axios Twin Cities (Dec 4)
+
+## International | sting=world
+// Story 3: China tunnel fire
+[ava] Story three, around the world. A truck fire inside a highway tunnel in southeastern China has killed twenty-six people. Chinese state media say a tire on a semitrailer caught fire just before midnight Friday in the Jikeng tunnel in Ningde, in Fujian province, and spread to plastic goods in the cargo. The driver unhitched his cab and drove off, leaving the burning trailer behind. Most of the victims were on a bus stuck behind it. The driver has been arrested, and Beijing has ordered safety inspections. It's being called one of the deadliest road tunnel fires in decades.
+> source: Al Jazeera with AFP and AP, "Truck driver arrested in China after traffic tunnel fire kills 26 people" (Dec 5); CBS News (Dec 5); SBS News (Dec 5)
+
+// Story 4: MI6 chief; Iran boat claim
+[ava] The head of Britain's MI6, Blaise Metreweli, said in a rare public speech today that more than six hundred thousand Russian troops have been killed in Ukraine, the highest toll any Western official has cited, with more than a million seriously wounded. She said Russia has gained only a sliver of Ukrainian territory this year. Neither Russia nor Ukraine releases casualty figures. Speaking at the Doha Forum, she also warned Iran is holding the Strait of Hormuz hostage, and urged AI companies to commit that humans will always control their most powerful models.
+[ava] On that Iranian claim to have seized an American drone boat, some reports citing Iranian media now say Tehran is identifying it as the Saronic Corsair drone boat that helped rescue the downed F-16 pilot. Iran has still shown no evidence, and there's been no US comment.
+> source: CNN, "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech" (Dec 5, 9:28 a.m. ET); AP News Summary (Dec 5, 7:33 a.m. ET); Mehr News Agency (Dec 5); Eastern Herald, "IRGC Says It Seized US Sea Drone in Hormuz; No US Confirmation" (Dec 5); Moneycontrol (Dec 5)
+
+## Markets | sting=markets
+// Story 5: Weekend crypto
+[andrew] Story five, markets. Stocks are closed for the weekend, but crypto isn't, and the selling kept going after our morning bulletin. Bitcoin fell to a new low of about forty-one thousand two hundred dollars around eight this morning, its lowest since early 2024. It has bounced to just under forty-three thousand, still down about sixteen percent in twenty-four hours and more than a quarter for the week. Ether is near thirteen hundred dollars, down about fifteen percent. A widely watched sentiment index sits at nine out of a hundred, which it labels extreme fear.
+[andrew] Standard Chartered cut its year-end bitcoin target to sixty thousand dollars from one hundred thousand and halved its forecasts through 2030. Its analyst says the risk is to old wallets with exposed keys, not to the network itself. And Japan's Metaplanet, one of the biggest corporate holders, changed its rules to allow selling up to about fifteen percent of its bitcoin, though it says no sale has been decided.
+> source: CoinGecko price data (retrieved Dec 5, 9:46 a.m. ET); Bitcoin Bagger daily wrap (Dec 5, 12:30 GMT); Reuters, "Bitcoin down 13.8% at $41,399" (Dec 5); The Block, "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC" (Dec 4); Crypto Daily (Dec 5)
+
+## Technology | sting=tech
+// Story 6: Honda; Huang hearing
+[andrew] Story six, technology. Honda plans to name Mahito Shikama its next president, according to Japan's Jiji Press and Nikkei. He's forty-nine, an engineer who helped launch the world's first commercially sold Level 3 self-driving car and leads Honda's software-defined vehicle work. He'd replace Toshihiro Mibe next April, as Honda rebuilds after heavy losses tied to rethinking its electric vehicle plans.
+[andrew] And Nvidia's Jensen Huang will appear before the House Intelligence Committee in a classified session on December tenth, his third time testifying on Capitol Hill in recent weeks, as lawmakers keep pressing on how advanced chips reached China.
+> source: Jiji Press via Nippon.com, "Honda to Promote 49-Year-Old Shikama to President" (Dec 5); Nikkei Asia (Dec 5); Reuters US Domestic News Summary, "Nvidia's Huang to appear before US House intelligence panel on December 10" (Dec 5)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Cognition
+[andrew] Story seven, artificial intelligence. Cognition, the maker of the Devin coding agent, has raised more than three billion dollars at a seventy-eight billion dollar valuation, roughly triple its price in May. Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round. The company says its annual revenue run rate passed one point four billion dollars, and about a fifth of Devin's sessions now involve security work. It says Citi has rolled Devin out to fourteen thousand engineers. Those figures come from the company, and the valuation is a rich multiple of revenue, a reminder of how much money is still chasing AI agents even as AI stocks slide.
+> source: Cognition, "Cognition at $78B: Building and Securing the World's Software" (Dec 3); Dealroom News, "Cognition raises $3B at a $78B valuation, tripling its price in seven months" (Dec 3); i10X News (Dec 4)
+
+## Cybersecurity | sting=cyber
+// Story 8: Veeam
+[andrew] Story eight, cybersecurity. If you or your IT provider use Veeam backups, check this one. Canada's Cyber Centre says attackers are exploiting two critical flaws in the Veeam Service Provider Console, the tool managed service providers use to run customers' backups. One lets a low-level user run code on the server. The other lets an attacker with no login impersonate a managed agent and steal its credentials. Veeam patched both in August, so the fix is to upgrade to version nine point three. Ransomware gangs like to hit backup servers first so victims can't restore.
+> source: BleepingComputer, "Hackers now exploiting critical Veeam flaws patched in August" (Dec 4); Canadian Centre for Cyber Security alert (Dec 2026); The Hacker News on X (Dec 5)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Pictures Folder shared that Charles O'Rear has died at eighty-four. He's the photographer who shot Bliss, the green hill and blue sky that became the Windows XP wallpaper. He took it on film in Sonoma County in 1996 while driving to see his girlfriend, who became his wife. She told the Napa Valley Register he died of cancer on November seventeenth in North Carolina. It's believed to be one of the most viewed photos ever.
+[ava] Variety posted Glenn Close telling John Malkovich that the director of Dangerous Liaisons was afraid of actually beheading her while filming an alternate ending. And patio11, Patrick McKenzie, says he's hooked on a game called Lost Bitcoin, where you dig through a garbage dump for the USB stick holding your coins. Timely.
+> source: Harry's X feed, Dec 5 (@PicturesFoIder, @Variety, @patio11); Dexerto, "Photographer behind legendary Windows XP wallpaper dies aged 84" (Dec 5); Variety, Actors on Actors (Dec 5)
+
+## Local News & Events | sting=local
+// Story 10: State revenues; ski delays; Derry market
+[ava] Story ten, local. New Hampshire's revenues beat forecasts again. The state collected about one hundred fifty-nine million dollars in November, roughly eleven million more than projected and almost eight percent above last year. Business taxes account for about three quarters of the hundred-million-dollar surplus so far this fiscal year.
+[ava] That warm November is costing ski season. McIntyre Ski Area in Manchester now hopes to open December twelfth, and Gunstock pushed its opening to later next week. Cranmore and Wildcat plan to open today, joining Loon, Cannon, Bretton Woods and Waterville Valley.
+[ava] And if you're out this morning, Hyla Brook Estate on Rockingham Road in Derry has a free holiday market until one, with about twenty-five local vendors.
+> source: InDepthNH, "State Revenues Continue Upward Trend for November" (Dec 4); Kevin Landrigan, Union Leader, on X (Dec 3); WMUR, "Warm weather delays opening for some New Hampshire ski areas" (Dec 4); Hyla Brook Estate holiday market listing (AllEvents, Dec 5)
+
+## Uplifting Story | sting=feel
+// Story 11: Generic lenacapavir
+[ava] And finally, story eleven. A twice-a-year shot that is nearly one hundred percent effective at preventing HIV is now reaching Africa at about forty dollars a year, compared with a list price of roughly twenty-eight thousand dollars in the US. The first generic shipments of lenacapavir arrived in Zambia, with Uganda next and Zimbabwe early next year. Indian drugmaker Hetero says it has begun shipping three hundred thousand vials. The Global Fund calls it a major breakthrough and aims to reach three million people within two years.
+> source: BBC News, "Hope for millions as cheaper HIV prevention jab reaches Africa" (Nov 26, updated Dec 3); pharmaphorum, "Hetero begins first shipments of generic HIV drug lenacapavir to Africa" (Nov 27); AP, "Generic HIV prevention drug arrives in Zambia" (Nov 25)
+
+## Close | sting=close
+[ava] That's your ten o'clock update. I'm Ava.
+[andrew] And I'm Andrew. We'll keep an eye on bitcoin through the weekend.
+[ava] Enjoy your Saturday.
