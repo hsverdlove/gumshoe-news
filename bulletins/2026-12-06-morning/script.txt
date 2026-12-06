@@ -1,0 +1,85 @@
+// Gumshoe script format: see README.md
+# title: Sunday Morning, Dec 6
+# description: The Sunday morning bulletin from Gumshoe News Radio for December 6, 2026: Londonderry weather with the full seven-day forecast; Chuck Schumer says he won't seek reelection in 2028, an ICE shooting in San Antonio draws dueling accounts, and Democrats press their Iran-war leverage ahead of Friday's funding deadline; Israel kills the head of Hamas's armed wing, Gadi Eisenkot's deadline to form a government runs out tonight, Bondi Beach marks a year since its Hanukkah massacre, and the hunt for MH370 resumes; bitcoin bounces back above forty-five thousand and a Fed rate decision headlines the week ahead; Standard Chartered takes digital banking offline for security work; a Cambridge AI catches every kidney cancer in a screening trial; Greece battles a cyberattack on its tax portal; your X feed; New Hampshire's right-to-know office gets a nominee and heavy rain is due Monday; and a Tennessee teen who saved his whole family from a fire. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Sunday, December sixth, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Bitcoin had a calmer night, and the Fed is about to have a busy week.
+[ava] First, the weather here in Londonderry, with the seven-day outlook.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 6 at airtime
+
+## US News | sting=us
+// Story 1: Schumer retiring
+[ava] Story one. Senate Democratic leader Chuck Schumer says he will not run for reelection in 2028. The seventy-six-year-old New Yorker told The New York Times it's time to pass the torch, and his office says he'll give a speech later today. The news comes just days after he beat back a challenge from Maryland senator Chris Van Hollen and kept his post as leader for the new Democratic majority that takes over in January.
+[ava] Schumer says he wanted to go out on his own terms and spend his last two years getting things done rather than campaigning. His departure also sidesteps what could have been a tough 2028 primary. Progressives in New York have criticized him as too moderate and too supportive of Israel, while allies point to a career in which he never lost an election.
+> source: CNN, "Chuck Schumer to retire in 2028, ending nearly half-century career in politics" (Dec 6); The New York Times, "Schumer Will Retire in 2028" (Dec 6); Reuters (Dec 6); AP (Dec 6)
+
+// Story 2: San Antonio ICE shooting
+[ava] Story two. In San Antonio, a forty-eight-year-old man is in critical but stable condition after an ICE officer shot him on Friday. Congressman Joaquin Castro and the civil rights group LULAC identified him as Jose Marcos Izaguirre, a Honduran man who family members say has lived in the US for about twenty years. ICE says he ran from a traffic stop. Reuters reports that ICE and San Antonio police accounts differ on some details, and his employer, who says he saw it, told the San Antonio Current the man was shot in the back while running away. That account hasn't been confirmed. ICE and city police are each investigating.
+> source: Reuters, "ICE agent shoots man in Texas, leaving him hospitalized" (Dec 5); Texas Tribune, "Man shot by ICE officers in San Antonio in critical condition" (Dec 5); San Antonio Current (Dec 5); AP (Dec 5)
+
+// Story 3: Iran war funding leverage update
+[ava] And in Washington, the AP reports Democrats now see real leverage over the Iran war. Government funding runs out after Friday, and Republicans need Democratic votes in the Senate. Democrats want to cut off money for offensive operations against Iran, including the port blockade, and in exchange they'd approve some of the money the administration wants to restock munitions. Some Republicans are open to it, but any deal needs President Trump's sign-off, and Democrats concede the administration could try to work around limits.
+> source: AP, "Democrats see new leverage to restrict Trump's war in Iran as a possible government shutdown looms" (Dec 6)
+
+## International | sting=world
+// Story 4: Hamas armed wing chief killed
+[ava] Story four, around the world. Israel says it killed Nafez Sabih, the head of Hamas's armed wing, in an overnight strike on an apartment building in Gaza City. Prime Minister Netanyahu and Defense Minister Israel Katz said no Hamas leader will be immune. Palestinian media report four people were killed. Sabih is the fifth commander of the armed wing killed since the war began in October 2023. Hamas hadn't confirmed it at last word, though a relative told Al Jazeera he was dead. The Hamas-run health ministry counts more than seventy-four thousand dead in Gaza, including more than seventeen hundred since the ceasefire.
+> source: BBC News, "Hamas military chief killed in overnight Gaza strike, says IDF" (Dec 6); Reuters (Dec 6); Al Jazeera (Dec 6)
+
+// Story 5: Eisenkot deadline
+[ava] Also in Israel, opposition leader Gadi Eisenkot has until midnight tonight to put together a government and end Netanyahu's long run as prime minister. As of midday in Israel he was still short of the sixty-one seats he needs, with talks continuing with religious parties and Arab-led parties. Eisenkot has said he's close, and he can ask for a two-week extension.
+> source: AP, "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu" (Dec 6); EconoTimes (Dec 5); Siasat (Dec 6)
+
+// Story 6: Bondi anniversary
+[ava] In Sydney, about fifteen thousand people, including Prime Minister Anthony Albanese, gathered at Bondi Beach for a concert marking one year since a father and son killed sixteen people at a Hanukkah celebration there. Hours before it began, police arrested a thirty-two-year-old man and set up an exclusion zone, without saying why. Albanese said there is always more to do against antisemitism.
+> source: France 24 with AFP, "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack" (Dec 6); CNBC (Dec 6); Reuters (Dec 6)
+
+// Story 7: MH370, Ebola, Gambia
+[ava] A few more. Families of the people aboard Malaysia Airlines flight 370 say the seabed search resumes today, more than twelve years after the plane vanished with two hundred thirty-nine people aboard. Ocean Infinity is working on a no find no fee deal and has about seventy-five hundred square kilometers left to cover. In Congo, the WHO says two workers carrying Ebola supplies were killed in an armed attack, as an outbreak that has now topped twelve thousand cases grinds on. And in Gambia's presidential count, partial results show President Adama Barrow at about half the vote, ahead of Ousainou Darboe, with the tally still running.
+> source: RTE, "Search for long-missing flight MH370 resumes" (Dec 6); Reuters, "Two workers transporting Ebola supplies killed in Congo attack, WHO's Tedros says" (Dec 6); Ebola.help situation update (Dec 4); Dakaractu (Dec 6); 3News (Dec 6)
+
+## Markets | sting=markets
+// Story 8: Crypto and week ahead
+[andrew] Story eight, markets. Crypto steadied overnight. Bitcoin is around forty-five thousand one hundred dollars this morning, after briefly dropping below forty-one thousand on Saturday for the first time since early 2024. Ether is near fourteen hundred. Binance says it will move its cold wallet holdings to fresh addresses and put at least ten million dollars toward post-quantum security, part of a wider industry push after this week's encryption warnings.
+[andrew] Now the week ahead. The big one is the Fed on Wednesday. Futures price in a quarter-point rate hike to four to four and a quarter percent, even after Friday's report showed the economy lost six thousand jobs in November. Chair Kevin Warsh's press conference may matter more than the move. November's CPI follows Thursday. On earnings, Broadcom and Adobe report Wednesday, with Broadcom the key read on AI chip demand after a rough week for Nvidia. Costco reports Thursday, and GameStop, Lululemon and Synopsys report Tuesday. The S&P 500 enters the week at about seventy-two ninety-seven, flat over the last five sessions.
+> source: Coinbase spot prices (retrieved Dec 6, 6:55 a.m. ET); Financial Watch, "Bitcoin Recovers to $43,500 After Fall Below $41,000" (Dec 6); Blockchain Reporter, "Binance Moves Cold Wallets In $10M Quantum Plan" (Dec 6); Yahoo Finance, "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week" (Dec 6); Yardeni QuickTakes, "Economic Week Ahead: December 7-11" (Dec 5)
+
+## Technology | sting=tech
+// Story 9: Standard Chartered outage
+[andrew] Story nine, technology. Standard Chartered pulled its online and mobile banking offline across a long list of markets, including Singapore, Hong Kong, India, Pakistan and Kenya, starting Friday. The bank says it was adding new cybersecurity controls and sent customers to ATMs and branches. It hasn't said what prompted the move or reported any breach. Services in Singapore and India were being restored on Sunday, but customers in some places were still locked out.
+> source: Business Standard, "Standard Chartered begins restoring digital banking after widespread outage" (Dec 6); The Straits Times (Dec 6); CNA (Dec 6); People Daily Kenya (Dec 6)
+
+## Artificial Intelligence | sting=ai
+// Story 10: Cambridge kidney cancer AI
+[andrew] Story ten, artificial intelligence. Researchers at the University of Cambridge say their AI tool found every confirmed kidney cancer in a real-world screening trial of nearly four thousand people in Yorkshire. The tool, called RADAR, reads ordinary low-dose CT scans done without contrast dye, like those already used to screen smokers for lung cancer. It caught all thirteen confirmed cancers. Most early kidney tumors cause no symptoms, and there's no reliable blood test, so the team says this could make wide screening practical. It's one trial with a small number of cancers, published in Nature Health, so bigger studies come next.
+> source: University of Cambridge, "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial" (Dec 2026); BBC News, "Kidney cancer AI detection tool tested by Cambridge experts" (Dec 4)
+
+## Cybersecurity | sting=cyber
+// Story 11: Greece Taxisnet attack
+[andrew] Story eleven, cybersecurity. Greece is fighting a cyberattack on the core computer systems behind its government digital services, including the Taxisnet tax portal used for taxes and pensions. The portal went offline for nearly three hours Saturday for security upgrades. The official leading the response says the attack is still underway and that there's no evidence yet of who is behind it, despite Greek media reports pointing to North Korea. Prime Minister Kyriakos Mitsotakis says it has been contained. Officials say there's no sign so far that personal data was stolen, but they're urging people to change their passwords, and two-factor log in is coming to more state services.
+> source: BBC News, "Greece tax site temporarily taken offline over cyber-attack" (Dec 5); Greek City Times, "Change Your Taxisnet Passwords, Greeks Told After Cyberattack" (Dec 6)
+
+## From Your X Feed | sting=x
+// Story 12: X feed
+[ava] Story twelve, from your X feed. David Heinemeier Hansson, D H H, posted that his two-hundred-dollar-a-month Gemini Ultra plan is worth at least a million dollars to him, because his AI agent now gets more done in a month than four or five programmers would in a year. That's his own estimate. Fittingly, kimmonismus wished Google Gemini a happy third birthday. It launched on December sixth, 2023.
+[ava] Pieter Levels, levelsio, says X engineers using his block list to train anti-spam models found that sixty percent of the replies to his posts were AI spam bots. He says they're now being moved to the hidden spam section and those accounts lose eligibility for payouts. And Pictures Folder shared that actor Manny Pérez, who plays Raul Bautista in Grand Theft Auto Six, nearly turned the part down. He called his nephew to ask what GTA was, and the nephew's excitement talked him into it.
+> source: Harry's X feed, Dec 6 (@dhh, @kimmonismus, @levelsio, @PicturesFoIder)
+
+## Local News & Events | sting=local
+// Story 13: Right-to-know ombudsman; Monday rain
+[ava] Story thirteen, local. Governor Kelly Ayotte has nominated Dennis Hogan, a Nashua Republican and the Hillsborough County register of deeds, to restart the state's right-to-know ombudsman office. That's the office that handles public records disputes without a lawsuit, and it has sat empty since budget cuts in July 2025. The job is now part time with a budget of about thirty thousand dollars. The Executive Council still has to weigh in.
+[ava] For today, it's a good day to get out before the weather turns. WMUR is tracking heavy rain for Monday, so plan for a wet morning commute. And if you want something quiet, there's a candlelit sound bath on Rockingham Road in Londonderry at four this afternoon.
+> source: Concord Monitor, "Ayotte nominates a former county attorney to be the next right-to-know ombudsman" (Dec 5); WMUR, "Tracking heavy rain for Monday" (Dec 6); AllEvents, "Candlelit Soundbath," 3 Rockingham Rd, Londonderry (Dec 6)
+
+## Uplifting Story | sting=feel
+// Story 14: Clarksville teen fire rescue
+[ava] And finally, story fourteen. In Clarksville, Tennessee, an eighteen-year-old Kenwood High School senior named Quentin was in charge of the house the Monday before Thanksgiving while his mom was at the hospital with his younger brother. When his little brother yelled fire, Quentin found the front porch in flames. He pounded on every door and got his seven siblings, his grandmother and the family pets out, then went back to throw two burning chairs off the porch. With his brothers he put out the rest, using whatever they had, including a Christmas popcorn bucket full of water.
+[ava] He suffered serious burns to his hands, arms, a foot and his face and was flown to Vanderbilt, the same hospital where his mother already was. He's recovering at home now and hopes to be back playing soon. His mom says he took charge and saved the family and the house. Quentin says it was just a natural instinct to go save everybody.
+> source: Good News Network, "Tennessee High School Senior Runs Back into Burning Home to Save His Family" (Dec 4); WKRN via ClarksvilleNow, "Kenwood senior severely burned saving 7 siblings, grandmother from fire" (Nov 26); WSMV (Dec 2026)
+
+## Close | sting=close
+[ava] That's your Sunday morning bulletin. Andrew, have a good one.
+[andrew] You too, Ava. Keep an umbrella handy for Monday.
+[ava] I'm Ava. This has been Gumshoe News Radio.
