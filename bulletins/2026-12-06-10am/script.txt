@@ -1,0 +1,83 @@
+// Gumshoe script format: see README.md
+# title: Sunday 10 AM Update, Dec 6
+# description: The Sunday 10 a.m. update from Gumshoe News Radio for December 6, 2026: Londonderry weather through tomorrow; Chuck Schumer speaks at eleven about his retirement, Mike Waltz and CIA Director John Ratcliffe take the stage at the Reagan defense forum, and the College Football Playoff bracket drops at noon; Gadi Eisenkot nears tonight's deadline after Bennett's party breaks up, Hamas confirms its military chief is dead, gunmen kill at least seventy-two people in Nigeria's Plateau state, and Pakistan blames India for the mine attack; bitcoin rebounds near forty-six thousand as the Ethereum Foundation warns about the BN254 curve; a US admiral confirms China fired a weapon from space; DeepMind posts nearly twenty-eight thousand AI-formalized math papers; the FBI widens its warning on AI attack tools; your X feed; a Goffstown deepfake indictment and sleigh rides at a North Conway dairy farm; and a retired Texas teacher who caught donation thieves with AirTags. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Sunday, December sixth, and this is the ten o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Bitcoin had a much better morning, and the crypto world got another security warning to chew on.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 6 at airtime
+
+## US News | sting=us
+// Story 1: Schumer update
+[ava] Story one, an update on Chuck Schumer. The Senate Democratic leader, who announced this morning that he won't run again in 2028, holds a news conference in New York at eleven Eastern. New details since our last bulletin: Reuters reports he pointed to the thirty-eight votes he won to stay leader and the fifty-six-seat majority Democrats take in January as proof he's leaving from strength. He told The New York Times he once pictured dying in the saddle but changed his mind. Alexandria Ocasio-Cortez, often mentioned as a possible candidate for his seat, called his service distinguished and honorable in a statement minutes after the news broke. The AP notes his exit sets up two contests, one for the open New York seat and one to lead Senate Democrats.
+> source: CNN live updates, "Schumer to make speech after announcing plans to retire in 2028" (Dec 6, 8:33 a.m. ET); Reuters, "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT" (Dec 6); NBC News (Dec 6); AP (Dec 6, 9:47 a.m. ET)
+
+// Story 2: Reagan forum - Waltz, Ratcliffe
+[ava] Story two. At the Reagan National Defense Forum in California, Mike Waltz made his first public appearance since being picked as White House press secretary. He said he'll be a blocker and a fighter for President Trump, and that Congress and the United Nations prepared him for the job. Critics have pointed to the Signal group chat episode that cost him the national security adviser post last year. At the same forum, CIA Director John Ratcliffe said Russia is unlikely to end its war on Ukraine this winter, and he praised what he called the president's strategic patience with Iran through economic pressure. He offered few specifics.
+> source: AP, "Mike Waltz vows to be a fighter for Trump as the next press secretary" (Dec 5-6); AP, CIA Director Ratcliffe at the Reagan National Defense Forum (Dec 5-6)
+
+// Story 3: CFP bracket
+[ava] And for sports fans, the College Football Playoff committee unveils its final twelve-team bracket at noon today on ESPN. Georgia, Utah and Indiana won their conference title games. Texas's loss to Georgia could knock the Longhorns out of the top four, and Wake Forest's upset of Miami may shuffle the first-round byes.
+> source: AP, "College Football Playoff is ready to unveil its final 12-team bracket" (Dec 6); ESPN Press Room, "CFP Selection Day ... bracket reveal at noon ET" (Dec 4)
+
+## International | sting=world
+// Story 4: Eisenkot deadline update
+[ava] Story four, around the world. In Israel, Gadi Eisenkot's deadline to form a government runs out at midnight there, which is five o'clock this afternoon our time. What's new: six lawmakers who broke with former prime minister Naftali Bennett have formally joined Eisenkot's Yashar party, leaving Bennett as a party of one. That makes Yashar tied with Netanyahu's Likud as the largest party, at twenty-seven seats each. Israeli media expect Eisenkot to announce a government today, possibly a minority government relying on outside support from Arab-led parties while talks with the ultra-Orthodox United Torah Judaism party continue. Announcing a government doesn't put him in office. He'd still need to win a confidence vote in the Knesset.
+> source: CNN, "Netanyahu rival faces looming deadline to announce new government" (Dec 6, 9:04 a.m. ET); All Israel News (Dec 6); AP (Dec 6); Moneycontrol (Dec 6)
+
+// Story 5: Hamas confirms; Iran spy arrests
+[ava] Also from the region, Hamas has now confirmed that Israel killed the head of its armed wing, Nafez Sabih, in the overnight strike in Gaza City. The AP reports three other senior commanders died with him, and Reuters cites residents and medics who say six people were killed in all, including two children. Separately, Israeli police and the Shin Bet say they arrested six people in their twenties, one of them a soldier, on suspicion of spying for Iran. Investigators say they took tasks from handlers on Telegram, like photographing sites in Eilat, Ashdod and Netanya, in exchange for cryptocurrency.
+> source: AP (Dec 6, 9:47 a.m. ET); Reuters World News Summary (Dec 6); The Jerusalem Post, "Six Israelis, including IDF soldier, arrested on suspicion of spying for Iran" (Dec 6); Israel Hayom (Dec 6)
+
+// Story 6: Nigeria Plateau attacks
+[ava] In Nigeria, Amnesty International says at least seventy-two people were killed in coordinated attacks by gunmen on villages in Plateau state from Thursday through Saturday. A local Berom youth group puts the toll at eighty, with many still missing, and both say more than a thousand homes were destroyed. No group has claimed responsibility. Governor Caleb Mutfwang visited displaced families near Barkin Ladi and said hundreds of armed attackers had come in from neighboring states. The region has a long history of deadly clashes between farmers and herders that often break along religious lines.
+> source: AP via ABC News, "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria" (Dec 6); India Today (Dec 6); The Times Nigeria (Dec 6)
+
+// Story 7: Pakistan blames India
+[ava] And Pakistan is now blaming India for Saturday's deadly attack on the Reko Diq gold and copper mine, where militants killed eight hostages, including an Australian and two South Africans. Interior Minister Mohsin Naqvi said India's spy agency was directly involved and promised to show evidence. The Balochistan Liberation Front claimed the attack, and Barrick has suspended all work at the site. India hadn't responded to the new accusation at last word, but Indian officials had already dismissed earlier claims of Indian proxies as propaganda, saying Pakistan faces an insurgency of its own making.
+> source: AP, "Pakistan accuses Indian spy agency of orchestrating deadly mine attack" (Dec 6); Arab News Pakistan (Dec 6); The Hindu, "India slams Pakistan over 'Indian proxy' link to Balochistan attack" (Dec 6)
+
+## Markets | sting=markets
+// Story 8: Crypto rebound; BN254
+[andrew] Story eight, markets. Stocks are closed, and crypto is having a better Sunday. Bitcoin is near forty-six thousand dollars, up about seven percent in the last twenty-four hours, and ether is around fourteen hundred thirty, up close to nine percent. Elon Musk added some cheerleading, replying true to a post calling bitcoin's math extremely safe.
+[andrew] But there's a new warning on the Ethereum side. The Ethereum Foundation says the BN254 curve, used by the Tornado Cash privacy mixer and other zero-knowledge systems, should now be treated as insecure, even against ordinary computers, not just future quantum ones. It says Ethereum itself and regular wallets aren't affected. Tornado Cash users are told to withdraw calmly over the coming weeks and watch out for fake recovery services. No working attack has been shown publicly.
+> source: Coinbase and CoinGecko spot prices (retrieved Dec 6, 9:50 a.m. ET); U.Today, "Elon Musk Defends Bitcoin's 'Extremely Safe' Math Amid AI Rout" (Dec 6); Ethereum Foundation Blog, "A security warning about the BN254 curve" (Dec 6); Crypto Briefing (Dec 6)
+
+## Technology | sting=tech
+// Story 9: China space weapon
+[andrew] Story nine, technology, and this one's about space. The top US commander in the Pacific, Admiral Samuel Paparo, publicly confirmed that China fired a weapon from orbit for the first time. Reuters reports a Chinese satellite called Shiyan thirty-three hit a ground-launched missile in mid-flight in October, in what Paparo called a brazen test of space-based missile defense. US officials haven't said if the intercept worked. Air Force Secretary Troy Meink said it's the pace that surprised them, not the capability. China's foreign ministry says it opposes weaponizing space. It's a likely boost for the Pentagon's Golden Dome plan, which also calls for interceptors in orbit.
+> source: Ars Technica, "US official: China tested a new kind of space weapon nobody else has" (Dec 5); Reuters, "China's 'brazen' weapon test lifts veil on space warfare, US admiral says" (Dec 5); The New York Times (Dec 5)
+
+## Artificial Intelligence | sting=ai
+// Story 10: DeepMind Formal Papers
+[andrew] Story ten, artificial intelligence. Google DeepMind has quietly posted one of the largest collections of machine-checked math ever. i10X News counted nearly twenty-eight thousand research papers turned into Lean, a language where a computer verifies every step of a proof. Almost all of it was done by Gemini 4 on its own. About eleven hundred papers include a section on results the AI says it disproved. DeepMind warns that its notes shouldn't be read as claims of errors in the papers, because the AI could have mistranslated something. No human reviewed the entries, the authors weren't contacted, and some flagged papers already have newer versions. Think of the flags as leads, not findings.
+> source: i10X News, "DeepMind Formal Papers: Gemini 4 Put 27,939 Papers in Lean, 1,109 With Refutations" (Dec 5); google-deepmind/formal-papers-2026 README on GitHub (Dec 5)
+
+## Cybersecurity | sting=cyber
+// Story 11: FBI ARTEX PSA
+[andrew] Story eleven, cybersecurity. The FBI has widened its warning about hackers using AI attack frameworks. In a public notice late Friday, it said attackers have used these tools since at least October against government, law enforcement and critical infrastructure around the world, with AI agents handling most of a break-in from scanning to data theft. Humans still direct the attacks. The best-known tool, ARTEX, was built for authorized security testing and pulled from GitHub in October, but copies are still out there. The FBI lists warning signs like bursts of rapid scanning, accounts created within seconds and the word artex showing up in logs. It names no victims.
+> source: The Hacker News, "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure" (Dec 5); Cybersecurity News, "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks" (Dec 6); FBI IC3 PSA I-120526-PSA (Dec 5)
+
+## From Your X Feed | sting=x
+// Story 12: X feed
+[ava] Story twelve, from your X feed. Variety shared stories from Sylvester Stallone. He says the producers of Rocky nearly cut the scene where Rocky admits to Adrian he can't beat Apollo Creed. When they said they were out of time and literally pulled the plug on the lights, he said he'd sleep on the set until they gave him one take. The next day the producers called it the best scene in the movie.
+[ava] Pictures Folder posted that the Twitch star Ninja is stepping back from regular streaming to spend more time with his wife and daughter, keeping streams for special occasions. amuse shared a fun fact. In 1948 a teenage Warren Buffett and his friend Don Danly bought a broken 1928 Rolls-Royce from a Baltimore junkyard for three hundred fifty dollars, fixed it up and rented it out for thirty-five dollars a time. And Autoblog reports that the 2027 Mercedes S-Class offers heated seatbelts.
+> source: Harry's X feed, Dec 6 (@Variety, @PicturesFoIder, @amuse, @therealautoblog)
+
+## Local News & Events | sting=local
+// Story 13: Goffstown deepfake; North Conway sleigh rides
+[ava] Story thirteen, local. A Goffstown eighteen-year-old has been indicted on three counts of fraudulent use of deepfakes. The Union Leader reports police say Dominic Masson used AI to alter photos of two high school students and post them to TikTok. He's due in Hillsborough County Superior Court in Manchester on December eighteenth, and his lawyers didn't comment. New Hampshire's deepfake law took effect in 2025, and only a handful of cases have been brought.
+[ava] On a lighter note, North Conway's last working dairy farm, run by the Hussey family, is starting horse-drawn sleigh and wagon rides this winter to help keep its six hundred acres going. Their horses Reese and Vegas are ready for the holidays.
+> source: Union Leader, "Goffstown teen indicted in AI deepfake case" (Dec 6); Union Leader, "Reese takes it slow. Vegas can't wait. Both are ready for the holidays in North Conway" (Dec 6)
+
+## Uplifting Story | sting=feel
+// Story 14: AirTag donation thieves
+[ava] And finally, story fourteen. In North Richland Hills, Texas, retired teacher Kelvin Dilks volunteers with a PTA program that gives free clothes and shoes to students who need them. When the donation bins kept getting broken into, he cut open some stuffed animals, sewed AirTags inside and dropped them in the bins. The next morning they were gone. He followed the signal to a storage unit in nearby Euless, saw two gray minivans unloading bags, and called police. Officers found hundreds of bags of donations and arrested three men on organized crime charges. Dilks washed the recovered shoes himself so they can go to kids in January. As he put it, we've got to take care of our kids.
+> source: WFAA, "Retired North Texas teacher uses AirTags to track down alleged donation thieves" (Nov 30); 9to5Mac (Dec 4); The Dallas Morning News (Dec 2026)
+
+## Close | sting=close
+[ava] That's your ten o'clock update. Andrew, enjoy the rest of your Sunday.
+[andrew] You too, Ava. We'll keep an eye on Jerusalem tonight.
+[ava] I'm Ava. This has been Gumshoe News Radio.
