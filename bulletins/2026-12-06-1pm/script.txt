@@ -1,0 +1,80 @@
+// Gumshoe script format: see README.md
+# title: Sunday 1 PM Update, Dec 6
+# description: The Sunday 1 p.m. update from Gumshoe News Radio for December 6, 2026: Londonderry weather through tomorrow; Chuck Schumer's emotional retirement news conference at the World Trade Center, a tornado tears through Siloam Springs in Arkansas, and the College Football Playoff field is set with Georgia on top; Gadi Eisenkot pushes his government announcement into the evening, a Houthi drone hits Riyadh's Faisaliah Tower, Russian bombs wound dozens in Zaporizhzhia, and cautious hope in Haiti; a quiet Sunday for crypto; GL.iNet admits it opened remote shells on customer routers; Axios reports AI labs told the NSA they could plausibly break encryption; Australia's Monash IVF breach; your X feed; Kearsarge voters save Sutton's elementary school and a Brookline holiday card drive; and new chicks for the world's rarest bird. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Sunday, December sixth, and this is the one o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. We've got a new report on what AI labs told the government about encryption, and a router maker in hot water.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 6 at airtime
+
+## US News | sting=us
+// Story 1: Schumer presser outcome
+[ava] Story one. Chuck Schumer held his news conference at the World Trade Center in Manhattan this morning, and it was an emotional one. Fighting back tears, the seventy-six-year-old Senate Democratic leader said this journey of a lifetime will draw to a close and that he won't run again in 2028. He said he had a serious epiphany after watching friends enjoy retirement, and that there's life after the Senate. He called electing a Democratic president in 2028 his new obsession for his final two years, and said he chose the site because New York's recovery after nine eleven gives him hope the country will move past the Trump era.
+[ava] He'll still serve as majority leader when Democrats take a fifty-six to forty-four majority in January. CNN reports Senators Elizabeth Warren and Chris Van Hollen have backed Alexandria Ocasio-Cortez for his seat if she runs. The New York Times notes the decision follows persistently low poll ratings at home and progressive anger at some of his deals, though Schumer says he wanted to leave on his own terms.
+> source: CBS News, "Sen. Chuck Schumer announces he will not run for reelection in 2028" (Dec 6, 11:35 a.m. ET); CNN live updates (Dec 6, 12:32 p.m. ET); Bloomberg, "Schumer Vows to Fight Trump in Final Years Before 2028 Exit" (Dec 6); The New York Times (Dec 6, 11:17 a.m. ET); Reuters (Dec 6)
+
+// Story 2: Siloam Springs tornado
+[ava] Story two. A tornado tore through Siloam Springs, Arkansas, near the Oklahoma line, just after midnight. Police say it destroyed buildings and caused injuries but no deaths. A bowling alley, stores in a shopping plaza, a bank branch and an affordable housing complex were hit hard, and thousands lost power. Governor Sarah Huckabee Sanders declared a state of emergency. The AP says the same storm system spun up tornado reports in Louisiana and Mississippi this morning, with damaging winds possible later today in the Tennessee Valley and the Southeast.
+> source: Northwest Arkansas Democrat-Gazette, "Tornado slams Siloam Springs; injuries, but no deaths reported" (Dec 6, 11:28 a.m.); AP, "Tornado damages Arkansas city as dangerous storm system pushes across South" (Dec 6, 10:32 a.m. ET); The Watchers (Dec 6)
+
+// Story 3: CFP bracket set
+[ava] And the College Football Playoff field is set. The top four seeds with first-round byes are Georgia, unbeaten Utah, Notre Dame and Wake Forest. Texas drops to fifth after losing to Georgia and hosts Boise State. Tennessee hosts Iowa, Miami hosts Texas Tech, and the surprise of the day was BYU getting the eighth seed and a home game against defending champion Indiana, even though the Hoosiers won the Big Ten. USC and Alabama were the first teams left out. The first round starts December eighteenth.
+> source: NCAA.com, "College Football Playoff bracket, schedule, rankings, seeds" (Dec 6); CBS Sports CFP live updates (Dec 6, 12:44 p.m. ET); NBC Sports, "Georgia earns No. 1 seed, Alabama left out" (Dec 6)
+
+## International | sting=world
+// Story 4: Eisenkot delay
+[ava] Story four, around the world. In Israel, Gadi Eisenkot has pushed back his expected announcement that he's formed a government. It was planned for this afternoon Israel time and is now expected this evening, before his mandate runs out at midnight there, five o'clock our time. Israeli outlets report two holdups. Some lawmakers in his own Yashar party object to the draft exemption deal being offered to the ultra-Orthodox United Torah Judaism party, and the talks with that party aren't finished. United Torah Judaism said this morning it hasn't even discussed cabinet posts yet. Eisenkot has said he'd rather not ask for a two-week extension. If he announces, a confidence vote in the Knesset would follow within about a week.
+> source: JFeed, "Eisenkot Delays Government Announcement" citing Ynet (Dec 6); Sawa News Agency (Dec 6); Reuters via Al-Monitor, "Israel's Eisenkot faces deadline in bid to end Netanyahu era" (Dec 6); AP (Dec 6)
+
+// Story 5: Houthi strike on Faisaliah Tower
+[ava] In Saudi Arabia, the Iran-backed Houthi rebels in Yemen hit the Faisaliah Tower in Riyadh today, one of the capital's best-known skyscrapers. A regional official told the AP it was likely a drone. The Saudi-led coalition said an office tower was struck by a projectile and early reports show no injuries. It's the first confirmed direct hit on the tower, a day after a Houthi spokesman told people to evacuate it and Aramco's headquarters. The coalition has been striking the Houthi-held capital, Sanaa, in return.
+> source: AP via The Hindu, "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels" (Dec 6); Reuters, "Riyadh's Faisaliah Tower struck by drone in Houthi attack" (Dec 6)
+
+// Story 6: Zaporizhzhia; Haiti
+[ava] In Ukraine, Russian guided bombs hit the center of Zaporizhzhia late Saturday, partly collapsing an apartment building and wounding at least twenty-three people, four of them children. Ukrainian officials say Russian attacks across the region over the past day killed five people and wounded about forty.
+[ava] And in Haiti, an AP report finds cautious hope in Port-au-Prince. Police, soldiers, a UN-backed force, Salvadoran troops and a private security firm founded by Erik Prince are pushing gangs out of neighborhoods they've held for years, reopening roads and the main public hospital grounds. Residents say gunfire has eased. But many fear the gangs will slip back once patrols move on, and civilians are still being caught in the crossfire.
+> source: Kyiv Post, "Russian Guided Bomb Attack on Zaporizhzhia Injures at Least 23, Including 4 Children" (Dec 6); Ukrainska Pravda (Dec 6); AP, "Haitians dare to dream of new life as forces sharpen attacks on gangs" (Dec 6)
+
+## Markets | sting=markets
+// Story 7: Crypto quiet afternoon
+[andrew] Story seven, markets. Stocks are closed for the weekend, and stock futures don't open until six this evening. Crypto has held onto this morning's rebound. Bitcoin is around forty-six thousand four hundred dollars, up about three and a half percent from this time yesterday, and ether is near fourteen hundred forty, up close to five percent. Solana is the standout, up about eight percent. Not much has changed since our ten o'clock update.
+> source: CoinGecko and Coinbase spot prices (retrieved Dec 6, 12:50 p.m. ET)
+
+## Technology | sting=tech
+// Story 8: GL.iNet reverse shells
+[andrew] Story eight, technology, and this one matters if you use travel routers. GL.iNet, a popular router maker, now admits that it opened root-level remote connections, called reverse shells, into customer routers while cleaning up after a November breach of its GoodCloud remote management service. Researchers had first flagged those connections as the hackers' work. GL.iNet apologized for not saying so sooner. Researchers at RemoteToHome say the company used the same flaw the attackers did, and that the connections were unencrypted, though they found no sign anyone hijacked them. GL.iNet hasn't said how many devices it accessed or whether owners agreed. The advice is to install the latest firmware, change passwords, and do a clean reinstall if you suspect trouble.
+> source: BleepingComputer, "GL.iNet admits using reverse shells on routers during breach response" (Dec 5); RemoteToHome-io incident findings on GitHub (Dec 2026)
+
+## Artificial Intelligence | sting=ai
+// Story 9: Axios NSA report
+[andrew] Story nine, artificial intelligence. A new Axios report adds to this week's encryption story. It says Anthropic, OpenAI and to a lesser extent Google privately told the NSA this summer that their AI was moving much faster than expected on the math that could help break encryption. The labs haven't broken it, but Axios says they believe they plausibly could with enough computing power, and the administration asked them to pause that work. It's not clear whether they all did. Axios also reports the NSA quietly reviews unreleased models and has slowed or pulled back several. That's one outlet's reporting, not yet confirmed by the companies or the government. Google hasn't commented on its role.
+> source: The Next Web, "AI labs told the NSA they could plausibly break encryption, Axios reports" (Dec 6); Axios (Dec 6)
+
+## Cybersecurity | sting=cyber
+// Story 10: Monash IVF breach
+[andrew] Story ten, cybersecurity. One of Australia's largest fertility providers, Monash IVF, says hackers got in through a website flaw combined with social engineering and copied sensitive patient data. That includes health and treatment details for some patients, plus names, birth dates, government ID and Medicare numbers, and bank details. The company hasn't said how many people are affected. Clinics are running normally, and it says stored embryos, eggs and sperm weren't affected. No ransomware group has claimed it.
+> source: BleepingComputer, "Monash IVF data breach exposes fertility, patient data" (Dec 6); Monash IVF Group statement (Dec 4); Reuters (Dec 3)
+
+## From Your X Feed | sting=x
+// Story 11: X feed
+[ava] Story eleven, from your X feed. Trung Phan posted highlights from the Microsoft Excel World Championship in Las Vegas. Newcomer Zhang Yunyi came back in the final minutes to beat three-time champ Andrew Ngai, an Australian actuary nicknamed The Annihilator, and took home twenty thousand dollars and a wrestling-style belt. The final challenge was to build a working computer inside a spreadsheet and boot a game on it. Zhang says he found the event through an Instagram reel two years ago.
+[ava] SpaceX posted a full-duration static fire of all six engines on Starship forty-three, the ship tracking sites list for Flight sixteen. And Variety reports Violent Night 2 opened to just seven and a half million dollars, while Hunger Games: Sunrise on the Reaping stayed number one at the box office.
+> source: Harry's X feed, Dec 6 (@TrungTPhan, @SpaceX, @Variety); Wisevoter, "China's Zhang Yunyi Wins Excel World Championship" (Dec 5); Starship Desk (Dec 2026)
+
+## Local News & Events | sting=local
+// Story 12: Sutton school vote; Brookline cards
+[ava] Story twelve, local. Voters in the Kearsarge Regional School District overwhelmingly rejected closing Sutton Central School, one thousand four to two hundred twenty-one. It was the first test of a new state law that lets just twenty voters force a districtwide vote on closing a school. Supporters of closing it point to declining enrollment and about two and a half million dollars in needed repairs, and the school board still wants to close it in two years. Parents have sued over the law, and incoming state Senator Rebecca Harned has filed a bill to repeal it.
+[ava] And in Brookline, a second-year event space called The Gathering Grounds held its first holiday card challenge Saturday. Neighbors wrote cards for troops and veterans and got a photo with Santa and Mrs. Claus for their trouble.
+> source: NHPR, "Kearsarge voters overwhelmingly reject effort to close Sutton's elementary school" (Dec 5); Concord Monitor (Dec 5); WMUR, "Brookline event venue holds inaugural holiday card challenge for veterans, troops" (Dec 5)
+
+## Uplifting Story | sting=feel
+// Story 13: Fatu Hiva monarch
+[ava] And finally, story thirteen. On Fatu Hiva, a remote island in French Polynesia's Marquesas chain, conservationists have hand-raised a fourth chick of the Fatu Hiva monarch, the world's most threatened bird. There are now twenty-two of them. In 2024 just sixteen adults were counted, after rats and feral cats drove a ninety-seven percent decline. The chick hatched in August from an egg collected from a wild pair, and it fledged at twenty-two days. The team fed it from early morning to late evening for six weeks. The goal is to release captive-bred birds once the island is safer. As the local bird society put it, each new bird is further hope.
+> source: Good News Network, "New Hope for World's Most Threatened Bird, the Fatu Hiva Monarch, as 4 Chicks Boost the Total to 22" (Dec 5); SOP Manu, LIFE STOP EXTINCTION project
+
+## Close | sting=close
+[ava] That's your one o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. We'll know by five whether Eisenkot says he's done it.
+[ava] I'm Ava. This has been Gumshoe News Radio.
