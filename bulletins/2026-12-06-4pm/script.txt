@@ -1,0 +1,70 @@
+// Gumshoe script format: see README.md
+# title: Sunday 4 PM Update, Dec 6
+# description: The Sunday 4 p.m. update from Gumshoe News Radio for December 6, 2026: Londonderry weather through tomorrow; tornadoes rake Alabama and Georgia, including a confirmed twister across Birmingham; Gadi Eisenkot tells Israel's president he has formed a minority government to replace Benjamin Netanyahu, and Volodymyr Zelensky arrives in Britain; bitcoin's weekend rebound and a quantum-safe bitcoin experiment; OpenSSH quietly changes its default key; Sam Altman on compressing a thousand years of science into one; malware forces South Africa's Transnet to declare force majeure at its container terminals; your X feed; a right-to-know ombudsman nominee and Rick Scott in Dover; and a library book returned 43 years late. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Sunday, December sixth, and this is the four o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Bitcoin is having its best day in a while, and there's a change to a security tool a lot of us use every day.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 6 at airtime
+
+## US News | sting=us
+// Story 1: Southern tornadoes
+[ava] Story one. The storm system that hit Siloam Springs, Arkansas overnight is now producing tornadoes across the Deep South. This afternoon the National Weather Service confirmed a damaging tornado on radar moving across Birmingham, Alabama, from the southwest side through the northeast, with a debris signature over Midfield and trees down near Rickwood Field. Another confirmed tornado damaged at least one home near Wilsonville in Shelby County, and there were tornadoes reported in Marshall County and in Mississippi, where a mobile home resident was hurt. As of mid-afternoon no deaths had been reported. Tornado watches now stretch into north Georgia, including metro Atlanta, until six this evening, and the line is moving east.
+[ava] Closer to home, that same system brings rain and strong gusts to New England tonight and tomorrow. The National Weather Service has a wind advisory for coastal Rockingham County from four tomorrow morning, so secure anything loose outside.
+> source: MLQ.ai storm live updates citing NWS Birmingham and the Storm Prediction Center (Dec 6, 3:21 p.m. ET); The New York Times, "The South Braces for More Tornadoes" (Dec 6); NWS Gray, Maine wind advisory (Dec 6, 12:19 p.m. ET)
+
+## International | sting=world
+// Story 2: Eisenkot forms government
+[ava] Story two, and the big one from overseas. In Israel, Gadi Eisenkot has told President Isaac Herzog that he has formed a government, with a few hours to spare before tonight's deadline. If the Knesset approves it in the coming days, it ends Benjamin Netanyahu's time as prime minister. Herzog's office confirmed the call.
+[ava] It would be a minority government. The Jewish Telegraphic Agency reports forty-seven lawmakers are committed to backing it, against forty-six in Netanyahu's bloc, so Eisenkot will depend on support from Arab parties outside the coalition. Talks with the ultra-Orthodox United Torah Judaism party didn't come together. Eisenkot called it an emergency government and said he'll keep trying to broaden it. Yair Lapid congratulated him. Finance Minister Bezalel Smotrich called it a disastrous government that relies on Israel's enemies. Minority governments are rare in Israel and tend to be fragile, so the confidence vote is the next thing to watch.
+> source: Jewish Telegraphic Agency, "Eisenkot announces he has a coalition, can oust Netanyahu" (Dec 6); JNS, "Eisenkot tells President Herzog he has formed government" (Dec 6); Bloomberg (Dec 6)
+
+// Story 3: Zelensky in Britain
+[ava] Ukraine's president, Volodymyr Zelensky, landed in Britain today for a two-day visit. Defence Secretary Wes Streeting met him at RAF Brize Norton, where they toured the aircraft used to train Ukrainian pilots alongside Canada and the US. Tomorrow he meets Prime Minister Andy Burnham at Downing Street and attends a summit on Crimea in London with more than seventy delegations. Zelensky also said the first Gripen fighter jets will join Ukraine's air defense around the new year.
+> source: The Independent, "Zelensky arrives in UK for visit aimed at strengthening cooperation" (Dec 6); Reuters (Dec 6); @visegrad24 post quoting Zelensky (Dec 6)
+
+## Markets | sting=markets
+// Story 4: Crypto rally and quantum-safe bitcoin
+[andrew] Story four, markets. Stock futures open at six tonight. In crypto, the rebound has picked up speed. Bitcoin is around forty-six thousand seven hundred dollars, up about eight percent from this time yesterday after touching forty-seven thousand two hundred. Ether is near fourteen hundred fifty, up about ten percent. Traders are calling it a short squeeze after last week's plunge on quantum and AI encryption fears, so it's a relief rally, not an all-clear.
+[andrew] On that same worry, Espresso Systems, a startup backed by a16z and Sequoia, published a method it calls Practical Quantum Safe Bitcoin. It says holders can lock coins against future quantum attacks today, with no network upgrade, and spend them in about twenty seconds on a laptop. The company says that mystery transaction developers spotted this week was its test. It's unaudited research, and Espresso itself says a proper Bitcoin upgrade is still the long-term fix.
+> source: Coinbase Exchange 24-hour stats and spot prices (retrieved Dec 6, 3:55 p.m. ET); Decrypt, "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today" (Dec 6); Bitcoin Magazine (Dec 6)
+
+## Technology | sting=tech
+// Story 5: OpenSSH default key change
+[andrew] Story five, technology. OpenSSH, the tool behind nearly every secure login to servers, has changed the default key it creates. On December third the developers switched ssh-keygen from Ed25519 to ECDSA on the NIST P-384 curve, alongside new hybrid signatures that add a post-quantum algorithm. The commit gave no reason, which has fed speculation given this week's encryption news. Nothing changes for existing keys, and the version Apple ships on Macs hasn't picked it up yet. One catch reported by developers is that some cloud services, AWS among them, don't accept P-384 keys yet.
+> source: ideaXecution, "OpenSSH defaults to P-384" (Dec 2026); DEV Community, "OpenSSH Drops It for ECDSA P-384 Keys" (Dec 2026); OpenSSH commit 5b63da2
+
+## Artificial Intelligence | sting=ai
+// Story 6: Altman a16z
+[andrew] Story six, artificial intelligence. OpenAI's Sam Altman told the a16z podcast, released today, that we're on the eve of the singularity. He described fleets of up to ten thousand AI agents working together and said AI could eventually squeeze anywhere from a century to a thousand years of scientific progress into a single year. The catch, he said, is computing power and data center capacity, plus how fast society can absorb the changes. It's a forecast, not a result, and skeptics note Altman's company has a strong interest in that build-out.
+> source: a16z podcast, "Sam Altman: We're on the Eve of the Singularity" (Dec 6); Crypto Briefing (Dec 6); TokenPost (Dec 6)
+
+## Cybersecurity | sting=cyber
+// Story 7: Transnet malware
+[andrew] Story seven, cybersecurity. South Africa's state logistics company Transnet declared force majeure today after malware was found Friday in the system that runs its container terminals. It shut that system down as a precaution, disrupting all five of its container terminals, including Cape Town and Durban. Transnet says the threat is contained, no company data was taken, and it's restoring systems, with refrigerated containers first. The privately run Durban Gateway Terminal wasn't hit. It adds to a port backlog that was already expected to last into January.
+> source: IOL, "Transnet cyber attack shuts down five container terminals" (Dec 6); Moneyweb (Dec 6); MyBroadband (Dec 6)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Variety posted the Los Angeles Film Critics Association awards as they rolled out today. Andrew Scott for Elsinore and Jeon De-yeon for Possible Love shared best lead performance, and Sophie Okonedo and Tao Okamato took the supporting prizes.
+[ava] The account interesting all posted that Roscoe's House of Chicken and Waffles, the Los Angeles soul food spot loved by Snoop Dogg and President Obama, has suspended operations at all six locations after fifty-one years. KTLA confirms the company calls it a suspension until further notice.
+[ava] And astrophotographer Andrew McCarthy shared a four K video of a supernova shockwave rippling through space, shot from his backyard telescope.
+> source: Harry's X feed, Dec 6 (@Variety, @interesting_aIl, @AJamesMcCarthy); Variety LAFCA winners (Dec 6); KTLA, "Roscoe's House of Chicken 'N Waffles shutting down all restaurant locations" (Dec 5)
+
+## Local News & Events | sting=local
+// Story 9: Ombudsman nominee; Rick Scott in Dover
+[ava] Story nine, local. Governor Kelly Ayotte has nominated Dennis Hogan, a Nashua Republican, Hillsborough County Register of Deeds and former county attorney, to revive the state's right-to-know ombudsman office. It has sat empty since budget cuts in July 2025 cut its funding from about one hundred seventy thousand dollars to under thirty thousand. Supporters of the cuts said the caseload didn't justify a full-time lawyer. Some Democrats plan bills to restore funding. The Executive Council still has to act on the nomination.
+[ava] And Florida Senator Rick Scott visited the New Hampshire Federation of Republican Women in Dover. He told WMUR he hasn't decided on a 2028 run, admitted Republicans didn't have a good November, and praised retiring Senator Jeanne Shaheen as about the best Democrat to work with.
+> source: Concord Monitor, "Ayotte nominates a former county attorney to be the next right-to-know ombudsman" (Dec 5); WMUR, "Florida Sen. Rick Scott addresses 2028 presidential speculation during Dover visit" (Dec 5)
+
+## Uplifting Story | sting=feel
+// Story 10: Burlington library book
+[ava] And finally, story ten, from just down the road in Burlington, Massachusetts. A novel called The Crimson Capsule, due back at the public library on May fifth, 1983, turned up in the book drop this week, wrapped in paper with a confession. The patron apologized for all the agony and police resources wasted in the search, explained, I am a slow reader, and wrote that after so many years on the run with the hot breath of Johnny Law on my neck, I can run no more. The library is fine-free, and it replied that it forgave this patron long ago but didn't forget, adding, it feels nice to be able to sleep again.
+> source: WCVB, "Library book returned 43 years late: I apologize for the agony" (Dec 2026); NewsNation (Dec 6); Scripps News (Dec 6)
+
+## Close | sting=close
+[ava] That's your four o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch for the Knesset vote date on Eisenkot's government, and those storms heading our way tonight.
+[ava] I'm Ava. This has been Gumshoe News Radio.
