@@ -1,0 +1,80 @@
+// Gumshoe script format: see README.md
+# title: Monday Morning, Dec 7
+# description: The Monday morning bulletin from Gumshoe News Radio for December 7, 2026: Londonderry weather with the full seven-day forecast; the Southern tornado outbreak moves east after an EF3 in Arkansas, the nation marks eighty-five years since Pearl Harbor as one of the last Navajo Code Talkers dies, and opening statements in the Buffalo supermarket gunman's federal death penalty trial; Gadi Eisenkot's confidence vote slips to Thursday at the earliest, Volodymyr Zelensky meets Andy Burnham in London; Taiwan stocks plunge five percent as Nvidia reviews its shipments there, ahead of a Fed week with a rate hike expected Wednesday; Samsung nears a fifteen billion dollar deal for data-center cooling maker Modexus; the NSA weighs security clearances for AI researchers working on encryption; a cyberattack halts LG Energy Solution's battery plants and Microsoft warns of an exploited Exchange flaw; your X feed; a wind advisory on the Seacoast, Londonderry's school budget and firefighters rallying around a Nashua lieutenant's daughter; and a San Francisco choir's viral take on a five-hundred-year-old Indian song. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Monday, December seventh, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. It's Fed week, and the first big move of the day came out of Taiwan overnight.
+[ava] First, the weather here in Londonderry, with the full week ahead.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 7 at airtime
+
+## US News | sting=us
+// Story 1: Storm outbreak moves east
+[ava] Story one. The storm system that spun up tornadoes across the South all weekend pushed through Georgia, the Carolinas and the Mid-Atlantic overnight. The weather service rated the Siloam Springs, Arkansas tornado an EF3. Police there say twenty-five to thirty people were taken for treatment and more than two hundred buildings were destroyed or damaged, and no deaths have been reported. In Alabama a tornado tore roofs off homes in Tuskegee and hit the city's police department, with no injuries reported, and Macon County schools are closed today. Since Friday at least twenty-seven tornadoes have been reported across the South. This morning the severe risk is limited to coastal Georgia and the eastern Carolinas, and the wind moves north into New England.
+> source: AP via NBC News, "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south" (Dec 7); The Weather Channel, "Severe threat lingers in South after Arkansas EF3 tornado" (Dec 7, 5:52 a.m. ET); WSFA via Nacionale, Macon County schools closed (Dec 6)
+
+// Story 2: Pearl Harbor 85 and Thomas Begay
+[ava] Today is the eighty-fifth anniversary of the attack on Pearl Harbor, and it comes as the country loses another living link to that war. Thomas Begay, one of the last surviving Navajo Code Talkers, died Sunday at his home in Albuquerque. He was about one hundred and one. Begay was among roughly four hundred Navajo men the Marines trained to send messages in a code built on the Navajo language, which Japanese forces never broke. He landed on Iwo Jima with the second wave and later fought in Korea. His son said he was always proud of the Code Talkers and their legacy.
+> source: AP, "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died" (Dec 7); NPR (Dec 7); AP Top US News (Dec 7)
+
+// Story 3: Buffalo trial
+[ava] And in Buffalo, opening statements are scheduled today in the federal death penalty trial of Payton Gendron, who killed ten Black people at a Tops supermarket in 2022. He is already serving life without parole on state charges. If convicted on the federal counts, the jury decides between death and life, and it has to be unanimous. All twelve jurors are white, which has drawn criticism. The former DA who prosecuted the state case says that reflects a federal jury pool drawn from eight mostly rural counties.
+> source: WGRZ, "Jury seated in federal death penalty trial of Buffalo Tops mass shooter Payton Gendron" (Nov 25); AP, "New York grocery store gunman faces federal death penalty trial" (Dec 7)
+
+## International | sting=world
+// Story 4: Eisenkot vote delayed
+[ava] Story four, around the world. In Israel, Gadi Eisenkot's new government won't face its confidence vote before Thursday at the earliest, according to Kan, Ynet and Channel twelve. Two reasons are being reported. His bloc is still negotiating with the ultra-Orthodox party United Torah Judaism. And some lawmakers in Eisenkot's own Yashar party are uneasy about a government that leans on Arab or ultra-Orthodox votes, and may resign their seats instead of voting. The legal clock hasn't started yet, because the Knesset speaker still has to formally notify the chamber. Outgoing Defense Minister Israel Katz accused Eisenkot of rushing to block a possible strike on Iran. Eisenkot's party called that a lie and said he backs action when security demands it.
+> source: Israel.com newsroom, citing Kan, Ynet and Channel 12 (Dec 7); The Times of Israel, "Eisenkot announced he formed a government. What happens now?" (Dec 7); AP (Dec 7)
+
+// Story 5: Zelensky in London; Gambia
+[ava] Volodymyr Zelensky meets Prime Minister Andy Burnham at Downing Street today, then joins the Crimea Platform summit in London. Ukraine's commander in chief Mykhailo Drapatyi says the front has stabilized and Kyiv has no reason to make concessions. CIA Director John Ratcliffe told a defense forum he doesn't expect Vladimir Putin to consider a negotiated end to the war before spring.
+> source: The Guardian, "Ukraine war briefing: Zelenskyy looks to strengthen cooperation with UK ahead of meeting with Burnham" (Dec 7); RFE/RL (Dec 7)
+
+## Markets | sting=markets
+// Story 6: Markets in depth
+[andrew] Story six, markets. Start in Taiwan. The Taiex fell more than five percent, its fourth-biggest point drop ever, and TSMC lost about five percent. The trigger was Nvidia saying it is reviewing certain shipments of controlled AI products in Taiwan for compliance with US export rules. That follows Friday's news that Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Some Taiwanese analysts say it's about export compliance, not weaker AI demand, and server makers Compal and Asus denied any broad halt in shipments.
+[andrew] Here, Nvidia is down about three and a half percent in early trading after an almost eight percent drop Friday. As of about five thirty, Dow futures were up about a quarter of a percent, S&P 500 futures flat, and Nasdaq 100 futures down about a third of a percent. Friday the S&P 500 fell about one and a half percent to seventy-two ninety-seven, the Nasdaq lost about two and a half percent and the Dow fell about three quarters of a percent.
+[andrew] Overseas, Japan's Nikkei and South Korea's Kospi fell, while Hong Kong edged higher. Europe is roughly flat. Chipmakers are lower there, and Danish wind turbine maker Vestas plunged about fifteen percent after a blade broke off at a Dutch offshore wind farm. The ten-year Treasury yield is about five point oh three percent and the two-year about four point eight one. US crude is up about one percent near eighty-four dollars a barrel, with Brent near ninety-two seventy. Gold is down slightly near thirty-seven ninety. Bitcoin kept climbing overnight to around forty-seven thousand five hundred, and ether is near fourteen seventy-five.
+[andrew] Also new this morning, Nasdaq and NYSE Arca started trading twenty-three hours a day, five days a week, last night, the biggest change to US trading hours in decades. The week's main event is the Fed on Wednesday, where markets price a quarter-point rate hike. President Trump renewed his call for a giant cut on Sunday, saying there is no real inflation. An AP fact check notes inflation has been ticking up with oil prices. November CPI comes Thursday, and Broadcom and Adobe report Wednesday. Today it's New York Fed inflation expectations at eleven and Toll Brothers after the close.
+> source: Focus Taiwan/CNA, "Taiex posts 4th steepest daily fall amid U.S. chip export concerns" (Dec 7); Bloomberg via Moneycontrol, "Taiwan stocks tumble 5% as Nvidia reviews chip shipments" (Dec 7); Liberty Times Net (Dec 7); Reuters, "S&P, Dow futures drift as investors reassess AI trade before Fed meet" (Dec 7, 5:25 a.m. ET); Benzinga premarket (Dec 7, 5:06 a.m. ET); Reuters, European shares (Dec 7); Coinbase spot prices (retrieved Dec 7, 6:55 a.m. ET); AP Fact Focus on Trump's rate-cut demand (Dec 7)
+
+## Technology | sting=tech
+// Story 7: Samsung Modexus
+[andrew] Story seven, technology. Samsung is nearing a deal to buy Modexus Solutions, the Wisconsin company that until last month was called Modine, for about fifteen billion dollars in cash, Bloomberg reports. Modexus makes chillers and air handlers that keep AI data centers cool, and its data center sales nearly doubled last quarter. It would be the largest overseas takeover ever by a South Korean company. Nothing is signed, and a Samsung official said the company couldn't confirm talks. One skeptical note: Nvidia has said its next AI racks can run on warm water with no chillers at all, and the price works out to roughly thirty-one times expected earnings. Modexus shares are up more than fifty percent before the open.
+> source: Bloomberg, "Samsung's Pricey Modexus Deal Shows Heated AI Cooling Race" (Dec 7); Tech Times, "Samsung Said to Near $15 Billion Modine Deal at 31 Times EBITDA" (Dec 7); The Korea Herald (Dec 6); Benzinga premarket (Dec 7)
+
+## Artificial Intelligence | sting=ai
+// Story 8: NSA clearances
+[andrew] Story eight, artificial intelligence. Reuters reports the NSA is considering requiring security clearances for researchers at private companies who use AI on sensitive encryption work, and expecting advance notice before major code-breaking findings go public. It follows last week's disclosures that AI labs were making faster than expected progress on math that could weaken encryption. Google, OpenAI and An-thropic have already paused or limited that research at the agency's request. Supporters say early notice gives defenders time to patch. Critics, including some AI researchers and Congressman Thomas Massie, argue it could let the government sit on weaknesses or slow American research while rivals keep going. It would be the toughest limit on cryptography research since the crypto wars of the nineteen nineties. Nothing has been decided.
+> source: Reuters, "US NSA weighing restrictions on AI-powered cryptography work" (Dec 6); Crypto Briefing, "NSA weighs security clearances for AI researchers working on encryption" (Dec 6); Bloomberg (Dec 7)
+
+## Cybersecurity | sting=cyber
+// Story 9: LG Energy Solution; Exchange zero-day
+[andrew] Story nine, cybersecurity. South Korea's LG Energy Solution, one of the world's biggest EV battery makers, halted production at all fifteen of its plants worldwide, including in the US, Poland, Canada and China, after detecting a cyberattack early Sunday. It shut its network down as a precaution, and seven plants were back running by Monday afternoon in Korea. The company thinks a data breach is unlikely. Separately, LG CNS, which runs the group's IT, found signs of intrusion in virtual desktops used by several affiliates. Korea's science ministry is investigating, including whether it was ransomware.
+[andrew] And if you run Exchange in-house, Microsoft says attackers are exploiting a new flaw in Outlook Web Access. A crafted email can run code in a user's browser and let an attacker read mail or send it as that user. There's no patch yet, only a mitigation, so make sure it's turned on. Exchange Online isn't affected.
+> source: The Korea Times, "LG Energy Solution suspends global production after cyberattack" (Dec 7); Yonhap (Dec 7); SecurityWeek, "Microsoft Warns of Exploited Exchange Zero-Day" (Dec 7); gHacks (Dec 7)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Variety posted the first trailer for Spider-Man: Beyond the Spider-Verse, the final chapter of the animated trilogy, with Miles Morales trying to save his father. It hits theaters June eighteenth, 2027. Variety is also live-tracking Golden Globe nominations, which are announced at seven fifty-five this morning.
+[ava] Autoblog had the story of a one hundred thousand dollar Rivian delivery van brought back to life with a thirty-eight dollar battery from a hardware store.
+[ava] And the account interesting all reminded everyone that Muhammad Ali's daughter Laila Ali went against her father's early doubts and retired undefeated, twenty-four and oh with twenty-one knockouts.
+> source: Harry's X feed, Dec 7 (@Variety, @therealautoblog, @interesting_aIl); Variety, "Spider-Man: Beyond the Spider-Verse Trailer" (Dec 7); Variety, "Golden Globes Nominations 2027" (Dec 7)
+
+## Local News & Events | sting=local
+// Story 11: Wind advisory, Londonderry budget, firefighters
+[ava] Story eleven, local. The wind advisory for coastal Rockingham County has been extended until one o'clock tomorrow morning, and it now covers coastal York County too, so expect strong gusts on the Seacoast all day.
+[ava] In Londonderry, the proposed school budget for next year would top one hundred million dollars for the first time, at one hundred point three million, up about five and a half percent. Rising employee health care costs are the biggest driver, at three point three million dollars. Voters get their first look at the deliberative session February fifth and vote March ninth. The town's next budget workshop is Thursday at six.
+[ava] And in Rochester on Saturday, firefighters from Nashua, Dover, Rochester and Somersworth lined the glass at the ice arena for Camdyn Lambert, the daughter of Nashua Fire Lieutenant Jason Lambert, in her first hockey game since her father died last month.
+> source: NWS Gray, Maine wind advisory (Dec 7, 6:49 a.m. ET); Londonderry Times via Patch, "School Budget Could Top $100M" (Dec 7); WMUR, "Firefighters show support for late colleague's daughter at first game since his passing" (Dec 6)
+
+## Uplifting Story | sting=feel
+// Story 12: Chanticleer
+[ava] And finally, story twelve. A video of Chanticleer, the Grammy-winning all-male choir from San Francisco, has passed four million views on YouTube. Eleven singers in tuxedos perform Brahmam Okkate, a five-hundred-year-old song by the South Indian poet Annamacharya, inside a thousand-year-old church in Switzerland. Tenor Vineel Garisa Mahal, the group's first singer of Indian descent, arranged it from a song his mother taught him the meaning of, and the group rehearsed about forty hours to get the Telugu and the sliding notes right. The title means the supreme reality is one. Mahal says the best compliment he's heard is that listeners felt part of something bigger.
+> source: AP, "American choir's rendition of 500-year-old Indian song in Swiss church racks up 4M views on YouTube" (Dec 6); Boston Globe (Dec 6)
+
+## Close | sting=close
+[ava] That's your Monday morning bulletin. Andrew, thanks.
+[andrew] Thanks, Ava. Watch Nvidia and the chip stocks at the open, and Samsung's possible deal announcement this week.
+[ava] I'm Ava. This has been Gumshoe News Radio.
