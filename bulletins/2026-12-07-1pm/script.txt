@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Monday 1 PM Update, Dec 7
+# description: The Monday 1 PM update from Gumshoe News Radio for December 7, 2026: Londonderry weather for the next 24 hours; the Supreme Court hears the Washington parents' case and a deadly rowhouse fire in Allentown; Russian strikes overnight across Ukraine and a record-size UN aid appeal; stocks slide further at midday as Nvidia and chipmakers drop and the Brighthouse buyout collapses; The New York Times buys Letterboxd; Senator Elissa Slotkin calls for a pause on frontier AI; NRG Energy's customer data theft and a server breach that knocked Japanese hit games offline; your X feed with the new Simpsons movie title; New Hampshire solar grants for lower-income families and Londonderry news; and otters make a comeback in Wales. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's one o'clock on Monday, December seventh, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. The selling on Wall Street has picked up since this morning, and chip stocks are leading it again.
+[ava] We'll get the numbers in a moment. First, Londonderry weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 7 at airtime
+
+## US News | sting=us
+// Story 1: SCOTUS argument update
+[ava] Story one, an update from the Supreme Court. The justices heard arguments this morning in the Washington state case we previewed earlier. The question is only whether parents can sue over laws that let licensed youth shelters notify a state agency instead of parents when a runaway teen is seeking gender transition care. CBS News reports the two sides don't even agree on what the laws require. The parents and the Trump administration say the rules cut parents out and could encourage kids to run away. Washington says the parents' fears are speculative, and that in more than three years no licensed shelter has ever contacted the state about a runaway seeking that kind of care. A ruling is expected by the end of June.
+> source: CBS News, "Supreme Court weighs laws for runaway youth" (Dec 7, 12:23 p.m. ET); Reuters, "US Supreme Court hears parental dispute over care for transgender runaways" (Dec 7)
+
+// Story 2: Allentown fire
+[ava] In Pennsylvania, two people were killed and six others hurt, including a firefighter, when a four-alarm fire tore through rowhouses on Saint John Street in Allentown shortly after three this morning. A man and a woman were pulled out but died at the hospital. The fire spread to at least six homes, and more than forty people are displaced. The Red Cross has opened a shelter, and the cause is under investigation.
+> source: USA TODAY, "2 dead after 4-alarm fire tears through Pennsylvania rowhomes" (Dec 7); NBC10 Philadelphia (Dec 7); WFMZ (Dec 7)
+
+## International | sting=world
+// Story 3: Russian strikes on Ukraine
+[ava] Story three, around the world. Russia launched one hundred fourteen attack drones at Ukraine overnight, and Ukraine's air force says eighty-eight were shot down. At least four people were killed and dozens hurt across several regions. In Izium in the Kharkiv region, police say guided bombs killed two women and injured eighteen people, six of them children.
+> source: ZMINA, "Four killed and at least 36 injured in Russian strikes overnight on 7 December" (Dec 7); Kyiv Post, "Russian Bombs Kill 2 in Izyum, Injure 18, Including Children" (Dec 7); RFI Ukrainian service citing the Ukrainian Air Force (Dec 7)
+
+// Story 4: UN aid appeal
+[ava] The United Nations and its partners launched a thirty-seven billion dollar appeal today for humanitarian aid in 2027. It aims to reach one hundred forty-eight million people in forty-one countries, thirteen million more than this year, and the price tag is up four billion dollars. The biggest single request is four point six billion for the Palestinian territories, followed by Sudan, Syria and Ukraine. The UN points to Ebola in Africa and El Nino weather as rising threats. Relief chief Tom Fletcher says the last two years were dominated by funding cuts, and the UN says thirty-one million people in severe need got no aid this year, so the appeal is a target, not money in hand.
+> source: UN News via Global Issues, "Humanitarians seek $37 billion for aid operations in 2027" (Dec 7); Reuters, "UN raises 2027 aid appeal to $37 billion as Ebola, El Nino fuel needs" (Dec 7); OCHA, Global Humanitarian Overview 2027
+
+## Markets | sting=markets
+// Story 5: Midday markets
+[andrew] Story five, markets at midday. The losses have deepened since the open. As of about twelve forty, the S&P 500 is down about one point two percent near seventy-two oh nine, the Nasdaq is down about one point eight percent and the Dow is down about seven tenths of a percent. Small caps are off almost one and a half percent. The VIX fear gauge is near twenty-four.
+[andrew] Nvidia is the most heavily traded stock in the market, down more than six percent near a hundred thirty dollars, ahead of Jensen Huang's classified hearing before the House Intelligence Committee on Thursday. Micron fell more than eight percent early after a Bernstein downgrade, and SanDisk was down about eleven percent. Consumer cyclicals are the worst sector, down almost five percent, with Tesla still down about eleven percent after the SpaceX talks ended.
+[andrew] One big loser that isn't about AI: Brighthouse Financial is down about twenty percent. The life insurer walked away from its four point one billion dollar sale to Aquarian Capital, saying the buyer couldn't produce binding financing by Sunday's deadline. The seventy dollar a share offer is gone, though Brighthouse says it's still looking for a buyer.
+[andrew] On the plus side, Meta is up almost three percent after launching its Muse AI agent in the European Union. And not everyone is bearish. Morgan Stanley's Mike Wilson says this is his most bullish view on US stocks since April, and he expects stocks to climb once the Fed meeting clears up uncertainty. The ten-year Treasury yield is about five point oh two percent, US crude is near eighty-two dollars, gold is near thirty-seven seventy-five, and bitcoin has bounced to about forty-seven thousand four hundred. Toll Brothers reports after the close, and the Fed decision comes Wednesday.
+> source: MetaCap market data (Dec 7, 12:43 p.m. ET); Reuters via Schwab, "Nasdaq, S&P 500 slip as AI growth worries mount; Tesla tumbles" (Dec 7); MLQ.ai (Dec 7, 9:48 a.m. ET); WSJ, "Brighthouse Stock Slumps as $4.1 Billion Sale Falls Apart" (Dec 7); Benzinga (Dec 7); Investing.com via Yahoo Finance, "Morgan Stanley holds most bullish view on stocks since April" (Dec 7); Coinbase spot price (retrieved Dec 7, 12:44 p.m. ET)
+
+## Technology | sting=tech
+// Story 6: NYT buys Letterboxd
+[andrew] Story six, technology. The New York Times Company is buying Letterboxd, the social network where people log, rate and review the movies they watch, for three hundred thirty million dollars in cash. Letterboxd has thirty-five million members, more than half of them under thirty-five, up from about three million in early 2021. It will stay free with its paid tiers, and keep running from Auckland, New Zealand, under its founders. It's the Times' biggest deal since it paid five hundred fifty million for The Athletic in 2022, and the Times reports the price is about twenty-two times Letterboxd's expected earnings this year. A24, Sony and Netflix were also reported to be interested. The deal should close early next year.
+> source: The New York Times Company press release (Dec 7); The New York Times, "New York Times Co. to Buy Letterboxd for $330 Million" (Dec 7); TechCrunch (Dec 7); TheWrap (Dec 7); The Verge (Dec 7)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Slotkin AI plan
+[andrew] Story seven, artificial intelligence. Michigan Senator Elissa Slotkin told TIME she wants an immediate pause on three things: development of the most advanced AI models, construction of new data centers until states put safeguards in place, and exports of top US AI chips to China. Her plan would also create an independent agency to test models before release, a joint committee of Congress modeled on the old atomic energy committee, an AI bill of rights that includes the right to reach a human instead of a chatbot, and a tax of up to ten percent of AI companies' revenue to help workers who lose their jobs. Supporters say voluntary pledges haven't kept up. But TIME notes it isn't the Democratic consensus. Some in her own party worry strict rules would slow the US against China, and the White House has pushed for rapid AI development, so the plan faces long odds for now.
+> source: TIME, "Senator Elissa Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China" (Dec 7); IBTimes UK, "Senator Elissa Slotkin Wants AI Firms To Pay up to 10% of Revenue" (Dec 7)
+
+## Cybersecurity | sting=cyber
+// Story 8: NRG, NHN Techorus / Cygames
+[andrew] Story eight, cybersecurity. Houston-based NRG Energy, which sells power to about eight million customers under names like Reliant, Direct Energy, Green Mountain Energy and Vivint, has told regulators that hackers stole customer and prospective customer data, including names, addresses and dates of birth. NRG says power plants and service weren't affected, and it has no evidence financial data was taken. The LockBit ransomware gang had listed NRG's Direct Energy unit on its leak site and is threatening to publish data on December fifteenth, though it hasn't shown proof, and NRG hasn't said the two are connected. NRG's stock is down almost three percent.
+[andrew] And in Japan, several of Cygames' biggest mobile titles, including Granblue Fantasy and Uma Musume Pretty Derby, went offline for emergency maintenance today. Their server provider NHN Techorus found signs of unauthorized access to a management server in its data center. It's part of the same NHN group as NHN Cloud, whose Korean AI data center breach we covered this morning, though no link between the two incidents has been reported.
+> source: SecurityWeek, "US Power Giant NRG Reveals Customer Data Theft" (Dec 7); Reuters, "NRG Energy discloses data breach affecting customers" (Dec 4); Seeking Alpha via MetaCap (Dec 7); Game*Spark (Dec 7); AUTOMATON (Dec 7); Otaku Mantra (Dec 7)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety reports the second Simpsons movie finally has a title: The Simpsons versus The Future, The Movie. The first teaser spoofs Avengers Doomsday, with Homer as Captain America, and it opens in theaters September third next year.
+[ava] Autoblog posted on how Honda knocked Toyota off the top of Consumer Reports' reliability rankings, the first time Honda has held the number one spot.
+[ava] And SpaceX posted that a Falcon 9 from California finished deploying thirty-two OneWeb internet satellites this morning, the first batch of Eutelsat's next-generation fleet, for a rival to its own Starlink.
+> source: Harry's X feed, Dec 7 (@Variety, @therealautoblog, @SpaceX); TheWrap, "The Simpsons vs. The Future: The Movie" (Dec 7); Consumer Reports, "Who Makes the Most Reliable New Cars?" (Dec 3); Reuters, "Eutelsat sends first batch of upgraded OneWeb satellites to space" (Dec 7)
+
+## Local News & Events | sting=local
+// Story 10: NH solar grants, Londonderry
+[ava] Story ten, local. New Hampshire's Department of Energy has opened a five hundred thousand dollar grant round for community solar projects that directly serve low and moderate income households. Each project has to benefit at least five residential customers, and the savings can come as bill credits, lower rent or cash. It follows the state's first project of this kind, a solar farm on the closed Jaffrey landfill that came online last month and offsets electric bills for two hundred fifty families. Proposals are due January seventeenth.
+[ava] In Londonderry, the Londonderry Times reports that State Representative Kristine Perez faces a simple assault charge over a confrontation at the Republican Committee booth at Old Home Day more than three months ago. The complaint was filed by the man who was recording the conversation. Perez declined to comment, and she's due in Derry District Court on December twenty-second.
+[ava] And for families with little ones, Leach Library's Growing Up Wild nature program for ages three to seven is Monday the fourteenth at four o'clock. Registration is required.
+> source: Concord Monitor, "State solar grants offered to help bolster low-income households" (Dec 7), via News USA Today; Londonderry Times via Patch Londonderry AM (Dec 7); Eagle-Tribune calendar via Patch (Dec 7)
+
+## Uplifting Story | sting=feel
+// Story 11: Welsh otters
+[ava] And finally, story eleven. Otters are back across Wales. Fifty years ago the first national survey found signs of them at only about one in five sites. The newest survey from Natural Resources Wales checked more than a thousand sites and found otter signs at ninety-three percent. On the River Taff, where there was no trace of them in 1977, signs turned up at ninety-one percent of sites. Researchers credit legal protection, cleaner rivers and bans on toxic chemicals like PCBs. Otters are shy and mostly come out at night, so you may never see one, but they're almost everywhere again.
+> source: BBC News, "Otters make 'remarkable' return to rivers after 50 years" (Dec 7); Deeside.com (Dec 7); Wales Online (Dec 7)
+
+## Close | sting=close
+[ava] That's your one o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch whether the chip stocks can find a floor into the close.
+[ava] I'm Ava. This has been Gumshoe News Radio.
