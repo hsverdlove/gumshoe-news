@@ -1,0 +1,72 @@
+// Gumshoe script format: see README.md
+# title: Monday 10 AM Update, Dec 7
+# description: The Monday 10 AM update from Gumshoe News Radio for December 7, 2026: Londonderry weather for the next 24 hours; a big week at the Supreme Court, Friday's government funding deadline, and visas for the families of New York crash and collapse victims; Ukraine moves to end tens of thousands of draft deferments; stocks open lower as Nvidia slides again; Tesla and SpaceX call off their merger talks; a bipartisan House draft on frontier AI safety; hackers break into a South Korean national AI data center through a GPU driver flaw; your X feed with the Golden Globe nominations; New Hampshire's minimum wage and Londonderry's legal budget; and a ferry crew that turned around in a storm for a baby. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Monday, December seventh, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Stocks just opened, and the biggest mover so far is Tesla.
+[ava] We'll get there. First, Londonderry weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 7 at airtime
+
+## US News | sting=us
+// Story 1: Supreme Court week
+[ava] Story one. The Supreme Court is back on the bench this morning for four arguments in three days. Today the justices hear whether parents have standing to challenge Washington state laws that may let runaway teens get gender transition services without their parents' consent. The parents' groups say the law cuts them out of their children's care. The state says the plaintiffs haven't shown they've been harmed. Tomorrow it's Arizona's requirement that voters show proof of citizenship when they register, and on Wednesday the administration's practice of deporting people to countries not named in their removal orders, plus a religious freedom case from Ohio over a prayer group in a private home.
+> source: SCOTUSblog, "A new addition to the oral argument docket" (Dec 7); Supreme Court of the United States calendar (Dec 7)
+
+// Story 2: Funding deadline
+[ava] On Capitol Hill, the government is funded only through this Friday at midnight. Semafor reports some lawmakers have floated a year-end package that would tie government funding to the annual defense bill and other priorities. Nothing has been agreed, and a short-term extension is still possible.
+> source: Semafor (Dec 7); governmentshutdowntracker.com, funding through Dec. 11 under P.L. 119-103
+
+// Story 3: Mamdani visas
+[ava] And in New York, Mayor Zohran Mamdani says he called President Trump on Sunday and the president agreed to grant visas so relatives of the people killed in last month's Flatbush building collapse can come to the US. A visa was also approved for the son and family of Liang Jie Cai, a forty-two-year-old chef from China who died after being attacked by teens in the subway. Mamdani thanked the president for both decisions. The White House hasn't released its own statement on the visas.
+> source: ABC7 New York, "Visas approved for son, family of chef killed in Brooklyn, families of building collapse" (Dec 7); Fox News (Dec 7)
+
+## International | sting=world
+// Story 4: Ukraine deferments
+[ava] Story four, around the world. Ukraine will start cancelling draft deferments for tens of thousands of workers on December fifteenth. Prime Minister Serhii Koretskyi says the system of reserving workers at critical companies has gotten out of control, while soldiers at the front have served three to five years without relief. Media, culture and sports are among the sectors losing protection, while defense, energy, health care and utilities keep priority. Critics in Ukraine warn the change could drain skilled workers from the economy, and officials have talked openly about using what they call soft pressure to fill the ranks.
+> source: IntelliNews, "Ukraine to strip tens of thousands of workers of draft exemptions from December 15" (Dec 7); Euromaidan Press (Dec 6); Ukrainian News Agency (Dec 6)
+
+## Markets | sting=markets
+// Story 5: Markets at the open
+[andrew] Story five, markets. About fifteen minutes into trading, the S&P 500 is down about eight tenths of a percent near seventy-two thirty-eight and the Nasdaq is down about one and a half percent. The Dow is roughly flat. Nvidia is down about eight percent, adding to Friday's slide, as it reviews some shipments in Taiwan for export compliance. Other chipmakers including AMD and Micron were down more than five percent before the open. An-thropic shares slipped about five percent in premarket trading after a seven-day winning streak, while Meta and Alphabet were higher. Modexus is up about thirty-five percent on the Samsung takeover report.
+[andrew] The VIX fear gauge is around twenty-two and a half. The ten-year Treasury yield is about five point oh two percent, US crude is near eighty-three dollars, gold is near thirty-seven ninety, and bitcoin is around forty-six thousand three hundred. The Fed starts its two-day meeting tomorrow, with a quarter-point hike widely expected Wednesday.
+> source: MetaCap market data (Dec 7, 9:42 a.m. ET); Investopedia, "Stock Market Today: Nasdaq, S&P 500 Futures Slide as Nvidia Leads Chip Stock Sell-Off, Tesla Plunges" (Dec 7); Coinbase spot price (retrieved Dec 7, 9:55 a.m. ET)
+
+## Technology | sting=tech
+// Story 6: Tesla SpaceX
+[andrew] Story six, technology. Tesla and SpaceX have called off their merger talks. In filings this morning both companies said special board committees couldn't agree on terms, including valuation, and Tesla dissolved its committee and dismissed its advisers. The deal would have combined SpaceX's rockets, satellites and AI data centers with Tesla's cars, robots and energy business, in a transaction worth trillions. Elon Musk had argued in October that combining them made sense, and the two already share a chip manufacturing project called Terafab. TechCrunch notes a merger might have forced Tesla to sell its China operations because of SpaceX's defense contracts. Tesla shares are down about twelve percent in early trading, and SpaceX is little changed.
+> source: TechCrunch, "Tesla, SpaceX call off merger over disagreements on valuation" (Dec 7); The New York Times, "Tesla and SpaceX Abandon Merger Talks" (Dec 7); Bloomberg (Dec 7); MetaCap market data (Dec 7, 9:42 a.m. ET)
+
+## Artificial Intelligence | sting=ai
+// Story 7: SAFE AI Act
+[andrew] Story seven, artificial intelligence. A bipartisan bill from Representatives Sara Jacobs, Celeste Maloy and Don Beyer is drawing fire from developers of open-weight AI models. Their discussion draft of the SAFE AI Act runs more than a hundred pages and would require safety frameworks, independent evaluations and liability for the most powerful AI systems. Supporters say frontier models now carry risks that voluntary pledges can't handle. Open-model developers argue the rules would treat publicly released model weights like a dangerous product and hand an edge to the biggest closed labs. It's a draft for comment, not a bill on the floor.
+> source: Office of Rep. Don Beyer, "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation" (Dec 2); X News summary of open-weight developer criticism (Dec 7)
+
+## Cybersecurity | sting=cyber
+// Story 8: NHN Cloud
+[andrew] Story eight, cybersecurity. South Korea's NHN Cloud says an attacker broke into the national AI data center it runs in Gwangju by exploiting a flaw in an Nvidia GPU driver. The intruder got into a container environment, planted malicious code and reached a hypervisor, the software that runs many virtual servers on one machine. Some customer servers showed traffic to outside addresses, but the company says no leak of personal information has been confirmed. The first attempt was November twenty-ninth. It comes a day after the attack that shut down LG Energy Solution's plants. If you run GPU workloads in shared or container setups, it's a good week to check your driver versions.
+> source: Seoul Economic Daily, "NHN Cloud's Gwangju Data Center Hacked; No Data Leak Confirmed" (Dec 7); The Elec (Dec 7); Dataconomy (Dec 7)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety has the Golden Globe nominations, announced this morning. Christopher Nolan's The Odyssey leads the films with nine, followed by The Invite with seven. On the TV side the second season of Beef leads with five. Variety also points out Tom Cruise is nominated for Digger, his first nomination since he gave back his three Globes in 2021. Nikki Glaser hosts again on January tenth.
+[ava] Trung Phan shared the Costco social media team's answer to Pantone's 2027 color of the year, Aqua Splash, with five Costco colors of its own, including one called sample paper.
+[ava] And How Things Work posted a Guinness World Records clip of the longest melody ever played by a model train.
+> source: Harry's X feed, Dec 7 (@Variety, @TrungTPhan, @HowThingsWork_); AP, "Golden Globes: See full list of nominees for the 2027 show" (Dec 7); NME (Dec 7)
+
+## Local News & Events | sting=local
+// Story 10: NH minimum wage, Londonderry legal budget
+[ava] Story ten, local. New Hampshire's minimum wage will stay at seven twenty-five an hour in 2027, still the lowest in New England. State law ties it to the federal rate, and tipped workers get at least three twenty-seven. Supporters of a raise say the new Democratic majorities could revisit it, while opponents say most New Hampshire employers already pay well above the minimum.
+[ava] In Londonderry, the proposed town budget for next year would more than double the legal services line, from two hundred thousand dollars to four hundred twenty thousand. Town records show legal spending has topped its budget every year since 2021, reaching more than three hundred sixty-nine thousand last year. The council's next joint budget workshop is Thursday at six.
+> source: Seacoastonline/USA TODAY Network, "What will NH minimum wage be in 2027? It's not changing from 2026" (Dec 7); Dailywise, "Londonderry Town Council Tackles FY2028 Budget" (Dec 7); Londonderry Times via Patch (Dec 7)
+
+## Uplifting Story | sting=feel
+// Story 11: Ferry crew
+[ava] And finally, story eleven. Good News Network is sharing a story from Washington state's San Juan Islands. Late on the night before Thanksgiving, a baby named Smith, born at just twenty-three weeks and home only since October, had his oxygen levels dropping from a virus. High winds had grounded every medical helicopter and plane, and the water was too rough for smaller boats. So a Washington State ferry that had already made its last run turned around and came back to Friday Harbor. An island ambulance drove on board, and a paramedic cared for Smith all the way to Seattle Children's Hospital. His mom says he's getting better, just in time for his first birthday this month.
+> source: KIRO 7, "Washington State Ferry makes special trip to rush baby to Seattle Children's Hospital" (Nov 27); FOX 13 Seattle (Nov 28); Good News Network (Dec 7)
+
+## Close | sting=close
+[ava] That's your ten o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch Tesla and the chip stocks through the morning.
+[ava] I'm Ava. This has been Gumshoe News Radio.
