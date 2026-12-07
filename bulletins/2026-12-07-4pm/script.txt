@@ -1,0 +1,78 @@
+// Gumshoe script format: see README.md
+# title: Monday 4 PM Update, Dec 7
+# description: The Monday 4 PM update from Gumshoe News Radio for December 7, 2026: Londonderry weather for the next 24 hours; Congress strikes a deal on aviation safety after the 2025 midair collision near Washington, and Guardians closer Emmanuel Clase is convicted in the pitch-rigging case; French billionaire Vincent Bollore is slapped on his way into his corruption trial, China opens its biggest air show, and floods swamp tents in Gaza; stocks close lower as Nvidia and Tesla drag on the market ahead of the Fed; New Hampshire reviews Apple Watch's always-listening features; Nvidia, Microsoft and OpenAI back a plan to make AI agents work together; DoorDash's breach tops 270 million email addresses and Nestle investigates an 80 million dollar ransom demand; your X feed with Dune Part Three in Paris and Stonehenge weddings; New Hampshire storm prep and record runs by two Granite State seniors; and London cabbies give sick kids a Christmas lights tour. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's four o'clock on Monday, December seventh, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. The closing bell just rang on another down day, and I'll have the final numbers shortly.
+[ava] First, Londonderry weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 7 at airtime
+
+## US News | sting=us
+// Story 1: ROTOR Act deal
+[ava] Story one. Nearly two years after an American Airlines jet and an Army Black Hawk helicopter collided near Reagan National Airport, killing sixty-seven people, congressional leaders from both parties announced a deal today on aviation safety. Aircraft already required to broadcast their position would also have to carry equipment that shows pilots where nearby traffic is, known as ADS-B In, by the end of 2031. Smaller private planes could use portable receivers. The deal also narrows the military's exemption for flying without broadcasting its position, keeping it only for special missions, and orders a nationwide review of helicopter routes near airports. It blends the Senate's ROTOR Act, which passed unanimously last year, with the House's ALERT Act. The NTSB had recommended this kind of equipment after its investigation. The final bill is expected to ride in the big year-end spending package.
+> source: AP, "Congress ready to vote on aviation safety reforms to prevent another DC midair collision" (Dec 7); AVweb, "Congress Reaches Deal On ROTOR Act, Expanding ADS-B In Requirements" (Dec 7); POLITICO (Dec 7); Senate Commerce Committee release (Dec 7)
+
+// Story 2: Clase verdict
+[ava] In Brooklyn, a federal jury convicted Cleveland Guardians closer Emmanuel Clase on all four counts in the pitch-rigging case. Prosecutors said he deliberately threw eighteen pitches out of the strike zone over three seasons so gamblers could win bets on balls and strikes, and that bettors won at least four hundred thousand dollars. Teammate Luis Ortiz was acquitted of the rigging charges but convicted of conspiring to launder money. They're the first Major League players found guilty of crimes tied to sports betting. Clase's lawyer says he'll pursue every avenue of relief, and Ortiz's lawyer says the jury rejected the claim that he ever threw a rigged pitch. Sentencing hasn't been scheduled, and baseball could add its own penalties, up to a lifetime ban.
+> source: AP, "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy" (Dec 7); CBS Sports, "Emmanuel Clase found guilty on all counts in pitch-rigging case" (Dec 7); Courthouse News Service (Dec 7)
+
+## International | sting=world
+// Story 3: Bollore trial
+[ava] Story three, around the world. In Paris, French media billionaire Vincent Bollore was slapped in the face as he walked into court for his corruption trial. AFP says a white-haired man struck him, called him a thief and was led away by police. Bollore, who is seventy-four, is accused of bribing Togo's president between 2009 and 2011 by providing discounted campaign communications in exchange for contracts at the port of Lome. He denies wrongdoing and faces up to ten years in prison if convicted. The trial is drawing extra attention because critics accuse his CNews channel of tilting coverage to the right ahead of next year's French presidential election, while the channel says it defends free expression.
+> source: AFP, "Man slaps French billionaire Bollore before Togo port graft trial" (Dec 7); Reuters, "French billionaire Bollore slapped on entering court as corruption trial begins" (Dec 7)
+
+// Story 4: Zhuhai air show; Gaza floods
+[ava] China's biggest air show opened in Zhuhai, with stealth fighters, drones and robotics on display, and Reuters reports US Air Force officials were among the visitors. China's state planemaker COMAC announced orders for two hundred ten of its C919 jets, mostly from Chinese leasing companies, plus up to forty smaller regional jets. No foreign airlines were on the list, and COMAC has delivered only about fifteen C919s this year, held back in part by US export limits on engines.
+[ava] And in Gaza, local authorities say torrential rain and wind over the past week have flooded or damaged more than one hundred thousand tents sheltering displaced Palestinians, affecting over two hundred twenty thousand people. Those figures come from Gaza's Hamas-run authorities and haven't been independently verified.
+> source: Reuters, "China touts new era of military capability at air show as US officers look on" (Dec 7); Air Journal, "Zhuhai Airshow: Comac announces orders for up to 210 C919s and 40 C909s" (Dec 7); Reuters World News Summary via Devdiscourse (Dec 7)
+
+## Markets | sting=markets
+// Story 5: Closing markets
+[andrew] Story five, markets at the close. It was a second straight day of selling, and losses held steady through the afternoon. In the final minutes, the S&P 500 was down about one point one percent near seventy-two eighteen, the Nasdaq was down about one and a half percent near twenty-three thousand eight hundred fifteen, and the Dow was down about seven tenths of a percent, or roughly three hundred seventy points, near fifty thousand three hundred ninety. Small caps fell about one point eight percent. Decliners beat advancers about three to one, and the VIX fear gauge finished the day near twenty-three.
+[andrew] Nvidia was again the most heavily traded stock, ending down almost six percent near a hundred thirty-one dollars. Investors are still digesting its delayed quarterly filing and the internal investigation tied to Jensen Huang, and the filing is due by Wednesday. Micron lost almost seven percent and Sandisk was near ninety-one dollars. Tesla ended down about ten percent near three hundred seventy after the SpaceX merger talks collapsed, which helped make consumer cyclicals the worst sector, off almost six percent. Brighthouse Financial lost about eighteen percent after its buyout fell apart. On the upside, Modexus jumped more than thirty percent on the report that Samsung is close to buying it.
+[andrew] The ten-year Treasury yield slipped to about five percent. US crude fell more than two percent to about eighty-one dollars and gold was up about half a percent near thirty-eight hundred dollars. Bitcoin is near forty-seven thousand six hundred fifty.
+[andrew] The big drivers this week are the Fed, which is widely expected to raise rates a quarter point on Wednesday, and the November consumer price report on Thursday. Not everyone sees the pullback as the start of something worse. Wells Fargo's Darrell Cronk told CNBC the S&P can still climb to between eighty-two hundred and eighty-four hundred by the end of next year. After the bell, Toll Brothers reports its fiscal fourth quarter, with analysts looking for about four dollars eighty-seven a share on about three and a half billion dollars in revenue.
+> source: MetaCap market data (Dec 7, 3:59 p.m. ET); MetaCap quotes for TSLA and MU (Dec 7, 3:55-3:57 p.m. ET, delayed); Motley Fool, "Stock Market Today, Dec. 7" (Dec 7); Reuters, "Morning Bid: Market that almost never sleeps" (Dec 7); CNBC, "Wells Fargo says the S&P 500 should climb for another year" (Dec 7); Benzinga and Zacks Toll Brothers previews (Dec 4-7); Coinbase spot price (retrieved Dec 7, 4:00 p.m. ET)
+
+## Technology | sting=tech
+// Story 6: NH reviews Apple Watch listening features
+[andrew] Story six, technology, with a New Hampshire angle. The state Justice Department's Data Privacy Unit has contacted Apple about two new Apple Watch features called Live Rewind and Siri Recap. Live Rewind turns the last fifteen seconds of nearby speech into text, and Siri Recap summarizes conversations through the day. 404 Media tested them and found the watch picked up strangers talking in a cafe and part of a phone call in another room. New Hampshire generally requires everyone in a conversation to consent before it's intercepted, though the state hasn't named a specific law. Apple says both features are opt-in, raw audio is deleted after processing, and users are told to follow local laws. The features are still in beta for the newest watches, with no public release date.
+> source: 404 Media, "State Attorneys General Are Looking Into Apple Watch's Always Listening AI Features" (Dec 7); AppleInsider, "NH scrutinizing consent issues surrounding always-listening Apple Watch AI feature" (Dec 7); The Verge (Dec 7)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Interoperable Context
+[andrew] Story seven, artificial intelligence. OpenAI, Nvidia, Microsoft and Notion are backing a new pledge called Interoperable Context. The idea is that the skills, plugins and instructions you give one AI agent should carry over to another, so people and businesses can switch agents without teaching them everything again. The companies say they'll adopt and extend existing standards, like the Model Context Protocol, and build new ones together where none exist. It's a commitment for now, not a finished product.
+> source: The Verge, "Nvidia, Microsoft, and OpenAI team up to connect AI agents" (Dec 7); Bloomberg, "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful" (Dec 7); Reuters (Dec 7)
+
+## Cybersecurity | sting=cyber
+// Story 8: DoorDash, Nestle, Azure, LGES
+[andrew] Story eight, cybersecurity. The breach notification site Have I Been Pwned now lists nearly two hundred seventy-four million email addresses from last month's DoorDash breach. TechCrunch reports the stolen data includes names, phone numbers and delivery addresses. DoorDash says the hackers used AI tools to get in through a flaw it has since patched, and it has notified affected users, though it hasn't said whether it disputes that count. If you use DoorDash, watch for phishing that mentions your orders or address.
+[andrew] Swiss food giant Nestle says it's investigating a possible cybersecurity incident after a group called Emperador reportedly demanded eighty million dollars in bitcoin or Monero not to leak internal data. Nestle says operations are normal. The same group was blamed for last month's attack on cement maker Holcim.
+[andrew] And US federal agencies faced a deadline today to fix a Microsoft Azure API Management flaw that attackers used to steal credentials, including at Norwegian energy companies. Microsoft has already patched it, but customers should rotate any secrets that may have been exposed. In an update to this morning's story, Bloomberg reports about half of LG Energy Solution's plants have restarted after its cyberattack.
+> source: TechCrunch, "DoorDash data breach leaks over 273M users' addresses" (Dec 7); Reuters, "DoorDash linked to breach involving 274 million email addresses" (Dec 7); Bloomberg via Decrypt, "Nestle Probes Breach as Hackers Demand $80 Million" (Dec 7); BleepingComputer, "CISA warns of Microsoft Azure vulnerability exploited in attacks" (Dec 7); The Verge citing Bloomberg on LG Energy Solution (Dec 7)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety has been posting photos from the Paris premiere of Dune Part Three at the Grand Rex, with Timothee Chalamet, Zendaya and director Denis Villeneuve. The film opens in the US on December eighteenth.
+[ava] Interesting All posted that couples will be able to legally marry inside the stone circle at Stonehenge for the first time next year. English Heritage confirms just four dates, in May, July, August and September, for up to thirty guests, at about twelve thousand five hundred pounds plus tax. Bookings open on New Year's Day.
+[ava] And Autoblog posted that Subaru has given the Forester Wilderness better fuel economy.
+> source: Harry's X feed, Dec 7 (@Variety, @interesting_aIl, @therealautoblog); CNN, "Couples to get married at Stonehenge for first time in 2027" (Dec 7); Wikipedia, Dune: Part Three release dates
+
+## Local News & Events | sting=local
+// Story 10: storm prep, XC runners, menorah
+[ava] Story ten, local. With rain and wind moving across New Hampshire today, Eversource and Unitil say crews are staffed and ready for outages. They suggest charging your phones, keeping a kit with a flashlight, water, canned food and blankets, and storing water ahead of time if you're on a well. If you run a generator, never connect it so it's fed by the utility and the generator at the same time. And call 911 if you see a downed line.
+[ava] Two Granite State seniors made history at Nike Cross Nationals in Portland, Oregon, over the weekend. Hopkinton's Maddy Lane, a Harvard commit, finished seventh, the second-best finish ever by a New Hampshire girl. Exeter's Lexi Paterna, headed to Wake Forest, was sixteenth, the fifth-best ever, and earned All-American honors.
+[ava] And in Concord, the menorah at the State House is lit for Hanukkah, continuing a thirty-five year tradition led by Rabbi Levi Krinsky of Chabad of New Hampshire.
+> source: WMUR, "Power companies prepare for possible outages as Impact weather moves across NH" (Dec 7); New Hampshire Union Leader, "Hopkinton's Lane, Exeter's Paterna post historic NH finishes at Nike Cross Nationals" (Dec 7); Portsmouth Herald (Dec 5); WMUR, "Menorah lighting at New Hampshire State House continues 35-year tradition" (Dec 6)
+
+## Uplifting Story | sting=feel
+// Story 11: London cabbies
+[ava] And finally, story eleven. In London, twenty-eight black cab drivers volunteered to turn their taxis into festive sleighs, wrapped in tinsel and lights with an antler or two, and took young patients from Great Ormond Street Hospital and their families on a tour of the city's Christmas lights. The convoy rolled down Regent Street and past the London Eye, giving kids who've spent a lot of time in hospital a chance to enjoy the season outside its walls.
+> source: Good News Network, "London Cabbies Volunteer To Take Sick Children On Tour Of The City's Christmas Lights," via Spirit of Change (Dec 7)
+
+## Close | sting=close
+[ava] That's your four o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch Toll Brothers tonight and Nvidia's filing deadline on Wednesday, the same day as the Fed.
+[ava] I'm Ava. This has been Gumshoe News Radio.
