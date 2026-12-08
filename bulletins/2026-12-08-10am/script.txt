@@ -1,0 +1,80 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 10 AM Update, Dec 8
+# description: The Tuesday 10 AM update from Gumshoe News Radio for December 8, 2026: Londonderry weather for the next 24 hours; Alexandria Ocasio-Cortez says she'll run for Senate in 2028, a House report accuses intelligence agencies of downplaying Havana Syndrome, and 31 people are charged in an alleged Obamacare enrollment scheme; Germany gets its first far-right state premier since World War II and Iran shuts down for a day to save fuel; stocks open higher as chips rebound while Nvidia's filing deadline looms; the EU puts Amazon and Microsoft's clouds under its gatekeeper rules; Microsoft asks Congress for power to halt dangerous AI releases; Fortra revokes every Cobalt Strike license and Australia Post loses data on five million customers; your X feed with Andrew Garfield and Kai Cenat; New Hampshire conservation officers join an ICE program, the Music Hall goes dark for renovations and a candy cane hunt in Londonderry; and farmers who brought in an injured firefighter's harvest. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Tuesday, December eighth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Stocks are open and the chipmakers are bouncing back, at least for now.
+[ava] We'll get to that. First, Londonderry weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 8 at airtime
+
+## US News | sting=us
+// Story 1: AOC Senate run
+[ava] Story one. Alexandria Ocasio-Cortez is running for the Senate. In a video and an email to supporters this morning, the New York congresswoman said she's declaring her intention to run in 2028 for the seat Chuck Schumer is giving up, and that she won't take a single measure of support for granted. That means she's passing on a presidential run. The New York Times calls her the early favorite. A Siena poll out today found New Yorkers split on her, with forty-one percent favorable and forty percent unfavorable. Her decision also reshapes the Democratic presidential race, leaving the progressive lane that Bernie Sanders built open and giving more moderate candidates a better shot at those voters.
+> source: AP, "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run" (Dec 8); The New York Times, "Alexandria Ocasio-Cortez Will Run for Senate in 2028, Forgoing a Presidential Bid" (Dec 8); CNN (Dec 8)
+
+// Story 2: Havana Syndrome report
+[ava] Story two. The Republican-led House Intelligence Committee released a report this morning accusing US intelligence agencies of spending years playing down Havana Syndrome, the mysterious brain symptoms reported by more than fourteen hundred US officials since 2016. The report says agency doctors pushed outside specialists not to call the cases brain injuries, and that a National Institutes of Health study finding no significant differences was flawed and that some patients were pressured into joining it. NIH Director Jay Bhattacharya says the findings call that research into question, and the agency will review its studies from 2018 to 2022. The CIA says it gave the committee extraordinary access and that nothing matters more to its leaders than officers' health. Intelligence assessments in 2023 and 2025 concluded that a foreign adversary was very unlikely to be responsible, though those assessments were later rescinded. Former CIA officer Marc Polymeropoulos, who says he was hit in Moscow in 2017, called the report vindication.
+> source: CBS News, "Lawmakers allege federal agencies downplayed medical symptoms of 'Havana Syndrome'" (Dec 8); House Permanent Select Committee on Intelligence release (Dec 8); Miami Herald (Dec 8)
+
+// Story 3: ACA fraud indictment
+[ava] And Vice President JD Vance has announced charges against thirty-one people in what the Justice Department calls a seven hundred thirty million dollar Obamacare enrollment scheme. Prosecutors in Missouri say the defendants, thirty from Venezuela and one from Colombia, used stolen identities to get insurance broker licenses and then signed up about five hundred thirty-six thousand fake or unwitting people for subsidized plans. The seven hundred thirty million is what the Treasury paid out in premiums. AP reports Vance said the defendants themselves earned about nine million dollars in commissions, spent in part on Ferraris and racehorses. Sixteen have been arrested. An indictment is only an accusation, and the defendants are presumed innocent.
+> source: US Department of Justice, "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme" (Dec 7); AP via Boston Globe, "Obamacare fraud scheme helped some foreign nationals buy Ferraris and racehorses, Vance says" (Dec 7)
+
+## International | sting=world
+// Story 4: AfD premier
+[ava] Story four, around the world. For the first time since the Nazi era, a far-right politician is leading a German state government. Ulrich Siegmund of the AfD was elected and sworn in as premier of Saxony-Anhalt this morning, with five votes from outside his party. Greens and Left Party lawmakers walked out before the swearing-in, Social Democrats turned their backs, and a false fire alarm briefly cleared much of the chamber. The AfD won the state election in September but fell short of a majority. Supporters hailed it as a historic milestone, while the state's domestic intelligence agency classifies the local AfD chapter as right-wing extremist.
+> source: dpa international, "Germany's first far-right state premier takes office since Nazi era" (Dec 8); tagesschau (Dec 8)
+
+// Story 5: Iran holiday
+[ava] Iran has declared tomorrow a nationwide public holiday to save energy. A government spokeswoman cited both the flu and the need to conserve fuel, as officials warn of big natural gas shortfalls this winter. AFP reports the shortage is worse because of the war that began in February, which damaged gas facilities, and the US naval blockade choking off Iran's fuel revenue. Treasury Secretary Scott Bessent said in remarks posted by the White House that the closure shows Iran's economy is collapsing.
+> source: AFP via The Straits Times, "Iran declares Dec 9 a public holiday to conserve fuel" (Dec 8); Bloomberg, "Iran Declares National Holiday to Save Fuel Under US Blockade" (Dec 8)
+
+## Markets | sting=markets
+// Story 6: The open
+[andrew] Story six, markets at the open. Stocks are higher in the first half hour. As of about nine fifty-three, the S&P 500 was up about six tenths of a percent at seventy-two sixty-eight, the Nasdaq up about one percent at twenty-four thousand seventy-six, and the Dow up about four tenths at fifty thousand six hundred. Small caps are slightly lower, and more stocks are falling than rising, so this is a narrow rally led by tech.
+[andrew] Chipmakers are doing the heavy lifting, and Meta and Microsoft are each up about one percent. Nvidia is up less than one percent. Semafor reports some Nvidia directors would rather delay the company's late quarterly report again than rush it out by tomorrow's deadline, while its finance team still plans to file on time. Nvidia declined to comment, and missing the deadline could complicate its stock buybacks. Tesla is down about three percent more after Monday's plunge.
+[andrew] Charter is up about ten percent, adding to Monday's six and a half percent jump after its CEO said Starlink isn't hurting it yet. SailPoint is up about twelve percent after its results this morning. Toll Brothers was down nearly seven percent before the open after last night's earnings miss. AutoZone beat forecasts with first-quarter earnings of thirty-seven fifty-one a share and same-store sales up three point seven percent.
+[andrew] The ten-year Treasury yield is just under five percent at four point nine nine. US crude is near eighty-one fifty, Brent near eighty-nine sixty, and gold about thirty-eight hundred. Bitcoin is around forty-seven and a half thousand. The Fed's decision comes tomorrow afternoon, with a quarter-point hike widely expected, and consumer prices come Thursday. Synopsys, Lululemon and Casey's report after the close.
+> source: MetaCap market data (as of Dec 8, 9:53 a.m. ET, delayed); Yahoo Finance live, "Dow, S&P 500, Nasdaq move higher as chip stocks recover, Fed meeting looms" (Dec 8, 9:38 a.m. ET); Semafor via Reuters, "Nvidia directors mull further delay in filing earnings report" (Dec 7); Stocktwits (Dec 7); stockmarketwatch.com TOL pre-market (Dec 8, 9:03 a.m. ET); AutoZone 8-K via Stock Titan (Dec 8); Bitcoin Bagger daily wrap (Dec 8, 14:08 UTC)
+
+## Technology | sting=tech
+// Story 7: EU DMA cloud; Amazon robots
+[andrew] Story seven, technology. The European Commission has named Amazon Web Services and Microsoft Azure the first cloud gatekeepers under its Digital Markets Act. Brussels says they're the biggest cloud providers in the EU and that their proprietary features make it hard for businesses to switch. They have six months to comply with rules meant to give customers more choice. Reuters reports Amazon plans to challenge the label in court, and Microsoft criticized the EU for leaving out Google Cloud.
+[andrew] And Amazon confirmed it's testing four-legged wheeled robots in Austin that can climb stairs to carry packages from the van to your door. The tests are small and closely supervised by Amazon staff.
+> source: European Commission, "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act" (Dec 8); Reuters, "Amazon, Microsoft ordered to comply with EU's Big Tech gatekeeper rules" (Dec 8); The Verge (Dec 8)
+
+## Artificial Intelligence | sting=ai
+// Story 8: Microsoft AI safety call
+[andrew] Story eight, artificial intelligence. Microsoft president Brad Smith says AI is slipping beyond our control, and he wants Congress to pass a safety law in the first half of next year. In a blog post he called for government evaluations of the most powerful models before release, with legal authority to halt or delay one deemed too dangerous. He also wants a ban on companies deploying AI built to break encryption, and know-your-customer checks by cloud providers, the way banks screen customers. Smith told CNBC there are more safety rules for a carton of milk than for the most powerful AI model. The Trump administration and Nvidia's Jensen Huang have argued that slowing down would only help China.
+> source: CNBC, "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation" (Dec 8); Bloomberg, "Microsoft Seeks Limits on 'Most Dangerous' AI Capabilities" (Dec 8); The Guardian (Dec 8)
+
+## Cybersecurity | sting=cyber
+// Story 9: Fortra; Australia Post
+[andrew] Story nine, cybersecurity. Fortra has revoked every license key for Cobalt Strike, a widely used hacking tool for security testers that criminals also abuse, after what it calls an AI-driven cybersecurity event. It took the download server offline and is issuing new licenses and a new version this week. Fortra says there's no evidence customer data was taken, but it hasn't said how the attackers got in.
+[andrew] And Australia Post says hackers exposed names, contact details and birth dates for about five million customers and three hundred thirty-five thousand current and former staff. No bank or card details were taken. Hours earlier, grocery giant Woolworths shut its online shopping after detecting unauthorized activity.
+> source: BleepingComputer, "Fortra revokes all Cobalt Strike license keys after cyberattack" (Dec 8); Help Net Security (Dec 8); Reuters via The Straits Times, "Australia Post says hack exposes data of 5 million customers" (Dec 8)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Variety posted from its Actors on Actors series, where Andrew Garfield and Jesse Eisenberg reunite sixteen years after The Social Network. Garfield says he auditioned for Mark Zuckerberg before Eisenberg got the part, and that he isn't worried about AI replacing actors, because he's seen no evidence it can replicate what a human soul can create.
+[ava] Variety also posted that Amazon signed a multiyear deal with Kai Cenat, the most-followed streamer on Twitch. It covers his daily livestreams, exclusive originals and some of his back catalog.
+> source: Harry's X feed, Dec 8 (@Variety); Variety, "Andrew Garfield and Jesse Eisenberg Reunite 16 Years After 'The Social Network'" (Dec 8); Variety, Kai Cenat Amazon deal (Dec 8)
+
+## Local News & Events | sting=local
+// Story 11: Fish and Game ICE; Music Hall; candy cane hunt
+[ava] Story eleven, local. New Hampshire Fish and Game has joined a federal ICE task-force program, which lets trained conservation officers make immigration arrests while they patrol lakes, rivers and snowmobile trails. Its law enforcement chief says the division badly needs the federal money that comes with it and that officers will keep treating everyone with respect. The ACLU of New Hampshire says Fish and Game should stick to hunting and conservation law. It's the thirty-second New Hampshire agency to join.
+[ava] In Portsmouth, the Music Hall's historic theater will go dark from January fourth to March fifth for new balcony seats and other upgrades, with shows continuing at its Lounge.
+[ava] And tomorrow night the YMCA of Greater Londonderry holds its free Great Candy Cane Hunt, with hot cocoa by the fire pit. Bring a flashlight and register online first.
+> source: New Hampshire Union Leader, "New Hampshire Fish and Game joins ICE task force program" (Dec 7); Portsmouth Herald via Foster's, "The Music Hall of Portsmouth to pause shows in early 2027 for renovations" (Dec 7); Granite YMCA, "The Great Candy Cane Hunt" (Dec 9 event)
+
+## Uplifting Story | sting=feel
+// Story 12: Barley harvest
+[ava] And finally, story twelve. In Australia's Mallee farming country, firefighter and farmer Phil Down was badly burned when flames swallowed his truck during a big crop fire. He spent time in an induced coma, and his bumper barley crop was at risk of spoiling in the field. So his neighbors organized a harvest. More than thirty trucks, headers and grain carts rolled in and did in a few hours what would normally take days. His daughter says he always taught them that if you do good for others, they'll do good in return. Phil says he's overwhelmed.
+> source: Good News Network, "Local Farmers Volunteer to Harvest Firefighter's Barley After He Was Injured Battling Crop Fires" (Dec 8); ABC News Australia
+
+## Close | sting=close
+[ava] That's your ten o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch Nvidia's filing deadline tomorrow along with the Fed.
+[ava] I'm Ava. This has been Gumshoe News Radio.
