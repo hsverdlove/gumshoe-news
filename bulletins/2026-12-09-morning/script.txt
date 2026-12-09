@@ -1,0 +1,78 @@
+// Gumshoe script format: see README.md
+# title: Wednesday Morning, Dec 9
+# description: The Wednesday morning bulletin from Gumshoe News Radio for December 9, 2026: New York City weather with the full seven-day forecast; the House and Senate take competing shots at avoiding a Friday shutdown, and the Justice Department drops subpoenas to former FBI officials; a Houthi strike damages Riyadh's Kingdom Tower and Israel schedules a vote on Gadi Eisenkot's government; futures slip on Fed day as Nvidia's filing deadline arrives, with Synopsys, Lululemon, Navan and Casey's on the move and Broadcom and Adobe tonight; AI chips squeeze carmakers and Apple's services stumble; OpenAI's Greg Brockman points to a 2027 IPO and the New York Times sues SpaceX over Grok; the NemesIIS web server flaw is under attack and NBC News battles a suspected hack; your X feed with Europe's EV surge, a three-hour fusion run, the National Film Registry and a new Santa Fe; more subway patrols, a new homelessness plan and a Staten Island ferry collision in New York; and Texas neighbors who paved a road for a mom in a wheelchair. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Wednesday, December ninth, and this is the morning bulletin from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. It's Fed day, it's Nvidia's filing deadline, and stock futures are leaning lower.
+[ava] Plenty to get to. First, the weather in New York City, with the full week ahead.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 9 at airtime
+
+## US News | sting=us
+// Story 1: Shutdown votes today
+[ava] Story one. Congress has until midnight Friday to avoid a shutdown. House Republican leaders plan to bring their stopgap bill, which funds most of the government through March nineteenth, to the floor this afternoon. They're using a fast-track process that needs two-thirds, so Democratic votes are essential, and top Democratic appropriator Rosa DeLauro has endorsed it. But Speaker Johnson faces spotty attendance and a revolt from Agriculture Committee Republicans who want a clear path for the farm bill.
+[ava] In the Senate, Majority Leader John Thune is pressing ahead with a much bigger package carrying extra defense money, the farm bill and a renewal of surveillance powers, with a first procedural vote expected late this morning. Bottom line, no deal yet, and the deadline is about sixty-five hours away.
+> source: CBS News, "House unveils bill to avoid shutdown as Senate eyes broader deal" (Dec 9); ABC News, "Republicans remain at odds over how to fund the government as House plows ahead with its own bill" (Dec 8); Wisevoter, "Senate Moves Stopgap Funding Bill as Defense Policy Deal Unravels" (Dec 9); Breaking Defense (Dec 8)
+
+// Story 2: DOJ subpoenas
+[ava] Story two. The Justice Department has withdrawn subpoenas that would have forced former FBI agents and analysts who worked on the Mar-a-Lago classified documents case to testify before a grand jury in Florida. A court filing late Tuesday didn't say why. The department says its investigation into possible law enforcement misconduct in that case is continuing. Critics call the probe retaliation against those who investigated President Trump. The administration says the original case was politically driven.
+> source: AP, "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case" (Dec 8)
+
+## International | sting=world
+// Story 3: Kingdom Tower; Eisenkot vote
+[ava] Story three, around the world. Yemen's Iran-backed Houthi rebels struck Kingdom Tower in Riyadh early this morning, one of Saudi Arabia's best-known skyscrapers. Saudi Civil Defense says thirteen people were hurt, seven Saudis and six foreign residents. A Houthi spokesman had told people to evacuate beforehand. It's the third attack on a tower in Riyadh's business district in about a week, and fighting between the Houthis and the Saudi-led coalition has been escalating since July.
+[ava] In Israel, opposition leader Gadi Eisenkot plans to ask parliament to approve his government tomorrow. If it passes he would replace Benjamin Netanyahu as prime minister. It's still not clear he has the votes, and courting the ultra-Orthodox United Torah Judaism party could mean softening his promise to end their military exemptions.
+> source: AP, "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week" (Dec 9); Reuters, "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark" (Dec 9); The National (Dec 9); AP, "Israeli parliament schedules vote for Eisenkot government" (Dec 9)
+
+## Markets | sting=markets
+// Story 4: Markets, Fed day
+[andrew] Story four, markets. It's Fed day, and stock futures are lower. S&P 500 futures are down about half a percent, Nasdaq 100 futures close to one percent and Dow futures about four tenths, with tech taking the brunt.
+[andrew] That comes after a rebound on Tuesday. The S&P 500 rose about half a percent to seventy-two fifty-seven. The Dow gained three hundred eighteen points to fifty thousand seven hundred thirty-nine, and the Nasdaq rose eight tenths of a percent to twenty-four thousand twenty-six. Microsoft jumped four percent and IBM almost seven. AMD fell more than two percent, and Nvidia slipped for a fifth straight day, down more than sixteen percent over that stretch.
+[andrew] The big event is at two o'clock, when the Fed announces its decision. A quarter-point hike to about four point one percent is almost fully priced in. The suspense is in Chairman Kevin Warsh's news conference at two thirty and the Fed's projections for next year, with futures putting the odds of another hike in January around seventy percent. President Trump is pushing the other way. CNBC and the New York Times report his aide emailed Fed governors arguing rates are too high. Thursday brings the consumer inflation report.
+[andrew] Then there's Nvidia. Today is the last day it can file its delayed quarterly report under the five-day extension it claimed after finding material weaknesses in its financial controls. A Bloomberg Intelligence analyst sees a high likelihood it makes the cutoff. If it misses, Nasdaq would send a deficiency notice and Nvidia would get time to catch up. S&P Global has put Nvidia's double-A credit rating on watch, and Jensen Huang testifies to the House Intelligence Committee Thursday.
+[andrew] Last night's earnings. Synopsys beat, reported a record fourteen billion dollar backlog and guided well above estimates, and jumped about six percent after hours. Lululemon's sales fell nine percent and it's getting out of footwear, and shares were down about seven and a half percent premarket. Navan posted forty percent revenue growth and was up about twelve percent. Casey's beat and raised its profit outlook but slipped about one percent. Casey's also sold the only winning ticket for last night's seven hundred eighty-one million dollar Mega Millions jackpot, at a store in Wood River, Illinois.
+[andrew] In other markets, the ten-year Treasury yield dipped just under five percent and the two-year is just under four point eight. US crude is about eighty-two dollars, gold is back above thirty-eight hundred, and Bitcoin is up about two percent near forty-eight thousand four hundred. Chewy and Campbell's report this morning, and after the bell it's Broadcom and Adobe.
+> source: Dow Jones via Morningstar, "Stock Futures Slide With Nvidia Filing, Fed in Focus" (Dec 9); FXStreet (Dec 9); WSJ, "Stock Market Today" live coverage (Dec 9); Reuters, "Wall Street indexes advance as tech rebounds, investors await Fed decision" (Dec 8); CEO Economy and Portfolio Terminal market close data (Dec 8); AP (Dec 9); Bloomberg Law, "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk" (Dec 9); The Motley Fool (Dec 8); CNBC via Trace (Dec 9); Benzinga and Synopsys release (Dec 8); Lululemon 10-Q via TradingView and Seeking Alpha (Dec 8); Navan release and StockAnalysis premarket data (Dec 9); Investing.com via Yahoo Finance, Casey's (Dec 8); New York Post, Mega Millions (Dec 9); Bitcoin Bagger (Dec 9); ATLAS earnings calendar (Dec 9)
+
+## Technology | sting=tech
+// Story 5: Chips and cars; Apple outage
+[andrew] Story five, technology. The AI boom is reaching into the auto industry. The Wall Street Journal reports that data center builders are paying far above normal prices for chips, pulling suppliers toward AI customers. One estimate from Mobility Global says chip shortages will add about three hundred dollars to the average new car price next year, and automakers are stockpiling chips and redesigning some systems to cope.
+[andrew] If Apple's apps acted up for you last night, it wasn't just you. Starting around seven thirty Tuesday evening the App Store, Apple Music, Apple TV and for some users Apple Pay had problems, the second Apple services disruption in about three weeks. Claims online that Cloudflare had been hacked were not confirmed.
+> source: Wall Street Journal via Ars Technica (Dec 9); tech-ish, "App Store, Apple Music and Apple TV are down for some users" (Dec 9); CNBC TV18 (Dec 9); Nacionale, "Is Cloudflare down right now?" (Dec 9)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Brockman IPO; NYT v SpaceX
+[andrew] Story six, artificial intelligence. OpenAI president Greg Brockman says a stock market listing in 2027 is the most likely outcome. That comes as the Wall Street Journal reports OpenAI's annualized revenue held roughly flat at about fifty billion dollars through November, nearly twenty percent below its internal outlook. Brockman says subscriptions picked up this quarter and the company is rebuilding its enterprise sales effort.
+[andrew] The New York Times has sued SpaceX for copyright infringement in federal court in San Francisco, alleging its articles were used without permission to train and run the Grok chatbot. SpaceX hasn't publicly responded yet, and AI companies have generally argued that training on published material is fair use.
+> source: Fortune, via Trace (Dec 9); Wall Street Journal (Dec 9); The Verge, "New York Times sues SpaceX over Grok copyright infringement" (Dec 8)
+
+## Cybersecurity | sting=cyber
+// Story 7: NemesIIS; NBC News
+[andrew] Story seven, cybersecurity. If you run Microsoft's IIS web server, patch today. A flaw nicknamed NemesIIS, rated nine point eight out of ten, lets an attacker run code on a server with a single unauthenticated web request, reaching apps from Exchange email to remote access portals. It was found with help from OpenAI's models and fixed on Patch Tuesday, and the exploit chain is already public. The Hacker News counts a hundred twenty-six exploitation attempts in under twenty-four hours.
+[andrew] And NBC News has been fighting a multi-day outage of its main video production system, forcing it onto backup equipment. The media newsletter Status reports NBCUniversal's security chief briefed staff on a sophisticated attack. NBC hasn't publicly confirmed a cyberattack, and viewers haven't seen problems on air.
+> source: BleepingComputer, "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks" (Dec 9); The Hacker News (Dec 9); Cyber Kendra (Dec 9); Status, "NBC's Cyber Chaos" (Dec 8)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Engineers Feed posted that battery electric cars hit a record thirty-six and a half percent of new car sales across twelve major European markets in November, up from about twenty-six percent a year ago. Automotive News confirms it, though broader EU data still shows hybrids in the lead.
+[ava] kimmonismus posted that a privately built fusion reactor in Shanghai held plasma for eleven thousand three hundred thirty-nine seconds, more than three hours, and declared the energy shortage almost solved. The company Energy Singularity did announce that record for a commercially built machine. But a Japanese university reactor held plasma for over five hours decades ago, and long runs are still far from a power plant.
+[ava] Variety posted that The Avengers, Finding Nemo, Nine to Five, Stand by Me and Rain Man are among twenty-five films being added to the National Film Registry. And Autoblog posted that the 2028 Hyundai Santa Fe has been revealed with a heavy redesign and an overhauled cabin.
+> source: Harry's X feed, Dec 9 (@engineers_feed, @kimmonismus, @Variety, @therealautoblog); Automotive News, "BEV market share reaches 36.5% in Europe in November" (Dec 7); Interesting Engineering, "China's HH70 fusion reactor claims record 11,339-second plasma run" (Dec 8)
+
+## Local News & Events | sting=local
+// Story 9: Subway patrols; homelessness plan; ferry collision
+[ava] Story nine, local news from New York City. After the beating death of Jacky Liang, a Chinese chef attacked at a Brooklyn subway station, Governor Hochul and Mayor Mamdani are adding a hundred more police officers per day in the subway and National Guard patrols at thirty-five more stations. Of the two boys charged, only the seventeen-year-old is being tried as an adult, because New York law doesn't allow it for anyone under thirteen.
+[ava] Mayor Mamdani is also unveiling his plan for street homelessness today. It adds sixteen hundred shelter beds in private and semi-private rooms, eight hundred fifty of them this winter, and gives encampments up to three weeks of outreach and a week's notice before a cleanup. The Coalition for the Homeless welcomes much of it but objects that the sweeps continue, which Mamdani had promised to end.
+[ava] And a city ferry named Owl Head ran into the tow line of a tugboat near the St. George terminal on Staten Island just after seven Tuesday night, tearing a gash in its side. One of the twelve passengers was hospitalized in stable condition.
+> source: AP, "NYPD and National Guard increase subway presence following fatal attack on Chinese chef" (Dec 8); AP, "Why only 1 youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult" (Dec 9); amNewYork, "Mamdani's $162M street homelessness plan" (Dec 9); Gothamist (Dec 9); New York Post, "NYC ferry collides with tugboat near Staten Island" (Dec 9)
+
+## Uplifting Story | sting=feel
+// Story 10: Neighbors pave road
+[ava] And finally, story ten. In Travis County, Texas, Danielle Tyler uses a power wheelchair, and all she wanted was to meet her kids at the school bus stop. But potholes made her road unsafe, and county repairs kept stalling. So neighbors Lee Burns and his wife paid about twenty thousand dollars of their own money to have the road paved, calling it an early holiday gift. Tyler says she never imagined her neighbors would help like that. The county says it still plans a permanent fix.
+> source: Good News Network, "Neighbors Spend $20,000 to Pave Road so Mom Wheelchair Can Finally Reach School Bus Stop" (Dec 7); KVUE (Dec 4)
+
+## Close | sting=close
+[ava] That's your Wednesday morning bulletin. Andrew, thanks.
+[andrew] Thanks, Ava. Watch the Fed at two, the shutdown votes on Capitol Hill, and whether Nvidia files by tonight.
+[ava] I'm Ava. This has been Gumshoe News Radio.
