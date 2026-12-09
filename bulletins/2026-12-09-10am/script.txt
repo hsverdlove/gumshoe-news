@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 10 AM Update, Dec 9
+# description: The Wednesday 10 AM update from Gumshoe News Radio for December 9, 2026: New York City weather for the next 24 hours; the final defense bill drops the Department of War name as the shutdown standoff shifts to Iran war limits, and the Supreme Court hears the third-country deportation case; Israel's parliament repeals a key piece of Netanyahu's judicial overhaul a day before the Eisenkot vote, and North Korea fires more missiles; stocks open slightly higher on Fed day as Nvidia rebounds and Chewy and AeroVironment soar; Google puts a quantum computer at MIT and Rivian shows off hands-free driving; a CIA unit briefing AI labs draws fire from Beijing; Dragos unmasks the Turntag malware behind the water utility attacks and Ivanti's maximum-severity flaw draws probes; your X feed with Vevo's farewell, a Sonic 4 trailer, a sub-$50,000 Lucid and Tesla's FSD v15; a deadly police shooting in Queens, a record whale year in New York Harbor and weekend events; and Jelly Roll's gift to St. Jude. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Wednesday, December ninth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Stocks are open, Nvidia is bouncing, and the Fed decision is four hours away.
+[ava] We'll get there. First, New York City weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 9 at airtime
+
+## US News | sting=us
+// Story 1: Shutdown standoff, NDAA
+[ava] Story one. An update on the shutdown fight, with the deadline at midnight Friday. Overnight, negotiators released the final one point one five trillion dollar defense policy bill. It gives most troops a raise, sets a floor of seventy-six thousand troops in Europe, and drops the provision that would have formally renamed the Defense Department the Department of War. The administration can keep using the name, but Congress won't write it into law.
+[ava] The bigger sticking point is the Iran war. Senate Democrats want to bar Pentagon money for offensive operations against Iran without congressional approval, and top House Armed Services Democrat Adam Smith says he won't back the defense bill without limits on the war. Republicans argue that would tie the commander in chief's hands mid-conflict. The House still plans to vote on its narrower stopgap this afternoon.
+> source: Stars and Stripes, "Department of War name change dropped from compromise defense bill" (Dec 9); CBS News, "House and Senate push ahead with different plans to avoid government shutdown" (Dec 9, 9:17 a.m. ET); Reuters, "US House tees up vote to avert shutdown, but Senate pursues a different approach" (Dec 9); Politico, "Capitol agenda: Chambers race on rival funding plans" (Dec 9)
+
+// Story 2: SCOTUS third-country deportations
+[ava] Story two. The Supreme Court is hearing arguments this morning over the administration's policy of deporting migrants to countries that aren't named in their removal orders, so-called third countries. If a country gives general assurances, people can be sent there without notice. Otherwise they get roughly twenty-four hours to say they fear torture. Lower courts struck the policy down, but the justices let deportations continue while they hear the case.
+[ava] The administration argues lower courts had no power to block it for a whole class of people. The migrants argue boilerplate assurances can't replace protections Congress wrote into law. Human rights groups count more than twenty-nine thousand people sent to thirty-one countries, most to Mexico. A ruling is expected by June.
+> source: SCOTUSblog, "Justices to hear challenge to Trump administration's deportation of immigrants to third-party countries" (Dec 4); Reuters, "Supreme Court live: Justices to hear challenge to Trump's deportations to third countries" (Dec 9); SCOTUS Analytics, DHS v. D.V.D. docket (Dec 9)
+
+## International | sting=world
+// Story 3: Knesset repeal; North Korea missiles
+[ava] Story three, around the world. A day before Israel's parliament votes on Gadi Eisenkot's government, his bloc scored its first big legislative win. The Knesset voted sixty-five to forty-four this morning to repeal the Netanyahu government's change to the committee that picks judges, restoring seats for the Israel Bar Association. Supporters say it protects the courts from politics. Justice Minister Yariv Levin, who wrote the original law, called the old system undemocratic. The ultra-Orthodox United Torah Judaism party skipped the vote amid coalition talks, so Thursday's outcome is still uncertain.
+[ava] And North Korea fired several short-range ballistic missiles toward the sea off its east coast today, its twentieth ballistic launch this year, according to South Korean reports. The missiles flew more than five hundred miles. It comes days after Kim Jong Un's state visit to China and ahead of President Trump hosting Xi Jinping at the G20 summit in Miami this month. One analyst told AFP it looks aimed more at grabbing attention than testing new technology.
+> source: The Jerusalem Post, "Knesset repeals Netanyahu government's judicial selection overhaul as UTJ, Bennett skip vote" (Dec 9); The Yeshiva World (Dec 9); CBS News/AP, "North Korea test-fires more ballistic missiles ahead of Trump-Xi summit in Florida" (Dec 9); Yonhap (Dec 9); Chosun Ilbo, "North Korea Fires 20th Ballistic Missile This Year" (Dec 9)
+
+## Markets | sting=markets
+// Story 4: Markets at the open
+[andrew] Story four, markets. Despite the weak futures earlier, stocks opened slightly higher. About fifteen minutes into trading, the S&P 500 was up two tenths of a percent at seventy-two seventy-two, the Dow was up about seventy-five points at fifty thousand eight hundred fifteen, and the Nasdaq was up two tenths. Materials and communication services led.
+[andrew] Nvidia was the most active stock, up about two percent and breaking a five-day losing streak, as investors bet it files its delayed quarterly report by today's deadline. It's still down nearly half from its October high.
+[andrew] Earnings movers. Chewy jumped about twenty-four percent after the online pet retailer beat sales estimates, raised its full-year outlook and added one and a quarter billion dollars to its buyback. Drone maker AeroVironment soared about twenty-three percent on a big earnings beat, a record backlog and a higher outlook, though it warned a shutdown could delay deliveries. Campbell's fell about four percent after holding its outlook steady.
+[andrew] In other markets, the ten-year Treasury yield slipped to about four point nine seven percent. US crude rose about one percent to around eighty-three dollars, gold is near thirty-eight hundred twenty, and Bitcoin is back above fifty thousand dollars, lifting Strategy and Coinbase.
+[andrew] The Bank of Canada's decision was due at nine forty-five, with a quarter-point hike expected. Then the Fed at two, with a quarter-point hike almost fully priced in, and Chairman Kevin Warsh at two thirty.
+> source: MetaCap market data, as of 9:44 a.m. ET (Dec 9); Investopedia, "Stock Market Today" live coverage (Dec 9, 9:27 a.m. ET); WSJ, "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision" (Dec 9); StockAnalysis, "Chewy raises full-year outlook as Q3 sales grow 8.3%, beating estimates" (Dec 9); Benzinga, "AeroVironment Raises 2027 Outlook With 100% Revenue Visibility" (Dec 9); Campbell's release and StockAnalysis (Dec 9); Coinbase BTC spot price (Dec 9); CBC, "Bank of Canada expected to raise interest rates today" (Dec 9)
+
+## Technology | sting=tech
+// Story 5: Google quantum at MIT; Rivian point-to-point
+[andrew] Story five, technology. Google will install one of its quantum computers at MIT, the first time it has put one of its machines on a customer's site rather than running it in its own labs. It will sit in MIT's new Quantum Systems Laboratory, opening in 2028, and researchers from other institutions will be able to use it too.
+[andrew] And Rivian holds its Autonomy and AI Day today. Ahead of it, reporters tried its new point-to-point assistant, which handles lights, stop signs and left turns hands-free while you watch the road. The Verge's reviewer rode thirty minutes in Palo Alto without taking over once. Some owners get it next week, with a wider rollout in mid-2027 for forty-nine dollars a month, starting in California and Florida.
+> source: MIT News, "MIT to site a Google quantum computer at its new Quantum Systems Laboratory" (Dec 9); Google blog, "Bringing a Google quantum computer to MIT's campus" (Dec 9); Reuters (Dec 9); The Verge, "Rivian's new point-to-point driving assistant surprised me with its confidence" (Dec 9); EVXL (Dec 8)
+
+## Artificial Intelligence | sting=ai
+// Story 6: CIA briefs AI labs; China reacts
+[andrew] Story six, artificial intelligence. The Washington Post reports the CIA has set up a new unit that shares top-secret intelligence with leading American AI companies about China's AI efforts, including where Beijing is advancing or struggling and which US technologies Chinese spies are targeting. Officials named OpenAI, Anthropic, Google, Meta and Elon Musk's SpaceXSI, though the Post couldn't confirm which firms take part.
+[andrew] Supporters see it as defending a national lead against espionage. Critics note it breaks with a long-standing policy, formalized by President Obama, against handing intelligence to companies for commercial gain. China's foreign ministry said today it is gravely concerned and accused US intelligence of stealing other countries' trade secrets. A day earlier, Beijing answered Anthropic CEO Dario Amodei, who backed a verifiable global pause in AI development if China joins, while rating the odds very low. China called for a global governance framework instead.
+> source: The Next Web, "China 'gravely concerned' as CIA reportedly shares AI intel with US labs" (Dec 9), citing The Washington Post (Dec 8); South China Morning Post (Dec 9); AFP via Free Malaysia Today, "China says supports global framework to ensure AI safety" (Dec 8); Quartz, "Anthropic CEO won't back an AI pause unless China is part of the deal" (Dec 7)
+
+## Cybersecurity | sting=cyber
+// Story 7: Turntag; Ivanti ITSM
+[andrew] Story seven, cybersecurity. Industrial security firm Dragos has identified the malware used in this summer's wave of attacks on more than a hundred US water utilities, which the US government blames on Iranian state hackers. Dragos calls it Turntag, the tenth known malware built to attack industrial control systems. It changed settings on more than three hundred Rockwell Automation controllers, switching pumps and valves, turning off alarms and pushing equipment to its limits. It was simple, probably written with AI help, and needed only controllers left exposed on the internet. Most effects were minor, but one plant went offline and a Georgia utility issued a boil-water notice.
+[andrew] And if you run Ivanti's IT Service Management software, patch now. Ivanti fixed a maximum-severity flaw, rated ten out of ten, that lets an attacker run code without logging in. Ivanti says it has no evidence of attacks, but a security firm's honeypot caught an exploitation attempt against the product a day later.
+> source: WIRED, "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded" (Dec 9); Dragos, "TURNTAG ICS Malware: What Asset Owners Should Do" (Dec 9); The Hacker News (Dec 9); BleepingComputer, "Ivanti warns of max-severity ITSM remote code execution flaw" (Dec 9); SecurityWeek, "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light" (Dec 9)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Pictures Folder posted that Vevo is shutting down after seventeen years. It winds down by March thirtieth, and artists' videos stay on their official YouTube channels.
+[ava] Variety posted the first trailer for Sonic the Hedgehog 4. Kristen Bell joins as Amy Rose, Metal Sonic looks like the new villain, and it hits theaters March nineteenth.
+[ava] Autoblog posted that Lucid plans electric SUVs starting under fifty thousand dollars. The Cosmos and Earth debut in the first half of next year.
+[ava] And Ryan Hensing posted his first impressions of Tesla's FSD version fifteen. He found it too cautious this morning, to the point he had to tap the accelerator to make a turn.
+> source: Harry's X feed, Dec 9 (@PicturesFoIder, @Variety, @therealautoblog, @rhensing); TechCrunch, "Vevo is shutting down in 2027" (Dec 8); Variety, "'Sonic the Hedgehog 4' Trailer" (Dec 9); Carscoops, "Lucid's $50,000 Tesla Fighters Are Taking Shape" (Dec 8)
+
+## Local News & Events | sting=local
+// Story 9: Queens shooting; whales; events
+[ava] Story nine, local news from New York City. Police shot and killed a gunman in Jamaica, Queens, Tuesday night after officers on patrol saw him firing at a woman near Sutphin Boulevard around nine thirty. The woman, thirty-nine, died at the hospital, and so did the gunman, fifty-eight-year-old Kenneth Finch, who police say had eleven prior arrests. Investigators are trying to learn whether the two knew each other.
+[ava] On a lighter note, a second humpback whale has been spotted in the Upper Bay, about half a mile south of the St. George ferry terminal. Gotham Whale says it's the first time on record two humpbacks have visited the harbor in the same year.
+[ava] Looking ahead to the weekend, Jerry Seinfeld plays the Beacon Theatre Friday and Saturday, and SantaCon hits Saturday, so expect crowds of Santas in Midtown and the East Village.
+> source: ABC7 New York, "Police fatally shoot 58-year-old gunman after he opens fire on woman in Jamaica, Queens" (Dec 9); Gothamist (Dec 9); NBC New York (Dec 9); Gothamist, "Another humpback whale appears in New York Harbor, making 2026 a record-breaker" (Dec 7); Gothamly weekly guide (Dec 9)
+
+## Uplifting Story | sting=feel
+// Story 10: Jelly Roll and St. Jude
+[ava] And finally, story ten. Country star Jelly Roll has given half a million dollars to St. Jude Children's Research Hospital in the name of Faith, a seventeen-year-old who has spent months there being treated for a rare bone cancer. Her story about the hospital, told at a Nashville radio event, led him to visit and perform for patients. In a video St. Jude shared, he tells her the gift is in her name. St. Jude never bills families for treatment, travel, housing or food.
+> source: Good News Network, "Jelly Roll Gives $500,000 to St. Jude in the Name of the Teen Patient Who Inspired Him" (Dec 9); Whiskey Riff (Dec 4); American Songwriter (Dec 5)
+
+## Close | sting=close
+[ava] That's your Wednesday 10 AM update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch the House vote this afternoon and the Fed at two.
+[ava] I'm Ava. This has been Gumshoe News Radio.
