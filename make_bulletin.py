@@ -109,6 +109,7 @@ PRONUNCIATIONS += [(re.compile(r"\bHaerin\b"), "Hay-rin"), (re.compile(r"\bHyein
 PRONUNCIATIONS += [(re.compile(r"\bSiegmund\b"), "Zeeg-moont"), (re.compile(r"\bSaxony-Anhalt\b"), "Saxony Ahn-hahlt"), (re.compile(r"\bAfD\b"), "A F D"), (re.compile(r"\bCenat\b"), "Seh-nat"), (re.compile(r"\bPolymeropoulos\b"), "Polly-mer-op-oh-luss"), (re.compile(r"\bBhattacharya\b"), "Bah-tah-char-ya"), (re.compile(r"\bMallee\b"), "Mal-ee"), (re.compile(r"\bFortra\b"), "For-trah")]
 PRONUNCIATIONS += [(re.compile(r"\bNemesIIS\b"), "Nemesis"), (re.compile(r"\bNavan\b"), "Nav-un"), (re.compile(r"\bDeLauro\b"), "Duh-lor-oh")]
 PRONUNCIATIONS += [(re.compile(r"\bIvanti\b"), "Eye-van-tee"), (re.compile(r"\bSutphin\b"), "Sut-fin"), (re.compile(r"\bVevo\b"), "Vee-vo"), (re.compile(r"\bTurntag\b"), "Turn-tag"), (re.compile(r"\bAeroVironment\b"), "Aero-Vironment")]
+PRONUNCIATIONS += [(re.compile(r"\bNavojoa\b"), "Nah-vo-ho-ah"), (re.compile(r"\bMacklem\b"), "Mack-lum"), (re.compile(r"\bJabalya\b"), "Jah-bahl-yah"), (re.compile(r"\bRoemmele\b"), "Rom-uh-lee")]
 # Lowercase stress caps (e.g. HEG-seth -> heg-seth) after ALL additions above, so later lists are covered too.
 PRONUNCIATIONS = [(p, re.sub(r"[A-Z]{2,}", lambda m: m.group(0).lower(), r)) for p, r in PRONUNCIATIONS]
 # US states and DC, for City, ST expansion in spoken text.

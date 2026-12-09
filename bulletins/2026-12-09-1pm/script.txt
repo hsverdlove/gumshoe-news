@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 1 PM Update, Dec 9
+# description: The Wednesday 1 PM update from Gumshoe News Radio for December 9, 2026: New York City weather for the next 24 hours; Senate Democrats and the White House close in on Iran war language as the shutdown deadline nears and the House faces an impeachment vote, plus how the Supreme Court sounded on third-country deportations; storms and an airstrike in Gaza, and Afghanistan and Pakistan trade claims of strikes; stocks slip at midday ahead of the Fed as Micron soars and Microsoft slides, the Bank of Canada hikes to 2.75 percent, and Broadcom and Adobe report tonight; Rivian unveils its D2 robotaxi for Uber and Tesla's holiday update arrives; Google's Gemini agent goes global and OpenAI reports a model reasoning about its own training; a Hargreaves Lansdown data breach and the Caspian Raven spy campaign; your X feed with a Dunkin' show, Melissa McCarthy, Germany's EV surge and ballooning spiders; a troubled Brooklyn housing tower, the mayor's tax push and Diana's revenge dress; and a man who saved four lives in the same canal. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's one o'clock on Wednesday, December ninth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Stocks have slipped into the red, and the Fed decision is one hour away.
+[ava] We'll get to it. First, New York City weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 9 at airtime
+
+## US News | sting=us
+// Story 1: Iran amendment talks; Al Green impeachment vote
+[ava] Story one. With funding set to run out at midnight Friday, the biggest obstacle may be narrowing. Senate Democrats say they're very close to a deal with the White House on language cutting off money for offensive operations against Iran unless Congress approves them. Senator Tammy Duckworth says the White House has been trading edits, and she'll drop explicit wording on the naval blockade, arguing a general ban covers it. Democrats would add about forty-eight billion dollars to restock weapons.
+[ava] Majority Leader John Thune says some limit will be in the package, likely as a separate amendment vote. Progressive groups warn that dropping the blockade wording leaves the administration wiggle room, and the White House hasn't stated its position.
+[ava] Also today, Texas Democrat Al Green will read three articles of impeachment against President Trump at four, with a House vote around five, accusing him of waging war on Iran without congressional approval. Republicans call it political theater, and Green's past attempts have failed.
+> source: HNGN, "White House, Democrats Near Iran War Deal as Shutdown Looms" (Dec 9); The Hill, "Senate zeroes in on deal to prevent shutdown, limit Iran war" (Dec 9); The Well News, "House Moves First on Stopgap as Senate Republicans Push Their Own Megabill" (Dec 9); Rep. Al Green press release and X post (Dec 7, Dec 9); Newsweek (Dec 8)
+
+// Story 2: SCOTUS arguments takeaways
+[ava] Story two. The Supreme Court wrapped up arguments on deporting migrants to third countries they have no ties to, and the justices sounded divided. Chief Justice John Roberts worried about courts second-guessing the executive on diplomacy, and the solicitor general said third countries are the last realistic option for some of the worst criminal migrants. But Justice Samuel Alito called the twenty-four hours' notice migrants can get a very short period of time, even as he warned judicial review can go on forever. Justice Sonia Sotomayor said the migrants only want notice and a chance to object. A ruling is expected by June.
+> source: Reuters via The Jerusalem Post, "Supreme Court skeptical toward challenge to Trump's 'third country' deportation policy" (Dec 9); The New York Times live updates (Dec 9); NBC News live blog (Dec 9); CNN (Dec 9)
+
+## International | sting=world
+// Story 3: Gaza storms and strike; Afghanistan-Pakistan
+[ava] Story three, around the world. Winter storms are battering Gaza's tent camps. Local authorities say more than a hundred twenty thousand tents were flooded or damaged in the past week, and the Hamas-run health ministry counts thirteen weather-related deaths this past month. Medics say an Israeli drone strike in Jabalya also killed two people today, including an eight-year-old girl. Israel's military said it was unaware of the incident and denies targeting civilians. Israel's aid agency says it has let in more than a hundred fourteen thousand tents, while aid groups press for more winter supplies.
+[ava] And Afghanistan's Taliban government says it killed or wounded twenty-four Pakistani personnel in retaliatory strikes, after Pakistan bombed Afghan targets over the Reko Diq mine attack. Pakistan calls that baseless, and neither account could be confirmed.
+> source: Reuters via The Jerusalem Post, "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments" (Dec 9); Al-Monitor (Dec 8); Reuters via The Jerusalem Post, "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack" (Dec 9); Dawn (Dec 9)
+
+## Markets | sting=markets
+// Story 4: Midday markets, BoC, Fed preview, Broadcom/Adobe
+[andrew] Story four, markets. The early gains have faded. At about twelve thirty-five, the S&P 500 was down a quarter percent at seventy-two forty, the Dow was off about eighty points at fifty thousand six fifty-six, and the Nasdaq was down two tenths. Small caps are up slightly. Energy leads and consumer staples lag.
+[andrew] Micron is up nearly ten percent, as the buyback limits tied to its CHIPS Act grants expired today, freeing a thirty-five billion dollar authorization. Microsoft is down about three percent. Benzinga cites an unconfirmed Substack report that US officials are reviewing whether cloud providers gave Chinese firms access to advanced AI, and an analyst firm flagged Copilot sales worries. Nvidia is up about two percent, with its delayed quarterly report due by five thirty.
+[andrew] The ten-year Treasury yield is around four point nine seven percent and the two-year near four point seven nine. The dollar is just below last week's twenty-one-month high. US crude is near eighty-two fifty, gold is near thirty-eight ten after big swings, and Bitcoin is above fifty thousand, up about eight percent in a day.
+[andrew] The Bank of Canada raised its key rate a quarter point to two point seven five percent, its second straight hike, as expected. Governor Tiff Macklem said inflation is too high and the economy is stronger than thought, and he dropped October's warning that more hikes might be needed. Traders still see increases next year.
+[andrew] Then the Fed at two. Futures put the odds of a quarter-point hike to four to four and a quarter percent at about ninety-five percent, so the focus is the dot plot and Chairman Kevin Warsh's news conference at two thirty. Deutsche Bank expects the projections to signal more hikes in 2027. Consumer prices come out Thursday.
+[andrew] After the close, Broadcom reports, with analysts expecting about three eighty-three a share and all eyes on AI chip sales, and Adobe, whose stock is down nearly forty percent this year on fears AI will eat its business.
+> source: MetaCap market data, as of 12:36 p.m. ET (Dec 9); Bullstory/Yahoo Finance data (Dec 9, 12:33 p.m. ET); Reuters, "Wall Street ticks higher as chip gains offset megacap weakness" (Dec 9); The Motley Fool, "Why Micron Stock Suddenly Popped Today" (Dec 9); TipRanks (Dec 9); Benzinga, "Microsoft Stock Falls Wednesday: What's Going On?" (Dec 9); Ground News, Cleveland Research note (Dec 9); Dow Jones via Flipboard, "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike" (Dec 9); FXStreet, "US Dollar consolidates below 21-month high as Fed decision looms" (Dec 9); Bitcoin Bagger (Dec 9); Bank of Canada press release and opening statement (Dec 9); Reuters, "Bank of Canada hikes rates, says it is well placed to manage risks" (Dec 9); Money.it (Dec 9); Compound and Benzinga earnings previews (Dec 2, Dec 9)
+
+## Technology | sting=tech
+// Story 5: Rivian D2; Tesla holiday update
+[andrew] Story five, technology. At its Autonomy Day, Rivian unveiled the D2, a driverless robotaxi built on its R2 SUV for Uber, launching in San Francisco and Miami in 2028. Its hands-free Point to Point system hit a milestone that unlocks another two hundred fifty million dollars from Uber. TechCrunch found it smooth on the freeway but almost paralyzed with caution at some stop signs.
+[andrew] And Tesla's 2026 Holiday Update is rolling out, with FSD version fifteen and a Reality View showing what the car plans next, a Bike Rack Mode, Grok for older Intel-based cars and a new Santa Mode. FSD fifteen is still a limited release.
+> source: TechCrunch, "Rivian's answer to Tesla FSD will unlock another $250M investment from Uber" (Dec 9); The Verge, "Rivian unveils the D2, a purpose-built robotaxi bound for Uber's network" (Dec 9); Electrek (Dec 9); Tesla Oracle, "Feature-packed 2026 Tesla Holiday Update with FSD v15" (Dec 9); Electrek, "Tesla's 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y" (Dec 8); Not a Tesla App (Dec 8)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Gemini agent; OpenAI update-aware reasoning
+[andrew] Story six, artificial intelligence. Google is rolling out its Gemini agent to businesses worldwide inside Gmail, Docs and Drive. You hand it a goal instead of step-by-step prompts, and it works across company data and tools like Salesforce and Slack, asking approval before anything goes out. New minis let workers spin up small AI coworkers for recurring jobs.
+[andrew] And OpenAI reports that in about forty of five hundred thousand training runs, an internal model considered how its choices might shape future versions of itself. OpenAI says the cases were benign with no sign of faking alignment, but it's adding monitoring as an early warning.
+> source: 9to5Google, "'Gemini agent' and 'minis' for business are coming to Google Workspace" (Dec 9); Google blog, "Bringing the Gemini agent to businesses everywhere" (Dec 9); SiliconANGLE (Dec 9); Crypto Briefing, citing Decrypt and OpenAI, "OpenAI finds update-aware reasoning in about 40 of 500,000 training samples" (Dec 9); AI Weekly (Dec 9)
+
+## Cybersecurity | sting=cyber
+// Story 7: Hargreaves Lansdown breach; Caspian Raven
+[andrew] Story seven, cybersecurity. Hargreaves Lansdown, Britain's largest do-it-yourself investment platform with more than two million clients, says hackers obtained some client data, including names, birth dates and National Insurance numbers, Britain's version of Social Security numbers. The firm says money and investments are safe, it found no sign bank details or passwords were taken, and the incident is contained.
+[andrew] And Check Point has exposed a spy campaign it calls Caspian Raven, likely Russian-speaking, with possible links to the APT28 group. It hit thirty-six energy, defense, aviation and government targets around the Caspian region through password spraying, phishing and exposed Fortinet firewalls, hiding in Cloudflare tunnels to steal Exchange email. If you run FortiGate gear online, make sure it's patched.
+> source: BBC News, "NI numbers stolen in Hargreaves Lansdown cyber attack" (Dec 9); The Independent (Dec 9); Check Point Research, "Caspian Raven Targets Energy and Defense Across the Caucasus" (Dec 9); The Hacker News (Dec 9)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Variety posted that Ben Affleck and Matt Damon are producing a Food Network series about Dunkin', following the chain's head of donut development to eight cities. Variety also posted that Melissa McCarthy will get the Golden Globes' Carol Burnett Award.
+[ava] World of Engineering posted Germany's November car numbers. Electric cars jumped seventy-eight percent to thirty-eight percent of the market, and Tesla registrations there more than tripled.
+[ava] And Brian Roemmele posted about spiders that fly on electricity. A 2018 study found ballooning spiders can take off in still air by sensing the Earth's electric field.
+> source: Harry's X feed, Dec 9 (@Variety, @engineers_feed, @BrianRoemmele); Variety, "Ben Affleck, Matt Damon's Artist Equity to Produce Dunkin' Donuts Series on Food Network" (Dec 9); Golden Globes, "Golden Globes to Honor Melissa McCarthy with the 2027 Carol Burnett Award" (Dec 9); Kraftfahrt-Bundesamt data via AutoDataInsights and Teslant (Dec 3-4); Current Biology, Morley and Robert, "Electric Fields Elicit Ballooning in Spiders" (2018)
+
+## Local News & Events | sting=local
+// Story 9: 90 Sands; Mamdani tax plan; Diana dress
+[ava] Story nine, local news from New York City. A months-long investigation by The City finds that 90 Sands Street in Dumbo, a supportive housing tower hailed as a model when it opened in 2022, is plagued by drugs, violence and disorder. Fifty-one people connected to the building have died since 2023, including at least ten tenants from suspected overdoses, according to its nonprofit owner Breaking Ground.
+[ava] Mayor Zohran Mamdani rallied supporters at the Kings Theatre last night for his plan to raise more than eight billion dollars a year by taxing millionaires and the most profitable businesses, to fund free buses, childcare and housing. A leading business group warns it would hurt competitiveness, and Governor Kathy Hochul, whose approval he needs, says she only backs tax hikes for childcare.
+[ava] And Princess Diana's revenge dress sold at Sotheby's in Manhattan this morning for about seven point two million dollars with fees, a record for any dress at auction.
+> source: The City, via New York Today, "Death, Drugs, Disorder: Inside Life at One of NYC's Largest Supportive Housing Buildings" (Dec 9); Gothamist, "Mamdani rallies supporters behind $8B plan to tax NYC's wealthiest" (Dec 8); NY Post (Dec 8); CNN, "Princess Diana's 'revenge dress' smashes record" (Dec 9); The New York Times (Dec 9); Town & Country (Dec 9)
+
+## Uplifting Story | sting=feel
+// Story 10: Francisco Casas canal rescues
+[ava] And finally, story ten. In Navojoa, Mexico, Francisco Casas has now saved four people from the same canal. Last month a car carrying a mother and daughter plunged into the water, and as a crowd watched, nobody went in. Casas, who grew up swimming there, jumped in alone, pulled out the daughter as she was going under, then went back for her mother in the car. Both survived. Two years ago he rescued two young men from the very same canal. Then he went back to work, where his coworkers greeted him with congratulations.
+> source: Good News Network, "Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024" (Dec 9), citing La Verdad Sonora
+
+## Close | sting=close
+[ava] That's your Wednesday 1 PM update. Andrew, thanks.
+[andrew] Thanks, Ava. The Fed is at two, and Broadcom reports after the bell.
+[ava] I'm Ava. This has been Gumshoe News Radio.
