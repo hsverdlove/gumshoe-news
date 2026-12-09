@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 4 PM Update, Dec 9
+# description: The Wednesday 4 PM update from Gumshoe News Radio for December 9, 2026: New York City weather for the next 24 hours; the House passes a stopgap 344 to 74 while the Senate delays its vote again, and Secretary of State Marco Rubio reveals quiet Israel-Syria cooperation; Iran shuts down for a day over flu and fuel, and Canada unveils its North Star foreign policy; the Fed raises rates a quarter point to 4 to 4.25 percent in a unanimous vote and signals more hikes in 2027, as stocks dip then finish flat and Broadcom and Adobe report tonight; Amazon uses AI to rewrite its software in Rust; an AI lab walks away from a $10 billion valuation to focus on safety and JPMorgan builds market-forecasting AI; Britain bans ransomware payments for the public sector and Australia's Woolworths stays offline; your X feed with Hollywood's AI poll, a Twin Peaks game, US solar passing 300 gigawatts and New Glenn standing tall; arrests at an AI summit protest, the city's worst speeder and Virgil Abloh at The Shed; and a Fort Worth teen whose chickens pay for school supplies in Zimbabwe. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's four o'clock on Wednesday, December ninth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. The Fed hiked and signaled more, and stocks still clawed back to finish flat.
+[ava] First, New York City weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for New York, NY (api.weather.gov), retrieved Dec 9 at airtime
+
+## US News | sting=us
+// Story 1: House passes stopgap; Senate delays again; Al Green vote
+[ava] Story one. The House this afternoon passed a stopgap spending bill by a lopsided three hundred forty-four to seventy-four, funding most of the government through March nineteenth.
+[ava] The Senate is on a different track. Republican leaders had to postpone a procedural vote on their broader package for a second time today when it was clear they lacked the votes. Democrats say they won't move until all the underlying text is released, and talks with the White House on limiting offensive operations against Iran are still not final. Some House conservatives also object to the Senate's farm bill after negotiators dropped a ban on foreign adversaries buying US farmland.
+[ava] Funding runs out at midnight Friday. Also this hour, Texas Democrat Al Green's impeachment articles over the Iran war are on the floor, with a vote expected around five. Past attempts were tabled.
+> source: Reuters via Internazionale, "US House votes to avert shutdown as Senate struggles to align on a strategy" (Dec 9); ABC News, "Tensions between House and Senate Republicans could push government into shutdown" (Dec 9); The Hill, "Senate zeroes in on deal to prevent shutdown, limit Iran war" (Dec 9); X News summary on farm bill farmland provision (Dec 9); Rep. Al Green press release (Dec 7); Newsweek (Dec 8)
+
+// Story 2: Rubio year-end briefing
+[ava] Story two. At his year-end news conference, Secretary of State Marco Rubio revealed that Israel and Syria have already cooperated quietly against common threats. There's been some cooperation that you don't know about, he said, calling it groundwork for a peace deal that makes every sense in the world.
+[ava] On Israel's incoming government led by Gadi Eisenkot, expected to be sworn in Thursday, Rubio said we can't prejudge it. On Gaza, he warned that if Hamas isn't disarmed there will be conflict again. Syria wants Israel to pull back from areas taken after Assad's fall.
+> source: Israel Hayom, "Rubio on Israel's incoming government: 'We can't prejudge it'" (Dec 9); Reuters, "Rubio cites cooperation between Syria and Israel" (Dec 9); The Jerusalem Post (Dec 9)
+
+## International | sting=world
+// Story 3: Iran shutdown; Canada North Star
+[ava] Story three, around the world. Iran closed government offices and public venues nationwide today and moved schools and universities online. The government says the main goal is slowing a severe flu outbreak. Health ministry data show nearly forty-five percent of tested samples coming back positive, and at least eleven deaths this winter. It also saves fuel. Some analysts tie the shortages to the war, the US blockade and sanctions, while a Tehran University professor says winter rationing is years old and flu is the real reason.
+[ava] And Canada released its first major foreign policy update in two decades, called North Star. Foreign Minister Anita Anand said Canada can no longer assume its economic partnership with the US will continue in its old form. The plan calls Europe a cornerstone, aims to double non-US exports by 2035 and softens its language on China and India, which critics see as cozying up to authoritarian governments.
+> source: Al Jazeera, "Iran orders one-day shutdown to curb flu surge and fuel shortages" (Dec 9); BBC News, "Iran in public shutdown over flu outbreak and gas shortages" (Dec 9); The Guardian, "Canada unveils new 'North Star' foreign policy plan to reduce reliance on US" (Dec 9); Global Affairs Canada news release (Dec 9); CBC News (Dec 9)
+
+## Markets | sting=markets
+// Story 4: Fed decision, presser, market reaction (closing data, 4:03 PM ET)
+[andrew] Story four, markets, and the big one. The Federal Reserve raised its benchmark rate a quarter point to a range of four to four and a quarter percent. It's the second hike in three months, and the vote was unanimous, twelve to nothing, with no dissents. Futures had priced about a ninety-five percent chance, so the move itself was no surprise.
+[andrew] The surprise was the outlook. In new projections, nine of eighteen officials penciled in two more quarter-point hikes in 2027, and eight wrote down three. Only one sees a cut. The statement said economic activity is expanding at a strong pace and inflation remains elevated, and that the hike will help support a timely return to two percent.
+[andrew] At his news conference, Chairman Kevin Warsh called the economy strong and durably so, and said inflation is too high. He said he finds it hard to describe overall financial conditions as tight, which traders read as a hint of more to come. Asked about President Trump's email urging governors to cut rates, Warsh said he didn't receive one, heard about it from colleagues, and that none of them took it as consequential news. Critics, including the president, argue higher rates squeeze borrowers and housing.
+[andrew] Stocks fell to session lows right after the statement, then rallied back through the afternoon. At the close, the S&P 500 was essentially unchanged at seventy-two fifty-eight, the Dow slipped about four points to fifty thousand seven thirty-five, and the Nasdaq rose about two tenths of a percent. Microsoft lagged, down about four percent on a cautious analyst note.
+[andrew] The two-year Treasury yield edged up to about four point eight five percent, while the ten-year fell to around four point nine four. The dollar index finished roughly flat near one oh four point eight. US crude settled near eighty-two dollars. Gold dropped about sixty dollars within minutes of the decision, then rebounded, with futures near thirty-eight seventy, up about two percent. Bitcoin dipped below fifty thousand after the decision and is back right around fifty thousand.
+[andrew] Still ahead tonight, Nvidia's delayed quarterly filing is due by five thirty, and Broadcom and Adobe report after the bell. November consumer prices come out Thursday morning.
+> source: Federal Reserve FOMC statement and press conference (Dec 9); WSJ, "Fed Hikes Rates Again and Signals More Increases Are Likely" (Dec 9); The New York Times live updates (Dec 9); CBS News, "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts" (Dec 9); Bloomberg live blog (Dec 9); XTB, "Fed chair Warsh speaks" (Dec 9); Reuters, "Wall Street loses ground after Fed raises rates, flags more hikes" (Dec 9); MetaCap and Yahoo Finance closing data, 4:03 p.m. ET (Dec 9); X News summary on Microsoft and Cleveland Research (Dec 9); Investing.com and Yahoo Finance Treasury and dollar data (Dec 9); Saxo's Ole Hansen on X (Dec 9); BeInCrypto, "Fed Raises Rates Despite Trump's Demands, Sending Bitcoin and Gold Lower" (Dec 9); Coinbase spot price, about 4:05 p.m. ET (Dec 9); Morningstar/MarketWatch on Nvidia's 10-Q (Dec 9)
+
+## Technology | sting=tech
+// Story 5: Amazon AI rewrite Java to Rust
+[andrew] Story five, technology. Amazon is using AI to rewrite large parts of its software from Java into the leaner Rust language, because a shortage of memory chips and processors is forcing it to squeeze more out of existing hardware. AWS executive Dave Treadwell told The Information that most Amazon services could be rewritten over the next year or two. He said the language switch alone trims memory use ten to thirty percent, and with AI-driven tuning on top, some services have cut memory and processor use by as much as ninety percent. Rewrites at that scale do risk new bugs.
+> source: The Information, via X posts (Dec 8); BlockTempo and Gate News, citing Treadwell's re:Invent remarks (Dec 9)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Magic pivots to Longrun; JPMorgan AI lab
+[andrew] Story six, artificial intelligence. The AI lab Magic is quitting the race to build ever more powerful models. Co-founder Eric Steinberger says it turned down a venture offer at a ten billion dollar headline valuation and has renamed itself Longrun, to focus on technical alignment research, making advanced AI stay controllable. He says current alignment methods are nowhere near ready, and Longrun will rent out its GPUs to fund the work. Safety researchers praised the move, though the efficiency claims behind that valuation haven't been independently verified.
+[andrew] And JPMorgan Chase has launched an AI Market Lab to build foundation models trained on the bank's own trading data to predict price moves in currencies, stocks and commodities. It's a bid to compete with trading firms like Jane Street.
+> source: The Defiant, "Magic Exits Frontier AI Race to Focus on Alignment" (Dec 9); Eric Steinberger and Longrun announcements (Dec 9); Bloomberg, "JPMorgan Launches AI Lab to Develop Foundation Models for Market Forecasting" (Dec 9); Crypto Briefing (Dec 9)
+
+## Cybersecurity | sting=cyber
+// Story 7: UK National Cyber Action Plan; Woolworths/Australia Post update
+[andrew] Story seven, cybersecurity. Britain launched its National Cyber Action Plan, with more than forty measures. The headline is what the government calls a world-first ban on ransomware payments by public sector bodies and critical infrastructure operators, plus mandatory ransomware reporting for medium and large businesses. It also funds an AI-powered Cyber Shield and two and a half billion pounds for offensive cyber. Security Minister Dan Jarvis said AI is exposing chronic vulnerabilities that have existed for far too long. Critics of payment bans warn that hospitals hit by attacks could be left with fewer options.
+[andrew] And an update from Australia. Woolworths, the country's biggest supermarket chain, says there's no timeline for bringing back online shopping after detecting new intrusions. That follows a breach of up to fourteen million customer records, and ABC reports data on ten million customers is being offered for sale. Australia Post separately says data on five million customers and three hundred thirty-five thousand current and former staff was exposed.
+> source: GOV.UK, "Security Minister issues Call to Action at a moment of 'national reckoning' on cyber security" (Dec 9); inews (Dec 9); BBC News, "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack" (Dec 9); The Guardian (Dec 8); Mediaweek (Dec 8)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Variety posted a National Research Group poll of about a thousand Americans on AI in movies. Forty-seven percent found it acceptable to use AI to create characters with speaking parts. The youngest adults were the least comfortable with writers using AI. Variety also posted that an official Twin Peaks video game is in development with the David Lynch estate, with players as Agent Dale Cooper.
+[ava] World of Engineering posted that US solar capacity has passed three hundred gigawatts, reaching three hundred ten by the end of September, and Texas has overtaken California in new installations this year. Third-quarter installs did fall thirteen percent from a year ago.
+[ava] And Asher B. posted photos of Blue Origin's New Glenn standing vertical on its rebuilt Florida pad for the first time since May's explosion. It's a pathfinder test vehicle, not a full rocket, but a step toward return to flight.
+> source: Harry's X feed, Dec 9 (@Variety, @engineers_feed, @asherbphotos); Variety, "Gen Z Is Least Comfortable With Hollywood Writers Using AI, Study Shows" (Dec 9); Variety, "'Twin Peaks' Video Game Made in Partnership With David Lynch Estate in Development at PM Studios, Paramount" (Dec 9); SEIA/Wood Mackenzie Solar Market Insight Q4 2026 (Dec 8); Ars Technica, "The catastrophic New Glenn failure appears to have transformed Blue Origin" (Dec 9)
+
+## Local News & Events | sting=local
+// Story 9: AI summit protest; super speeder; Abloh at The Shed
+[ava] Story nine, local news from New York City. At least eleven people were arrested outside the AI Summit at the Javits Center today after protesters linked arms to block the entrance. They want Governor Kathy Hochul to sign the Responsible Data Center Development Act, which would extend and broaden the city's moratorium on big data centers, citing energy and water use. Critics called the blockade obstruction.
+[ava] A Streetsblog investigation has identified what appears to be the city's worst speeder, a Brooklyn driver with more than eleven hundred school-zone speeding and red-light camera tickets since mid-2023. His license is still active. The city says its new program requiring speed limiters for repeat offenders is still months away.
+[ava] And Virgil Abloh: The Codes opens tomorrow at The Shed in Hudson Yards, with nearly a thousand objects from the late designer's fashion, art and music work. It runs through January eighteenth.
+> source: The Guardian, "At least 11 arrested at anti-datacenter protest outside New York AI summit" (Dec 9); Fox News (Dec 9); Streetsblog NYC, "The Man With a Thousand Speeding Tickets" (Dec 8); New York Post (Dec 8); The Shed, "Virgil Abloh: The Codes" (Dec 10 to Jan 18)
+
+## Uplifting Story | sting=feel
+// Story 10: Masimba Masenda's chickens
+[ava] And finally, story ten. In Fort Worth, Texas, fourteen-year-old Masimba Nathan Masenda started raising chickens two years ago just to get eggs for the house. Then he started selling the eggs to people at church, and now every dollar goes to a nonprofit that buys school supplies for children in Zimbabwe, where part of his family is from. In 2024 he went there to teach math. When he sees people struggling, he says, they just need the right help. Junior Achievement just named him to its 18 Under 18 list.
+> source: Fort Worth Report, "How a Fort Worth teen turned a chicken coop into a mission to help others" (Dec 8); Good News Network (Dec 9)
+
+## Close | sting=close
+[ava] That's your Wednesday 4 PM update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch for Nvidia's filing and Broadcom tonight, and inflation numbers in the morning.
+[ava] I'm Ava. This has been Gumshoe News Radio.
