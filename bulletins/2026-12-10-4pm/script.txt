@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Thursday 4 PM Update, Dec 10
+# description: The Thursday 4 PM update from Gumshoe News Radio for December 10, 2026: Londonderry weather through tomorrow; a proposed rule would bar many immigrant children from Head Start and the shutdown standoff heads into Friday; Gadi Eisenkot wins a 58 to 50 Knesset vote and replaces Benjamin Netanyahu; a broad late-day selloff on Wall Street after hot inflation and a Fed hike; Jensen Huang apologizes to House investigators and unveils a plan to lease Nvidia hardware abroad; Rivian adds Claude and OpenAI voice to its EVs and a Senate push for American open AI models; an unpatched Exchange web mail zero-day and AGCO's cyber incident; your X feed with a Coyote-powered Mustang, Variety's Netflix list and a 2001 White House first; New Hampshire named healthiest state again, Derry's Pantry Plunge and Seabrook's data center hearing; and a new 21-year-old world chess champion. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Thursday, December tenth, and this is the four o'clock update from Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. It was a rough day on Wall Street, and Israel has a new prime minister.
+[ava] First, the weather here in Londonderry through tomorrow.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 10 at airtime
+
+## US News | sting=us
+// Story 1: Head Start rule; shutdown status
+[ava] Story one. The Trump administration has proposed a rule that would limit Head Start preschools to children who are US citizens and certain groups of immigrants, with new documentation requirements to enroll. The AP reports it would keep out children in the country illegally, but also many who are here legally, including asylum applicants and children with Temporary Protected Status. The administration says it wants to focus the program and give local programs more flexibility. Advocates say it would push thousands of the neediest kids out of early education.
+[ava] At the same time, the administration finalized its broader Head Start overhaul, but it backed off several earlier ideas, including requiring all instruction to be in English. It still plans to drop rules on small class sizes while keeping some discipline and family support requirements. Those final rules are set to be published Friday and could face legal challenges.
+[ava] On the shutdown, nothing has changed since our last update. House Speaker Mike Johnson says his chamber won't be jammed, and the Senate is still set to vote Friday on the House stopgap that runs to March, with the midnight deadline looming.
+> source: AP via PBS News, "Trump administration proposes rule barring some immigrant kids from Head Start preschools" (Dec 10); Federal Register public inspection, HHS notice of proposed rulemaking 2026-25211 (Dec 10); Semafor, "House and Senate locked in a funding staredown" (Dec 10)
+
+## International | sting=world
+// Story 2: Eisenkot wins
+[ava] Story two. The vote we've been watching is in. Gadi Eisenkot, the retired army chief, won the Knesset's confidence vote fifty-eight to fifty, with eleven lawmakers abstaining. That makes him Israel's fifteenth prime minister and sends Benjamin Netanyahu, the country's longest-serving leader, into the opposition.
+[ava] The AP notes Eisenkot got over the line with support from Arab lawmakers outside his coalition and from ultra-Orthodox members who had previously backed Netanyahu. In his speech he quoted David Ben-Gurion, promised to answer to the public in success and in failure, called the US alliance the central pillar of Israel's security, and thanked President Trump. Netanyahu answered that the new government relies on parties he called supporters of terrorism, and he vowed to return. Supporters of the new coalition say it ends years of turmoil, while critics on the right say it rests on a fragile and unusual mix of votes. The leader of the Arab Joint List said his bloc won't join the coalition, but won't sit with Netanyahu either.
+> source: AP, "Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu" (Dec 10); Jewish Telegraphic Agency, "Eisenkot Voted in as Israel's 15th Prime Minister by 58-50 Count, Ousting Netanyahu" (Dec 10)
+
+## Markets | sting=markets
+// Story 3: Late-day selloff
+[andrew] Story three, markets, and it was a wipeout. With about twenty minutes left in trading, the S&P 500 was down about two point six percent near seventy sixty-eight, the Nasdaq was down about two point seven percent, and the Dow was off around fourteen hundred points, close to three percent. Small caps fell about the same. Only about twenty-five of the five hundred stocks in the S&P were higher, and the VIX jumped to about twenty-five and a half. The AP says the S&P is now about nine and a half percent below its all-time high.
+[andrew] The driver is rates. A day after the Fed raised its key rate a quarter point to a range of four to four and a quarter percent and penciled in more hikes next year, this morning's report showed consumer prices still up three point seven percent from a year ago. Traders added bets on another hike in January, and the dollar index climbed to its highest level since March of last year. Bill Ackman posted that the market believes the Fed has made a policy mistake that will tip the economy into recession. That's one view. Fed officials see more hikes as needed with inflation still well above their two percent goal.
+[andrew] Every sector fell, led by materials, tech and industrials. Ciena was down nearly thirteen percent after an earnings miss and a hundred twenty-eight million dollar inventory charge. United Rentals was down about nine percent, and Caterpillar and Applied Materials about seven. Broadcom was a rare winner, up about three percent after strong results, and Skydance gained more than seven.
+[andrew] Gold dropped nearly three percent to around thirty-seven twenty-five, US crude held near eighty-two dollars, and Bitcoin was around forty-seven and a half thousand. Costco and Lululemon report after the bell.
+> source: InsiderFinance market data (3:42 p.m. ET, Dec 10); AP, "The S&P 500 sinks 2.5%, and the Dow drops 1,300 in a wipeout on Wall Street as inflation stays high" (Dec 10); World Macro News, citing BLS, Trading Economics and CoinGecko (Dec 10); Benzinga, "Ciena Stock Tanks After Earnings Miss" (Dec 10); Bill Ackman post on X (Dec 10)
+
+## Technology | sting=tech
+// Story 4: Huang testimony and leasing plan
+[andrew] Story four, technology. Jensen Huang struck a very different tone in today's closed-door session with the House Intelligence Committee. In prepared remarks obtained by CNN, the Nvidia CEO called his affair with former Megaspeed executive Alice Huang, whom US officials suspect of ties to Chinese intelligence, a serious personal mistake. He said leaving his personal devices unattended around her in China reflected poor judgment about security, and he said, I'm sorry. He also acknowledged reports that appear to confirm Nvidia chips were diverted to China.
+[andrew] The bigger business news is a new model for overseas sales. Nvidia will lease complete systems to regional cloud providers, keep ownership for the hardware's entire useful life, track where every system is and who's using it, and do periodic physical inspections. Investor Gavin Baker called it a significant change that should sharply cut smuggling. Lawmakers are less sold. Democratic Representative Mike Quigley said he expected the classified version of I don't know and I don't remember. Members planned to ask about Huang's security clearance.
+> source: CNN, "Huang strikes a different tone in closed-door interview: 'Serious personal mistake'" (Dec 10); AP, "Nvidia CEO Jensen Huang apologizes for poor judgment about security" (Dec 10); Gavin Baker post on X (Dec 10)
+
+## Artificial Intelligence | sting=ai
+// Story 5: Rivian AI; open model bill
+[andrew] Story five, artificial intelligence. Rivian is bringing both An-thropic and OpenAI into its cars. Drivers will be able to talk with Claude to summarize and send work messages, add groceries to a cart or plan a weekend, while Rivian's voice assistant uses OpenAI's GPT-Live model for conversation. There's even a Starbucks tie-in that picks a store on your route and times the order to your arrival. Rivian also says its own RAP1 self-driving chip is now in volume production, with customer cars getting it in 2027.
+[andrew] In Washington, Senate Intelligence chair Tom Cotton is introducing a bill to have the Commerce Department promote American open AI models and publicize the risks of models from adversaries like China. And Senator Elissa Slotkin's push for a joint House and Senate select committee on AI is getting a cool reception from House Democratic leader Hakeem Jeffries, who says no one has reached out to him about it.
+> source: The Verge, "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs" (Dec 9); Semafor (Dec 10)
+
+## Cybersecurity | sting=cyber
+// Story 6: Exchange OWA zero-day; AGCO; state payroll
+[andrew] Story six, cybersecurity. Microsoft is warning that attackers are exploiting an unpatched cross-site scripting flaw in Outlook Web Access on on-premises Exchange Server. A crafted email opened in OWA can run script in the user's browser and let the attacker read or send mail as that user. It hits Exchange Server Subscription Edition at every update level. Exchange Online is not affected, there's no patch date yet, and the interim mitigation doesn't protect sessions in Internet Explorer mode. If you run Exchange on premises, apply the mitigation now.
+[andrew] Also, farm equipment maker AGCO told the SEC that intruders got into systems at its PTx precision agriculture unit, idling some facilities, and it expects a material hit to fourth-quarter results. And an update on those attacks on state systems. The AP reports the vendor CGI took down state payment sites in Illinois and Iowa, and Arizona is rerunning an earlier payroll, so some state workers may see paycheck delays or wrong amounts.
+> source: Daily CISO briefing, citing Help Net Security, CISA and AGCO SEC filing (Dec 10); AP, "Cyberattacks are affecting unemployment claims and government paychecks in multiple states" (Dec 10)
+
+## From Your X Feed | sting=x
+// Story 7: X feed
+[ava] Story seven, from your X feed. Autoblog posted a 1965 Ford Mustang convertible for sale with a modern Coyote V8 swapped in and only three hundred miles on the build.
+[ava] Variety posted its list of the best Netflix movies of 2026, from Oscar contender Possible Love to the action film The Rip.
+[ava] Maxescu posted a set of brand design experiments made with Google's Nano Banana 3 image model.
+[ava] And 25 Years Ago Live, which replays history in real time, marked a first. On this night in 2001, President George W Bush lit the White House menorah for the first official Hanukkah celebration inside the White House.
+> source: Harry's X feed, Dec 10 (@therealautoblog, @Variety, @maxescu, @25YearsAgoLive)
+
+## Local News & Events | sting=local
+// Story 8: Healthiest state; Pantry Plunge; Seabrook
+[ava] Story eight, local. For the fifth year in a row, the United Health Foundation ranks New Hampshire the healthiest state in the country, ahead of Massachusetts and Vermont. There's a catch, though. WMUR reports food insecurity in the state has risen nearly seventy percent in recent years as pandemic-era help ended, and state health officials say they're working to make SNAP and WIC easier to reach.
+[ava] Which brings us to a good cause this weekend. Derry's tenth annual Pantry Plunge is Saturday at noon at Gallien's Beach on Beaver Lake, raising money for the First Baptist Church Community Food Pantry. This year honors longtime plunger Farmer Phil Ferdinando, who jumped every year in overalls and a Santa hat and died earlier this year. The event has raised more than two hundred thousand dollars so far.
+[ava] And over in Seabrook, the planning board holds a public hearing Monday at six thirty on a proposed ban on data centers that use more than three thousand gallons of water a day, headed for next year's town meeting.
+> source: WMUR, "Despite ranking as the healthiest US state, NH faces food insecurity problem" (Dec 10); New Hampshire Union Leader, "Derry Pantry Plunge marks 10th year with tribute to 'Farmer Phil'" (Dec 9); NHPR and Seacoast Online, "Seabrook eyes ban on large data centers" (Dec 9)
+
+## Uplifting Story | sting=feel
+// Story 9: Sindarov world champion
+[ava] And finally, story nine. Chess has a new world champion. Twenty-one-year-old Javokhir Sindarov of Uzbekistan drew game thirteen today near Geneva to beat India's Gukesh Dommaraju seven and a half to five and a half with a game to spare. A year ago he was ranked twenty-fifth in the world. The turning point came two days ago, on his birthday, when he offered up his queen and Gukesh resigned on the spot. He's now the second-youngest undisputed champion ever, right behind the man he just beat.
+> source: The Guardian, "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship" (Dec 10)
+
+## Close | sting=close
+[ava] That's your Thursday four o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Watch for Costco and Lululemon after the bell and the Senate's shutdown vote tomorrow.
+[ava] I'm Ava. This has been Gumshoe News Radio.
