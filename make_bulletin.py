@@ -111,6 +111,7 @@ PRONUNCIATIONS += [(re.compile(r"\bSiegmund\b"), "Zeeg-moont"), (re.compile(r"\b
 PRONUNCIATIONS += [(re.compile(r"\bNemesIIS\b"), "Nemesis"), (re.compile(r"\bNavan\b"), "Nav-un"), (re.compile(r"\bDeLauro\b"), "Duh-lor-oh")]
 PRONUNCIATIONS += [(re.compile(r"\bIvanti\b"), "Eye-van-tee"), (re.compile(r"\bSutphin\b"), "Sut-fin"), (re.compile(r"\bVevo\b"), "Vee-vo"), (re.compile(r"\bTurntag\b"), "Turn-tag"), (re.compile(r"\bAeroVironment\b"), "Aero-Vironment")]
 PRONUNCIATIONS += [(re.compile(r"\bNavojoa\b"), "Nah-vo-ho-ah"), (re.compile(r"\bMacklem\b"), "Mack-lum"), (re.compile(r"\bJabalya\b"), "Jah-bahl-yah"), (re.compile(r"\bRoemmele\b"), "Rom-uh-lee")]
+PRONUNCIATIONS += [(re.compile(r"\bNscale\b"), "N-scale"), (re.compile(r"\bGottheimer\b"), "Got-high-mer"), (re.compile(r"\bThune\b"), "Thoon"), (re.compile(r"\bJarquavis\b"), "Jar-kway-vis")]
 # Lowercase stress caps (e.g. HEG-seth -> heg-seth) after ALL additions above, so later lists are covered too.
 PRONUNCIATIONS = [(p, re.sub(r"[A-Z]{2,}", lambda m: m.group(0).lower(), r)) for p, r in PRONUNCIATIONS]
 # US states and DC, for City, ST expansion in spoken text.
