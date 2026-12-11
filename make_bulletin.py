@@ -114,6 +114,7 @@ PRONUNCIATIONS += [(re.compile(r"\bIvanti\b"), "Eye-van-tee"), (re.compile(r"\bS
 PRONUNCIATIONS += [(re.compile(r"\bNavojoa\b"), "Nah-vo-ho-ah"), (re.compile(r"\bMacklem\b"), "Mack-lum"), (re.compile(r"\bJabalya\b"), "Jah-bahl-yah"), (re.compile(r"\bRoemmele\b"), "Rom-uh-lee")]
 PRONUNCIATIONS += [(re.compile(r"\bNscale\b"), "N-scale"), (re.compile(r"\bGottheimer\b"), "Got-high-mer"), (re.compile(r"\bThune\b"), "Thoon"), (re.compile(r"\bJarquavis\b"), "Jar-kway-vis")]
 PRONUNCIATIONS += [(re.compile(r"\bEamonn\b"), "Ay-mun"), (re.compile(r"\bHaverhill\b"), "Hay-vrill"), (re.compile(r"\bSeebeck\b"), "Zay-beck"), (re.compile(r"\bMandiant\b"), "Man-dee-ant"), (re.compile(r"\bKaani\b"), "Kah-nee"), (re.compile(r"\bChangi\b"), "Chahng-ee"), (re.compile(r"\bLPDDR6\b"), "L-P-D-D-R six")]
+PRONUNCIATIONS += [(re.compile(r"Chernihiv"), "Cher-NEE-hiv"), (re.compile(r"Kherson"), "Kher-SAWN"), (re.compile(r"Vite"), "Veet"), (re.compile(r"Pocatello"), "Poe-kuh-TELL-oh"), (re.compile(r"Sophos"), "SO-foss"), (re.compile(r"Sirchenko"), "Seer-CHEN-ko"), (re.compile(r"Ushakov"), "oo-SHAH-kov"), (re.compile(r"Oryol"), "Or-YOLE"), (re.compile(r"Shanxi"), "Shahn-SHEE")]
 # Lowercase stress caps (e.g. HEG-seth -> heg-seth) after ALL additions above, so later lists are covered too.
 PRONUNCIATIONS = [(p, re.sub(r"[A-Z]{2,}", lambda m: m.group(0).lower(), r)) for p, r in PRONUNCIATIONS]
 # US states and DC, for City, ST expansion in spoken text.
