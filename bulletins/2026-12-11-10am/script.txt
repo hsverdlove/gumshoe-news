@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Friday 10 AM Update, Dec 11
+# description: The Friday 10 AM update from Gumshoe News Radio for December 11, 2026: Londonderry weather through tomorrow morning; the Senate's key shutdown vote is set for late morning with a midnight deadline; a car bomb in central Kyiv kills a Ukrainian general and two officers, Russian strikes hit Zaporizhzhia and the EU sends Ukraine another three billion euros, while Benjamin Netanyahu calls a Saturday protest against the new Eisenkot government; stocks open flat after Thursday's rout as oil sinks again and Dell, GameStop and RH slide; a forty percent cut to a neocloud spending forecast and OpenAI's first mainland China subsidiary; Goldman Sachs weighs junior banker hiring cuts on AI savings, Britain pitches nuclear-style AI lab inspections and Dario Amodei's Sixty Minutes interview; Principal Financial's 401(k) lockout hits day nine; your X feed with a SpaceX spy-satellite launch, The Batman Part Two filmed in order, a Winter War sniper's memories and John Carmack on AI and copyright; pro bull riding in Manchester and a cat-lovers' holiday show in Dover; and Brazil's new jaguar refuge. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Friday, December eleventh, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Wall Street has opened, and so far it's catching its breath after Thursday's selloff.
+[ava] And the Senate is about to decide whether the government stays open past midnight. First, the weather here in Londonderry through tomorrow morning.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 11 at airtime
+
+## US News | sting=us
+// Story 1: Senate cloture vote timing; weekend lapse risk; farm bill moves
+[ava] Story one. The Senate's key test vote on the House-passed stopgap is expected at about eleven forty-five this morning, according to the Senate Democrats' floor schedule. It's a cloture vote that needs sixty senators, and it moves the bill that keeps most agencies funded through March nineteenth.
+[ava] Leaders in both parties now back it. Majority Leader John Thune dropped his broader package after it fell fifteen votes short on Wednesday night, forty-five to fifty, and told reporters we play the hand we're dealt. Chuck Schumer says the Senate should take the House bill. The risk now is the clock. Under Senate rules a final vote before midnight requires every senator to agree to speed things up. If even one objects, final passage slides to Saturday and the government would briefly run out of money. So far no senator has publicly said they plan to object.
+[ava] In the House, members have cleared a procedural vote to bring up the five-year farm bill. Critics note a provision that would delay EPA safety reviews of some pesticides, including glyphosate and atrazine, for five years. Supporters say farmers need the long-term certainty the bill provides.
+> source: Senate Democrats floor schedule via Conservative Daily News, "Thune, Schumer, and Trump Back the House Stopgap Ahead of Friday's Senate Vote" (Dec 11); nuggnotes, "Senate Cloture Vote Fails 45-50," citing the Senate Daily Press floor log (Dec 10); CQ-Roll Call via News Tribune, "Shutdown risk ebbs as Senate turns to House-passed funding bill" (Dec 11); X News summary, "House Passes H. Res. 1693 Advancing Farm Bill" (Dec 11)
+
+## International | sting=world
+// Story 2: Kyiv car bomb; Zaporizhzhia bus strike; EU payment
+[ava] Story two, around the world, and it's breaking out of Kyiv. A car bomb in the center of the Ukrainian capital this morning killed four people, including Brigadier General Serhiy Sirchenko, a deputy commander of Ukraine's North Operational Command and a Hero of Ukraine. A lieutenant colonel and a major were also killed, and the fourth victim is still being identified. The BBC calls it the deadliest attack on senior Ukrainian officers in years.
+[ava] Witnesses first thought it was a missile strike, but there was no air raid alert. Prosecutors are treating it as a terrorist attack, and Ukraine's SBU security service blames Russia, saying it has foiled a hundred fifty-two similar plots this year. Russia has not commented, and investigators say the circumstances are still being established.
+[ava] Separately, a Russian strike hit a public bus in Zaporizhzhia. The regional governor says five people were killed and seven hurt. Some early reports put the toll higher, so treat the numbers as preliminary. And the European Union approved almost three billion euros for Ukraine, its tenth payment this year under the Ukraine Facility, tied to reforms in courts, anti-corruption and energy.
+> source: BBC News, "Car bomb kills three senior Ukrainian military figures in centre of Kyiv" (Dec 11); CNN, "Ukrainian general among four killed in Kyiv car explosion" (Dec 11); Ukrainska Pravda, "Russian strike on bus in Zaporizhzhia kills five, injures seven" (Dec 11); X News summary, "EU Council approves nearly 3 billion euros in financial support to Ukraine" (Dec 11)
+
+// Story 3: Netanyahu in opposition; Putin presser claims
+[ava] Story three. In Israel, Benjamin Netanyahu is wasting no time in opposition. The Times of Israel reports he's urging supporters to a save-our-country protest in Tel Aviv on Saturday night, at the same time as a rally backing the new Eisenkot government. Netanyahu argues a minority coalition that depends on outside support from Arab lawmakers can't be trusted on security. Eisenkot's camp counters that he won the vote fairly, fifty-eight to fifty, and has promised to govern for all Israelis.
+[ava] And looking back at Vladimir Putin's marathon year-end news conference, nearly four hours long, he predicted the complete capture of Ukraine's Donetsk region and claimed Russia took about three thousand square miles this year. Independent analysts at the Institute for the Study of War put the gains far lower, roughly two hundred to four hundred square miles.
+> source: The Times of Israel, "Netanyahu pushes 'save our country' protest on Saturday, at same time as pro-Eisenkot rally" (Dec 11); X News summary, "Ousted Netanyahu Vows to Fight Iran Regime" (Dec 11); CBS News, "Putin touts nuclear arsenal, success in Ukraine during marathon year-end press conference" (Dec 10)
+
+## Markets | sting=markets
+// Story 4: Open flat; oil; yields; Dell, GameStop, RH
+[andrew] Story four, markets. Fifteen minutes into the session, stocks are steady after Thursday's near three percent plunge. The S&P 500 is basically flat near seventy forty-five, still just shy of correction territory. The Dow is flat near forty-nine thousand one sixty, and the Nasdaq is flat too.
+[andrew] Bonds are rallying. The ten-year Treasury yield is down to about four point eight eight percent from four point nine three, and the dollar index slipped to about one oh five point three. Oil remains the big story. US crude is near seventy-seven dollars, down about six percent from Thursday's settlement, on bets the Iran war will cool after Israel's change of government. Gold is flat near thirty-seven forty-five, and Bitcoin is down about two percent to around forty-five thousand nine hundred.
+[andrew] Among individual names, Dell is down almost eight percent to about three oh four. GameStop is off about twelve percent after its plan to sell up to six hundred million dollars in new stock, and RH is down ten percent after its surprise loss. On the plus side, Broadcom is up more than two percent again. Nvidia is down half a percent near one twenty-five, and Costco is a touch higher after its beat. Fed governors Christopher Waller and Lisa Cook speak this afternoon, and that's the next potential market mover.
+> source: Yahoo Finance market data at 9:44 AM ET (^GSPC, ^DJI, ^IXIC, ^TNX, CL=F, GC=F, BTC-USD, DX-Y.NYB, DELL, GME, RH, AVGO, NVDA, COST) (Dec 11); Benzinga, "Why Is Dell Technologies Stock Falling Friday?" (Dec 11)
+
+## Technology | sting=tech
+// Story 5: Neocloud forecast cut; OpenAI China subsidiary
+[andrew] Story five, technology. Part of the pressure on Dell this morning is a sharp cut to a closely watched forecast. Bloomberg Intelligence now expects so-called neocloud providers like CoreWeave, Nebius, IREN and Nscale to spend about seven hundred fifty-five billion dollars on capital projects from 2027 through 2030. That's about forty percent below its earlier estimate of one point two seven trillion, citing trouble with financing, permits and construction delays. Bulls would note that's still an enormous amount of spending, just not the straight line up some had priced in.
+[andrew] And OpenAI has set up its first subsidiary in mainland China. Reuters and the South China Morning Post report it's a Shanghai company focused on hardware supply chains and procurement, not on offering ChatGPT in China. That fits OpenAI's push into its own devices and chips, which depend heavily on Chinese manufacturing.
+> source: Benzinga, citing Bloomberg Intelligence neocloud capex estimate (Dec 11); Reuters, "OpenAI sets up first mainland China subsidiary" (Dec 11); South China Morning Post, "OpenAI sets up first mainland China subsidiary, focused on hardware and supply chains" (Dec 11)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Goldman junior hiring; UK inspection pitch; Amodei 60 Minutes
+[andrew] Story six, artificial intelligence. Bloomberg reports Goldman Sachs is weighing a cut of at least ten percent in junior investment banking hires, including fewer spots in its 2028 summer intern class, because AI tools are making client-facing bankers more productive. The discussions focus on advisory and financing teams, not traders, and plans are still in flux. Goldman's spokesperson says the summer program will always be a major source of talent and that the firm hasn't made substantial changes to its summer hiring. Some on Wall Street see Goldman as a bellwether. If it moves first, others may follow.
+[andrew] In Britain, AI minister Kanishka Narayan told Bloomberg the UK is working with US and Chinese officials toward a global AI safety agreement early next year. It would give independent inspectors access to AI labs, much like nuclear inspections, led by the UK's AI Security Institute. Neither Washington nor Beijing has signed on.
+[andrew] And Anthropic chief executive Dario Amodei sits down with Sixty Minutes this Sunday at seven. In a preview he says people from the traditional tech world don't understand that AI is different in kind, with no single bug you can just fix. Critics online, including investor Anthony Pompliano, pushed back hard on the preview.
+> source: Bloomberg via Yahoo Finance, "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold" (Dec 11); Bloomberg interview with Kanishka Narayan, via X News summary "UK Engages US and Chinese Officials to Broker Global AI Safety Agreement" (Dec 11); CBS News, "Dario Amodei: AI is more complex and unpredictable than other tech" (Dec 10)
+
+## Cybersecurity | sting=cyber
+// Story 7: Principal Financial day nine
+[andrew] Story seven, cybersecurity. Millions of Americans still can't touch their 401(k) accounts. Principal Financial Group, one of the five biggest 401(k) recordkeepers, detected suspicious activity on December second and took customer systems offline the next day. It's now day nine. About eleven point three million participants in more than forty-two thousand plans can't log in, check balances, move money, take loans or withdraw.
+[andrew] Principal says savings remain secure and invested and its core trading and asset management are running, but it hasn't given a date for restoring accounts. American Express, McCormick, Casey's General Stores and First Community Bankshares have declared formal blackout periods for their plans. If you have a Principal account, watch for scam emails and calls posing as the company. Those always follow an outage like this.
+> source: InvestmentNews, "Principal Financial Group cyberattack locks millions out of 401(k) accounts for ninth day" (Dec 11); X News summary, "Principal Financial Outage Locks Millions Out of 401(k) Accounts for Ninth Day" (Dec 11)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. SpaceX posted that a Falcon 9 launched the National Reconnaissance Office's NROL-53 spy satellite mission from California this morning, and the first stage came back to land at Landing Zone Four.
+[ava] Variety posted that Sebastian Stan says The Batman Part Two is filming in chronological order. He says that's a lot harder than you'd think.
+[ava] 25 Years Ago Live posted a historical interview with Simo Häyhä, the Finnish sniper of the Winter War, at ninety-five. Asked if he felt remorse, he said he did what he was told and that there would be no Finland unless everyone had done the same.
+[ava] And John Carmack posted that he better understands one anti-AI argument now. He calls it the copyright maximalist view, that AI is fine but the authors whose work trained it deserve more pay. His own counterpoint: a person who reads a book and builds on it doesn't owe the author more than the purchase price.
+> source: Harry's X feed, Dec 11 (@SpaceX, @Variety, @25YearsAgoLive, @ID_AA_Carmack)
+
+## Local News & Events | sting=local
+// Story 9: PBR Manchester; Dover cat show
+[ava] Story nine, local. If you want something different tonight, the PBR's Unleash the Beast tour opens its 2027 season at the SNHU Arena in Manchester, with pro bull riding tonight and tomorrow.
+[ava] And in Dover this weekend, the Holiday Jubilee and Bazaar with Cat Lovers of New England brings together more than a hundred twenty cats from as many as thirty breeds, including rescues. It starts at ten tomorrow morning and runs through Sunday.
+> source: WOKQ, "Garret's Granite State Weekend Guide: Christmas Cheer & Eight Seconds of Chaos 12/11-13, 2026" (Dec 9)
+
+## Uplifting Story | sting=feel
+// Story 10: Brazil jaguar refuge
+[ava] And finally, story ten. Brazil has created a new wildlife refuge for jaguars in the Pantanal wetlands, about forty-five thousand hectares, or roughly a hundred eleven thousand acres. Conservation group Panthera calls it the missing link. It connects protected land in Brazil and Bolivia into one continuous corridor of about three and a half million hectares, giving the world's biggest concentration of jaguars room to roam across the border.
+> source: Reuters, "New giant reserve unveiled to protect jaguar habitat in Brazil" (Dec 10); Panthera, "Brazil Creates Landmark Jaguar Wildlife Refuge, Securing the Missing Link in a 3.5-Million-Hectare South American Corridor" (Dec 10); The Good News Brief (Dec 11)
+
+## Close | sting=close
+[ava] That's your Friday ten o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Keep an eye on that Senate vote around a quarter to noon.
+[ava] I'm Ava. This has been Gumshoe News Radio.
