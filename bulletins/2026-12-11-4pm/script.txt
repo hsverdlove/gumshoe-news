@@ -1,0 +1,78 @@
+// Gumshoe script format: see README.md
+# title: Friday 4 PM Update, Dec 11
+# description: The Friday 4 PM update from Gumshoe News Radio for December 11, 2026: Londonderry weather through tomorrow afternoon; Russian strikes on two buses in Zaporizhzhia kill 25 as Kyiv stays quiet on the holiday ceasefire plan and Brussels talks on Ukraine's postwar security end without final commitments; a daylight saving time fight could push the Senate's final stopgap vote into Saturday and cause a brief weekend funding lapse; stocks at the close with chips leading a partial rebound but the S&P down about three percent for the week; NASA gets Voyager 1 talking again after a 24-day blackout; OpenAI launches GPT-6.3 Astra with native audio and video understanding; Microsoft rushes out an emergency fix for an exploited IIS flaw and Huntington Bank investigates a hacking claim; your X feed with the world's oldest person, Dario Amodei on his SNL impression, a Family Ties reunion, AI fingerprints in science papers and a week-long wait for one photo; Londonderry's PFAS water hookup loans and a Litchfield Road subdivision; and Congress votes to protect the wild horses of Theodore Roosevelt National Park. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's four o'clock on Friday, December eleventh, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Wall Street just closed out a rough week, and OpenAI has a new flagship model.
+[ava] And a fight over the clock could keep the government shutdown threat alive into the weekend. First, the weather here in Londonderry.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 11 at airtime
+
+## International | sting=world
+// Story 1: Zaporizhzhia bus strikes; ceasefire reaction; Brussels talks
+[ava] Story one, Ukraine. The death toll from today's Russian strikes on public buses in Zaporizhzhia has climbed to twenty-five, according to local officials. Regional head Mykhailo Semikin says one strike on a city bus killed twenty people and injured eleven. A separate strike on a minibus killed five more. President Zelensky called the attack absolutely insane and says it was deliberate. Russia's defense ministry hasn't commented on the buses, but it said earlier it was targeting what it called enemy positions in the area.
+[ava] That came just hours after President Trump announced that Vladimir Putin had agreed to two holiday ceasefires and a large prisoner swap. As of this afternoon the BBC reports Kyiv still hasn't formally responded to the truce plan.
+[ava] Meanwhile, envoy Jared Kushner says US, Ukrainian, European Union and NATO officials, along with France, Germany, Italy, Poland and Britain, spent two days in Brussels working through Ukraine's postwar security. They looked at the future size and structure of Ukraine's military. Kushner says no final commitments were made, and that Europe should carry a fair share of the cost of securing its own continent.
+[ava] And Ukraine's military says its drones hit the Novatek gas condensate complex at the Russian Baltic port of Ust-Luga, more than nine hundred kilometers away, sparking fires. Russia has not confirmed the damage.
+> source: BBC News live, "Russian strikes on buses in Zaporizhzhia, Ukraine kill 25, officials say" (Dec 11); Kyiv Post, "Kushner: No Final Commitments on Ukraine's Postwar Security After Brussels Talks" (Dec 11); X News summary, "Ukrainian Drones Hit Russian Novatek Plant and Acron Facility" (Dec 11)
+
+## US News | sting=us
+// Story 2: Rick Scott DST hold threatens weekend lapse; Duckworth
+[ava] Story two, Washington. The stopgap spending bill cleared its big test vote this afternoon, but final passage has hit a snag, and it's about the clock. Florida Republican Rick Scott says he won't agree to speed up the final vote unless he gets a separate vote on his long-running bill to end the twice-a-year time change. Without the consent of all one hundred senators, debate can run up to thirty hours. That would push the final vote to Saturday, after funding runs out at midnight tonight.
+[ava] Majority Leader John Thune called Scott's request far easier said than done, warning that others would filibuster a clock bill until kingdom come. Scott says President Trump supports his push. A lapse would likely be short. The House has already passed the bill and adjourned until Monday, so once the Senate acts, it goes straight to the president.
+[ava] Also on the Senate floor, Illinois Democrat Tammy Duckworth, a double amputee and Iraq War veteran, asked for a vote on her amendment to cut off money for offensive operations against Iran. Republicans, led by John Barrasso, blocked the request. Republicans argue the military needs those funds while forces are engaged.
+> source: Deseret News, "How the fight over daylight saving time is risking a government shutdown" (Dec 11); Wall Street Journal, "Senate hits speed bump in passing funding bill to avert shutdown" (Dec 11); X News summary, "Senator Tammy Duckworth Climbs U.S. Senate Steps on Prosthetics to Seek Vote on Defunding Offensive Operations Against Iran" (Dec 11)
+
+## Markets | sting=markets
+// Story 3: Close and week
+[andrew] Story three, markets at the close. Stocks held onto part of today's rebound. The S&P 500 finished up about three-tenths of a percent near seven thousand sixty-nine. The Nasdaq gained more than one percent to about twenty-three thousand six hundred. The Dow slipped about three-tenths of a percent to just under forty-nine thousand.
+[andrew] It still adds up to a rough week after Wednesday's surprise Fed rate hike and Thursday's hot inflation report. For the week the S&P lost about three percent, the Nasdaq about two and a half and the Dow about three and a half.
+[andrew] Chips carried today. Broadcom closed up about nine percent, its best day in a while after Thursday's strong earnings. AMD rose more than three percent and Nvidia nearly two. Alphabet fell a bit more than one percent, sitting near its fifty-two week low around two sixty-nine, though JPMorgan named it a top pick for next year. Apple slipped about three-quarters of a percent.
+[andrew] On the downside, RH lost twenty-three percent, GameStop seventeen and Dell nearly nine. Principal Financial dropped almost nine percent as its 401(k) outage reached day nine. And overseas, Volvo Cars shares sank about fourteen percent after Swedish media reported its chief executive told staff the company's situation is critical.
+[andrew] Oil fell about six percent to near seventy-seven dollars. The ten-year yield eased to about four point eight eight percent. Gold was flat near thirty-seven forty-five. The dollar index hit a twenty-one month high near one oh five point eight, and Bitcoin is near forty-six thousand five hundred.
+> source: Yahoo Finance market data at 3:59 PM ET (^GSPC, ^DJI, ^IXIC, ^TNX, CL=F, GC=F, BTC-USD, AVGO, AMD, NVDA, GOOGL, AAPL, RH, GME, DELL, PFG) and daily closes Dec 4-11 (Dec 11); X News summaries, "Alphabet Stock Hits Lows as Investors Split on Buy Opportunity," "Volvo Cars CEO Hakan Samuelsson Describes Company Situation as Critical" and "US Dollar Index (DXY) rises to 105.76, its highest level in 21 months" (Dec 11); Fast Company, Principal Financial outage coverage (Dec 11)
+
+## Technology | sting=tech
+// Story 4: Voyager 1 back
+[andrew] Story four, technology, and the oldest tech still on the job. NASA has Voyager 1 talking again. On November fourteenth the spacecraft kept sending its basic radio signal but stopped sending any science or engineering data. That's worrying for a probe launched in nineteen seventy-seven and now more than one light-day from Earth.
+[andrew] The fix was the classic one: turn it off and on again. Engineers reset the flight data subsystem, the onboard computer that packages Voyager's data, and corrected a set of settings that had become misconfigured. Telemetry is flowing again after twenty-four days, and the team is still working to bring the science data fully back.
+> source: Ars Technica, "Voyager 1 stopped communicating, so NASA tried turning it off and on again" (Dec 11)
+
+## Artificial Intelligence | sting=ai
+// Story 5: GPT-6.3 Astra
+[andrew] Story five, artificial intelligence. OpenAI released GPT-6.3 Astra today, its new flagship model. OpenAI says it's smarter and faster, and on the Terminal-Bench coding test it says it beats Google's Gemini 4 Neon and Anthropic's Claude Fable 5.2 at about one tenth of Fable's cost per task. Those are OpenAI's own numbers, so independent testing will tell.
+[andrew] The headline feature is that for the first time Astra can take in motion and sound directly, not just transcripts or still frames. OpenAI is also tripling usage limits for ChatGPT Plus, Pro and Business subscribers, and it's rolling out in ChatGPT and the Codex coding tool. Early reviews on X are mostly enthusiastic, though some users say it hasn't reached their accounts yet.
+> source: 9to5Mac, "OpenAI updates ChatGPT with Astra GPT-6.3 model, here's what's new" (Dec 11); X News summary, "OpenAI Launches GPT-6.3 Astra AI Model with Native Video and Audio Understanding and Persistent Mode" (Dec 11)
+
+## Cybersecurity | sting=cyber
+// Story 6: IIS emergency patch; Huntington claim
+[andrew] Story six, cybersecurity. Microsoft pushed out an emergency fix for a flaw in its IIS web server that attackers are already exploiting. It's rated eight point one out of ten. An attacker with no login can send a crafted request that may expose data, reach restricted functions or even run code. The catch is it only hits sites that use ASP.NET forms login with configuration-based access rules. Microsoft says patch internet-facing servers first. If you run IIS, don't wait for January's Patch Tuesday.
+[andrew] And Huntington Bank says it's investigating a hacking group's claim that it stole more than a terabyte of data, over nine hundred twenty-seven thousand files, including commercial loan records. The bank hasn't confirmed a breach, so treat the claim as unverified for now. Huntington shares fell nearly seven percent today.
+> source: SecurityWeek, "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw" (Dec 11); American Banker, "Huntington investigates claim that hackers breached systems" (Dec 11); Yahoo Finance market data (HBAN) (Dec 11)
+
+## From Your X Feed | sting=x
+// Story 7: X feed
+[ava] Story seven, from your X feed. The account interesting_aIl posted that Ethel Caterham, the world's oldest person, has died at a hundred seventeen. The BBC confirms it. She was born in nineteen oh nine in Hampshire, England, survived Covid at a hundred ten, and kept driving well into old age.
+[ava] Variety posted that Anthropic's Dario Amodei doesn't love Jane Wickline's impression of him on Saturday Night Live, but he won't make a fuss. He says he disagrees with tech figures who get incredibly offended at how they're portrayed.
+[ava] Variety also reports Meredith Baxter missed the Family Ties reunion at NBC's hundredth anniversary celebration after falling ill this week. Michael J. Fox and the rest of the TV family were there.
+[ava] The account More Is Different shared a detector for AI fingerprints in scientific papers. One tell: analysis code written in Python using the random seed forty-two, a favorite default of AI coding agents. He says the open question is whether authors know their agents are generating synthetic data.
+[ava] And astrophotographer A James McCarthy shared one of his favorite shots of the year, a jetliner crossing in front of the sun. His telescope is too big to move, so he waited a full week of nonstop filming for the plane to line up on its own.
+> source: Harry's X feed, Dec 11 (@interesting_aIl, @Variety, @moreisdifferent, @AJamesMcCarthy); BBC News, "World's oldest person dies aged 117" (Dec 11)
+
+## Local News & Events | sting=local
+// Story 8: PFAS water hookup loans; Litchfield Road subdivision; weekend
+[ava] Story eight, local. Londonderry is moving to help homeowners hit by PFAS contamination get onto public water. The Town Council's proposed pilot would let eligible homes along parts of High Range, Parmenter, Old Nashua and South Roads borrow up to thirty thousand dollars, interest free, to connect to Pennichuck water. They'd repay it on their tax bills over two to fifteen years. Homeowners must first apply for the state's ten thousand dollar PFAS grant, and sixty percent of affected owners have to sign on before the district can form.
+[ava] Also, the Planning Board gave conditional approval to turn a former salvage yard at 7 Litchfield Road into ten duplex units, with nearly four acres going to expand Pleasant View Cemetery. The board also said goodbye to Ann Chiampa after twelve years and welcomed new town engineer Todd Connors.
+[ava] This weekend, the Pope Memorial SPCA in Concord holds a holiday open house tomorrow from noon to two, with adoption discounts and free photos with Santa.
+> source: Derry News, "Londonderry hopes to ease cost of public water hookups" (Dec 10); Dailywise, "Londonderry Planning Board Approves 5-Lot Duplex Subdivision, Secures Land Expansion for Pleasant View Cemetery" (Dec 11); NHPR, "Your Weekend in NH: '80s skate night, cookie tours and helicopter rides with Santa" (Dec 11)
+
+## Uplifting Story | sting=feel
+// Story 9: TR park wild horses
+[ava] And finally, story nine. In a rare bit of easy bipartisanship, Congress has passed a bill to keep wild horses roaming Theodore Roosevelt National Park in North Dakota. The Theodore Roosevelt National Park Wild Horses Protection Act would require the park to keep a herd of at least one hundred fifty horses in its South Unit and limit when they can be removed. Fans of the herd had fought for years against plans to remove them. The bill now heads to the president's desk.
+> source: The Upbeat Daily, "Wild and free: Congress passes a bipartisan bill to keep wild horses roaming Theodore Roosevelt National Park" (Dec 11)
+
+## Close | sting=close
+[ava] That's your Friday four o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Have a good weekend, everybody.
+[ava] We'll keep watching the Senate tonight and Kyiv's answer on that ceasefire. I'm Ava. This has been Gumshoe News Radio.
