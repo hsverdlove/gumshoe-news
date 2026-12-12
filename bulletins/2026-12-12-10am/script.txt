@@ -1,0 +1,77 @@
+// Gumshoe script format: see README.md
+# title: Saturday 10 AM Update, Dec 12
+# description: The Saturday 10 AM update of Gumshoe News Radio for December 12, 2026: Londonderry weather for the next 24 hours; the targeted attack on a Milwaukee mosque and a four-day Christmas weekend for federal workers; the death toll climbs past 11 at Serbia's explosives factory, the EU's 22nd Russia sanctions package and a new world chess champion; Netflix wins the US rights to the 2030 and 2034 World Cups and Kodak brings back microfilm; Dario Amodei's 60 Minutes jab at Jensen Huang and Mark Zuckerberg and Meta's WhatsApp crackdown on rival AI agents; NemesIIS attacks on IIS servers, a cyber incident at the UK Atomic Energy Authority and Ledger's key-leak fix; your X feed with Hyundai's hydrogen range record, Volvo's critical warning and Tesla Reality View; Santa's helicopter landing in Londonderry and tonight's Revolution playoff; and Naomi Whitehead, the world's new oldest person. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Saturday, December twelfth, and this is your Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Still no markets on a Saturday, but there's a busy morning in tech and cybersecurity.
+[ava] First, a quick look at Londonderry weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 12 at airtime
+
+## US News | sting=us
+// Story 1: Milwaukee mosque attack
+[ava] Story one. Police in Milwaukee are calling yesterday's shooting at the Islamic Dawah Center a targeted attack on the Muslim community. Police Chief Jeffrey Norman says a nineteen-year-old gunman stepped out of his car around one-fifteen in the afternoon local time and immediately opened fire on people gathered for midday prayers. One man was killed. Relatives identified him as twenty-one-year-old David Alston, who other outlets describe as a volunteer security guard. A second person was wounded.
+[ava] An armed bystander outside the mosque shot the gunman, who later died at the hospital. The chief called that bystander heroic and said he prevented more deaths. Investigators found rifles and body armor bearing a swastika. Law enforcement officials told CBS the gunman was Kaiden Fitterer of Edgerton Wisconsin, and that he livestreamed the attack and posted neo-Nazi writings. Milwaukee's mayor called it an attack on the whole city. Some social media posts have made accusations against the mosque itself. Those claims are unverified, and police have not pointed to anything about the center as a factor.
+> source: Milwaukee Journal Sentinel, "2 dead, including shooter, in targeted attack at Milwaukee Islamic Da'wa Center" (updated Dec 12, 8:35 AM CT); BBC News, "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque" (Dec 12)
+
+// Story 2: Christmas Eve off
+[ava] Story two, and a lighter one. President Trump signed an executive order closing most federal agencies on Thursday, December twenty-fourth. With Christmas on a Friday this year, most federal workers now get a four-day holiday weekend. Agencies can still require some employees to work for national security or other public needs.
+> source: The White House, "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026" (Dec 11); Government Executive, "Feds to get Christmas Eve off" (Dec 11)
+
+## International | sting=world
+// Story 3: Serbia blast update and Zastava fire
+[ava] Story three, an update from Serbia. The toll from this morning's explosions at the Prva Iskra explosives factory in Baric has risen sharply. Officials now say at least eleven people were killed, and more than sixteen hundred sought medical help, including forty-one children. The factory complex on the Sava River appears to have been leveled.
+[ava] Defense Minister Bratislav Gasic says only a small number of employees were inside at the time and that investigators aren't ruling anything out, including sabotage. Serbia's organized crime prosecutor has opened an investigation with the police and army. Separately, a fire broke out this morning at the Zastava Tervo military vehicle plant in Kragujevac. Unofficial local reports say an old paint shop caught fire. Some posts online claim deaths there, but that is not confirmed, and no link between the two incidents has been established.
+> source: CBS News/AP, "At least 11 killed, more than 1,600 injured after huge blast at explosives factory in Serbia, officials say" (updated Dec 12, 9:20 AM ET); Ukrainska Pravda, "Fire breaks out at Zastava Tervo defence plant in Serbia" (Dec 12)
+
+// Story 4: EU sanctions
+[ava] Story four. European Union ambassadors have agreed on a twenty-second package of sanctions against Russia after Bulgaria dropped its last objections. The package targets Russia's shadow fleet of oil tankers, more companies in its military supply chain, and cryptocurrency. It also restricts Russian athletes and teams from competing under their flag in the EU. Perhaps most important, existing sanctions would be extended for three years at a time instead of being renewed every year. France got a proposed visa ban on Russian military personnel watered down. Foreign ministers are expected to give final approval on Monday.
+> source: Kyiv Independent, "EU ambassadors agree on 22nd package of Russia sanctions" (Dec 11)
+
+// Story 5: Chess
+[ava] Story five. The chess world has a new champion. Twenty-one-year-old Javokhir Sindarov of Uzbekistan dethroned India's Gukesh Dommaraju in Geneva, winning the match seven and a half to five and a half after a draw in game thirteen.
+> source: Reuters, "Uzbekistan's Sindarov beats Gukesh to win world title" (Dec 10); The Guardian, "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship" (Dec 10)
+
+## Technology | sting=tech
+// Story 6: Netflix World Cup; Kodak microfilm
+[andrew] Story six, technology and media. Netflix has won the US rights to the 2030 and 2034 men's World Cups. Bloomberg puts the price at three and a half to four billion dollars, far above the roughly half a billion Fox paid for this year's tournament. The deal isn't officially announced yet, but Fox says FIFA told it that it lost. Fox warned the move could hurt soccer's momentum in the US, since not every household subscribes to Netflix. Netflix already has next year's women's World Cup.
+[andrew] And an old technology is coming back. Kodak says it will restart microfilm production in twenty twenty-seven. It's pitching film as a backup that lasts up to five hundred years and can't be hacked or wiped by ransomware, because it needs no power or software to read.
+> source: CNN, "Netflix beats out Fox to US World Cup TV rights in 2030 and 2034" (Dec 11); Kodak press release, "Kodak Revives Microfilm for Long-Term Records Preservation" (Dec 8); Ars Technica (Dec 9)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Amodei 60 Minutes; Meta WhatsApp agents
+[andrew] Story seven, artificial intelligence. Anthropic CEO Dario Amodei is taking a shot at other tech leaders. In a 60 Minutes interview airing tomorrow night, he says people from the chip and ordinary software worlds don't understand that AI has no single bug to fix and is far less predictable. Asked if that hypothetically includes Nvidia's Jensen Huang and Meta's Mark Zuckerberg, he answered, people like that. Nvidia and Meta haven't responded. Critics of Amodei argue his safety warnings also help Anthropic's push for rules that favor big, well-funded labs, so it's a debate with interests on both sides.
+[andrew] Meanwhile, Meta is kicking rival personal AI agents off WhatsApp starting Monday. Startups Instinct and Twin say they have to leave the app in most countries, except Europe, Brazil and Turkey, where regulators have pushed back. That clears the way for Meta's own assistant. Instinct is moving users to regular text messaging and its own apps.
+> source: The Business Times/Reuters, "Anthropic CEO Dario Amodei says tech leaders misunderstand AI risks" (Dec 11); TechCrunch, "AI agent Instinct rolls out its own app ahead of WhatsApp removal" (Dec 10)
+
+## Cybersecurity | sting=cyber
+// Story 8: NemesIIS; UKAEA; Ledger
+[andrew] Story eight, cybersecurity. If you run Windows web servers, patch now. A critical flaw nicknamed NemesIIS lets attackers run code on IIS servers using ASP.NET on the older .NET Framework, with no login needed. Microsoft shipped the fix December eighth. The security firm Huntress says attacks began the next day, and by Thursday it had seen more than three thousand two hundred servers hit at nearly three thousand organizations. Attackers are planting web shells and cryptominers.
+[andrew] In Britain, the UK Atomic Energy Authority, the country's fusion research lab, has shut down some of its Microsoft services, including email and Teams, after a cyber incident. It says all its sites remain safe and it's working with the National Cyber Security Centre. Some reports tie it to a Microsoft vulnerability, but the authority hasn't confirmed a cause.
+[andrew] And for crypto holders, Ledger has patched a flaw in the software behind seven of its on-device apps that could leak private keys. Recovery phrases are safe. But anyone who sent bitcoin from Taproot addresses with older versions of the Bitcoin app is told to treat that account as at risk, update and move the funds to a new account. Since you hold bitcoin, that one's worth a quick check if you use a Ledger.
+> source: Huntress, "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET" (Dec 10-11); UKAEA statement, "Temporary IT disruption" (Dec 10); Reuters, "UK Atomic Energy Authority hit by cyber incident, FT reports" (Dec 12); The Block, "Ledger confirms flaw in older Bitcoin app versions" (Dec 11)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Autoblog posted that Hyundai just smashed Toyota's hydrogen range record. Hyundai confirms its Nexo fuel cell SUV went about nine hundred twelve miles on a single fill of hydrogen on public roads in Japan, beating the Toyota Mirai's record by more than sixty miles.
+[ava] Autoblog also flagged a leaked email from Volvo Cars CEO Hakan Samuelsson telling staff the company's situation is currently critical. Volvo says the email is part of its ongoing cost-cutting, and a staff meeting is set for Monday. Deliveries have fallen this year and it already announced twenty-five hundred job cuts in October.
+[ava] Rob Hensing posted that it's weird going from a Tesla with Reality View to TractorView. And Gavin Baker says open-source AI is essential for cybersecurity, pointing to a model called Forge Cyber One from Fireworks AI that he says matches frontier performance at four percent of the cost. That's his claim, not an independent test.
+> source: Harry's X feed, Dec 12 (@therealautoblog, @rhensing, @GavinSBaker); Electrek, "Hyundai's hydrogen EV drove 912 miles straight, beating Toyota's world record" (Dec 9); Road & Track, "'The Situation We Are in Is Currently Critical,' Volvo CEO Reportedly Tells Staff" (Dec 11)
+
+## Local News & Events | sting=local
+// Story 10: Santa, PFAS, Revs
+[ava] Story ten, local. If you want to see Santa arrive by helicopter, head to the Aviation Museum of New Hampshire on Navigator Road in Londonderry. Touchdown is at eleven this morning, so families should be there by about ten forty-five. It's free, with hot chocolate and cider, and Santa stays until one.
+[ava] At Town Hall, the council is moving toward a water assessment district to help homeowners with PFAS-contaminated wells connect to public water. Eligible homes along parts of High Range, Parmenter, Old Nashua and South roads could borrow up to thirty thousand dollars from the town, interest free, and repay it on their tax bills. Sixty percent of affected owners have to sign on first.
+[ava] And tonight the New England Revolution host Charlotte in the MLS Eastern Conference final at Gillette Stadium. Kickoff is six-thirty, a few hours after Army-Navy.
+> source: Aviation Museum of N.H., "Santa to visit Aviation Museum by helicopter on Saturday, Dec. 12" (Dec 10); Derry News, "Londonderry hopes to ease cost of public water hookups" (Dec 10); New England Revolution, "Matchday guide: Revs vs. Charlotte FC" (Dec 7)
+
+## Uplifting Story | sting=feel
+// Story 11: Naomi Whitehead
+[ava] And finally, story eleven. An American is the world's oldest person for the first time since twenty sixteen. She's Naomi Whitehead of Greenville Pennsylvania, who turned one hundred sixteen in September. She took the title after Britain's Ethel Caterham died this week at one hundred seventeen. Born on a Georgia farm in nineteen ten, Whitehead was a toddler when the Titanic sank and lived through two world wars and two pandemics. Her secret, she says, is never smoking or drinking, good genes and keeping busy with her hobbies.
+> source: The Guardian, "A 116-year-old American woman is now the world's oldest person" (Dec 12); LongeviQuest (Dec 11)
+
+## Close | sting=close
+[ava] That's your Saturday ten o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Patch those servers and enjoy the weekend.
+[ava] We'll keep following the investigations in Milwaukee and Serbia. I'm Ava. This has been Gumshoe News Radio.
