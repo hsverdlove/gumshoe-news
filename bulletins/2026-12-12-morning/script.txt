@@ -1,0 +1,75 @@
+// Gumshoe script format: see README.md
+# title: Saturday Morning, Dec 12
+# description: The Saturday morning edition of Gumshoe News Radio for December 12, 2026: Londonderry weather with the seven-day forecast; Congress averts a shutdown with a stopgap through March 19 and the Supreme Court takes up Trump's acting US attorney appointments; a massive blast at a Serbian explosives factory injures about 700 and Ukraine's latest overnight drone strikes; new US export licenses for quantum technology; Anthropic delays training its next model and DeepSeek eyes a 250 billion dollar IPO; Maryland declares a cyber emergency as the White House orders a federal cyber cleanup, plus Microsoft unmasks a Russian spy backdoor; your X feed with Tesla's Reality View, GPT-6.3 Astra building Blender scenes and a fast flip on Mark Wahlberg's old mansion; Londonderry wrestling and weekend events; and the comeback of Brazil's humpback whales. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Saturday, December twelfth, and this is Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. No markets today, but plenty happening in tech, AI and cybersecurity.
+[ava] And Washington got its funding deal done after all. First, the weather here in Londonderry, with the week ahead.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 12 at airtime
+
+## US News | sting=us
+// Story 1: Shutdown averted; farm bill
+[ava] Story one. There's no government shutdown this weekend. The Senate passed the stopgap spending bill eighty-two to fourteen last night, just hours before the midnight deadline, so the weekend lapse that the daylight saving time fight had threatened never happened. The House passed it Wednesday, and it now goes to President Trump for his signature.
+[ava] The bill keeps most of the government funded at current levels through March nineteenth. It also includes full-year money for veterans affairs, military construction and the legislative branch. Majority Leader John Thune said he was disappointed it couldn't carry more, like the annual defense policy bill, the farm bill and an extension of the Section 702 surveillance program. Conservatives have criticized how little the Senate got done this year, while Democrats opposed adding those extra measures to the funding package.
+[ava] Separately, the House passed a farm bill yesterday three hundred seventy-six to forty-three. It would delay for two years a new requirement that states pay part of SNAP food assistance costs, and allow year-round sales of E15 gasoline, a win for corn farmers. Thune says he'll push to get it through the Senate.
+> source: NPR, "Senate passes stopgap bill to extend government funding, averting a shutdown" (updated Dec 11, 8:58 PM ET); X News summary, "Thune Faces Conservative Backlash Over Senate's Limited Achievements" (Dec 12)
+
+// Story 2: Supreme Court acting US attorneys
+[ava] Story two. The Supreme Court has agreed to decide whether the Trump administration lawfully installed its picks as acting US attorneys in Nevada and upstate New York. The cases involve Sigal Chattah in Las Vegas and John Sarcone in Albany. Lower courts ruled that the Justice Department stretched the federal vacancies law to keep them in charge without Senate confirmation. The administration argues the moves were legal and that it needs its chosen prosecutors in place. Arguments are likely next year, with a ruling by the end of June. The outcome could affect similar appointments in New Jersey, Los Angeles and New Mexico.
+> source: CBS News, "Supreme Court agrees to look at Trump's acting U.S. attorney appointments" (Dec 11)
+
+## International | sting=world
+// Story 3: Serbia explosives factory blast
+[ava] Story three, Serbia. A huge explosion tore through the Prva Iskra explosives factory in the town of Baric, about eighteen miles from Belgrade, at around three-thirty this morning local time. A chain of smaller blasts followed. Officials say several people were killed, including a firefighter, and about seven hundred were injured, among them sixty children. The plant's manager says the first detonation appears to have happened where a lot of explosives were stored.
+[ava] Residents described it as like a nuclear blast. An emergency official said there's hardly a house in the town that wasn't damaged. The entire town of about six thousand people has been evacuated in case of more explosions. The cause is not yet known.
+> source: CBS News/AP, "Several killed, hundreds injured after huge blast at explosives factory in Serbia" (updated Dec 12, 5:33 AM ET); The Guardian, "Huge blast at Serbian explosives factory injures at least 700 people" (Dec 12)
+
+// Story 4: Ukraine overnight
+[ava] Story four, Ukraine. Officials now put the death toll from Thursday's Russian drone strikes on two buses in Zaporizhzhia at twenty-seven, with about fifty injured. Russia has not addressed the bus strikes directly. In Kyiv, Ukrainian officials are treating yesterday's car bombing that killed Brigadier General Serhii Sirchenko and three others as a terrorist attack. President Zelensky says the suspect is a retired service member with ties to Russia.
+[ava] Overnight, Ukrainian reports say a large wave of drones hit targets deep inside Russia, including a defense plant in Veliky Novgorod and a chemical plant in Tula. Those reports aren't independently confirmed yet. And Kyiv still hasn't formally answered President Trump's plan for holiday ceasefires announced after his call with Vladimir Putin.
+> source: X News summaries, "Russian Drones Kill 27 on Ukraine Buses in Zaporizhzhia" and "Ukraine Launches Major Drone Strikes on Russian Military and Energy Sites" (Dec 12); Politico Europe, "Ukrainian general among 4 dead in central Kyiv car blast" (Dec 11)
+
+## Technology | sting=tech
+// Story 5: Quantum export controls
+[andrew] Story five, technology. The Commerce Department is now requiring export licenses worldwide for certain quantum computing and chipmaking technology. The rule covers large helium refrigeration systems, cryogenic chip design software, ultra-stable resonator cavities and backside power delivery technology, all key ingredients for building and running quantum computers.
+[andrew] Reuters reports the move reflects growing government concern that quantum machines could one day break the encryption that protects much of today's internet. Because it's an interim rule it takes effect quickly, and companies that sell these tools abroad, including to allies, will now need a license first.
+> source: Reuters, "US to require export licenses for quantum-related tech amid encryption fears" (Dec 11); Bloomberg, "US to Impose Export Curbs on Technology in Quantum Computing" (Dec 11)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Anthropic delay; DeepSeek IPO
+[andrew] Story six, artificial intelligence. Anthropic has pushed back training its next big model until January. The company says it wants the extra time to make its models harder to steal and to work on alignment, and it says it will delay again if it isn't satisfied. It also raised its own risk ratings. The risk from AI automating AI research is now rated uncertain instead of low, partly because Anthropic doesn't think any developer's security could stop the best-funded attackers from stealing a model.
+[andrew] Meanwhile Reuters reports China's DeepSeek is seeking a valuation of about two hundred fifty billion dollars for a Shanghai stock listing. That's nearly three times its valuation in October. It would aim to file by early February and start trading around the middle of next year. DeepSeek hasn't commented, and those plans could change.
+> source: Anthropic announcement, "Anthropic raises its misalignment and automated AI R&D risk assessments" (Dec 10), via The AI Rankings Daily Debrief (Dec 11); Reuters, "DeepSeek weighs $250 billion IPO valuation" (Dec 10)
+
+## Cybersecurity | sting=cyber
+// Story 7: Maryland emergency; NSPM-19; ShadowWraith
+[andrew] Story seven, cybersecurity. Maryland Governor Wes Moore has declared a state of emergency over what the state calls AI-driven cyberattacks. The state's unemployment insurance website remains offline a week after an attack. Maryland is one of at least seventeen states hit, and the New York Times puts the number at more than two dozen. Moore activated a cyber unit of the Maryland National Guard, and officials are working on ways to pay legitimate claims before the holidays.
+[andrew] Hours later, President Trump signed a national security memo telling federal agencies to inventory every internet-facing system within thirty days, assess the risks within ninety, and replace outdated systems within a year. Federal News Network notes the memo doesn't say how those upgrades will be paid for.
+[andrew] And Microsoft has detailed a Windows backdoor called ShadowWraith, used by a group it links to Russia's Turla spy operation. It compiles and runs code sent by its operators directly in memory, so its behavior changes after infection and leaves little on disk. Targets are mainly in Asia, the Middle East and Ukraine.
+> source: Maryland Matters, "Moore declares state of emergency following AI attack on unemployment insurance site" (Dec 11); Federal News Network, "Trump directs agencies to take fast action on cyber gaps in response to AI threats" (Dec 11); The Hacker News, "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory" (Dec 12)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Elon Musk posted that Tesla Reality View is so beautiful. That's the new center-screen display in Full Self-Driving version fifteen. It draws a photo-like 3D scene of the road around the car with the path the car plans to take. It's rolling out first to Model Y cars with the newer AI4 computer, so your Model Y may already have it or get it soon.
+[ava] OpenAI's new Astra model is still the talk of tech X. Pieter Levels said he was shocked to see it generate a video in Blender, and Maxescu says he turned a single image into a fully animated Blender scene in under thirty minutes. The account protosphinx says its own tests at Business Bench found Astra faster and cheaper than Gemini and Claude. That's one outfit's testing so keep the salt handy.
+[ava] Pictures Folder pointed out that Mark Wahlberg's former Florida mansion is back on the market for nearly fifty million dollars, six days after selling for thirty-eight million. The New York Post confirms it. The Delray Beach estate sold for seventeen million back in twenty twenty.
+[ava] And Pieter Levels shared a travel theory. He says hotels under five hundred dollars a night are consistently better than the ones above it, from the US and Europe to Asia and South America.
+> source: Harry's X feed, Dec 12 (@elonmusk, @levelsio, @maxescu, @protosphinx, @PicturesFoIder); Physical AI Lab, "Tesla Reality View: what the FSD v15 screen shows" (Dec 11); New York Post, "Mark Wahlberg's former Florida mansion lists for $50M 6 days after selling for $38M off-market" (Dec 11)
+
+## Local News & Events | sting=local
+// Story 9: Local and weekend
+[ava] Story nine, local. Londonderry's wrestlers opened strong, beating Nashua South fifty-eight to twenty-four on Wednesday. Jake Underwood, Gabriel Perez and Jayden Mahlatini were among the winners. In court news, a South Carolina man who was caught stepping off a bus in Londonderry has been sentenced to eight years in federal prison for robbing a bank in Westbrook Maine last year.
+[ava] For your weekend, the Greater Salem Artists Association holds its winter show and sale today at the Atkinson Community Center. Tomorrow Etz Hayim Synagogue in Derry hosts its Sunday Family Camp, there's Breakfast with Santa at Camp Carpenter in Manchester, and a Santa Brunch at The Artisan Hotel in Salem. And if you're watching football, the Army-Navy game kicks off at three this afternoon on CBS.
+> source: Londonderry Patch, "Patch AM: Londonderry wrestlers notch a decisive win over Nashua South" (Dec 11); Londonderry Patch Weekender (Dec 11); X News summary, "Army-Navy Game Returns with Tradition and Presidential Spotlight" (Dec 12)
+
+## Uplifting Story | sting=feel
+// Story 10: Humpback whales
+[ava] And finally, story ten. Brazil's humpback whales are making a remarkable comeback. Researchers report the population along the Brazilian coast has grown from about thirty-four hundred to about thirty thousand over twenty-four years. Using digital photos of whale tails and AI to tell individuals apart, they've also identified a key migration corridor passing right by Rio de Janeiro. A species once hunted close to the edge is now a regular sight off one of the world's biggest cities.
+> source: Good Good Good, "Digital photography and AI help researchers document humpback whales' comeback in Rio" (Dec 2026)
+
+## Close | sting=close
+[ava] That's your Saturday morning edition. Andrew, thanks.
+[andrew] Thanks, Ava. Enjoy the weekend, everybody.
+[ava] We'll keep an eye on Serbia and on Kyiv's answer to the ceasefire plan. I'm Ava. This has been Gumshoe News Radio.
