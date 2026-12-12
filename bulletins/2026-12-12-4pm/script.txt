@@ -1,0 +1,77 @@
+// Gumshoe script format: see README.md
+# title: Saturday 4 PM Update, Dec 12
+# description: The Saturday 4 PM update of Gumshoe News Radio for December 12, 2026: Londonderry weather for the next 24 hours; a Homeland Security memo gives ICE first say over investigating shootings by its own agents, a CNBC survey puts approval of Trump's handling of inflation at a record low, and the Army-Navy game under way with the president in the stands; Zelensky answers Rubio's "ungrateful" charge, and deadly strikes in Gaza in Gadi Eisenkot's first days as prime minister; Tesla FSD heads to four South American countries and Amazon's fight with New York City over delivery rules; Meta's brain decoder that reconstructs movies from MRI scans and Time's Person of the Year; data breaches at Ryanair, Jet2, Wizz Air and Deloitte; your X feed with Ford's new budget pickup, an AI-assisted Bad Boys script and the world's best-selling whiskeys; Seacoast holiday events for Sunday; and Campton students who shopped for a food pantry with one penny to spare. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's four o'clock on Saturday, December twelfth, and this is your Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. No markets on a Saturday, but plenty of news about who watches the watchers and who's holding your data.
+[ava] First, Londonderry weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 12 at airtime
+
+## US News | sting=us
+// Story 1: ICE investigating its own shootings
+[ava] Story one. The New York Times reports that Homeland Security Secretary Markwayne Mullin has given Immigration and Customs Enforcement first authority to investigate shootings by its own agents. In a December fourth memo reviewed by the Times, Mullin wrote that shootings and other critical incidents resulting in serious injury or death "shall be investigated within the department." Homeland Security Investigations, which is part of ICE, becomes the lead, and its chief reports directly to the secretary on those cases.
+[ava] Critics and some former law enforcement officials say that could limit outside scrutiny of agents who use deadly force, especially since Homeland Security can't investigate federal civil rights violations and the FBI can. Under the memo it appears the FBI would lead only with ICE's permission. An FBI official told the Times the bureau still has the authority to investigate. The department's position is that these cases belong with a single designated in-house investigator.
+> source: The New York Times via Minnesota Star Tribune, "ICE claims authority to investigate its own shootings" (Dec 12)
+
+// Story 2: CNBC inflation poll
+[ava] Story two, the economy and the voters. CNBC's All-America Economic Survey finds seventy-three percent of registered voters disapprove of President Trump's handling of inflation and the cost of living, with twenty-four percent approving. That forty-nine point gap is the widest of either of his terms and twelve points wider than in July. Even among Republicans his margin on inflation shrank to nine points. The president has argued there's "no real inflation" and even talked about deflation. The latest consumer price index shows prices up three point seven percent from a year ago. The poll of a thousand voters has a margin of error of about three points.
+> source: CNBC All-America Economic Survey via EconoTimes, "Trump's Inflation Disapproval Gap Widens to 49 Points in Dec. Poll" (Dec 12); Political Wire, "Trump Inflation Approval Hits New Low" (Dec 12)
+
+// Story 3: Army-Navy under way
+[ava] Story three, and the game is on. The hundred twenty-seventh Army-Navy game kicked off just after three at MetLife Stadium in New Jersey. President Trump arrived on Air Force One with a flyover of the stadium and handled the ceremonial coin toss. Army is wearing uniforms honoring the Fourth Infantry Division, and Navy's uniforms honor its SEAL roots. We'll have the final next time.
+> source: X News summary, "President Donald J. Trump attends 127th Army-Navy football game at MetLife Stadium" (Dec 12)
+
+## International | sting=world
+// Story 4: Zelensky answers Rubio
+[ava] Story four, Ukraine and Washington. In a Sky News interview published today, President Volodymyr Zelensky pushed back on Secretary of State Marco Rubio, who called him "ungrateful" this week after Zelensky said the Trump administration doesn't want Ukraine to win. Rubio said no country has given Ukraine more help than the United States. Zelensky replied that Ukrainians are paying the highest price with their lives, and urged President Trump to put more pressure on Vladimir Putin.
+[ava] Zelensky also criticized being left off the guest list for next week's G20 summit in Miami, while Putin was invited. Russia is a G20 member and Ukraine isn't, though hosts can invite extra leaders. The White House didn't respond to Newsweek's request for comment.
+> source: Newsweek, "Zelensky Rebuts Rubio's 'Ungrateful' Claim, Warns Trump on Putin Before G20" (Dec 12); Sky News interview (Dec 12)
+
+// Story 5: Gaza strikes under Eisenkot
+[ava] Story five. Israeli strikes killed at least ten Palestinians in Gaza yesterday, Gadi Eisenkot's first full day as prime minister, according to local and medical sources cited by The National. Among the dead were a former Palestinian national basketball player and a couple killed in their tent. In Khan Younis a baby was delivered by emergency surgery after a strike killed his pregnant mother. Reports from Gaza put the toll over two days at about twenty-five, a figure we can't independently confirm.
+[ava] The Israeli military says the former basketball player was a deputy commander for Islamic Jihad and that it acted against threats, and it says it killed several Hamas operatives in strikes over the past day. Hamas called the strikes a significant escalation by the new government and asked President Trump's Board of Peace to enforce the ceasefire.
+> source: The National, "Israeli strikes kill at least 10 in Gaza on Eisenkot's first full day as PM" (Dec 12); IDF statement as summarized by X News (Dec 12)
+
+## Technology | sting=tech
+// Story 6: Tesla FSD South America; Amazon vs NYC
+[andrew] Story six, technology. Tesla says Full Self-Driving, the supervised version, is coming to Argentina, Chile, Colombia and Uruguay, its first markets in South America. Employees there got it this week, and there's no public date yet. Not a Tesla App expects those markets to get version fourteen on newer hardware, not the version fifteen rolling out here. That brings FSD to twenty-three countries, and the European Union is set to vote December fifteenth on bloc-wide approval.
+[andrew] And Amazon is escalating its fight with New York City. The City Council votes December seventeenth on the Delivery Protection Act, backed by Mayor Mamdani and the Teamsters. It would require last-mile delivery firms to be licensed by the city and to employ their drivers directly. Amazon says that could add up to five dollars an order and has warned it might move delivery operations out of the city. Supporters say the bill is about safety and labor standards for thousands of drivers.
+> source: Not a Tesla App, "Tesla Announces Its Launching FSD in Four South American Countries" (Dec 12); The Verge, "Amazon is pushing alerts opposing NYC's Delivery Protection Act" (Nov 19); X News summary, "Amazon Threatens to Leave NYC Over Delivery Bill" (Dec 12)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Meta brain decoder; Time Person of the Year
+[andrew] Story seven, artificial intelligence. Meta's Brain and AI team has unveiled what it calls the Brain Perception Decoder. It takes up to thirty seconds of functional MRI brain activity from someone watching a film and generates a rough video of the scene, a soundtrack and a transcript of the dialogue. It doesn't replay what the eye saw. It predicts what the scene contained and lets generative models draw a plausible version, so you get the gist rather than a copy. It was trained on just four volunteers who spent dozens of hours watching TV in a scanner. Meta's Alexandr Wang called it a true breakthrough. Independent researchers haven't weighed in yet, and mind reading on demand is still a long way off.
+[andrew] And if you missed it this week, Time named An-thropic CEO Dario Amodei its twenty twenty-six Person of the Year, calling him "the author of this dizzying moment." Last year Time honored a whole group it called the architects of AI.
+> source: OfficeChai, "Meta's Brain Perception Decoder Reconstructs Movies People Watched From Their fMRI Scans" (Dec 11); BBC News, "Who is Time Person of The Year Dario Amodei?" (Dec 11); The Hollywood Reporter (Dec 10)
+
+## Cybersecurity | sting=cyber
+// Story 8: Airline breaches; Deloitte
+[andrew] Story eight, cybersecurity, and it's a bad week for European budget airlines. Ryanair says a breach at Apexx, its London payment provider, exposed names, contact details and booking references for about half a million passengers. No payment cards or passports, it says. Jet2 was hit through the same provider, with about seventy-five thousand customers affected and twenty-three of them losing payment details. Separately Wizz Air says an intruder got customers' account emails and password hashes, so if you fly Wizz, change that password and watch for phishing. The BBC reports Premier Inn and Gumtree also had incidents.
+[andrew] Here at home, Deloitte says hackers got into US employee payroll data in a September incident, including Social Security numbers, according to Bloomberg and Reuters. Deloitte says client systems weren't affected and it's seen no sign the data has been published.
+> source: The Independent, "Nearly 600,000 travellers have data breached in cyber attacks on airlines" (Dec 12); Reuters, "Data breaches hit European budget airlines including Ryanair and Jet2" (Dec 11); Bloomberg, "Deloitte US Payroll Data Hacked in September Cyber Incident" (Dec 11); Reuters, "Deloitte says US employee payroll data affected by cybersecurity incident" (Dec 11)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Autoblog flagged the Ford Frontline, a cheaper no-frills pickup that slots below the Ranger. It's due in twenty twenty-seven, but it's built for markets overseas, not the US.
+[ava] The account Interesting All posted that director Joe Carnahan wrote the script for Bad Boys five in just three and a half weeks with help from AI, and he called Claude an amazing tool. The same account says Nvidia gave four executives fifteen million dollars each in stock to stay for another two years. Treat that one as a report for now.
+[ava] Pitdesi shared a stat that surprises people every time. Six of the world's ten best-selling whiskey brands are Indian.
+[ava] And rhensing is testing FSD version fifteen point zero point three at a tricky corner hemmed in by stone pillars. He says it needs to creep forward just a bit more and succeeds about forty percent of the time, where version fourteen aced it. Pictures Folder shared a sweet scene from Japan, where fans left flowers and fruit at the Ichikawa City Zoo in memory of Punch the monkey.
+> source: Harry's X feed, Dec 12 (@therealautoblog, @interesting_aIl, @pitdesi, @rhensing, @PicturesFoIder); Autoblog, "Ford Frontline Is the Ranger's New, More Affordable Sibling" (Dec 12); Car and Driver (Dec 2026)
+
+## Local News & Events | sting=local
+// Story 10: Seacoast Sunday
+[ava] Story ten, local plans for tomorrow. The Children's Museum of New Hampshire in Dover has its Jingle Bell Extravaganza with Santa visits in the late morning. In Newmarket, Millspace's Christmas Movie Wonderthon spoofs every made-for-TV holiday cliché with a two o'clock show for twenty-five dollars. And at the Orchard Chapel in Hampton Falls, folk duo Liz and Dan Faiella play their Christmas concert from seven to nine, also twenty-five dollars. Tonight the Revolution host Charlotte in the Eastern Conference final at six-thirty.
+> source: PortsmouthNH.com, "Top 10 things to do on the Seacoast: Dec. 11-13" (Dec 2026); PortsmouthNH.com events, "Meet Santa at the Children's Museum of NH's Jingle Bell Extravaganza" (Dec 13)
+
+## Uplifting Story | sting=feel
+// Story 11: Campton penny
+[ava] And finally, story eleven, from Campton. Special educator and Special Olympics coach Riley Smith took a group of eighth graders of varying abilities on a grocery run with a twist. After weeks of practicing math with dollars and coins, pairs of students got a twenty-dollar budget and a list of twelve items, and had to get as close to the budget as they could without going over. Grown-ups came along, but the kids were in charge, comparing prices and showing their math before checkout.
+[ava] They came away with forty-five items for their local food pantry and exactly one penny left over. And instead of self-checkout, they went through a regular register and talked with the cashier themselves. Real-world math, real confidence and a fuller pantry for the holidays.
+> source: Special Olympics New Hampshire, "A Penny Left, a Community Impact Made" (Dec 9)
+
+## Close | sting=close
+[ava] That's your Saturday four o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. If you fly Wizz Air, go change that password.
+[ava] And enjoy the rest of Army-Navy. We'll have the final and the Revolution result next time. I'm Ava. This has been Gumshoe News Radio.
