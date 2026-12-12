@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Saturday 1 PM Update, Dec 12
+# description: The Saturday 1 PM update of Gumshoe News Radio for December 12, 2026: Londonderry weather for the next 24 hours; Kick confirms the Milwaukee mosque gunman livestreamed on its platform as New York steps up mosque patrols, and a Class I recall of 1.8 million cases of restaurant biscuits; Serbia declares three days of mourning as the blast injury count passes 1,770, a report that Howard Lutnick berated Mark Carney in Shenzhen, and Anthony Joshua's win over Tyson Fury; Tesla's five-dollar Cybercab rides in Miami; OpenAI posts claimed proofs of the abc conjecture and Schanuel's conjecture, MiniMax gates its code-breaking model and Google pauses work with Mercor; the PostHog breach that stole 329 AI keys, a Samsung document leak and HashiCorp's ongoing Terraform outage; your X feed with a Starship static fire, a box office upset and Stellantis charging discounts; a salvage yard turned housing and cemetery land in Londonderry plus weekend events; and an 85-year-old Bartlett card shop owner's viral surprise. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's one o'clock on Saturday, December twelfth, and this is your Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. A big day for AI and math, and a rough week for companies holding other people's keys.
+[ava] First, Londonderry weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 12 at airtime
+
+## US News | sting=us
+// Story 1: Milwaukee update
+[ava] Story one, an update from Milwaukee. The livestreaming platform Kick has confirmed that the gunman in yesterday's attack on the Islamic Dawah Center broadcast the shooting on its service. Kick says the account was newly created, had almost no followers and had never streamed before. The FBI is assisting Milwaukee police and the county sheriff with the investigation.
+[ava] The center has identified the man who was killed as Dawud Alston, a twenty-one-year-old security guard it says gave his life protecting the community. Governor Tony Evers condemned what he called an attack on Muslim neighbors, and the Islamic Society of Milwaukee says its mosques remain open for daily prayers with extra security. In New York City, Mayor Zohran Mamdani ordered more police patrols around mosques as a precaution, while noting there's no known threat to the city. Some critics online argue the city should focus on local crime instead.
+> source: Milwaukee Journal Sentinel, "What we know and what we don't know about fatal shooting at Islamic Da'wa Center" (updated Dec 12, 9:58 AM CT); CNN, "1 dead and another injured in 'targeted attack' on Milwaukee mosque" (updated Dec 12, 11:09 AM ET); Civic Media, "Gov. Evers and Senator Baldwin address Milwaukee Islamic Dawah Center shooting" (Dec 12); The Hill, "Mamdani: NYPD will boost patrols around mosques after Milwaukee shooting" (Dec 11)
+
+// Story 2: Biscuit recall
+[ava] Story two, a food safety note if you're on the road. More than one point eight million cases of frozen biscuits are under recall for possible listeria contamination. The FDA has classified it Class I, its most serious level. The biscuits were made in Dallas and went to restaurants and food-service businesses in Georgia, Florida and Tennessee, including Waffle House, Wendy's, Dairy Queen and Tim Hortons. Waffle House says it pulled biscuits from its menu in November and isn't aware of any problems with what it served.
+> source: USA Today, "Millions of biscuits recalled at select Waffle Houses, Wendy's, more" (updated Dec 11)
+
+## International | sting=world
+// Story 3: Serbia update
+[ava] Story three, Serbia. The government has declared three days of national mourning after this morning's explosions at the Prva Iskra explosives factory in Baric. Outgoing Prime Minister Djuro Macut says eleven people died, and the number of injured has climbed to about seventeen hundred seventy. Reuters reports residents near the plant are being told not to drink the tap water because of contamination fears. The cause is still unknown, and investigators say they're not ruling out sabotage.
+> source: The Guardian live blog, "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory" (Dec 12, 15:56 GMT); Reuters, "Blasts at Serbian defence facility kill seven, injure 1,300" (updated Dec 12)
+
+// Story 4: Lutnick and Carney
+[ava] Story four. The Globe and Mail reports that Commerce Secretary Howard Lutnick berated Canadian Prime Minister Mark Carney during a closed-door meeting with President Trump at last month's Asia-Pacific summit in Shenzhen. Three sources say that after trade representative Jamieson Greer handed Carney draft terms, Lutnick cut in, said Canada would never get a better deal and repeated the idea of Canada as the fifty-first state. A US source played it down as Lutnick's usual forceful style. The White House didn't comment, and Carney's office says intensive talks continue. Steel tariffs remain the main sticking point ahead of next week's G20 summit at Trump's Doral resort in Florida.
+> source: The Globe and Mail via Clash Report, "Lutnick Reportedly Berates Carney in Trump Trade Meeting in China" (Dec 12); CTC News, "Lutnick accused of berating Carney in China trade meeting" (Dec 11)
+
+// Story 5: Joshua beats Fury
+[ava] Story five, from the ring. Anthony Joshua beat Tyson Fury by majority decision in Cardiff early this morning, a fight a decade in the making. Two judges scored it one sixteen to one twelve for Joshua and one called it a draw. Joshua takes the WBA heavyweight title and becomes a three-time heavyweight champion. But the crowd of more than seventy-four thousand booed long stretches of clinching, and the BBC called it an anticlimax. There's no rematch clause.
+> source: BBC Sport, "Joshua outpoints Fury as anticlimactic showdown ends in jeers" (Dec 12); The Athletic, "Anthony Joshua beats Tyson Fury on majority decision" (Dec 11)
+
+## Technology | sting=tech
+// Story 6: Cybercab Miami
+[andrew] Story six, technology. Tesla's two-seat Cybercab, the one with no steering wheel or pedals, is now carrying paying riders in Miami. Rides started Wednesday at a flat five dollars. Miami is the third Cybercab city after Austin and Dallas and the first outside Texas, with reports of more than two hundred cars on the road. Tesla's Model Y robotaxis have run there since July.
+[andrew] Not everyone is cheering. Federal safety regulators still have an open audit of how Tesla certified a car without a brake pedal as meeting federal standards. And under Florida law, Miami-Dade County can't regulate robotaxis at all, so commissioners have asked the Legislature for that power.
+> source: Not a Tesla App, "Tesla Launches Cybercab Rides in Miami for Just $5" (Dec 11); The Auto Wire via Yahoo, "Tesla Starts $5 Cybercab Rides in Miami With No Steering Wheel or Pedals as a Federal Audit Stays Open" (Dec 12); CBS Miami (Dec 10)
+
+## Artificial Intelligence | sting=ai
+// Story 7: OpenAI math; MiniMax; Mercor
+[andrew] Story seven, artificial intelligence. The AI math avalanche keeps rolling. Today OpenAI quietly posted twelve new papers to its public math repository. They claim proofs of some famous open problems, including Schanuel's conjecture, an explicit form of the abc conjecture, and the extended Riemann hypothesis for Dedekind zeta functions, a broader version of the Riemann hypothesis. A caution: these are fresh claims that experts haven't checked yet. OpenAI noted that a mathematician at Anthropic announced overlapping results using Claude last week.
+[andrew] In China, MiniMax is keeping its new M4 model public but with its code-breaking skills dialed back after internal tests showed unexpected strength at cryptanalysis. A stronger internal model is now open only to vetted testers in China. And Forbes reports Google has paused work with Mercor, a data-labeling startup valued at twenty billion dollars. That came days after Mercor was accused of selling AI reasoning data to Chinese labs. Mercor's CEO denies that, and sources say Google's move was unrelated.
+> source: OpenAI, openai/math repository history, "December 12, 2026: twelve new manuscripts" (GitHub); Quanta Magazine, "The AI Avalanche Continues to Sweep Over Math" (Dec 11); Crypto Briefing via The Defiant, "MiniMax keeps M4 public, opens limited tests of a stronger AI model" (Dec 12); Forbes via AI Weekly, "Google Pauses Work With $20B AI Data Labeler Mercor" (Dec 12)
+
+## Cybersecurity | sting=cyber
+// Story 8: PostHog; Samsung; HashiCorp
+[andrew] Story eight, cybersecurity. The analytics company PostHog says an attacker chained several of its own bugs to get inside between December sixth and eighth. It started with a flaw in PostHog's MCP server, the connector that lets AI agents talk to its service, then a SQL injection in an old internal endpoint. The attacker went hunting for AI provider keys and took three hundred twenty-nine of them, mostly Google, plus OpenAI and Anthropic keys, because customers had pasted them in plain text into AI traces and queries. All have been revoked. The lesson: an AI key in a log is a key someone else can spend.
+[andrew] Samsung is investigating a leak of thousands of internal documents, tens of gigabytes, after hackers reportedly got in through an outsourcing partner that runs part of its cloud work system. Samsung hasn't said whether any customer data was involved. And HashiCorp, owned by IBM, now confirms its hosted HCP Terraform breach hit a small subset of customers, who've been notified. The service has been offline since Wednesday. Self-managed Terraform and Vault aren't affected.
+> source: PostHog Security Team, "PostHog got attacked. Here's what we're doing about it" (Dec 11); Digital Trends, "Samsung could be facing a major data breach involving thousands of internal files" (Dec 12); Crypto Briefing via The Hacker News, "HashiCorp says HCP Terraform breach affected a small subset of customers" (Dec 12)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. SpaceX posted that it ran a full-duration static fire of Super Heavy Booster 23, getting ready for Starship Flight 16.
+[ava] Variety posted a box office upset. Angel Studios' biblical drama Zero A.D. The Birth of Christ took first place on Friday, knocking The Hunger Games Sunrise on the Reaping out of the top spot for the first time since it opened. TheWrap says it's pacing for about a fifteen million dollar weekend, ahead of the arrival of Dune Part Three. Pictures Folder caught Zendaya leaving a London IMAX after a Q and A for that movie.
+[ava] Autoblog flagged that Jeep and Dodge EV owners can now save up to twenty-five percent on charging. Stellantis confirms the discount at IONNA stations, plus plug and charge at IONNA and EVgo, for eligible Jeep, Dodge, Ram and Fiat EVs. That's for the electric models, not a gas Wrangler.
+[ava] Andy Ellis marked the day with "Happy Army and Navy battle to find out who is the third coolest service day." And memeticsisyphus shared a nice small-town moment. A big tree fell across his road, and within fifteen minutes he and two other dads had cut it into firewood and cleared the street, before the owner even got home.
+> source: Harry's X feed, Dec 12 (@SpaceX, @Variety, @PicturesFoIder, @therealautoblog, @csoandy, @memeticsisyphus); Variety, "Box Office: Zero A.D. Overtakes Hunger Games: Sunrise on the Reaping" (Dec 12); TheWrap (Dec 12); Autoweek, "Stellantis Wants to Make EV Charging Cheaper and Easier" (Dec 8)
+
+## Local News & Events | sting=local
+// Story 10: Planning board; weekend
+[ava] Story ten, local. Londonderry's planning board has given conditional approval to turn a twelve-acre former salvage yard at 7 Litchfield Road, near Mammoth Road, into five duplex lots with ten homes on a new town road. As part of the deal, nearly four acres will go to the town to expand Pleasant View Cemetery. The board also welcomed new town engineer Todd Connors and said goodbye to a member retiring after twelve years of volunteer service.
+[ava] If you're looking for something to do this afternoon, the Portsmouth Historical Society hosts a holiday cookie swap from one to three with its gingerbread house exhibit. Newport's 'Twas Just Before Christmas has wagon rides and marshmallow roasting downtown from four to seven tonight. And the NH World Christmas Market runs today and tomorrow at Owl's Nest Resort in Thornton.
+> source: Dailywise, "Londonderry Planning Board Approves 5-Lot Duplex Subdivision, Secures Land Expansion for Pleasant View Cemetery" (Dec 11); Granite Post, "12 things to do in New Hampshire this weekend (Dec. 12-14)" (Dec 11)
+
+## Uplifting Story | sting=feel
+// Story 11: Kenney Ware
+[ava] And finally, story eleven, from the White Mountains. Kenney Ware is an eighty-five-year-old Navy veteran who has run Top of the Steps, a tiny baseball card shop next to his house in Bartlett, for thirty-seven years. A collectibles creator named Brian Pirrip spotted the sign on Route 302 and knocked on the sliding door, waking Ware from a nap in his chair. When Ware mentioned he'd always dreamed of owning a 1948 Bowman Stan Musial rookie card, Pirrip found one, had it mounted and drove back to surprise him.
+[ava] The video drew millions of views, and the Union Leader reports the kindness hasn't stopped. Customers send donations, and some now insist on paying more than he asks. One man handed over twenty dollars for a sleeve of cards Ware priced at ten. Ware's five-dollar grab bags still hold about a hundred thirty cards each. "Who does that?" he says. "Everybody's been very generous."
+> source: New Hampshire Union Leader, "Bartlett card shop owner, 85, sees generosity pour in after viral video" (Dec 12); The Athletic, "The little baseball card shop that became a viral sensation" (Nov 2)
+
+## Close | sting=close
+[ava] That's your Saturday one o'clock update. Andrew, thanks.
+[andrew] Thanks, Ava. Keep your keys out of your logs, and enjoy the Army-Navy game.
+[ava] Kickoff is at three, and the Revolution play Charlotte tonight. We'll keep following Milwaukee and Serbia. I'm Ava. This has been Gumshoe News Radio.
