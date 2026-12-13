@@ -1,2 +1,3 @@
 audio/*.wav
 run-*.log
+__pycache__/
