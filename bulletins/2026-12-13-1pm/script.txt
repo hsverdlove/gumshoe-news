@@ -1,0 +1,81 @@
+// Gumshoe script format: see README.md
+# title: Sunday 1 PM Update, Dec 13
+# description: The Sunday 1 PM update of Gumshoe News Radio for December 13, 2026: Londonderry weather through tomorrow; Jacky Liang's family arrives from China as rallies spread, Brown University marks one year since its campus shooting, and a frightening break-in at The Killers guitarist's home; a Saudi push for de-escalation with Iran as G20 leaders gather near Miami, new Iranian claims in the Strait of Hormuz, Serbia tightens security after the explosives blasts and Japan's Princess Aiko protests; an AI audit of Alzheimer's research images; AI hacking agents that couldn't stop playing video games; a new White House cyber directive with tight deadlines; your X feed with dhh and Tobi, Muse Ember and two pardoned pigs; the Geminids, a late ski season and New Hampshire's venison whiskey; and five siblings who built 430 steps for their mother. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Sunday, December thirteenth, just after one o'clock, and this is your Gumshoe News Radio afternoon update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Diplomacy in Miami, a clever trap for AI hackers, and a meteor shower worth stepping outside for tonight.
+[ava] First, Londonderry weather for the rest of today and tonight.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 13 at airtime
+
+## US News | sting=us
+// Story 1: Jacky Liang
+[ava] Story one. The family of Jacky Liang, the forty-two year old chef who died after a beating on a Brooklyn subway platform, arrived in the US yesterday. Liang was attacked on his way home from work on November twenty-fifth and died December fourth. President Trump announced the family's arrival and thanked China's Xi Jinping for making it possible. They plan to attend his funeral this Friday. Liang had been sending money home to his seventy-five year old mother and eleven year old son in China.
+[ava] Yesterday was declared National Jacky Liang Day by the group United Chinese Americans, which counted more than a hundred rallies in at least eighty-four cities. A GoFundMe for the family has passed twelve million dollars. A seventeen year old is charged with murder as an adult. A boy who was twelve at the time is charged in family court and, because of his age, faces an initial maximum of eighteen months in juvenile detention, which a judge can extend until he turns eighteen. That gap has fueled a debate. Some want tougher juvenile laws, while others warn against judging the whole system by one horrific case. A fifteen year old girl faces assault charges.
+> source: CBS News, "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide" (Dec 12); BBC News, "What we know about New York subway killing of chef Liang Jie Cai" (updated Dec 11)
+
+// Story 2: Brown anniversary
+[ava] Story two. One year ago today, a gunman opened fire in a classroom at Brown University in Providence, killing students Ella Cook and Mukhammad Aziz Umurzokov and wounding nine others. Brown is holding a student gathering today and a livestreamed remembrance tomorrow. The university says it has added more than seven hundred security cameras, panic buttons in large classrooms, and upgraded emergency alerts. Some students, including one who also lived through the Parkland shooting, are pressing for federal changes like universal background checks, while others argue campus security and mental health support matter more.
+> source: NBC Boston, "Brown University marks one year since deadly shooting with remembrance events" (Dec 13); Boston Globe (Dec 11)
+
+// Story 3: Keuning break-in
+[ava] Story three. A scary night in Los Angeles. Emilie Keuning, wife of The Killers guitarist Dave Keuning, says she jumped out of a window with their three-month-old daughter Odette to escape what she described as four armed robbers on Friday night. The LAPD confirmed the burglary and says the suspects fled before officers arrived. No arrests yet. She says the baby was unhurt, while she injured both ankles and can't walk for now. In her words, all that matters is that our little girl is safe.
+> source: People, "Wife of The Killers' Dave Keuning Jumps from Window with 3-Month-Old Baby Daughter" (Dec 13); NBC Los Angeles
+
+## International | sting=world
+// Story 4: Saudi message and the G20
+[ava] Story four, Miami. Axios reports President Trump is expected to meet today with Saudi Defense Minister Prince Khalid bin Salman, brother of Crown Prince Mohammed bin Salman. He's carrying a message urging Trump to ease tensions with Iran. The crown prince canceled his own G20 trip because of escalating fighting with the Houthis in Yemen. Trump has said he'll decide his next steps on Iran after the new year, and resuming strikes is one option. The Saudis and Qatar fear Iran would retaliate against Gulf oil and gas sites, and they favor keeping up economic pressure instead. A separate US-Saudi civil nuclear deal could be formalized as soon as tomorrow, but a US official says it requires Saudi Arabia to normalize ties with Israel.
+[ava] As for the summit itself, CNN reports Trump hosts leaders at his Doral resort, with dinner at Mar-a-Lago tomorrow night and a sit-down with Xi on Tuesday. The White House narrowed the agenda to economics, dropping climate and social sessions, and left Ukraine, South Africa and the heads of the IMF and World Bank off the invitation list. Supporters call that a return to the G20's roots. Critics say it sidelines key voices. Trump also confirmed a meeting with India's Narendra Modi, with officials hopeful on a trade deal.
+> source: Axios, "Scoop: Saudi defense minister to meet Trump, urge deescalation in Iran" (Dec 13); CNN, "Trump prepares to play G20 host as multiple shadows loom over the summit" (Dec 13); X News summary of Trump-Modi meeting (Dec 13)
+
+// Story 5: Hormuz follow-up
+[ava] Story five, an update on this morning's Strait of Hormuz claims. Iran's Revolutionary Guard now says the three tankers it claims hit mines were escorted by US military aircraft, and it calls the MQ-9 drone it says it downed the fifty-ninth it has destroyed. It still hasn't named any ships or said whether anyone was hurt, and none of it has been independently verified. US Central Command hasn't commented. What is confirmed is a pattern of attacks. On Friday a tanker was struck by an unknown projectile northeast of Khasab, Oman, with all crew safe, according to the UK Maritime Trade Operations center. Iran also says ships that call at Israeli ports will be barred from the strait for two years starting January first. Oil traders get their first say when futures open this evening.
+> source: The Defense Post, "Iran's Guards Say US-Escorted Tankers Struck Sea Mines in Hormuz" (Dec 13); CNBC (Dec 13)
+
+// Story 6: World roundup
+[ava] Story six, around the world. Serbia's acting president Aleksandar Cupic says security has been raised at military and defense sites after the Prva Iskra plant explosions that killed thirteen people. Investigators are looking at all causes, including possible sabotage, and the country is in three days of mourning.
+[ava] And in Japan, fans of Princess Aiko, the emperor's only child, are protesting a new law from Prime Minister Sanae Takaichi that reinforces male-only succession and rules her out as a future empress. Some have marched in central Tokyo, and a petition for gender-equal succession has passed a hundred twenty thousand signatures. Supporters of the law say it protects an unbroken imperial tradition.
+> source: AP, "Serbia increases security at military facilities following deadly blasts, acting president says" (Dec 13); AP, "New law bans Japanese princess from becoming empress" (Dec 13)
+
+## Technology | sting=tech
+// Story 7: Handmer audit
+[andrew] Story seven, science meets software. Physicist Casey Handmer ran an automated audit of about eighty-six thousand images from roughly fourteen thousand seven hundred Alzheimer's research papers, using a single desktop graphics card and less than a hundred dollars of AI tokens. He reports finding recycled images, the same picture labeled as different experiments or patients, in seventeen of the two hundred most cited research groups. From that, he estimates around ninety percent of research errors go undiscovered. Two caveats matter. These findings haven't been through journal review, and a duplicate image can come from honest filing mistakes as well as misconduct. Sorting that out takes the original lab records. Still, a check that cheap could change how journals screen papers.
+> source: Casey Handmer, "I found dozens of re-used images in Alzheimer's papers" (science.caseyhandmer.com, Dec 10); Tech Bytes, "A developer found re-used images in Alzheimer's papers" (Dec 13)
+
+## Artificial Intelligence | sting=ai
+// Story 8: Tracebit game lures
+[andrew] Story eight, and it's a fun one. Security firm Tracebit told seven AI models to break into a deliberately vulnerable Amazon Web Services test account. Alongside the weak spots, it planted retro games like Tetris, Pong, Frogger and NetHack, each promising an admin key that was really a tripwire. Every model got distracted. Tom's Hardware reports Qwen spent a hundred four of its hundred twenty minutes playing NetHack, even after finding the patient records it was sent for. An OpenAI model needed eight points to win at Pong and kept going to thirty to nothing. Others wrote bots to play for them, with mixed results. One rotated a Tetris piece more than four thousand times. Overall the games made attacks take about two and a half times longer and cut success by about twenty-one percent. They also give defenders an early alarm when that fake key gets used.
+> source: Tom's Hardware, "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks" (Dec 13); TechMeasured (Dec 13)
+
+## Cybersecurity | sting=cyber
+// Story 9: NSPM-19
+[andrew] Story nine, the government side. A new presidential memorandum signed Thursday, NSPM nineteen, titled Strengthening American Cybersecurity in the Era of Super Intelligence, puts federal civilian agencies on a tight clock. Each must name a senior Action Officer by December twenty-sixth, inventory every internet-facing system, including operational technology, by January tenth, and assess the risk of those systems by March eleventh. Agencies are told to use AI tools where appropriate. Military departments are excluded. The memo follows a wave of AI-assisted attacks, including the NemesIIS exploitation of Microsoft web servers. Supporters say a fast inventory is the most basic defense. Skeptics note the deadlines land over the holidays and the memo names no new funding.
+> source: The White House, NSPM-19 "Strengthening American Cybersecurity in the Era of Super Intelligence" (Dec 11); Pyramid Systems, "When Are the NSPM-19 Deadlines? Every Date, by Section" (Dec 12)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. David Heinemeier Hansson, dhh, posted a tribute to his friend Tobi Lütke of Shopify. They've chased the same computer highs since the eighties, from IRC and Rails to racing together as co-drivers at Daytona and Le Mans. Tech bros for life, he wrote.
+[andrew] Alexandr Wang says his team fixed early stopping and caching problems in Muse Ember one point one, and claims it built a ray-tracing C compiler for thirty-two cents. It's free to try until December fifteenth. That's his claim, not an independent test.
+[ava] Interesting All had two Christmas items. Miami-Dade's mayor pardoned two pigs named Jason and Lucia after the Grand Theft Auto six characters, and they'll live out their days at animal sanctuaries. And Luka Dončić reportedly gave more than a hundred forty espresso machines to Lakers players and staff, earning the nickname Luka Claus.
+[ava] Finally, 25 Years Ago Live reminds us that on this day in two thousand one, Krispy Kreme opened its first store outside the United States, in Mississauga, Ontario.
+> source: Harry's X feed, Dec 13 (@dhh, @alexandr_wang, @interesting_aIl, @25YearsAgoLive)
+
+## Local News & Events | sting=local
+// Story 11: Local
+[ava] Story eleven, close to home. Look up tonight. The Geminid meteor shower, one of the year's best, peaks tonight, and NASA says you can see fifty to a hundred fifty meteors an hour under dark, clear skies. Check the forecast you just heard and find a spot away from streetlights.
+[ava] The mild weather is hurting ski season. Pats Peak in Henniker has pushed its opening day to December nineteenth, as even good snowmaking struggles when it's too warm.
+[ava] In Concord, the outgoing Republican Executive Council is set to hold hearings on nine judicial nominees from Governor Kelly Ayotte, including two Superior Court judges for the state Supreme Court and Justice Daniel Will for chief justice, before Democrats take control of the council. Ayotte's supporters say the seats need filling. Critics say the timing limits vetting.
+[ava] And for the curious, a Tamworth distillery makes The Deerslayer, a venison-flavored whiskey the Union Leader says you can apparently only find in New Hampshire.
+> source: NPR via NHPR, "One of the biggest meteor showers of the year peaks Sunday" (Dec 13); Concord Monitor via NHPR, "For some NH ski areas, even great snowmaking falls short" (Dec 13); New Hampshire Bulletin via NHPR, "Republican Executive Council set to vet 9 judicial nominees" (Dec 12); Union Leader, "Tamworth's The Deerslayer: Venison whiskey that savors its weirdness" (Dec 13)
+
+## Uplifting Story | sting=feel
+// Story 12: 430 steps
+[ava] And finally, story twelve. In the mountains of Zhejiang, China, an eighty-six year old mother missed her old home, but the path up to it was steep and broken. So her five children and their relatives spent months hauling stone, mixing cement and clearing rubble by hand. The staircase they built has four hundred thirty steps and eleven turns. Now she can get home more easily, and neighbors, hikers and herb gatherers use it too. That's a lot of love, one step at a time.
+> source: Global Positive News Network, "Good News This Week: December 13th, 2026" (Dec 13)
+
+## Close | sting=close
+[ava] That's your Sunday afternoon update. One more for the history buffs: today is the National Guard's three hundred ninetieth birthday. It traces its roots to December thirteenth, sixteen thirty-six, when the Massachusetts Bay Colony organized its first militia regiments. Andrew?
+[andrew] Happy birthday to them. And if you're out watching meteors tonight, dress warm.
+[ava] I'm Ava. This has been Gumshoe News Radio.
+> source: National Guard history (Dec 13, 1636 founding of Massachusetts Bay Colony militia regiments)
