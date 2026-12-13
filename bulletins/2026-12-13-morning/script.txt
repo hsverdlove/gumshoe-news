@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Sunday Morning, Dec 13
+# description: The Sunday morning edition of Gumshoe News Radio for December 13, 2026: Londonderry weather for today and the week ahead; Louisiana runoffs fill the last two House seats, a judge keeps Washington's East Potomac golf course open, and Army edges Navy 27-24; the G20 heads to Miami with Putin joining by video, plus Serbia's explosion toll and a deadly prison strike in Yemen; hundreds of papers caught presenting random numbers as data; Terence Tao on a "cognitive Copernican revolution" and a new short proof from Jared Lichtman; a global wave of cyberattacks, an AI agent that spent 54 hours inside a lender, and StormBamboo's disaster-themed phishing; your X feed with Marconi's first transatlantic signal and Mick Jagger on SNL; a Londonderry Winterfest, the Revolution headed to MLS Cup and the 99 Restaurants sale; and Malaysia's Terrapin Guardians. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Sunday, December thirteenth, and this is Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. No markets on a Sunday, but a lot of math, a lot of cyber, and a big night for New England soccer.
+[ava] First, Londonderry weather for today and the week ahead.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 13 at airtime
+
+## US News | sting=us
+// Story 1: Louisiana runoffs
+[ava] Story one. The last two seats in the next House of Representatives were filled last night, and both went to Republicans in Louisiana. State Representative Gabe Firment won the Fifth District runoff with about fifty-eight percent, beating Democrat Pat Moore. He replaces Julia Letlow, who is headed to the Senate. In the Sixth District, State Senator Blake Miguez beat Democrat Chauna Banks with about fifty-six percent.
+[ava] That Sixth District seat opened when Democrat Cleo Fields didn't run again after the legislature redrew his district to favor a Republican. The redraw followed the Supreme Court's April ruling in Callais versus Louisiana. Supporters say that decision ended race-based districting. Critics say it weakens representation for Black voters. The two wins close out a midterm cycle that still leaves Democrats in control of Congress next year, according to the Louisiana Illuminator.
+> source: Louisiana Illuminator, "Firment, Miguez complete Louisiana's US House roster with runoff wins" (Dec 12); The New York Times, "Midterms End With Republican Victories in Louisiana House Runoffs" (Dec 12)
+
+// Story 2: East Potomac golf course
+[ava] Story two. A federal judge has ordered East Potomac Golf Links and the park around it in Washington to stay open indefinitely. Judge Ana Reyes granted a preliminary injunction yesterday to a local preservation group and two golfers. President Trump announced in October that the course and park would close November fifteenth to make way for what he called a world-class championship course. The order says the course must stay open to the public except for routine seasonal closures or real safety threats. It doesn't require the administration to run the course, and local golfers and residents have been maintaining it themselves. The administration could appeal.
+> source: CBS News, "Judge orders D.C. golf course and park to remain open indefinitely" (Dec 13); Politico, "Judge orders Trump admin to resume operation of East Potomac golf course" (Dec 13)
+
+// Story 3: Army-Navy final
+[ava] Story three, the final from the Meadowlands. Army beat Navy twenty-seven to twenty-four in the highest-scoring Army-Navy game in more than two decades. Bryson Luter ran for a hundred eighty-eight yards. With the game tied late, linebacker Jack Bousum forced and recovered a fumble on a sack, and Dawson Jones kicked a thirty-eight yard field goal with seven twenty-six left for the lead. Quarterback Cale Hellums completed all four of his passes, two for touchdowns. Navy's Jackson Gutierrez tied a Navy record for this game with three touchdown passes. It's Army's first win over Navy since twenty twenty-three, and the Black Knights finish the regular season seven and five.
+> source: AP via CBS Sports, "Army edges Navy 27-24 in rare high-scoring thriller" (Dec 12)
+
+## International | sting=world
+// Story 4: G20 in Miami
+[ava] Story four. Leaders of the Group of Twenty gather tomorrow and Tuesday at President Trump's Doral resort near Miami. Mr Trump says Vladimir Putin will take part by video, which he called going through Zoom, "because of the complexities of what's happening." Foreign Minister Sergey Lavrov will attend in person, and dpa reports the Kremlin has confirmed the video appearance. Putin had been invited to come himself.
+[ava] The AP says the president is expected to sign a trade deal with Vietnam, meet Turkey's Recep Tayyip Erdogan, and have a private dinner with China's Xi Jinping. Mr Trump also said he had a call with Volodymyr Zelensky with a very good tone, but pressed him to get a peace deal signed, saying about twenty-five thousand people a month are dying in the war. Ukraine isn't a G20 member and wasn't invited, which Kyiv has criticized. Russia is a member.
+> source: Al Jazeera with AFP, AP and Reuters, "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion" (Dec 13); dpa international, "Putin to join G20 summit via video, Kremlin confirms" (Dec 13); AP News Summary (Dec 13)
+
+// Story 5: Serbia update and Yemen
+[ava] Story five, two updates. In Serbia, the toll from Saturday's blasts at the Prva Iskra explosives plant in Baric, outside Belgrade, stands at at least eleven dead, including a firefighter. The caretaker prime minister says more than seventeen hundred seventy people were treated in hospitals, among them forty-one children. Serbia begins three days of national mourning today. Officials say the cause isn't known and they haven't ruled out sabotage.
+[ava] And in Yemen, the death toll from Friday's airstrike on a prison run by the Houthi rebels in the north has risen to fifty-seven, according to Houthi health officials cited by the AP. The Iran-backed Houthis blame Saudi Arabia. That figure hasn't been independently confirmed.
+> source: Al Jazeera with AFP and Reuters, "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast" (Dec 12); AP News Summary (Dec 13); The New York Times, "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says" (Dec 12)
+
+## Technology | sting=tech
+// Story 6: Blacklight random-number papers
+[andrew] Story six, science meets software. A group called Blacklight scanned the source data behind more than a million published papers, looking for number sequences that common random number generators produce from common starting seeds. It flagged five hundred papers where values presented as real measurements match those generators, with no note that they were simulated. One example in PLOS One, oxygen uptake for fifteen athletes, works out exactly to a fixed formula using Python's NumPy library with the popular seed forty-two, out to fourteen decimal places. Some ran in Nature titles and have been cited hundreds of times, and none had a correction or retraction listed.
+[andrew] A match doesn't prove fraud on its own. Some could be placeholder or simulated data that got mislabeled. But the journals now have a clear list to investigate.
+> source: Blacklight, "Hundreds of papers report randomly generated numbers as data" (Dec 10)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Tao and Lichtman
+[andrew] Story seven, AI and the future of math. Terence Tao, often called the greatest living mathematician, told Brian Greene at a World Science Festival event Friday that we're living through what he called a cognitive Copernican revolution, with humans no longer at the center of the intellectual universe. He said giving up the center may not be the loss it first seems, but he worries AI could steer mathematicians toward the same ideas, and over-reliance could erode skills, with programmers as an example. He sees future mathematicians coordinating, verifying, teaching and explaining.
+[andrew] Right on cue, number theorist Jared Duker Lichtman posted a six-page proof of versions of the twin prime and Goldbach conjectures for polynomials over finite fields. That's a cousin of the famous problems about ordinary whole numbers, not the originals. Some on X are calling it AI-assisted. It hasn't been peer reviewed yet.
+> source: World Science Festival, "Is the Human Mind Ceding Center Stage?" (Dec 11); Jared Duker Lichtman on X (Dec 12)
+
+## Cybersecurity | sting=cyber
+// Story 8: Global cyber wave, Group-IB, StormBamboo
+[andrew] Story eight, cybersecurity. CNN takes stock of a brutal week: factories shut in South Korea, port terminals halted in South Africa, Australia's biggest grocer Woolworths stopped online shopping, and unemployment portals went offline in several US states. Canada's Mark Carney is calling for a new global body to fight cyberattacks. The firm Stingrai counts seventeen significant public attacks in November, up from about six and a half a month earlier this year. It's not yet clear how many involved AI.
+[andrew] One window into how AI is being used comes from Group-IB, which recovered an attacker's own logs. An AI agent spent fifty-four hours inside a financial company, wrote more than two thousand attack templates and about four hundred scripts, and reached fifteen point six million records. Group-IB says it found AI-driven intrusions at fifty-four financial organizations since August, up from one in the first half of the year. Keep in mind Group-IB sells defenses.
+[andrew] And Volexity reports that the China-linked group StormBamboo used the deadly Nepal-Tibet floods as bait. It sent fake appeals to Tibetan organizations asking for help verifying casualties, from a hacked Nepali provincial government email account, with links to malware on compromised websites. The lesson for all of us: be skeptical of urgent disaster emails, even from addresses that look official.
+> source: CNN, "Cyberattacks are ravaging the world. And AI is just getting started" (Dec 13); Group-IB, "Heist on Autopilot" press release (Dec 10); Volexity, "StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing" (Dec 10)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Engineers Feed marked an anniversary. On December twelfth, nineteen oh one, Guglielmo Marconi and his assistant George Kemp heard three faint clicks, Morse code for the letter S, at Signal Hill in Newfoundland. The signal came from Poldhu in Cornwall, the first radio message across the Atlantic. That was a hundred twenty-five years ago yesterday.
+[ava] Autoblog has a piece on Tesla reliability drawn from five years of owner data, worth a look for a Model Y owner. Variety reports Robert De Niro hosted SNL last night, and Mick Jagger showed up in a Christmas sketch playing the Virgin Mary's mother, roasting Mikey Day's Joseph.
+[ava] The account My Handle points out that the lead creative work on GTA six was done in Edinburgh. And Slater offered this at the grocery store. The cashier rings up eighty-seven dollars for one bag and asks if you want to round up for charity. At these prices, let's round down and make me the charity.
+> source: Harry's X feed, Dec 13 (@engineers_feed, @therealautoblog, @Variety, @myhandle, @slater57649)
+
+## Local News & Events | sting=local
+// Story 10: Winterfest, Revs, 99 Restaurants
+[ava] Story ten, close to home. Today from ten to three, Blank Canvas Salon on Commons Drive in Londonderry hosts its Winterfest, a holiday shopping and pampering event, and you can bring a toy for a child.
+[ava] The New England Revolution are going to MLS Cup. They shut out Charlotte two to nothing last night at Gillette Stadium in front of more than thirty thousand fans. Alhassan Yusuf scored in the thirteenth minute off a Jack Harrison backheel, and nineteen-year-old Peyton Miller added a diving header. It's the Revs' first trip to the final since twenty fourteen. They play the Vancouver Whitecaps out west on Friday at nine PM Eastern.
+[ava] And a New England staple is changing hands. Cannae Holdings has agreed to sell the Woburn-based 99 Restaurants chain for fifteen million dollars to an unnamed buyer as it shifts toward sports investments. The chain has more than ninety locations across the Northeast. No word yet on changes for diners.
+> source: AllEvents, "Blank Canvas Winterfest" (Dec 13); New England Revolution, "Revolution advance to MLS Cup Final with 2-0 win over Charlotte FC" (Dec 12); CoStar, "Cannae moves further out of restaurants with sale" (Dec 4); Dealroom News, "Cannae to sell 99 Restaurants for $15M" (Dec 2026); X News summary (Dec 13)
+
+## Uplifting Story | sting=feel
+// Story 11: Terrapin Guardians
+[ava] And finally, story eleven, from Malaysia. Along a river in Kemaman, in Terengganu state, thirteen men who once dug up river terrapin eggs to eat now guard them. They call themselves the Terrapin Guardians. During nesting season, from January to March, they sit by the riverbank from ten at night until dawn, listening and watching for the tracks of a heavy shell in the sand.
+[ava] Samsul bin Hamid, a fifty-two year old factory worker, used to collect the eggs as a seasonal treat. Now he protects them. Working with the Turtle Conservation Society of Malaysia since twenty eleven, the guardians have incubated more than thirteen thousand eggs and released over eight thousand two hundred young terrapins of a critically endangered species back into the river. Poachers turned protectors.
+> source: Mongabay, "The night watchmen guarding Malaysia's critically endangered river terrapins" (Nov 26); EnviroLink Network (Dec 12)
+
+## Close | sting=close
+[ava] That's your Sunday morning edition. Andrew, thanks.
+[andrew] Thanks, Ava. Go Revs on Friday.
+[ava] And be wary of urgent emails asking for help. I'm Ava. This has been Gumshoe News Radio.
