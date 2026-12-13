@@ -1,0 +1,80 @@
+// Gumshoe script format: see README.md
+# title: Sunday Morning Update, Dec 13
+# description: The Sunday morning update of Gumshoe News Radio for December 13, 2026: Londonderry weather through tomorrow morning; Lee Majors dies at 87, banks fight a credit card rate cap, and Mike Lawler is floated for UN ambassador; Iran claims three tankers hit mines in the Strait of Hormuz, Zelensky's warning ahead of the G20, Serbia's toll rises to 13, Pope Leo names his first cardinals, and Israel orders an October 7th inquiry; the TRACE Act and AI model downloads; cryptographers push OpenAI and Anthropic on research access; NemesIIS attacks turn to ransomware and a breach at the UK Atomic Energy Authority; your X feed with a record tunnel machine, a Bronco Sport recall check and Prague's kid-drawn street lights; Portsmouth's boil order lifted and New Hampshire flu deaths doubling; and an 85-year-old Bartlett card shop owner's viral surprise. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning again. It's Sunday, December thirteenth, a little before ten, and this is your Gumshoe News Radio morning update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Some new developments overseas, a big patching warning for anyone running Windows web servers, and a sweet story from the White Mountains.
+[ava] First, Londonderry weather for the rest of today and tonight.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 13 at airtime
+
+## US News | sting=us
+// Story 1: Lee Majors
+[ava] Story one. Lee Majors, the star of The Six Million Dollar Man and The Fall Guy, has died. He was eighty-seven. His wife Faith told Variety he passed away peacefully yesterday, surrounded by love, and that they shared nearly thirty-two years together. Majors got his start on the western The Big Valley, then became Colonel Steve Austin, the astronaut rebuilt with bionic parts after a crash. The show ran on ABC from nineteen seventy-four to seventy-eight, was a top ten hit in its first two seasons, and spun off The Bionic Woman. He later played stuntman and bounty hunter Colt Seavers on The Fall Guy. A whole generation remembers running in slow motion to that bionic sound effect.
+> source: Variety, "Lee Majors, 'Six Million Dollar Man' Star, Dies at 87" (Dec 13); People (Dec 13)
+
+// Story 2: Credit card rate cap
+[ava] Story two, your wallet. The AP reports that banks are mobilizing lobbyists and political allies to stop Washington from capping credit card interest rates. A temporary cap has support from both parties, and President Trump proposed a ten percent cap during his twenty twenty-four campaign. Supporters say families could save hundreds of dollars on their bills. Banks counter that a cap could cost them billions in interest revenue, and some warn they might close accounts or cut credit lines, which would hit people who rely on cards for emergencies. No bill has passed yet.
+> source: AP, "Banks scramble to block a credit card rate cap as Washington eyes a crackdown" (Dec 13)
+
+// Story 3: Lawler and the UN
+[ava] Story three. President Trump has floated outgoing New York Congressman Mike Lawler as a possible United Nations ambassador to succeed Mike Waltz. At a White House Hanukkah event the president called Lawler tremendously talented and said he'd also be good running for the Senate. Lawler, who lost his re-election race, told Fox News he would accept the honor if asked. Critics on the right call him too moderate for the job, and any nominee would need Senate confirmation in a chamber where Democrats will hold fifty-six seats next year. No formal nomination has been made.
+> source: Fox News, "Trump eyes bringing back 'tremendously talented' Republican from election loss with vacant UN role" (Dec 10); Washington Examiner, "Lawler and Chaffetz floated as possible Waltz replacements at UN"
+
+## International | sting=world
+// Story 4: Hormuz tankers
+[ava] Story four, and this one could matter for oil prices when trading resumes tonight. Iran's Revolutionary Guard navy says three oil tankers struck sea mines and caught fire in the Strait of Hormuz overnight, one in the eastern part of the strait and two north of Ghanem Island. It says the ships were using unauthorized routes, and it also claims it shot down an American MQ-9 drone. These are Iranian claims. The AP says it couldn't independently verify them, and US Central Command hadn't responded as of this morning. Just Thursday, CENTCOM commander Admiral Brad Cooper said the main shipping lanes remained clear of mines and that US forces had protected more than forty-five hundred ships there in recent months.
+> source: CNBC, "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz" (Dec 13); AP News Summary (Dec 13)
+
+// Story 5: Zelensky, Carney and the G20
+[ava] Story five, the G20 run-up. Ukraine's Volodymyr Zelensky is warning partners not to welcome Russia back onto the world stage while it tries to black out Ukraine in winter. He says Russia fired about seventeen hundred forty drones and more than eighty missiles at Ukraine in the past week. That comes after President Trump told him, you've got to make a deal with Moscow, and with Vladimir Putin set to join the summit near Miami by video. Also arriving is Canada's Mark Carney, who the AP says brings a more assertive Canada after new trade deals with India, China and others. Supporters of the White House approach say a deal is the fastest way to stop the killing. Kyiv argues pressure on Russia, not Ukraine, is what ends the war.
+> source: AP, "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'" (Dec 13); AP, "Canada's Carney stood up to Trump. Now, he's bringing the global clout that followed to the G20" (Dec 13)
+
+// Story 6: World roundup
+[ava] Story six, a quick world roundup. In Serbia, rescuers recovered two more bodies after yesterday's blasts at the Prva Iskra explosives plant, raising the death toll to thirteen, with more than seventeen hundred injured. The whole town of Baric, about six thousand people, has been evacuated, and officials say it's no longer livable. Smaller detonations are still going off.
+[ava] In Rome, Pope Leo the Fourteenth named his first new cardinals, seven in all, including New York Archbishop Ronald Hicks and Paris Archbishop Laurent Ulrich. They'll be elevated at a ceremony on February twenty-second.
+[ava] And in Israel, Prime Minister Gadi Eisenkot says his new government will open an inquiry tomorrow into the security failures before the Hamas-led attack of October seventh, twenty twenty-three. That's something families of victims have demanded for more than two years.
+> source: AP, "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13" (Dec 13); AP, "Pope Leo XIV announces his first new cardinals" (Dec 13); AP Mideast roundup (Dec 13)
+
+## Technology | sting=tech
+// Story 7: TRACE Act
+[andrew] Story seven, tech policy. A bipartisan House bill called the TRACE Act, introduced last week by Josh Gottheimer and John Moolenaar, would make sites like Hugging Face and GitHub verify the identity of anyone who downloads certain open-weight AI models, and see a government ID from anyone who uploads one. It only covers models from labs tied to China, Russia, Iran or North Korea, which would include popular families like Alibaba's Qwen. Backers say it's about knowing who is grabbing powerful foreign models. Open-source developers say it would chill research, and some are already mirroring models to decentralized archives. Despite the online chatter, it doesn't ban any model, and it's only a proposal so far.
+> source: Tao Media, "TRACE Act Would Impose Identity Checks on Covered AI Model Uploads and Downloads" (Dec 10); LeanZero, "TRACE Act: will open-weight models be banned? I read it" (Dec 13); X News summary (Dec 13)
+
+## Artificial Intelligence | sting=ai
+// Story 8: Cryptographers' letter
+[andrew] Story eight, AI and encryption. More than a hundred sixty cryptographers have signed an open letter asking OpenAI and Anthropic to change course and let researchers use frontier models for cryptanalysis again, under narrow safeguards. Signers include Turing Award winner Martin Hellman, AES designers Joan Daemen and Vincent Rijmen, PGP creator Phil Zimmermann and Bruce Schneier. This follows the labs' announcement this month that AI had found weaknesses in some widely used cryptography, after which they restricted that kind of use. The letter accepts that attackers shouldn't get those capabilities, but argues hunting for flaws is how good crypto gets built, and attackers can turn to other models anyway. The labs haven't publicly responded.
+> source: i10X News, "161 Cryptographers Ask OpenAI and Anthropic to Lift AI Cryptanalysis Limits" (Dec 12)
+
+## Cybersecurity | sting=cyber
+// Story 9: NemesIIS and UKAEA
+[andrew] Story nine, an urgent one if you run Windows servers. Huntress says attackers are mass-exploiting a flaw nicknamed NemesIIS, a critical bug in ASP dot NET on the dot NET Framework running under Microsoft's IIS web server. It lets an attacker run code with a single crafted web request, no login needed. Exploitation started December ninth, and by Thursday Huntress had seen more than three thousand two hundred servers hit across about twenty-nine hundred organizations. Attackers have dropped web shells and crypto miners, and as of Saturday ransomware. Microsoft fixed it in its December eighth dot NET security updates. Install the update for your Windows and dot NET version, and restart.
+[andrew] And in Britain, the UK Atomic Energy Authority, which leads the country's fusion research, confirmed a breach that started Wednesday and forced it to suspend some operations and shut down Microsoft services like email and Teams. It says its sites are safe and the incident is contained, with a phased recovery under way. It hasn't said who was behind it.
+> source: Huntress, "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET"; The Guardian, "UK's nuclear agency forced to suspend operations after cybersecurity breach" (Dec 12); Reuters (Dec 12)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Engineers Feed shared a big tunneling milestone in China. A machine named Linghang broke through the last section of the Yangtze River tunnel between Chongming and Taicang on December tenth. Xinhua calls it the world's largest diameter shield machine built for high-speed rail. It's about a hundred forty-eight meters long, weighs some four thousand tonnes, and dug thirteen point two kilometers in a single drive, as deep as eighty-nine meters below the surface.
+[ava] Autoblog has a story on a Ford Bronco Sport setting off a carbon monoxide alarm in under sixty seconds, worth a read for any SUV owner. Pieter Levels, levelsio, cheered Adidas for finally pushing strength training instead of running gear, for muscle and bone density. And a post from Interesting All shows Prague turning children's Christmas drawings into real street lights, wobbly lines and all.
+[ava] Finally, Slater with this one. Do you ever wake up, kiss the person sleeping beside you, and feel glad to be alive? I just did, and apparently will not be allowed on this airline again.
+> source: Harry's X feed, Dec 13 (@engineers_feed, @therealautoblog, @levelsio, @interesting_aIl, @slater57649)
+
+## Local News & Events | sting=local
+// Story 11: Portsmouth, flu, Patriots
+[ava] Story eleven, close to home. The boil water order for all of Portsmouth and parts of Greenland, New Castle and Newington was lifted last night. A contractor hit a ten-inch water main on South Street Friday, and the pressure drop raised the risk of bacteria getting in. The city says testing found no contamination. Restaurants spent the weekend hauling in bottled water and bagged ice.
+[ava] Flu season is ramping up. NHPR reports flu deaths in New Hampshire doubled in two weeks, to twelve, as the virus becomes widespread. Separately a new COVID variant called PJ point two point one, nicknamed Perijove, is likely to dominate this winter. Experts quoted by MedPage Today say there's no sign it causes more severe illness. A good week to get the shots if you haven't.
+[ava] And no Patriots game today. After Thursday's ten to nine loss to Minnesota, they're seven and six and outside the AFC playoff picture as of this morning, with a Monday night trip to Kansas City a week from tomorrow.
+> source: WMUR, "'Never a convenient time': Restaurants scramble with all of Portsmouth under boil water order" (Dec 12); NHPR, "Flu deaths have doubled in NH in two weeks" (Dec 11); MedPage Today, "New COVID Variant 'Perijove': Here's What to Know" (Dec 10); ESPN, Patriots notebook (Dec 13)
+
+## Uplifting Story | sting=feel
+// Story 12: Kenney Ware
+[ava] And finally, story twelve, from Bartlett up in the White Mountains. For thirty-seven years, eighty-five year old Navy veteran Kenney Ware has run a little sports card shop called Top of the Steps, next to his house on Route three oh two, near Attitash. There's a sign telling you to knock at the sliding door. Collectibles creator Brian Pirrip spotted the sign on his way to a show in Vermont, knocked, and found Ware asleep in his chair. They got to talking, and Ware mentioned his dream card, a nineteen forty-eight Bowman Stan Musial rookie.
+[ava] Pirrip found one, had it mounted in a custom case, and came back to surprise him. The video racked up millions of views. Now customers come by, send donations, and even refuse to haggle. One man offered twenty dollars for a sleeve of Orel Hershiser cards Ware priced at ten. Ware's reaction? Who does that? Everybody's been very generous.
+> source: Union Leader, "Bartlett card shop owner, 85, sees generosity pour in after viral video" (Dec 12)
+
+## Close | sting=close
+[ava] That's your Sunday morning update. One more for fun: tonight in London, a hundred twenty runners will do a full marathon inside an IKEA store, thirty-four laps through the showrooms, for a homeless charity. Andrew?
+[andrew] Rest stops on the sofas, I assume. Patch those servers, everyone.
+[ava] I'm Ava. This has been Gumshoe News Radio.
+> source: AP, "For 120 runners, a spin through an IKEA store in London becomes a real marathon" (Dec 13)
