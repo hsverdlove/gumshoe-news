@@ -1,0 +1,87 @@
+// Gumshoe script format: see README.md
+# title: Monday 10 AM Update, Dec 14
+# description: The Monday 10 AM update of Gumshoe News Radio for December 14, 2026: Fredericksburg weather for the next 24 hours; Congress starts its last scheduled week with the defense bill and FISA in doubt and the Supreme Court adds two cases; Kuwait condemns Iran's drone attack, the G20 awaits Putin's video address, rescue work ends after China's Gansu quake and Hanoi fast-tracks a Trump Tower; stocks open higher ahead of Oracle's earnings; OpenAI eyes more Texas data center land; an AI agent that earned a college degree; an AI-assisted hacking wave hits nearly 80 US government agencies and UK investment platform AJ Bell reports a breach; your X feed with a Fiat EV recall, Tesla rain driving and holiday out-of-office season; Virginia measles cases, a Brazilian steakhouse for Spotsylvania and a pinball showroom; and koalas back in a Brisbane reserve. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Monday, December fourteenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Stocks are opening higher, Congress has one week to finish the defense bill and the G20 braces for Vladimir Putin on a video screen.
+[ava] First, Fredericksburg weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Fredericksburg, VA (api.weather.gov), retrieved Dec 14 at airtime
+
+## US News | sting=us
+// Story 1: Congress's last week
+[ava] Story one. Congress begins what's scheduled to be its last week of the year with a lot left on the table. The shutdown threat is gone for now. The Senate passed the House's three-month stopgap spending bill Friday evening, which funds most of the government until mid-March.
+[ava] The harder part is the annual defense policy bill. Last week hardline House conservatives sank the procedural vote that would have brought up the defense bill along with an extension of the FISA Section 702 surveillance law. The House Rules Committee meets at four this afternoon to try again, shortening the proposed FISA extension from three years to two. Punchbowl News reports the congressional Gang of Eight held a call with Director of National Intelligence Jay Clayton Sunday night on how to get FISA renewed.
+[ava] Democrats want limits on the Iran war written into the defense bill, and as we reported this morning the president says he could veto it if they're there. Supporters of the limits say Congress has never authorized the war. The White House says the limits would tie the military's hands. Punchbowl says there's a real chance Congress breaks its sixty-five-year streak of passing a defense bill every year. The Senate also takes a first vote on the farm bill tonight.
+> source: Punchbowl News, "What now? Congress' last week" (Dec 14)
+
+// Story 2: Supreme Court
+[ava] Story two. The Supreme Court has added two cases to its argument calendar. One tests the federal government's power to regulate horseracing. The other is about President Trump's appointments of acting US attorneys, which several lower courts have questioned. More orders from Friday's private conference were due out this morning.
+[ava] Separately, Justice Elena Kagan has temporarily paused a lower court order that kept the administration from ending Temporary Protected Status for Venezuelans in the US, giving the full court time to weigh the government's request. That pause is procedural and not a ruling on the merits.
+> source: SCOTUSblog, "Court takes up horseracing and U.S. attorney appointment disputes" (Dec 14)
+
+## International | sting=world
+// Story 3: Kuwait condemns Iran attack
+[ava] Story three, an update from the Gulf. Kuwait's foreign ministry now condemns this morning's drone attack on Ali Al Salem Air Base as a flagrant violation of its sovereignty and a dangerous escalation. Iran's Revolutionary Guards claimed the attack, calling it payback for a US strike Sunday on a communications tower on Hengam Island near the Strait of Hormuz. Kuwait says its air defenses intercepted hostile drones. Iran's claim that it destroyed a US drone command center is still unverified, and US Central Command hadn't commented as of this morning. Thousands of American troops are based in Kuwait, and there have been no reported US casualties in Iran's recent attacks there and in Bahrain.
+> source: Stars and Stripes, "Iran claims drone attack on Kuwaiti air base used by US forces" (Dec 14); AP News Summary (Dec 14)
+
+// Story 4: G20 and Putin
+[ava] Story four. The G20 summit is under way at the president's Doral resort near Miami, and Vladimir Putin is set to address it by video from Russia right about now, six PM Moscow time. Foreign Minister Sergei Lavrov is leading Russia's delegation in person. Some of Ukraine's allies have weighed walking out. British Prime Minister Andy Burnham says he'll stay in the room and, in his words, unequivocally call out Russia's illegal invasion. He also says Putin won't be invited next year, when Britain takes over the G20. President Trump says he expects everyone to be respectful. Finland's President Alexander Stubb said Russia is losing badly in Ukraine.
+[ava] On the sidelines China's Xi Jinping met European Union leaders and Germany's Chancellor Friedrich Merz. And a declassified British intelligence assessment released today says Russia doesn't want a war with the West but is likely to step up its war in Ukraine and its hybrid attacks.
+> source: Meduza, "Trump hosts G20 leaders at his Miami golf resort. Putin to address the summit remotely" (Dec 14); BBC News, "Burnham says he will call out Putin if he joins G20 via video" (Dec 14); AP News Summary, UK Joint Intelligence Committee assessment (Dec 14)
+
+// Story 5: Gansu quake; Hanoi tower
+[ava] Story five. In northwest China, state media say the search and rescue after this morning's magnitude five point eight earthquake in Gansu province has largely wrapped up. The death toll stands at sixty-two, and a hundred forty-two people have been treated for injuries. Beijing raised its national emergency response to the second-highest level and warns of aftershocks.
+[ava] And in Vietnam, documents seen by AP show authorities approved a nine hundred twenty million dollar Trump Tower in Hanoi on Friday after an unusually fast review, two days after Vietnam wrapped up trade talks with Washington. Critics see a conflict of interest. The Trump Organization says its foreign deals are run by the family business, not the White House.
+> source: CGTN, "Rescue mission largely concluded as 142 receive treatment after NW China quake" (Dec 14); Xinhua (Dec 14); AP News Summary, Hanoi Trump Tower (Dec 14)
+
+## Markets | sting=markets
+// Story 6: Market open
+[andrew] Story six, markets. Stocks opened higher after last week's selloff. About fifteen minutes into trading the S&P 500 was up roughly six tenths of a percent, the Nasdaq 100 nearly one percent and the Dow a little less than two tenths, by delayed quotes. Tech is leading the bounce. That follows a week in which the Dow fell three and a half percent and the S&P more than three, the market's worst start to a December since twenty eighteen.
+[andrew] Rates are inching up. The ten-year Treasury yield is near four point nine percent and the two-year near four point seven eight. The gap between them is the narrowest in two years, as traders price in more Fed rate hikes in twenty twenty-seven after last week's quarter-point increase. Several Fed officials speak this week.
+[andrew] Brent crude is near eighty-five seventy, up about one percent from Friday's four-month low. Traders are mostly looking past Iran's mine claims, which the US denies, and focusing on Gulf output getting back near prewar levels. Gold is up about four tenths of a percent near thirty-seven forty-five, though it's still on track for its worst year since twenty thirteen.
+[andrew] The big event is Oracle after the bell. The stock is up about two percent this morning but down roughly half this year, its worst run since two thousand one. Analysts expect revenue around twenty-one point three billion dollars, up a third, and options traders are pricing in a move of about fourteen percent either way. Bulls point to six hundred billion dollars plus in signed contracts. Bears point to heavy debt, negative free cash flow and the fact that OpenAI accounts for nearly half that backlog. Nvidia has a lot riding on Oracle's spending plans too.
+> source: StockSetups market board, 15-minute delayed (Dec 14, 9:43 AM ET); 24/7 Wall St., "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell" (Dec 14); Hindustan Times citing CNBC, Treasury yields (Dec 14); FinanceFeeds, "Oil Price Today: Brent $85.71" (Dec 14); The Economic Times, gold (Dec 14); Benzinga, "What's Going On With Oracle Stock Monday?" (Dec 14)
+
+## Technology | sting=tech
+// Story 7: OpenAI Texas
+[andrew] Story seven. Semafor reports OpenAI is planning another multibillion-dollar data center project in Texas, on land leased from a billionaire fracking family with ties to conservative causes. OpenAI hasn't commented, and it's not clear the plans are final. Texas is already the heart of OpenAI's Stargate buildout, with the Abilene campus and a one point two gigawatt site planned in Milam County. That connects straight to tonight's Oracle report. Oracle is a key Stargate builder, and investors want to know who's paying for all this capacity.
+> source: Semafor scoop, via @semafor on X (Dec 14); Crypto Briefing, "OpenAI plans Texas data centers on land owned by billionaire fracking family, Semafor reports" (Dec 14)
+
+## Artificial Intelligence | sting=ai
+// Story 8: AI agent graduates
+[andrew] Story eight. In a New York Times opinion essay out today, a writer who dropped out of college in twenty twenty-two says he built an AI agent, enrolled it at the online Newlane University and watched it earn a degree. It handled lectures, papers, assignments and exams, start to finish, without getting caught. His takeaway: he graduated without learning a single thing. It's one person's account and we couldn't independently check it, but it's adding fuel to the argument that online degrees need new ways to prove a human actually did the work. Newlane has posted a statement on its AI policy.
+> source: The New York Times, Opinion, "I Enrolled an A.I. Agent in College. It Just Graduated." (Dec 14); Newlane University, AI statement
+
+## Cybersecurity | sting=cyber
+// Story 9: AI hacking wave on US agencies; AJ Bell
+[andrew] Story nine, and it's a big one. Reuters reports that nearly eighty US federal, state and local government agencies were hit in a new AI-assisted hacking wave. Targets named in the attackers' own logs include NASA, the Energy Department, the Patent Office, the National Park Service, Oak Ridge National Laboratory and the Nevada National Security Site. Security firm SocRadar says the attackers used AI to exploit the NemesIIS flaw in Microsoft's IIS web server and had working web shells on government systems less than six hours after Microsoft shipped the fix. The researchers found it because the hackers accidentally left their files exposed online.
+[andrew] How deep they got is still unclear. The Energy Department says it's assessing and has secured its systems. Kentucky says it isolated a targeted server. The FBI declined to comment. The lesson for anyone running IIS is that the window between patch and exploit is now hours, not weeks.
+[andrew] Overseas, the British investment platform AJ Bell says a small number of customers had their information exposed in a security incident, a week after a breach at its rival Hargreaves Lansdown. AJ Bell says customer money and investments are safe.
+> source: Reuters, "US space, energy and patent agencies hit by new AI hacking wave, data shows" (Dec 14); The Verge (Dec 14); Digital Trends (Dec 14); BBC News, "Investment firm AJ Bell latest to be hit by suspected cyber-attack" (Dec 14)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Autoblog reports that Fiat's comeback in the US has hit a snag. Its fourteen-thousand-dollar EV is being recalled.
+[andrew] Tesla owner rhensing is out testing Full Self-Driving in the rain on a road trip. He says the automatic wipers are really good in the new fifteen point one point one software, and he posted video showing the camera's view staying much clearer than the windshield looks to the human eye. He also noticed the car preconditioning its battery for a one-and-a-half mile drive, which he says is new since the holiday update.
+[ava] Twenty-Five Years Ago Live reminds us that in December two thousand one Ukraine finished dismantling the nuclear weapons it held to comply with the START One treaty, with the rest handed over to Russia.
+[andrew] Trung Phan says corporate America is getting ready to switch on the out-of-office reply until January.
+[ava] And Slater says he lifted his shirt to check out his abs and a Dorito fell out.
+> source: Harry's X feed, Dec 14 (@therealautoblog, @rhensing, @25YearsAgoLive, @TrungTPhan, @slater57649)
+
+## Local News & Events | sting=local
+// Story 11: Fredericksburg area
+[ava] Story eleven, around Fredericksburg. Virginia now has two hundred forty-one measles cases this year, the most since nineteen eighty. Health officials have listed recent exposure sites in Culpeper, including a Target, a Burger King, Martin's grocery store and two UVA Health offices, and in Warrenton. Symptoms from those exposures would most likely show up through December twenty-eighth, so check the Virginia Department of Health list if you've been through either town.
+[ava] On a tastier note, the area's first Brazilian steakhouse, Gaucho's Way, plans to open around February in the old Bravo space at the Village at Spotsylvania Towne Centre. And the owner of Reclaim Arcade has opened a pinball showroom on Plank Road where you can try new and used machines by appointment.
+> source: InsideNoVa / Fauquier Now, "Measles exposures reported in Warrenton; Virginia cases continue to climb" (Dec 13); Fredericksburg Free Press, "Adult measles case confirmed in Culpeper area" (Dec 10); Fredericksburg Free Press, "Biz Beat Roundup: Brazilian steakhouse coming to the area" (Dec 9)
+
+## Uplifting Story | sting=feel
+// Story 12: Brisbane koalas
+[ava] And finally, story twelve. Nobody had seen a koala at Pooh Corner Reserve in Brisbane's west in more than twenty years. Then University of Queensland researchers, working with the city council, released five healthy rescued females there starting in twenty twenty-two. They came from a crowded reserve where young koalas get pushed out and end up on roads and in backyards. Four of the five had babies while the team was tracking them, and now there are more than twenty-five koalas, with more joeys on the way. The team is using the same approach to bring koalas back to other Brisbane bushland.
+> source: ABC News Australia, "Stunningly simple plan rebuilds koala populations across Brisbane" (Dec 7); Good News Network via The Good News Brief (Dec 14)
+
+## Close | sting=close
+[ava] That's your Monday ten o'clock update. Andrew, what are you watching?
+[andrew] Putin's video address at the G20, the House Rules Committee at four, and Oracle after the bell.
+[ava] I'm Ava. This has been Gumshoe News Radio.
