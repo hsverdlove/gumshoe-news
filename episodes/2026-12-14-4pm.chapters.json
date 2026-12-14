@@ -6,39 +6,43 @@
    "title": "Open & Weather"
   },
   {
-   "startTime": 60.36,
+   "startTime": 104.67,
    "title": "US News"
   },
   {
-   "startTime": 211.08,
+   "startTime": 183.86,
    "title": "International"
   },
   {
-   "startTime": 362.69,
+   "startTime": 305.95,
+   "title": "Markets"
+  },
+  {
+   "startTime": 424.21,
    "title": "Technology"
   },
   {
-   "startTime": 415.46,
+   "startTime": 464.1,
    "title": "Artificial Intelligence"
   },
   {
-   "startTime": 469.22,
+   "startTime": 530.28,
    "title": "Cybersecurity"
   },
   {
-   "startTime": 524.42,
+   "startTime": 584.55,
    "title": "From Your X Feed"
   },
   {
-   "startTime": 594.21,
+   "startTime": 641.91,
    "title": "Local News & Events"
   },
   {
-   "startTime": 676.2,
+   "startTime": 693.48,
    "title": "Uplifting Story"
   },
   {
-   "startTime": 718.73,
+   "startTime": 739.27,
    "title": "Close"
   }
  ]

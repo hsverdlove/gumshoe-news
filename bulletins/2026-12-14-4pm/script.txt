@@ -1,0 +1,77 @@
+// Gumshoe script format: see README.md
+# title: Monday 4 PM Update, Dec 14
+# description: The Monday 4 PM update of Gumshoe News Radio for December 14, 2026: Fredericksburg weather for the next 24 hours; a judge throws out the Justice Department's leak case against James Comey and the House Rules Committee takes another run at the defense bill; Xi and Trump split on tariffs on day one of the G20 as Mexico puts off a trade pact, and the US and Vietnam sign a trade deal; stocks slide into the close and the S&P 500 drops back below 7,000 as chips fall, with Oracle earnings up next; OpenAI launches Skydive, voice control for your computer; South Korea opens free AI agents to every citizen and Jake Sullivan warns about AI lab security; the SoftSeal flaw that let phishers forge emails from 101 brands; your X feed with a Dragon sequel moving up, a pricey Mercedes battery and Tesla FSD in the rain; area roadwork and Stafford parks events; and a weekly pill that kept Ugandan children with sickle cell out of the hospital. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's four o'clock on Monday, December fourteenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Stocks just closed down about one percent, OpenAI wants you to talk to your computer, and a federal judge has tossed one of the cases against James Comey.
+[ava] First, Fredericksburg weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Fredericksburg, VA (api.weather.gov), retrieved Dec 14 at airtime
+
+## US News | sting=us
+// Story 1: Comey DC case dismissed
+[ava] Story one. A federal judge in Washington has dismissed the Justice Department's leak case against former FBI director James Comey. Judge Trevor McFadden ruled this afternoon that prosecutors missed the statute of limitations. The case involved an alleged leak of classified information tied to 2016, and prosecutors filed it in October as a criminal information, without a grand jury indictment, right as the five-year clock was running out. Comey's lawyers called that a placeholder meant to beat the deadline. The department argued the filing preserved the charge. There's no word yet on an appeal, and Comey still faces a separate case in North Carolina, where a possible trial has been pushed into 2027.
+> source: Kyle Cheney (Politico) on X, citing the court order in US v. Comey, D.D.C. 26-cr-229 (Dec 14); Docket Alarm, "McFadden Pauses Fight Over Placeholder Charge Against James Comey" (Nov 3); Law360 case tracker, USA v. Comey (Dec 14)
+
+// Story 2: Rules Committee / NDAA
+[ava] Story two. On Capitol Hill, the House Rules Committee is meeting right now to take another run at the annual defense bill and a renewal of the FISA surveillance law. Last Thursday the rule to bring both bills to the floor failed one hundred ninety-seven to two hundred twenty-four, with fourteen Republicans voting no. Some objected to renewing surveillance powers without a warrant requirement, others to language on military action against Iran. Leaders want both passed before Congress leaves for the year, so watch whether a new rule reaches the floor this week.
+> source: Legis1, "Republicans Plan New Try On Defense and Surveillance Bills" (Dec 14); House Rules Committee meeting announcement, Dec 14, 4:00 PM ET; Reuters via Times of AI, "House Rejects NDAA Rule 197-224" (updated Dec 14)
+
+## International | sting=world
+// Story 3: G20 day one
+[ava] Story three, day one of the G20 at the president's Doral resort. China's Xi Jinping and President Trump openly split on trade. Xi told leaders that protectionism can't nurture new industries or jobs and that the way to fix trade imbalances is more cooperation, not new restrictions. Trump, speaking just before him, credited tariffs with driving trillions of dollars of new factory investment, and said if you build in the US, there's no tariff. The two meet one on one tomorrow to talk about extending their trade truce, which caps US tariffs on Chinese goods at twenty percent and expires January tenth.
+[ava] Not everything closed. Mexico's President Claudia Sheinbaum says the US and Mexico won't sign their bilateral trade pact at the summit after a weekend of friction over Mexican manufacturing rules, though talks resume next week. And after three hours of opening remarks, Trump told leaders some of them spoke a little too long, adding, you know who you are.
+> source: Reuters, "Xi, Trump split on tariffs ahead of trade talks at G20 summit" (Dec 14); Reuters via Yahoo, "US, Mexico will not sign trade pact at G20, Sheinbaum says" (Dec 14); Reuters, "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida" (Dec 14); TheBlaze video of Trump remarks (Dec 14)
+
+// Story 4: US-Vietnam trade deal
+[ava] Story four. One deal did get done. This afternoon President Trump and Vietnam's top leader To Lam signed a trade agreement on the sidelines of the summit. US Trade Representative Jamieson Greer says Vietnam will drop tariffs on American industrial goods and almost all farm products. Trump called it a gold standard deal. Washington had threatened tariffs of up to thirty-five percent on Vietnamese goods, or twenty percent with a deal, and the final rate hadn't been spelled out as of this hour. Vietnam also lined up Boeing orders worth more than twenty-two billion dollars. Critics point to the timing of Hanoi's fast-tracked approval of a Trump Tower last week. No direct link to the trade talks has been shown. Vietnam has pledged to buy more American farm goods, energy and industrial products to shrink its trade surplus with the US, which topped two hundred twenty-five billion dollars through October, already more than all of last year.
+> source: White House, "President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam" (Dec 14); Bloomberg via The Edge Malaysia, "US, Vietnam set for trade deal as Hanoi aims to avert 35% tariff" (Dec 14); Reuters, "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says" (Dec 13)
+
+## Markets | sting=markets
+// Story 5: Market close
+[andrew] Story five, the closing bell, and the selling picked up into the close. The S&P 500 fell about one point one five percent to six thousand nine hundred eighty-five, back below seven thousand. The Dow lost about four hundred ninety points, or one percent, to forty-eight thousand five hundred, and the Nasdaq dropped about one point two percent. The S&P is now down almost ten percent from its October record.
+[andrew] The drivers: worries that the Fed will keep raising rates after last week's hike, plus more pressure on chips. Nvidia fell about three percent as traders wait on investigations into its export practices, and Intel dropped five percent. Meta lost four percent. On the other side, Tesla gained close to four percent, and Anthropic rose about one percent after a wave of bullish analyst notes, though it gave back much of an earlier jump to a record. Communication services led the sectors while materials lagged. Bristol Myers ended down eight percent and Chipotle almost six.
+[andrew] In other markets, the ten-year Treasury yield slipped to about four point eight six percent. Oil rose slightly, with West Texas crude near seventy-seven fifty a barrel. Gold fell about one and a half percent to around thirty-six ninety an ounce, and Bitcoin was down about three percent near forty-six thousand five hundred, off about a fifth since the start of the month.
+[andrew] Now the big one. Oracle reports right about now. Analysts expect revenue of about twenty-one point three billion dollars and a dollar eighty-nine a share, but the focus is spending. Oracle has a backlog of about six hundred sixty-four billion dollars in orders, and investors want to know how much cash it burns building data centers to fill them. Options traders are pricing in the biggest earnings-day swing since 2011. The stock rose about one and a half percent today, still roughly sixty percent below its high.
+> source: Yahoo Finance index and stock quotes at the 4:00 PM ET close (Dec 14); MetaCap market wrap, sectors and commodities (Dec 14, 3:59 PM ET); Investopedia, "Stock Market Today: Major Indexes Slightly Lower in Afternoon Trading as Nvidia, Intel Slide; Anthropic Jumps to Record High" (Dec 14); CoinGecko, Bitcoin price (Dec 14, 4:00 PM ET); Money.it, "Oracle's USD 664 billion backlog faces cash-burn test as options price biggest earnings swing since 2011" (Dec 14); Benzinga, "Oracle's Backlog Is Old News — Capex Is the Headline Tonight" (Dec 14)
+
+## Technology | sting=tech
+// Story 6: OpenAI Skydive
+[andrew] Story six. That OpenAI livestream we mentioned at one o'clock turned out to be Skydive, a new way to run your computer by talking to it. It lives in the ChatGPT desktop app, sees your screen, and clicks, types and moves between apps while you talk, and you can correct it in real time. OpenAI says it's more than ten times faster than its earlier computer use tools and in its fastest mode can click three hundred times a minute. It's rolling out today on the Mac for Pro and Business Premium subscribers, but not yet in Europe, the UK or Switzerland. It's also compute hungry. TechCrunch says the hundred-dollar plan gets about five hours a week.
+> source: TechCrunch, "OpenAI's Skydive offers high-speed voice-controlled computer use" (Dec 14); CNBC, "OpenAI rolls out AI that lets users control a computer by talking to it" (Dec 14); 9to5Mac (Dec 14)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Korea AI for all; Sullivan op-ed
+[ava] Story seven. South Korea is opening free, unlimited AI agents to everyone in the country starting Tuesday, which is tonight our time. Under a government-backed program called AI for All, three teams led by SK Telecom, KT and Kakao built agents you can reach by phone call, text, TV or the KakaoTalk messenger. They can book train tickets, issue government certificates, look up benefits and even call a restaurant for you. The catch: they launch into a crowded market, where Meta's Muse agent already has close to half a million daily users there after four days.
+[ava] Here at home, former national security adviser Jake Sullivan argues in a New York Times op-ed that the biggest AI risk is theft. He says China, Russia or North Korea could steal frontier models from American labs, and that the government should force labs to harden their security, vet staff more closely, and hold off on pushing new capabilities until they can show they can withstand state hackers. Critics of tougher rules counter that a forced pause would mainly hand ground to China.
+> source: Yonhap, "AI agents developed under gov't-led project unveiled ahead of official release" (Dec 14); The Korea Times, "Korea debuts state-backed AI agents for free public use" (Dec 14); The New York Times, Opinion, Jake Sullivan, "The Big A.I. Safety Risk We're Ignoring" (Dec 14)
+
+## Cybersecurity | sting=cyber
+// Story 8: SoftSeal
+[andrew] Story eight. Researchers at Guardio found that phishers abused a Microsoft 365 flaw they call SoftSeal to send email that looked like it came from a hundred and one real brands, including GitHub, Cisco, American Airlines, Hilton and UBS. The trick was that Microsoft's own systems vouched for the fake mail. It passed the standard SPF and DMARC checks, even at Gmail, so it landed straight in inboxes with no warning. Guardio estimates about ten million emails since October. Microsoft pushed a fix on December sixth and says customers don't need to do anything. It does advise companies to sign outbound mail with DKIM and set DMARC to quarantine or reject. The takeaway for the rest of us: a sender that passes every check can still be fake, so treat surprise links with suspicion.
+> source: BleepingComputer, "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails" (Dec 14); Guardio Labs, "SoftSeal - Microsoft 365 flaw let phishers forge brands" (Dec 14)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety says Universal is moving How to Train Your Dragon 2 up three weeks to May twenty-first, 2027, and has pulled the Emma Stone and Chris Pine romantic comedy The Catch off its calendar. Variety also says AMC has canceled The Walking Dead: Dead City after three seasons, though a Negan spinoff is in the works.
+[andrew] Autoblog has a cautionary tale: a Mercedes EQS owner quoted fifty-two thousand dollars for a battery replacement after just sixteen thousand miles.
+[ava] Closer to your garage, R Hensing says Tesla's FSD version fifteen needs a lot more work in the rain. He says it kept passing cars and running with traffic over the speed limit in moderate rain instead of backing off.
+[andrew] Trung Phan, watching OpenAI ship voice control on the Mac, says Siri still can't reliably set a thirty-second timer.
+> source: Harry's X feed, Dec 14 (@Variety, @therealautoblog, @rhensing, @TrungTPhan)
+
+## Local News & Events | sting=local
+// Story 10: Fredericksburg area
+[ava] Story ten, around Fredericksburg. If you're driving this week, plan for overnight lane closures on I-95 southbound local lanes between exits one thirty-three at Route 17 and one thirty at Route 3, eight at night to eight in the morning through Friday, for soil sampling. Route 17, Mills Drive, has daytime paving with alternating lane closures between Massaponax Church Road and Hospital Boulevard. And Route 3 westbound near the Orange County line has overnight closures for bridge repairs.
+[ava] In Stafford, Parks and Recreation has opened applications for its 2027 membership for residents fifty-five and older, free for county residents. And there's an Inside the Snow Globe glow volleyball tournament for kids nine to seventeen this Sunday afternoon at the Courthouse Community Center.
+> source: Fredericksburg Free Press, "Area roadwork this week" (Dec 14); Potomac Local News, Stafford Parks items (Dec 14)
+
+## Uplifting Story | sting=feel
+// Story 11: Uganda malaria trial
+[ava] And finally, story eleven. In eastern Uganda, a simple change in medicine is keeping children with sickle cell anemia out of the hospital. For these kids malaria is a constant and dangerous threat. In a trial of nearly eighteen hundred children published in The Lancet, those given a weekly preventive malaria pill had fifty-five percent fewer malaria hospital admissions than children on the standard drugs, and about a third fewer hospital stays for any reason. The trial was stopped early because the benefit was so clear, and the researchers are urging health agencies to revisit their guidelines. They caution it didn't show fewer deaths and covered only one region. Still, that's a lot of children sleeping at home instead of in a hospital bed.
+> source: The Lancet, H-PRIME trial, via DNE Africa, "Weekly malaria prevention cuts admissions in Uganda sickle cell trial" (Dec 13); inAfrika, "Uganda trial finds fewer malaria admissions in sickle-cell care" (Dec 14)
+
+## Close | sting=close
+[ava] That's your Monday four o'clock update. Andrew, what are you watching tonight?
+[andrew] Oracle's earnings call at five, the Rules Committee on the defense bill, and tomorrow's Trump and Xi meeting.
+[ava] I'm Ava. This has been Gumshoe News Radio.
