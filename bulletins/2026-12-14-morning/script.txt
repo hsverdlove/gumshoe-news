@@ -1,0 +1,86 @@
+// Gumshoe script format: see README.md
+# title: Monday Morning, Dec 14
+# description: The Monday morning edition of Gumshoe News Radio for December 14, 2026: Fredericksburg weather for today and the week ahead; Trump threatens to veto the defense bill over Iran limits, a deadly shooting at an Indiana mall and Democrats pick Philadelphia for 2028; Iran claims a strike on a Kuwaiti air base, a deadly earthquake in northwest China, the G20 opens near Miami and Israel launches its October 7th inquiry; a pre-market look at futures, yields, oil, gold, Bitcoin and an Oracle-led week; the Azure and Meta outages; world leaders press AI chiefs on cyberattacks and Dario Amodei on 60 Minutes; Britain blames Russia for an energy-sector cyberattack, plus Etherscan and a Vite backdoor; your X feed with a new Nissan Skyline, Zuckerberg's climb and AI films on HBO Max; Fredericksburg's proposed cannabis buffers, bids to finish a long-empty courtroom and a Spotsylvania data center tax; and the Maldives' first manta ray nursery. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Monday, December fourteenth, and this is Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. The G20 opens in Florida, Iran and the US trade blows in the Gulf, and Oracle tests the AI trade after the bell tonight.
+[ava] First, Fredericksburg weather for today and the week ahead.
+@weather
+> source: National Weather Service forecast for Fredericksburg, VA (api.weather.gov), retrieved Dec 14 at airtime
+
+## US News | sting=us
+// Story 1: Trump, Iran and the defense bill
+[ava] Story one. President Trump says the US may go on the offensive against Iran and, in his words, just finish it all up. Speaking Sunday in Doral, Florida, he said he would have to veto the annual defense bill if it restricts military operations against Tehran, calling such limits unpatriotic. He did not announce a decision to resume strikes. Democrats see it differently. Senator Tammy Duckworth says she'll vote against the bill without limits on offensive operations. Last week the House narrowly passed a war powers resolution, with four Republicans in favor, directing the president to withdraw from hostilities with Iran unless Congress authorizes them. The administration says that would put US troops at risk. The war is in its tenth month.
+> source: CNBC, "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran" (Dec 13); Reuters, "Trump says he may veto defense spending bill if it restricts military action in Iran" (Dec 14); Bloomberg, "Trump Signals Possible Veto of Key Defense Bill Over Iran Limits" (Dec 13)
+
+// Story 2: Bloomington shooting, subway case, DNC
+[ava] Story two. In Bloomington, Indiana, police are looking for the gunman who shot and killed a nineteen-year-old man inside a Foot Locker at College Mall Sunday afternoon. It prompted a lockdown alert at nearby Indiana University. Police say there's no ongoing threat and believe it grew out of an earlier argument between the victim and a group of men.
+[ava] And Democrats have picked Philadelphia for their twenty twenty-eight national convention, August seventh through tenth, in a key swing state.
+> source: The Bloomingtonian, "19-year-old man killed in shooting inside Foot Locker at Bloomington's College Mall" (Dec 14); USA Today (Dec 13); AP, "Democrats choose Philadelphia to host the party's 2028 national convention" (Dec 13)
+
+## International | sting=world
+// Story 3: Iran and Kuwait
+[ava] Story three, the Gulf. Iran's Revolutionary Guards say they fired missiles and drones early today at what they called a US drone command center at Kuwait's Ali Al Salem Air Base, and claim they destroyed it. Kuwait's army says its air defenses engaged hostile drones but didn't say whether anything was hit. Iran calls it retaliation for a US airstrike late Sunday on a telecommunications tower on Hengam Island near the Strait of Hormuz. There's no US statement yet, and the claims are unverified. Iran also says five tankers hit mines in the strait. US Central Command flatly denies it, saying the shipping lanes remain clear.
+> source: AP, "Iran claims a drone attack on a Kuwaiti air base used by the US military" (Dec 14); The Defense Post, "Iran's Guards Say They Hit US Drone Center at Kuwait Air Base" (Dec 14); CNBC (Dec 13)
+
+// Story 4: Gansu earthquake
+[ava] Story four. A magnitude five point eight earthquake struck a rural part of Gansu province in northwest China before dawn Monday, toppling houses built of stone. Chinese state media say at least sixty-two people are dead, sixty in Gansu and two in neighboring Ningxia, and more than a hundred twenty are hurt. Rescuers are searching for about forty people believed trapped, slowed by snow, icy roads and bitter cold.
+> source: AP, "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures" (Dec 14); Xinhua, "Death toll rises to 62 after 5.8-magnitude quake in northwest China" (Dec 14)
+
+// Story 5: G20 opens; Israel inquiry; Hanoi tower
+[ava] Story five. The G20 summit opens today at President Trump's Doral golf club near Miami, with AI, trade and Ukraine on the agenda. Vladimir Putin joins by video, Saudi Arabia's crown prince is staying home amid Houthi attacks, and Trump barred South Africa's president, citing claims AP calls baseless.
+[ava] In Israel, Prime Minister Gadi Eisenkot's new government unanimously approved a state commission of inquiry into the October seventh failures. Benjamin Netanyahu had refused one during the war.
+> source: AP, "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders" (Dec 14); AP, "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks" (Dec 14)
+
+## Markets | sting=markets
+// Story 6: Pre-market
+[andrew] Story six, markets, as the last full trading week of the year begins. Friday was a split decision. The Nasdaq rose about one point one percent to twenty-three thousand five eighty-eight as chip stocks bounced, with Broadcom up almost nine percent and Micron more than six. The S&P 500 edged up about a quarter percent to seventy sixty-six, and the Dow slipped about a third of a percent to forty-eight thousand nine ninety-four. For the week the S&P and the Dow each lost more than three percent, their second straight weekly loss, and the Nasdaq more than two.
+[andrew] This morning futures are quiet. As of five thirty Reuters had Dow futures up about three tenths of a percent, S&P futures up about two tenths, and Nasdaq futures roughly flat. AMD is off about one percent and Nvidia is flat. An-thropic is down about three percent before the bell even as Morgan Stanley and Jefferies start coverage with bullish ratings.
+[andrew] Rates. The ten-year Treasury yield is near four point eight eight percent and the two-year near four point seven six. The backdrop is last week's quarter-point Fed hike, its projection of two more next year, and November consumer prices up three point seven percent from a year ago. Benzinga cites CME FedWatch data putting the odds of another hike in January above eighty percent. The dollar index is near one oh five point seven.
+[andrew] Commodities. Brent crude is up about one percent near eighty-five seventy after Friday's six percent drop to its lowest since August, and US crude is near seventy-eight. Traders are mostly shrugging off Iran's mine claims. Gold is down about one percent near thirty-seven hundred. Bitcoin is around forty-six thousand nine hundred, down about two percent in a day and less than half its January peak.
+[andrew] The week ahead. Oracle reports after the bell tonight, a big test of AI spending, and its stock is up about two percent in early trading. Micron and Nike report Thursday. Data: producer prices Tuesday and retail sales Wednesday. The European Central Bank and the Bank of England are expected to raise rates Thursday and the Bank of Japan on Friday, which is also quarterly triple witching. The drivers: AI financing, inflation and the Fed, and oil.
+> source: MLQ.ai with CNBC data, "Nasdaq gains 1.1% as chips rebound, but Dow and S&P 500 lose 3% on week" (Dec 11); Reuters, "US stock futures muted as AI stocks steady after selloff" (Dec 14); Benzinga premarket (Dec 14); Yahoo Finance live blog (Dec 14); FinanceFeeds, "Oil Price Today: Brent $85.71 as US Denies Iran Mine Claims" (Dec 14); Corgano markets board (Dec 14); Bitcoin Bagger daily wrap (Dec 14); Helious US economic calendar, week of Dec 14; Yardeni, "Economic Week Ahead: December 14-18" (Dec 13)
+
+## Technology | sting=tech
+// Story 7: Azure and Meta outages
+[andrew] Story seven, a rough night for the cloud. Microsoft's Azure Storage was down for about eleven hours across several regions, starting around twelve thirty Sunday afternoon Eastern. Software that runs the storage servers, called the Host Agent, began crashing, which knocked out virtual machines, databases and apps. India's IndiGo canceled nearly three hundred flights, and Snowflake and MongoDB reported problems. Microsoft found signs of memory corruption, no evidence of a cyberattack, and says a recent change may be to blame.
+[andrew] Then, just before midnight, Meta went down. Instagram, Facebook, WhatsApp and Messenger were out for users around the world for roughly three and a half hours before recovering. Meta hasn't said what caused it or whether it had anything to do with Azure.
+> source: GeekWire, "Microsoft restores Azure storage after outage disrupts flights, school software and business apps" (Dec 13); Network World (Dec 14); ShiftDelete.Net, IndiGo cancellations (Dec 14); Android Police, "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide" (Dec 14); Reuters (Dec 14)
+
+## Artificial Intelligence | sting=ai
+// Story 8: G20 leaders press AI chiefs; Amodei on 60 Minutes
+[andrew] Story eight. On the eve of the G20, the leaders of Australia, Canada, Germany and Mexico met Sunday with OpenAI's Sam Altman, An-thropic's Dario Amodei and Google's Sundar Pichai, pressing them to help governments fight off cyberattacks supercharged by frontier AI. Australia's Anthony Albanese, whose country has seen at least twenty attacks on major businesses and a government department in the past week, told them to be a solution, not an accelerant. The host sees it differently. President Trump has rejected AI guardrails, arguing the US has to win the race and already has the power to police these companies.
+[andrew] Amodei also sat down with Sixty Minutes last night. He said the chance of AI wiping out humanity is much lower than the ten percent one of his own researchers has cited, and that the industry needs a speed limit so people can follow what's happening. Open-source advocates counter that rules like that would mostly lock in the biggest labs.
+> source: The Guardian, "AI giants urged to deliver cyber-attacks 'solution' as world leaders arrive for G20" (Dec 13); CBS News, "Anthropic CEO Dario Amodei says AI extinction risk is 'much lower' than 10%" (Dec 13)
+
+## Cybersecurity | sting=cyber
+// Story 9: UK blames Russia; EU sanctions Iran units; Etherscan; Vite
+[andrew] Story nine. Britain is publicly blaming Russia for a cyberattack on its energy sector in June. Prime Minister Burnham says the UK is almost certain the FSB's Center Sixteen was behind it, calling it the first Russian state attack on UK energy infrastructure. Officials say supply was never at risk, and Britain sanctioned the unit today. The Kremlin calls the accusation groundless.
+[andrew] Two for the technical crowd. Etherscan, the Ethereum block explorer, says attackers got into some of its servers through the NemesIIS and IIS2Bleed flaws in Microsoft's web server software. It's rotating keys. And a critical bug in the Vite developer server, already on CISA's exploited list, is being used to plant a hidden backdoor that steals logins for AI coding tools like Claude Code, Codex and Gemini. If you run Vite, update and rotate your keys.
+> source: The Guardian, "UK accuses Russia of launching major cyber-attack on energy sector" (Dec 14); AP, "British leader says Russia was behind a cyberattack on the UK energy sector in June" (Dec 14); Etherscan security incident disclosure on X (Dec 14); The Hacker News (Dec 14); Tech Bytes citing Lupovis, "Vite backdoor swRPC steals Claude Code, Codex and Antigravity logins" (Dec 14)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Autoblog says Nissan has revealed a new Skyline sports sedan with a twin-turbo V6, rear-wheel drive and a six-speed manual. Nissan says it isn't the GT-R replacement. That one is still coming later this decade.
+[andrew] Interesting All noted that Mark Zuckerberg is now the world's third-richest person, passing Larry Page after Meta stock jumped nearly six percent Friday. Forbes and Bloomberg put his fortune between about two hundred thirty-six and two hundred forty-three billion dollars.
+[ava] Variety reports, as an exclusive, that HBO Max has picked up three AI-generated films from the Turkish studio Spongeworthy.
+[ava] And a timely tip from Engineers Feed for anyone leaving home for a few days or more this winter: shut off the water main and drain the lines.
+> source: Harry's X feed, Dec 14 (@therealautoblog, @interesting_aIl, @Variety, @engineers_feed)
+
+## Local News & Events | sting=local
+// Story 11: Fredericksburg
+[ava] Story eleven, around Fredericksburg. Retail cannabis sales start in Virginia on July first, and the city's Planning Commission voted four to three to recommend thousand-foot buffers between cannabis shops and schools, day cares, colleges, hospitals and each other. Patch reports that could put much of downtown off-limits. City Council takes it up after the new year.
+[ava] Bids are due today to finish the fourth courtroom at the courthouse on Princess Anne Street, left unbuilt when the building opened in twenty fourteen. In Spotsylvania, supervisors are weighing more than tripling the tax on data center equipment, with a vote expected early next year.
+> source: Fredericksburg Free Press, "Planning commission gets into the weeds with setbacks for retail cannabis" (Dec 11); Patch, "Marijuana Stores Face Stricter Location Restrictions Under Fredericksburg Planning Commission Vote" (Dec 11); Patch, "Fredericksburg Seeks Bids To Finish Courthouse's Fourth Courtroom" (Dec 11); Fredericksburg Free Press, Spotsylvania data center tax (Dec 2026)
+
+## Uplifting Story | sting=feel
+// Story 12: Maldives manta nursery
+[ava] And finally, story twelve. Scientists have confirmed the first manta ray nursery in the Maldives. Four years of underwater video and photo identification by the Manta Trust show that a lagoon in Raa Atoll meets all three international criteria for a nursery. Among three hundred fifty-four mantas seen there, researchers identified forty-two born that year. It's only the sixth confirmed manta nursery anywhere in the world. The lagoon has no legal protection yet, but now there's hard evidence it's where young mantas grow up.
+> source: Manta Trust, "Maldives' First Confirmed Manta Ray Nursery Revealed" (Nov 30); Haines et al., Manta Trust research (Nov 26); Happy News of the Day, "7 good news stories of the week" (Dec 13)
+
+## Close | sting=close
+[ava] That's your Monday morning edition. One for history, with a local twist. On this day in seventeen ninety-nine, George Washington died at Mount Vernon at sixty-seven. He grew up just across the Rappahannock from Fredericksburg, at Ferry Farm. Andrew?
+[andrew] And his mother Mary spent her last years in Fredericksburg. Keep an eye on Oracle tonight.
+[ava] I'm Ava. This has been Gumshoe News Radio.
+> source: George Washington's Mount Vernon, death of George Washington, Dec 14, 1799; George Washington's Ferry Farm and Mary Washington House (Washington Heritage Museums)

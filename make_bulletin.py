@@ -118,6 +118,7 @@ PRONUNCIATIONS += [(re.compile(r"Chernihiv"), "Cher-NEE-hiv"), (re.compile(r"
 PRONUNCIATIONS += [(re.compile(r"Semikin"), "Seh-mee-kin"), (re.compile(r"Caterham"), "Kay-ter-um"), (re.compile(r"Wickline"), "Wick-line")]
 PRONUNCIATIONS += [(re.compile(r"\bMusial\b"), "Mew-zee-ul"), (re.compile(r"\bSchanuel's\b"), "Shah-noo-el's"), (re.compile(r"\bDedekind\b"), "Day-duh-kind"), (re.compile(r"\bMercor\b"), "Mer-core"), (re.compile(r"\bMacut\b"), "Mah-tsoot"), (re.compile(r"\bBaric\b"), "Bah-reech"), (re.compile(r"\bmemeticsisyphus\b"), "memetic Sisyphus"), (re.compile(r"\bPirrip\b"), "Pir-rip")]
 PRONUNCIATIONS += [(re.compile(r"\bVooruit\b"), "Voh-rowt"), (re.compile(r"\bDAZN\b"), "Da Zone"), (re.compile(r"\bUlanqab\b"), "Oo-lahn-chahb"), (re.compile(r"\bDePue\b"), "Deh-pew"), (re.compile(r"\b1\.1\.1\.1\b"), "one dot one dot one dot one")]
+PRONUNCIATIONS += [(re.compile(r"\bGansu\b"), "Gahn-soo"), (re.compile(r"\bNingxia\b"), "Ning-shyah"), (re.compile(r"\bIIS2Bleed\b"), "I I S 2 Bleed"), (re.compile(r"\bRaa Atoll\b"), "Rah Atoll")]
 # Lowercase stress caps (e.g. HEG-seth -> heg-seth) after ALL additions above, so later lists are covered too.
 PRONUNCIATIONS = [(p, re.sub(r"[A-Z]{2,}", lambda m: m.group(0).lower(), r)) for p, r in PRONUNCIATIONS]
 # US states and DC, for City, ST expansion in spoken text.
