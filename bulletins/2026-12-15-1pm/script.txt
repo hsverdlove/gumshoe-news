@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 1 PM Update, Dec 15
+# description: The Tuesday 1 PM update of Gumshoe News Radio for December 15, 2026: Lumberton weather for the next 24 hours; Speaker Mike Johnson's farewell speech, two jets clip tails at JFK and a judge blocks new SNAP sugar limits; Russia and Ukraine begin the biggest prisoner swap of the war and the EU reaches out to Israel's new government; stocks reverse lower and the Dow erases its gain for the year as Oracle soars and Pfizer slides; the New York Times licenses its journalism to Google's AI and Microsoft rushes out Windows fixes; Anthropic again refuses British lawmakers the full METR safety report; Trend Micro is breached through NemesIIS and a phishing kit that hijacks Microsoft 365 accounts in seconds; your X feed with Meta's Muse on Windows, electron beam welding and Tesla buyer loyalty; Rowland's fight to survive and Robeson County's new school chief; and a 102-year-old World War Two pilot's first visit to Pearl Harbor. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Tuesday, December fifteenth, and this is the Gumshoe News Radio one o'clock update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. That morning rally didn't last. The Dow is down more than five hundred points and has wiped out its gain for the year.
+[ava] First, Lumberton weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Lumberton, NC (api.weather.gov), retrieved Dec 15 at airtime
+
+## US News | sting=us
+// Story 1: Johnson farewell
+[ava] Story one. House Speaker Mike Johnson gave his farewell speech from the floor late this morning. Republicans lost both chambers in November, so Democrats take over on January third. He told Fox News Sunday he'll be sworn in and help the new Congress get going, then pray over Christmas about whether to stay or leave early. In the speech he said Americans' rights come from God, not from a king or the government. Allies praised his leadership, while critics on both sides say his tenure was defined by narrow margins and repeated floor revolts. His final test comes this afternoon with the redo votes on the defense bill and spy powers.
+> source: AP via PBS NewsHour, "Speaker Mike Johnson gives farewell speech on the House floor" (Dec 15); Fox News (Dec 15); Politico, "Mike Johnson's final floor test" (Dec 15)
+
+// Story 2: JFK collision; SNAP ruling
+[ava] Story two. Two planes clipped tails at New York's JFK airport just after midnight. An El Al Dreamliner bound for Tel Aviv was being towed back from the gate when it struck a Delta Connection jet run by Endeavor Air headed to Buffalo. Three of the three hundred ten people on board had minor injuries and declined treatment. It happened outside air traffic control, and the FAA is investigating.
+[ava] And a federal judge in Washington has barred the Agriculture Department from re-approving limits on buying soda and candy with SNAP benefits in Tennessee, Iowa, West Virginia and Nebraska. Judge Amy Berman Jackson struck down those pilot programs in June. The USDA appealed but also started approving new versions, and she wrote that the remedy is to appeal, not defy the ruling. Supporters of the limits, part of the Make America Healthy Again push, say taxpayers shouldn't fund junk food, while opponents say only Congress can change what counts as food.
+> source: CNN, "Two planes collide at JFK airport, leaving three people injured" (Dec 15); New York Times (Dec 15); ABC News (Dec 15); Tennessee Lookout, "Federal judge says USDA can't reapprove SNAP restrictions in Tennessee, other states during appeal" (Dec 15)
+
+## International | sting=world
+// Story 3: Prisoner swap
+[ava] Story three. Russia and Ukraine have started the largest prisoner exchange of the war. Five hundred prisoners from each side crossed in Belarus near the city of Homel today, with the US and the United Arab Emirates as mediators. President Trump says the full deal will bring home three thousand four hundred four people, half from each country. The rest is due tomorrow. President Zelenskyy posted photos of freed soldiers wrapped in Ukrainian flags. Russia has also announced three forty-eight-hour holiday ceasefires, which Kyiv supports, though the two sides remain far apart on a peace deal.
+> source: AP News Summary (Dec 15); Al Jazeera, "Russia and Ukraine conduct largest prisoner swap of war" (Dec 15); Reuters, "Ukraine, Russia swap 500 POWs each in first day of major exchange" (Dec 15)
+
+// Story 4: EU and Israel; G20
+[ava] Story four. The European Union's foreign policy chief Kaja Kallas is in Israel, the first senior diplomat to visit since Prime Minister Gadi Eisenkot took office last week. She says the new government is a chance to repair relations that soured under Benjamin Netanyahu. In talks with Foreign Minister Yair Lapid she pressed for more humanitarian aid into Gaza.
+[ava] At the G20 in Florida, President Trump said the US will talk with China and others about possible guardrails for AI, then said America totally rejects any globalist effort to over-regulate it. He holds a news conference at four and dines with Xi Jinping at five thirty.
+> source: AP News Summary (Dec 15); AP, "The Latest: Trump to press for more energy production and meet with Xi on Day 2 of G20 summit" (Dec 15); TheStreet Pro, The Day Ahead (Dec 15)
+
+## Markets | sting=markets
+// Story 5: Midday markets
+[andrew] Story five, markets at midday. The early bounce is gone. Around twelve forty the S&P 500 is down about seven tenths of a percent near six thousand nine hundred thirty-five, the Nasdaq is roughly flat near twenty-three thousand three hundred, and the Dow is down about one point four percent, some six hundred fifty points, near forty-seven thousand eight hundred fifty. That puts the Dow below where it ended 2025, erasing its gain for the year.
+[andrew] The drivers. This morning's hot core producer prices kept rate hike fears alive. Futures put the chance of a Fed hike in January around eighty-five percent. Nvidia is down more than two percent as analysts cut price targets, banks are lower with JPMorgan down about one and a half percent, and energy is the weakest sector as oil slides.
+[andrew] On the upside, Oracle is up about ten percent after earnings and lifting chipmakers like Micron. An-thropic is up more than five percent near a hundred thirty dollars. Pfizer is down about four percent after a 2027 outlook that implies a decline from this year. And Icahn Enterprises is down around twenty percent after Moody's downgraded it, citing key person risk, with a big debt payment due in 2027.
+[andrew] The ten-year yield has slipped to about four point eight four percent. US crude is down about two percent near seventy-five eighty-five, gold is up one percent near thirty-seven twenty-six, and Bitcoin is down more than three percent to about forty-five thousand. The VIX is back above twenty-five. New York Fed President John Williams speaks at one fifteen, and Nordson reports after the close.
+> source: MetaCap market board (Dec 15, 12:36 PM ET); isthedow.com (Dec 15, 12:29 PM ET); MarketDownToday (Dec 15, 12:43 PM ET); TheStreet Pro, "Dow Erases Its 2026 Gain" (Dec 15); AP (Dec 15); Motley Fool, "Why Pfizer Stock Dropped Today" (Dec 15); Bloomberg, "Icahn Enterprises Downgraded by Moody's On Key Person Risk" (Dec 15)
+
+## Technology | sting=tech
+// Story 6: NYT-Google; Windows fixes
+[andrew] Story six. The New York Times signed a multiyear deal letting Google use its journalism in AI products, including real-time summaries and excerpts. A person familiar with the deal told TheWrap it also covers training Google's models. Terms weren't disclosed. It's the Times' second AI license after Amazon, and it comes even as the paper sues OpenAI, Microsoft and most recently SpaceX's AI unit over Grok training. Critics of these deals say they favor the biggest publishers and platforms, while the Times says it only signs when its journalism is properly valued.
+[andrew] And if you run Windows, Microsoft has pushed emergency hotpatch updates for PCs that wouldn't start after some December hotpatches. It also warned that machines without a TPM 2.0 security chip may freeze or slow down after November's updates.
+> source: TheWrap, "New York Times Strikes AI Content Licensing Deal With Google" (Dec 15); Reuters (Dec 15); New York Times Company press release (Dec 15); BleepingComputer, "Microsoft pushes emergency hotpatch for Windows startup issues" and "Microsoft warns of freezes, performance issues on PCs without TPM" (Dec 15)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Anthropic and METR report
+[ava] Story seven. An-thropic has turned down British lawmakers a second time. A Commons committee wants the full, unredacted report from METR, a nonprofit that evaluates AI models. METR found An-thropic is improving its models about twice as fast as a year ago, largely because its own AI now does much of the research. The committee offered to keep the full version confidential, but City AM reports An-thropic sent another letter declining, arguing the redacted material could speed up other AI developers. Chair Liam Byrne accuses the company of putting competition ahead of public safety. An-thropic has acknowledged the redactions make METR's work hard to verify, calling it a trade-off. The committee may ask ministers to step in.
+> source: City AM, "Anthropic refuses to share landmark safety report with MPs" (Dec 15); Resultsense, "Anthropic again refuses MPs the full METR safety report" (Dec 15); UK Parliament Business and Trade Committee correspondence (Dec 4)
+
+## Cybersecurity | sting=cyber
+// Story 8: Trend Micro; Hostile Harbor
+[andrew] Story eight. Even a security company got caught in the NemesIIS wave. Trend Micro says attackers exploited the Microsoft web server flaw to steal data from its partner portal, including names, company names, emails, usernames and portal passwords. It has reset those passwords and says its products weren't affected, but it hasn't said how many people are involved. If you've reused a Trend Micro partner password anywhere, change it.
+[andrew] And Huntress is tracking a phishing kit it calls Hostile Harbor that sits between you and the real Microsoft 365 sign-in page. It's been tied to more than twenty-eight hundred account takeovers across two hundred sixty-five organizations, and once someone enters a password and code, it can lock in its own access in as little as eighteen seconds. Phishing-resistant sign-in like passkeys or hardware keys is the best defense.
+> source: BleepingComputer, "Trend Micro discloses data breach after NemesIIS attacks" (Dec 15); BleepingComputer, "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks" (Dec 15); Huntress, "Hostile Harbor Phishing Kit" (Dec 14)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Alexandr Wang says Meta's Muse personal agent is now live on Windows. Muse runs its tasks in a cloud computer, so it keeps working even after you shut your PC.
+[andrew] Object Zero posted a great explainer on electron beam welding. It fuses metal in a vacuum with a beam of electrons, can weld about ten inches deep and can even join very different metals. He thinks it'll matter a lot for building nuclear reactor pressure vessels.
+[ava] Brett Winton of ARK says Tesla just set three records for repeat buyer intent, including its largest one-year jump ever.
+[andrew] And Jonathan Slater suggests asking your checkout clerk what candy bar they like and buying them one. He did it today, even at the self checkout.
+> source: Harry's X feed, Dec 15 (@alexandr_wang, @Object_Zero_, @wintonARK, @slater57649); Neowin, "Meta brings its popular Muse personal AI agent to Windows" (Dec 15)
+
+## Local News & Events | sting=local
+// Story 10: Rowland; new superintendent; RCC grant
+[ava] Story ten, around Lumberton. The town of Rowland is fighting to survive. The state Local Government Commission has voted to start dissolving the town of about nine hundred over years of deficits, missed audits and unpaid bills. It wouldn't take effect before June thirtieth at the earliest, and an LGC representative told the town board dissolution is a last resort. Mayor Robert McDougald says a housing development and a possible Food Lion could help turn things around. Services would continue either way.
+[ava] The Public Schools of Robeson County have a new leader. Doctor Jamie King, superintendent in Sampson County since 2023, starts February first. And Robeson Community College has landed a one million dollar Golden LEAF grant to equip a new dental hygiene lab.
+> source: The Robesonian, "LGC votes to begin dissolution process in Rowland" (Dec 2) and "LGC rep: Dissolution a 'last resort' for Rowland" (Dec 10); WBTW, "Robeson County Board of Education names Jamie King as new superintendent" (Dec 8); The Robesonian, "RCC receives $1 million Golden LEAF grant" (Dec 9)
+
+## Uplifting Story | sting=feel
+// Story 11: Peterburs at Pearl Harbor
+[ava] And finally, story eleven. Joe Peterburs was a seventeen-year-old studying for the priesthood when he heard about the attack on Pearl Harbor, and he quit to become a fighter pilot. He flew forty-nine missions over Europe, was shot down, escaped a German prison camp and served thirty-six years, through Korea and Vietnam. But he had never seen Pearl Harbor. Then at an air show he met a six-year-old named Patrick Clancy who knew almost as much about the P-51 as he did. Patrick started a GoFundMe to get him there. Southwest flew both families to Honolulu for the eighty-fifth anniversary. At a hundred two, Papa Joe rode in a vintage T-6 along the attackers' route and stood at the Arizona memorial. He says his buddies lost at twenty will be twenty forever.
+> source: USA Today, "At 102, a WWII veteran finally visits the place that changed his life" (Dec 14); People (Dec 13); Southwest Airlines (Dec 2)
+
+## Close | sting=close
+[ava] That's your Tuesday one o'clock update. Andrew, what's next?
+[andrew] The House votes on the defense and surveillance bills this afternoon, President Trump's G20 news conference is at four and the Xi dinner at five thirty. Locally, the Lumbee gaming referendum polls close at seven thirty tonight.
+[ava] I'm Ava. This has been Gumshoe News Radio.
