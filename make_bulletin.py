@@ -121,6 +121,7 @@ PRONUNCIATIONS += [(re.compile(r"\bVooruit\b"), "Voh-rowt"), (re.compile(r"\bDAZ
 PRONUNCIATIONS += [(re.compile(r"\bGansu\b"), "Gahn-soo"), (re.compile(r"\bNingxia\b"), "Ning-shyah"), (re.compile(r"\bIIS2Bleed\b"), "I I S 2 Bleed"), (re.compile(r"\bRaa Atoll\b"), "Rah Atoll")]
 PRONUNCIATIONS += [(re.compile(r"\brhensing\b"), "R Hensing"), (re.compile(r"\bGaucho's Way\b"), "Gow-cho's Way")]
 PRONUNCIATIONS += [(re.compile(r"\bTo Lam\b"), "Toe Lum"), (re.compile(r"\bKakaoTalk\b"), "Kah-kow Talk"), (re.compile(r"\bKakao\b"), "Kah-kow"), (re.compile(r"\bGuardio\b"), "Gar-dee-oh"), (re.compile(r"\bDMARC\b"), "D-mark"), (re.compile(r"\bDKIM\b"), "D-kim"), (re.compile(r"\bFISA\b"), "Fy-suh"), (re.compile(r"\bMassaponax\b"), "Mass-uh-pon-ax"), (re.compile(r"\bNegan\b"), "Nee-gun"), (re.compile(r"\bEQS\b"), "E Q S"), (re.compile(r"\bLee Jae Myung\b"), "Lee Jay Myung")]
+PRONUNCIATIONS += [(re.compile(r"\bChinakuri\b"), "Chin-uh-koo-ree"), (re.compile(r"\bAsansol\b"), "Uh-sun-soal"), (re.compile(r"\bAkira\b"), "Uh-keer-uh"), (re.compile(r"\bYotpo\b"), "Yot-po"), (re.compile(r"\bHEICO\b"), "High-co"), (re.compile(r"\bLumbee\b"), "Lum-bee"), (re.compile(r"\bRobeson\b"), "Robe-sun"), (re.compile(r"\bStellantis\b"), "Stel-lahn-tis")]
 # Lowercase stress caps (e.g. HEG-seth -> heg-seth) after ALL additions above, so later lists are covered too.
 PRONUNCIATIONS = [(p, re.sub(r"[A-Z]{2,}", lambda m: m.group(0).lower(), r)) for p, r in PRONUNCIATIONS]
 # US states and DC, for City, ST expansion in spoken text.

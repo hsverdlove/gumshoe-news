@@ -1,0 +1,78 @@
+// Gumshoe script format: see README.md
+# title: Tuesday Morning, Dec 15
+# description: The Tuesday morning edition of Gumshoe News Radio for December 15, 2026: Lumberton weather for today and the week ahead; the House tries again on the defense bill and FISA, and the government buys nine private detention centers; Trump hosts Xi for trade talks on the G20's final day after a "two to tango" answer on Ukraine and a new India trade pact, and more than 50 miners trapped in India; futures rise after Oracle's beat with producer prices, Bitcoin's slide and the Anthropic lockup in focus; Apple's 27.3 updates and Nvidia halting some China chip shipments; OpenAI claims a proof of Beal's conjecture and Britain orders Meta to keep rival AI agents on WhatsApp; police hit the Akira ransomware gang and a Barnes and Noble breach; your X feed with Stellantis idling Jeep plants, Tesla topping owner satisfaction and FSD 15.1.2 on a long haul; the Lumbee gaming referendum and the Robeson County Shootout; and a Florida couple's bench for a stranger's kid. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Tuesday, December fifteenth, and this is Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Oracle calmed some nerves about AI spending, futures are up, and President Trump sits down with Xi Jinping today with a trade truce on the clock.
+[ava] First, Lumberton weather for today and the week ahead.
+@weather
+> source: National Weather Service forecast for Lumberton, NC (api.weather.gov), retrieved Dec 15 at airtime
+
+## US News | sting=us
+// Story 1: NDAA and FISA redo
+[ava] Story one. The House tries again on the annual defense bill, with votes possible as soon as today. Last week a single rule tying it to a renewal of the FISA surveillance law failed. This time leaders split the two, and the FISA extension now runs only to September 2027. Armed Services chairman Mike Rogers says he feels much better about the defense bill. The Freedom Caucus still opposes the surveillance bill, and many Democrats plan to vote no on defense because it doesn't restrict Iran war funding. In the Senate, Democratic votes hinge on talks over Iran language, and Senator Tim Kaine says the White House told negotiators to keep working despite the president's veto threat.
+> source: Roll Call, "House preps for redo on NDAA, FISA" (Dec 15)
+
+// Story 2: Detention purchases
+[ava] Story two. The AP reports the federal government has spent more than three point nine billion dollars this year buying nine private prisons and detention centers that hold more than twelve thousand immigration detainees, with CoreCivic and Geo Group still running them. Homeland Security says the new space keeps criminals off the streets until they're removed. Critics, including Newark's mayor, say federal ownership makes the sites much harder for states and cities to inspect or sue.
+> source: AP via CNBC TV18, "US buys 9 private prisons for $3.9 billion to expand detention capacity" (Dec 15)
+
+## International | sting=world
+// Story 3: G20 day two, Trump-Xi, India deal
+[ava] Story three. The G20 wraps up today at Doral, and the centerpiece is President Trump's trade talks and a private dinner with China's Xi Jinping, their fourth meeting this year. Their truce, which caps US tariffs on Chinese goods at twenty percent, expires January tenth. Trump says they'll extend it, but the BBC reports talks slowed ahead of Miami over chip export rules and Taiwan, and aides are playing down hopes for a breakthrough.
+[ava] Asked about European criticism of Vladimir Putin, Trump said it takes two to tango and Ukraine has to work on peace too. Volodymyr Zelensky, who wasn't invited, says Russia is the only cause of the war. And India and the US signed an interim trade deal with a proposed seventeen percent tariff on Indian goods.
+> source: Reuters, "Trump, Xi take centre stage at G20 as trade truce nears expiry" (Dec 15); BBC, "What's at stake as Trump and Xi meet for the fourth time this year?" (Dec 15); BBC, "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20" (Dec 15); Mint, "India-US trade deal: From 17% tariffs to $500 billion purchases, 10 key things to know" (Dec 15)
+
+// Story 4: India mine
+[ava] Story four. In eastern India, rescuers are racing to reach fifty-seven miners trapped since Sunday after an explosion at the Chinakuri coal mine near Asansol in West Bengal. At least two people were killed, and Reuters reports no contact with the trapped men a day and a half after the blast. Toxic gas is slowing the rescue.
+> source: Reuters, "No contact with at least 50 miners trapped in India coal mine 36 hours after blast" (Dec 15); The Indian Express (Dec 15); AP (Dec 15)
+
+## Markets | sting=markets
+// Story 5: Pre-market
+[andrew] Story five, markets. Monday the S&P 500 fell about one point two percent to six thousand nine hundred eighty-five, the Nasdaq lost one point two percent to twenty-three thousand three oh nine, and the Dow dropped almost five hundred points to forty-eight thousand five hundred. Utilities led, while communication services and tech were worst.
+[andrew] This morning futures are up roughly four tenths of a percent across the board, thanks to Oracle. It beat on profit and revenue, cloud sales jumped eighty percent, it signed forty-two billion dollars of new contracts with Google, Meta and others, and it says its building program is funded through 2030. One soft spot: its six hundred thirty-eight billion dollar backlog was below some forecasts. Oracle is up about two to four percent before the bell. Also today, the lockup ends on An-thropic's IPO, freeing more than three hundred million shares for sale.
+[andrew] Rates and the dollar. The ten-year Treasury yield is near four point eight six percent and the two-year near four point seven two. The dollar index is just under one oh six. Brent crude is down more than one percent near eighty-three sixty, and US crude near seventy-six seventy-five, even after two tankers were hit by unknown projectiles off Oman Monday. Gold is up almost one percent near thirty-six ninety-five. Bitcoin briefly fell below forty-four thousand overnight on ETF outflows and tax-loss selling, and it's near forty-five thousand four hundred, down about thirty percent in a month.
+[andrew] At eight thirty we get November producer prices. Economists expect a slight monthly dip but about six percent from a year ago, down from six and a half in October. A hot number would feed fears of more Fed hikes. HEICO and Nordson report after the close, and retail sales come tomorrow.
+> source: Nexqual and Market Digest, closing levels (Dec 14); Taylored Finance News, "Sectors Daily" (Dec 14); Reuters, "Wall St futures rebound as Oracle results ease AI nervousness" (Dec 15, 5:43 AM ET); TipRanks, "Stock Market Today, Dec. 15" (Dec 15); Bloomberg, "US Futures Rise After Oracle Beat, Bitcoin Falls" (Dec 15); Kaohoon International, PPI expectations and Anthropic lockup (Dec 15); Polidato and Corgano market boards (Dec 15); Power Wishes energy quotes (Dec 15, 6:15 AM ET); FinanceFeeds, "Oil Price Today: Brent $85 as Two Tankers Hit Off Oman" (Dec 15); The Block and Bitcoin.com (Dec 15); ATLAS earnings calendar (Dec 15)
+
+## Technology | sting=tech
+// Story 6: Apple 27.3; Nvidia halts China shipments
+[andrew] Story six. Apple's 27.3 updates are out, and they matter for your iPhone. Siri can now work across Mail, Messages, Calendar, Photos and Health, so you can ask it to file emails or check your sleep score, with sensitive requests handled on the device or in Apple's private cloud. The updates also patch flaws that could let an app get around your privacy settings. None are known to be exploited, but it's worth installing.
+[andrew] And Reuters reports Nvidia has stopped shipping four AI chip models to China, including the L20 and RTX Pro 6000D, even though they comply with US export rules. China brought Nvidia eleven billion dollars last quarter. Nvidia hasn't commented.
+> source: Help Net Security, "Apple 27.3 updates expand Siri AI's reach into personal data" (Dec 15); The Neuron (Dec 15); Reuters exclusive via Benzinga, "Nvidia Halts China Shipments of US Export-Compliant AI Chips" (Dec 15)
+
+## Artificial Intelligence | sting=ai
+// Story 7: OpenAI Beal claim; CMA vs Meta
+[ava] Story seven. OpenAI says one of its unreleased models has proved Beal's conjecture, a number theory puzzle open since 1993 that carries a one million dollar prize from the American Mathematical Society. It also claims a new proof of Fermat's Last Theorem, and this time OpenAI published a machine-checked version in Lean, a tool that verifies every step. Still, it hasn't been peer reviewed, and the prize requires publication in a refereed journal.
+[ava] In Britain, regulators ordered Meta to let rival AI agents keep operating on WhatsApp while they investigate whether Meta is favoring its own Muse agent.
+> source: OfficeChai, "OpenAI Solves Beal's Conjecture, The $1 Million Math Prize Problem" (Dec 15); OpenAI, openai/math repository on GitHub (Dec 14); UK Competition and Markets Authority, "CMA orders Meta to allow rival AI agents access to WhatsApp" (Dec 14)
+
+## Cybersecurity | sting=cyber
+// Story 8: Akira takedown; B&N; Woolworths
+[andrew] Story eight. Police in a dozen countries, including the FBI and Justice Department, have hit the Akira ransomware gang, one of the most prolific out there. Europol says they seized or disrupted more than three hundred servers and domains and over three million euros, and arrested a man in Romania accused of hosting the group. Akira, believed to be based in Russia, has extorted an estimated three hundred fifty-five million euros since 2023. Its leak site is still up, so it's a blow, not a knockout.
+[andrew] Closer to home, Barnes and Noble says hackers breached Yotpo, the company that runs its product reviews, exposing names, emails, some phone numbers and order details, but not payment data. Expect phishing that mentions your orders.
+> source: Europol, "Ransomware group 'Akira' targeted in global operation" (Dec 14); Latin Times, "Operation Dystopia Seizes 300+ Servers and $3M From Akira Ransomware, but Leak Site Persists" (Dec 15); BleepingComputer, "Barnes & Noble discloses data breach exposing customer info" (Dec 15)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Autoblog flagged that Stellantis is idling nine North American plants early next year to work off unsold vehicles. The Toledo plant that builds the Wrangler goes quiet for all of January, and Jeep is sitting on about a hundred eighty days of inventory, nearly double the industry average.
+[andrew] Engineers Feed pointed to Consumer Reports' new owner satisfaction rankings. Tesla is number one, with eighty-six percent of owners saying they'd buy the same car again. Audi came in last.
+[ava] R Hensing got FSD fifteen point one point two less than a day after the last update and set out on a thousand-mile drive to Oklahoma. He says wipers and speed limit reading are much better, but in Hurry mode it runs about twelve over.
+> source: Harry's X feed, Dec 15 (@therealautoblog, @engineers_feed, @rhensing); CarScoops, "Stellantis Idling 9 Plants To Help Reduce Inventory" (Dec 15); Not a Tesla App, "Tesla Tops Consumer Reports' Owner Satisfaction Rankings" (Dec 14)
+
+## Local News & Events | sting=local
+// Story 10: Lumberton and Robeson County
+[ava] Story ten, around Lumberton. Today members of the Lumbee Tribe vote on whether the tribe should run casino gaming. Back in June, about sixty-two percent rejected a constitutional amendment on gaming. This time the question is an ordinance the Tribal Council already passed, and it takes effect unless at least thirty percent of eligible voters turn out and most of them vote no, a high bar. Supporters say a casino along I-95 in southern Robeson County could bring up to thirty-five hundred jobs, while a grassroots group opposes it and criticized cutting polling sites to five. Polls are open until seven thirty tonight.
+[ava] And the fortieth Robeson County Shootout high school basketball tournament tips off tomorrow night, with finals Saturday at Purnell Swett. Fairmont's girls are chasing a record fourth straight title.
+> source: Border Belt Independent via The Robesonian, "Tribe set for gaming referendum" (Dec 12); The Robesonian, "Brackets announced for 40th annual Robeson County Shootout" (Dec 14)
+
+## Uplifting Story | sting=feel
+// Story 11: Bench for the bus kid
+[ava] And finally, story eleven. In central Florida, teachers Maren and David Douglass got a security camera alert while David was in the hospital for cancer treatment. A high school girl was sitting at the edge of their driveway every morning waiting for her school bus, just steps from traffic. So from the hospital they ordered her a bench. She jumped for joy and left a note: now I don't have to worry about dirt and bugs. They've since added an umbrella and a little library the neighborhood kids share. She's the bus kid, they're the bench people, and CBS Mornings shared their story this week, right up to their first hug.
+> source: CBS Mornings on X, segment with the Douglass family (Dec 14); People, "Couple Notices a Girl Waiting by Their Driveway Every Morning" (Oct 25)
+
+## Close | sting=close
+[ava] That's your Tuesday morning edition. Andrew, what's on your radar today?
+[andrew] Producer prices at eight thirty, the House defense vote and the Trump and Xi dinner tonight.
+[ava] I'm Ava. This has been Gumshoe News Radio.
