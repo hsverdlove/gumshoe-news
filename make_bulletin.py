@@ -6,7 +6,8 @@ from xml.sax.saxutils import escape
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://hsverdlove.github.io/gumshoe-news"
 TZ = dt.timezone(dt.timedelta(hours=-4))  # America/New_York (EDT); fine for feed timestamps
-VOICES = {"ava": "en-US-AvaMultilingualNeural", "andrew": "en-US-AndrewMultilingualNeural", "brian": "en-US-BrianMultilingualNeural"}
+# Only Ava and Andrew, Multilingual voices only. Harry banned the third voice (Dec 15, 2026); Andrew falls back to Ava.
+VOICES = {"ava": "en-US-AvaMultilingualNeural", "andrew": "en-US-AndrewMultilingualNeural"}
 # sting = notes (Hz) ; each section type gets its own self-synthesized jingle
 STINGS = {"open": [392, 523, 659, 784, 1047], "weather": [523, 659, 784], "us": [392, 494, 587], "world": [440, 554, 659],
           "markets": [330, 415, 494, 659], "tech": [587, 880, 740], "ai": [659, 988, 831], "cyber": [294, 370, 294, 440],
@@ -305,25 +306,49 @@ def speakable(text):
     text = normalize_initialisms(text)
     return _cap_sentences(text)
 
-def tts(voice, text, out, rate="+0%"):
+ALLOWED_VOICES = frozenset(VOICES.values())  # only Ava and Andrew, Multilingual only
+ANDREW_TRIES = 5   # Andrew: retry the same Multilingual voice with backoff
+AVA_TRIES = 4      # Ava: retry; also the only fallback for Andrew
+
+def _synth_once(v, text, rate, mp3, out):
+    """One edge-tts attempt. Returns (ok, error_text)."""
+    assert v in ALLOWED_VOICES, f"voice {v} is not allowed"
+    try:
+        r = subprocess.run(["edge-tts", "--voice", v, f"--rate={rate}", "--text", text, "--write-media", mp3], capture_output=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        return False, "edge-tts timed out"
+    if r.returncode != 0:
+        return False, (r.stderr.decode(errors="replace")[-300:] or f"exit {r.returncode}")
+    sh(["ffmpeg", "-loglevel", "error", "-y", "-i", mp3, "-ar", str(SR), "-ac", "1", out])
+    words = len(text.split())
+    if words < 15 or dur(out) >= words / 4.0: return True, ""  # guard: edge-tts sometimes returns truncated audio with exit 0
+    return False, f"truncated audio: {dur(out):.1f}s for {words} words"
+
+def tts(voice, text, out, rate="+0%", label=""):
+    """Render one line. Andrew: up to ANDREW_TRIES tries as en-US-AndrewMultilingualNeural, then Ava
+    (en-US-AvaMultilingualNeural, +0%). Ava just retries. Never any other voice, never a non-Multilingual voice.
+    Logs the voice actually used for every line. Returns the voice used."""
+    import time
     text = speakable(text)
     mp3 = out + ".mp3"
-    for attempt in range(6):
-        if attempt: __import__("time").sleep(min(60, 5 * 2 ** (attempt - 1)))  # back off on flaky edge-tts
-        try:
-            v = VOICES.get(voice, voice)
-            if attempt >= 2 and v.endswith("MultilingualNeural"): v = v.replace("MultilingualNeural", "Neural")  # fallback when the multilingual voice is flaky
-            if attempt >= 4 and "Andrew" in v: v = VOICES["brian"]  # last resort: Andrew voice sometimes refuses text outright
-            r = subprocess.run(["edge-tts", "--voice", v, f"--rate={rate}", "--text", text, "--write-media", mp3], capture_output=True, timeout=120)
-        except subprocess.TimeoutExpired as e:
-            r = subprocess.CompletedProcess(e.cmd, 1, b"", b"edge-tts timed out"); continue
-        if r.returncode == 0:
-            sh(["ffmpeg", "-loglevel", "error", "-y", "-i", mp3, "-ar", str(SR), "-ac", "1", out])
-            words = len(text.split())
-            if words < 15 or dur(out) >= words / 4.0: break  # guard: edge-tts sometimes returns truncated audio with exit 0
-            r = subprocess.CompletedProcess(r.args, 1, b"", f"truncated audio: {dur(out):.1f}s for {words} words".encode())
-    else: sys.exit(f"edge-tts failed on {text[:80]!r}: {r.stderr.decode()[-400:]}")
-
+    req = (voice or "ava").lower()
+    if req not in VOICES:
+        print(f"WARNING: unknown voice tag [{req}]{label}; using Ava instead", flush=True)
+        req = "ava"
+    plan = [(VOICES["andrew"], rate)] * ANDREW_TRIES + [(VOICES["ava"], "+0%")] * AVA_TRIES if req == "andrew" else [(VOICES["ava"], "+0%")] * (AVA_TRIES + 2)
+    err, andrew_failed = "", False
+    for i, (v, rt) in enumerate(plan):
+        if i: time.sleep(min(60, 5 * 2 ** (min(i, 4) - 1)))  # back off on flaky edge-tts: 5, 10, 20, 40, 60s
+        if v == VOICES["ava"] and req == "andrew" and not andrew_failed:
+            andrew_failed = True
+            print(f"WARNING: Andrew voice failed {ANDREW_TRIES} times{label}; falling back to Ava (en-US-AvaMultilingualNeural) for: {text[:80]!r}", flush=True)
+        ok, err = _synth_once(v, text, rt, mp3, out)
+        if ok:
+            note = " (fallback from Andrew)" if (req == "andrew" and v == VOICES["ava"]) else ""
+            print(f"voice: [{req}]{label} rendered as {v}{note}, attempt {i + 1}", flush=True)
+            return v
+        print(f"voice: [{req}]{label} attempt {i + 1} with {v} failed: {err.strip()[:200]}", flush=True)
+    sys.exit(f"edge-tts failed on {text[:80]!r}: {err[-400:]}")
 
 _SPEED = re.compile(r"(\d+)\s*(?:to\s*(\d+)\s*)?(?:mph|miles\s+(?:an|per)\s+hour)", re.I)
 _WINDY = re.compile(r"(?:,\s*)?(?:\s*\band\s+)?(?:very\s+)?(?:breezy|windy|blustery)\b", re.I)
@@ -363,30 +388,241 @@ def scrub_light_wind(text):
     out = re.sub(r"\.\s*\.", ".", out)
     return re.sub(r"\s{2,}", " ", out).strip()
 
+PRECIP = r"(?:rain|showers?|snow|flurries|drizzle|thunderstorms?|storms?|sleet|freezing rain|wintry mix|sprinkles|hail)"
+PRECIP_RE = re.compile(r"\b" + PRECIP + r"\b", re.I)
+
+def sky_family(s):
+    s = (s or "").lower()
+    if PRECIP_RE.search(s): return "precip"
+    k = re.search(r"\b(cloudy|overcast|clouds)\b", s)
+    c = re.search(r"\b(sunny|clear|sun)\b", s)
+    if k and c: return "cloud" if k.start() < c.start() else "clear"
+    if k: return "cloud"
+    if c: return "clear"
+    return None
+
+def precip_prob(clause):
+    c = clause.lower()
+    if "slight chance" in c: return 20
+    if re.search(r"\bchance\b", c): return 40
+    if "likely" in c: return 65
+    if PRECIP_RE.search(c): return 90
+    return 0
+
+def split_clauses(s):
+    return [re.sub(r"^with\s+", "", x.strip(), flags=re.I) for x in re.split(r",?\s+then\s+|,\s+(?=with\b)", s) if x.strip()]
+
+def parse_period(detailed, scrub):
+    text = scrub(detailed or "")
+    sents = [x.strip().rstrip(".") for x in re.split(r"(?<=\.)\s+", text.strip()) if x.strip()]
+    clauses, wind, temps, pop = [], [], [], None
+    for s in sents:
+        if re.match(r"chance of precipitation", s, re.I):
+            m = re.search(r"(\d+)\s*%", s); pop = int(m.group(1)) if m else None; continue
+        if re.match(r"(new \w+ amounts|little or no|\w+ accumulation)", s, re.I): continue
+        if re.search(r"\bwind|breezy|blustery|gust", s, re.I) and not PRECIP_RE.search(s) and sky_family(s) is None and not re.search(r"wind chill", s, re.I):
+            wind.append(s); continue
+        if re.search(r"wind chill", s, re.I):
+            temps.append(s); continue
+        for cl in split_clauses(s):
+            if re.match(r"with\b", cl, re.I) and not PRECIP_RE.search(cl) and sky_family(cl) is None:
+                temps.append(re.sub(r"^with\s+", "", cl, flags=re.I)); continue
+            if re.match(r"(a |an )?(low|high)\b", cl, re.I):
+                temps.append(cl); continue
+            # 'Mostly cloudy, with a low around 37' split gives temp as separate clause starting 'with'
+            mt = re.search(r",?\s*with ((?:a |an )?(?:low|high|temperatures?)\b.*)$", cl, re.I)
+            if mt:
+                temps.append(mt.group(1)); cl = cl[:mt.start()].strip()
+            mt2 = re.search(r",?\s*((?:temperatures? (?:falling|rising))\b.*)$", cl, re.I)
+            if mt2:
+                temps.append(mt2.group(1)); cl = cl[:mt2.start()].strip()
+            if cl: clauses.append(cl)
+    return clauses, temps, wind, pop
+
+def _spoken_clause(cl):
+    t = cl.lower()
+    t = re.sub(r"^chance\b(?! of)", "a chance of", t)
+    t = re.sub(r"^slight chance\b(?! of)", "a slight chance of", t)
+    t = re.sub(r"\s*(,\s*)?\b(and|with)\s+(areas of|patchy|areas of patchy)\s+fog\b", "", t)
+    return re.sub(r"\s{2,}", " ", t).strip(" ,")
+
+def period_parts(detailed, scrub):
+    """-> (condition text without temps/wind, temps list, wind list)"""
+    clauses, temps, wind, pop = parse_period(detailed, scrub)
+    kept = []
+    for cl in clauses:
+        fam = sky_family(cl)
+        if not kept:
+            kept.append(cl); continue
+        prev = kept[-1]; pf = sky_family(prev)
+        if fam == "precip":
+            if pf == "precip":
+                # same precip continuing: keep only if the type changes (rain -> rain and snow) or it is a distinct later phase
+                a = set(x.rstrip("s") for x in re.findall(PRECIP, prev.lower())); b = set(x.rstrip("s") for x in re.findall(PRECIP, cl.lower()))
+                if a == b and abs(precip_prob(cl) - precip_prob(prev)) <= 15: continue
+                kept.append(cl); continue
+            if precip_prob(cl) < 30: continue
+            kept.append(cl); continue
+        if fam is None: continue
+        if pf == "precip":
+            # sky after precip: mention only if the precip was limited (chance / 'before') and not certain
+            if precip_prob(prev) >= 60 and "before" not in prev.lower(): continue
+            if fam == "cloud" and precip_prob(prev) >= 60: continue
+            kept.append(cl); continue
+        if fam == pf: continue
+        kept.append(cl)
+    if len(kept) >= 2 and sky_family(kept[0]) == "precip" and precip_prob(kept[0]) < 30 and (pop is None or pop < 30):
+        kept = kept[1:]
+    if len(kept) == 1 and sky_family(kept[0]) == "precip" and precip_prob(kept[0]) < 30:
+        pass
+    out = [_spoken_clause(c) for c in kept]
+    body = ", then ".join(out)
+    return body, temps, wind, pop
+
+def _temps_txt(temps):
+    t = []
+    for x in temps:
+        x = x[0].lower() + x[1:]
+        if re.match(r"(high|low)\b", x): x = "a " + x
+        t.append(x)
+    return ", and ".join(t)
+
+def describe_period(detailed, scrub, temps_override=None):
+    body, temps, wind, pop = period_parts(detailed, scrub)
+    if temps_override is not None: temps = temps_override
+    s = body
+    if temps: s += (", with " if s else "") + _temps_txt(temps)
+    s = s + "." if s else ""
+    if wind: s += " " + ". ".join(w[0].upper() + w[1:] for w in wind) + "."
+    return s.strip()
+
+def _hour(iso): return dt.datetime.fromisoformat(iso)
+
+def _part_of_day(t, night):
+    h = t.hour
+    if night:
+        if h >= 21 or h < 3: return "overnight"
+        if h < 6: return "toward morning"
+        return "later tonight"
+    if h < 12: return "later in the morning"
+    if h < 16: return "early in the afternoon"
+    if h < 18: return "late in the afternoon"
+    return "toward evening"
+
+def _hprob(h):
+    v = (h.get("probabilityOfPrecipitation") or {}).get("value")
+    return v if v is not None else precip_prob(h.get("shortForecast", ""))
+
+def _hfamily(h):
+    f = sky_family(h["shortForecast"])
+    if f == "precip" and _hprob(h) < 30: 
+        # minor precip chance: classify by sky words if present, else treat as the non-precip sky
+        s = re.sub(r".*chance (of )?(light |heavy )?" + PRECIP + r"( and " + PRECIP + r")?", "", h["shortForecast"], flags=re.I)
+        return sky_family(s) or "minor"
+    return f
+
+def hourly_changes(hours, night):
+    """Walk hourly periods; return list of (phrase, family) significant changes after the first hour."""
+    if not hours: return None, []
+    first = hours[0]
+    cur = _hfamily(first)
+    changes = []
+    for h in hours[1:]:
+        f = _hfamily(h)
+        if f is None or f == "minor": continue
+        if cur in (None, "minor"): cur = f; continue
+        if f != cur:
+            changes.append((h, f)); cur = f
+    return first, changes
+
+def now_sentence(hours, night, scrub):
+    first, changes = hourly_changes(hours, night)
+    if not first: return ""
+    cond = _spoken_clause(scrub(first["shortForecast"]).strip())
+    s = f"Right now it's about {first['temperature']} degrees"
+    if cond: s += f" and {cond}" if not cond.startswith("a ") else f", with {cond}"
+    s += "."
+    if changes:
+        h, f = changes[0]
+        t = _hour(h["startTime"])
+        when = _part_of_day(t, night)
+        nxt = _spoken_clause(scrub(h["shortForecast"]).strip())
+        if f == "cloud" and not PRECIP_RE.search(nxt): nxt = "clouds moving in" if nxt in ("cloudy", "mostly cloudy", "partly cloudy", "overcast") else nxt
+        elif f == "clear" and nxt in ("clear", "mostly clear", "sunny", "mostly sunny"): nxt = "clearing skies" if night else "sunshine"
+        s += f" Look for {nxt} {when}."
+    return s
+
+def day_summary(p, scrub):
+    """Compact phrase for one day in the outlook: (condition, high, family, has_precip)."""
+    body, temps, wind, pop = period_parts(p["detailedForecast"], scrub)
+    short = p.get("shortForecast", "")
+    fam = sky_family(body.split(", then ")[0]) if body else sky_family(short)
+    hp = any(sky_family(c) == "precip" for c in body.split(", then "))
+    w = ""
+    if wind: w = ". " + ". ".join(x[0].upper() + x[1:] for x in wind)
+    return {"name": p["name"], "cond": body, "high": p["temperature"], "fam": fam, "precip": hp, "wind": w}
+
+def _highs_phrase(highs):
+    lo, hi = min(highs), max(highs)
+    if hi - lo <= 2: return f"highs near {round((lo + hi) / 2)}"
+    return f"highs from {lo} to {hi}"
+
+def group_days(days):
+    """Group consecutive similar dry days (same sky family, highs within 6 degrees)."""
+    groups = []
+    for d in days:
+        if groups:
+            g = groups[-1]
+            if (not d["precip"] and not g[0]["precip"] and d["fam"] == g[0]["fam"] and d["fam"] is not None
+                    and max(x["high"] for x in g + [d]) - min(x["high"] for x in g + [d]) <= 6
+                    and not d["wind"] and not any(x["wind"] for x in g)):
+                g.append(d); continue
+        groups.append([d])
+    out = []
+    for g in groups:
+        names = [x["name"] for x in g]
+        if len(g) == 1: label = names[0]
+        elif len(g) == 2: label = f"{names[0]} and {names[1]}"
+        else: label = f"{names[0]} through {names[-1]}"
+        if len(g) == 1:
+            phrase = f"{label}, {g[0]['cond']}, with a high near {g[0]['high']}{g[0]['wind']}."
+        else:
+            conds = [x["cond"] for x in g]
+            cond = max(set(conds), key=conds.count)
+            phrase = f"{label}, {cond}, with {_highs_phrase([x['high'] for x in g])}."
+        out.append(phrase)
+    return " ".join(out)
+
+FULL_FORECAST_STAMP = "/workspace/newsfeed-private/last_full_forecast_date"
+
+def build_weather_text(place, per, hourly, full, scrub=scrub_light_wind):
+    """Broadcast-style forecast text from NWS periods (see README, Weather wording)."""
+    night_now = bool(per) and not per[0].get("isDaytime", True)
+    lines = [f"Here's your {place or 'local'} forecast from the National Weather Service."]
+    now = now_sentence(hourly[:1], night_now, scrub)
+    if now: lines.append(now)
+    for x in per[:3]:  # rest of today/tonight, the next period, and the one after = the next ~24 hours
+        d = describe_period(x["detailedForecast"], scrub)
+        if d: lines.append(f"{x['name']}, {d}")
+    if full:
+        rest = [x for x in per[3:] if x.get("isDaytime")][:5]
+        if rest:
+            lines.append("Looking further ahead. " + group_days([day_summary(x, scrub) for x in rest]))
+    txt = scrub(" ".join(lines).replace("mph", "miles an hour"))
+    return re.sub(r"\s{2,}", " ", txt)
+
 def nws_weather(loc):
     ua = {"User-Agent": "gumshoe-news (harry)"}
     get = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=30))
     p = get(f"https://api.weather.gov/points/{loc['lat']:.4f},{loc['lon']:.4f}")["properties"]
     per = get(p["forecast"])["properties"]["periods"]
-    hourly = get(p["forecastHourly"])["properties"]["periods"][:4]
-    lines = [f"Here's your {loc.get('place','local')} forecast from the National Weather Service."]
-    h = hourly[0]
-    now = scrub_light_wind(h["shortForecast"].lower())
-    nxt = ", then ".join(dict.fromkeys(scrub_light_wind(x["shortForecast"].lower()) for x in hourly))
-    lines.append(f"Right now it's about {h['temperature']} degrees and {now}, and over the next few hours it's {nxt}.")
+    hourly = get(p["forecastHourly"])["properties"]["periods"][:24]
     # First bulletin of the day gets the full 7-day; later ones only the next 24 hours.
-    stamp = "/workspace/newsfeed-private/last_full_forecast_date"
     today = dt.date.today().isoformat()
-    try: full = open(stamp).read().strip() != today
+    try: full = open(FULL_FORECAST_STAMP).read().strip() != today
     except FileNotFoundError: full = True
-    if full:
-        for x in per[:3]: lines.append(f"{x['name']}: {scrub_light_wind(x['detailedForecast'])}")
-        rest = [x for x in per[3:] if x["isDaytime"]][:5]
-        lines.append("Looking further ahead. " + " ".join(f"{x['name']}, {scrub_light_wind(x['shortForecast'].lower())}, high near {x['temperature']}." for x in rest))
-        if "--dry-run" not in sys.argv: open(stamp, "w").write(today)
-    else:
-        for x in per[:3]: lines.append(f"{x['name']}: {scrub_light_wind(x['detailedForecast'])}")  # today/tonight/tomorrow = full next 24h
-    txt = scrub_light_wind(" ".join(lines).replace("mph", "miles an hour"))
+    txt = build_weather_text(loc.get("place"), per, hourly, full)
+    if full and "--dry-run" not in sys.argv and "--weather" not in sys.argv: open(FULL_FORECAST_STAMP, "w").write(today)
     return txt, "NWS forecast for %s" % (loc.get("place") or "your location")
 
 PRIVATE_LOC = os.environ.get("GUMSHOE_PRIVATE_LOC", os.path.join(os.path.dirname(ROOT), "newsfeed-private", "location.json"))
@@ -408,6 +644,114 @@ def load_location():
 def write_public_location(loc):
     json.dump({"place": "" if loc["abroad"] else loc.get("place", ""), "updated_at": loc.get("updated_at", dt.datetime.now(TZ).isoformat())},
               open(os.path.join(ROOT, "location.json"), "w"), indent=2)
+# ---------- local news location (Harry, Dec 15, 2026) ----------
+# Local news uses the current city only if it is a home base, a major city, or Harry's 2nd+ consecutive day there.
+# Otherwise local news is for Londonderry, NH. Weather always uses the real current location.
+LOCATION_HISTORY = os.path.join(os.path.dirname(PRIVATE_LOC), "location_history.json")
+HOME_BASES = {("londonderry", "NH"), ("york", "ME"), ("juno beach", "FL")}
+MAJOR_CITIES = {
+    ("new york", "NY"), ("san francisco", "CA"), ("los angeles", "CA"), ("chicago", "IL"), ("boston", "MA"),
+    ("washington", "DC"), ("seattle", "WA"), ("miami", "FL"), ("philadelphia", "PA"), ("atlanta", "GA"),
+    ("houston", "TX"), ("dallas", "TX"), ("austin", "TX"), ("denver", "CO"), ("las vegas", "NV"), ("san diego", "CA"),
+    ("paris", ""), ("london", ""), ("rome", ""), ("tokyo", ""),
+}
+_NYC_BOROUGHS = {"brooklyn", "queens", "bronx", "the bronx", "staten island", "manhattan", "nyc", "new york city"}
+_CITY_ALIASES = {"washington dc": "washington", "washington d c": "washington", "dc": "washington", "sf": "san francisco", "la": "los angeles"}
+LONDONDERRY = "Londonderry, NH"
+_NO_STATE_DEFAULTS = {"londonderry": "NH", "york": "ME", "juno beach": "FL", "paris": "", "london": "", "rome": "", "tokyo": ""}
+
+def normalize_place(place):
+    """'Brooklyn, NY' -> ('new york', 'NY'); returns (city_key, state_abbr) for comparisons."""
+    place = (place or "").strip()
+    if not place: return ("", "")
+    parts = [p.strip() for p in place.split(",")]
+    city = parts[0]
+    st = parts[1] if len(parts) > 1 else ""
+    if len(st) != 2:
+        st = next((k for k, v in _STATE_ABBR.items() if v.lower() == st.lower()), st)
+    st = st.upper().replace(".", "")
+    key = re.sub(r"[^a-z ]", "", city.lower().replace(".", "")).strip()
+    key = re.sub(r"\s+", " ", key)
+    key = _CITY_ALIASES.get(key, key)
+    if key in _NYC_BOROUGHS: key, st = "new york", "NY"
+    if not st and key in _NO_STATE_DEFAULTS: st = _NO_STATE_DEFAULTS[key]  # older records omitted the state
+    if key == "washington" and st in ("DC", ""): st = "DC"
+    return (key, st)
+
+def _place_label(place):
+    key, st = normalize_place(place)
+    if key == "new york" and (place or "").split(",")[0].strip().lower() in _NYC_BOROUGHS: return "New York, NY"
+    return place.strip()
+
+def load_history(path=None):
+    try: h = json.load(open(path or LOCATION_HISTORY))
+    except Exception: h = {}
+    return h if isinstance(h, dict) else {}
+
+def save_history(h, path=None):
+    p = path or LOCATION_HISTORY
+    tmp = p + ".tmp"
+    json.dump(dict(sorted(h.items())), open(tmp, "w"), indent=1); os.replace(tmp, p)
+
+def _local_date(when):
+    if when.tzinfo: when = when.astimezone()
+    return when.date().isoformat()
+
+def record_location(history, place, when):
+    """Record city/state for the local calendar date of the observation. Latest observation of the day wins."""
+    if place: history[_local_date(when)] = _place_label(place)
+    return history
+
+def seed_history_from_git(history):
+    """Fill missing dates from the public location.json history in git (place + updated_at only, no coordinates)."""
+    try:
+        commits = subprocess.run(["git", "-C", ROOT, "log", "--reverse", "--format=%H", "--", "location.json"],
+                                 capture_output=True, text=True, timeout=60).stdout.split()
+    except Exception: return history
+    for c in commits:
+        try:
+            raw = subprocess.run(["git", "-C", ROOT, "show", f"{c}:location.json"], capture_output=True, text=True, timeout=30).stdout
+            j = json.loads(raw)
+            place, upd = j.get("place", ""), j.get("updated_at", "")
+            d = _local_date(dt.datetime.fromisoformat(upd)) if upd else ""
+            if not place or not upd: continue
+            try: d = _local_date(dt.datetime.fromisoformat(upd))
+            except ValueError: continue  # unparseable old timestamp formats
+            if d not in history or "," not in history[d]: history[d] = _place_label(place)  # later commit of the day wins
+        except Exception: continue
+    return history
+
+def local_news_place(loc=None, today=None, history=None, seed=True, persist=True):
+    """Choose the place for the Local News section.
+    Returns dict {place, reason, current, abroad}. place is '' when abroad (local section is dropped then)."""
+    if loc is None: loc = load_location()
+    now = dt.datetime.now().astimezone()
+    today = today or now.date()
+    if loc.get("abroad"):
+        return {"place": "", "reason": "abroad: weather and local sections are skipped", "current": "", "abroad": True}
+    current = (loc.get("place") or "").strip()
+    h = load_history() if history is None else dict(history)
+    if seed: seed_history_from_git(h)
+    try: obs = dt.datetime.fromisoformat(loc["updated_at"]).astimezone()
+    except Exception: obs = now
+    if current and today == now.date() and obs.date() <= today and (today - obs.date()).days <= 1:
+        h[today.isoformat()] = _place_label(current)   # the private location is <24h old, so it describes today
+    if persist: save_history(h)
+    if not current:
+        return {"place": LONDONDERRY, "reason": "no current city known; default Londonderry, NH", "current": "", "abroad": False}
+    key, st = normalize_place(current)
+    label = _place_label(current)
+    if (key, st) in HOME_BASES:
+        return {"place": label, "reason": f"{label} is one of Harry's home bases", "current": label, "abroad": False}
+    if (key, st) in MAJOR_CITIES or (key, "") in MAJOR_CITIES:
+        return {"place": label, "reason": f"{label} is a major city", "current": label, "abroad": False}
+    yday = (today - dt.timedelta(days=1)).isoformat()
+    prev = h.get(yday, "")
+    if prev and normalize_place(prev) == (key, st):
+        return {"place": label, "reason": f"2nd+ consecutive day in {label} (also there on {yday})", "current": label, "abroad": False}
+    why = f"was in {prev} on {yday}" if prev else "no record for the previous day"
+    return {"place": LONDONDERRY, "reason": f"{label} is not a home base or major city, and not a 2nd consecutive day ({why}); default Londonderry, NH", "current": label, "abroad": False}
+
 def drop_local(chapters):
     """Out of country: remove Weather and Local chapters entirely (and @weather lines in combined Open & Weather)."""
     out = []
@@ -453,7 +797,7 @@ def render(script, slug, minutes, force_abroad=False, dry=False):
         for li, (v, text) in enumerate(ch["lines"]):
             if v == "@weather":
                 text, src = nws_weather(loc); v = "ava"; meta["sources"].insert(0, src)
-            f = os.path.join(work, f"c{ci}_{li}.wav"); tts(v, text, f); parts += [f, gap]; t += dur(f) + dur(gap)
+            f = os.path.join(work, f"c{ci}_{li}.wav"); tts(v, text, f, label=" chapter %d (%s) line %d" % (ci + 1, ch["title"], li + 1)); parts += [f, gap]; t += dur(f) + dur(gap)
     lst = os.path.join(work, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
     md = os.path.join(work, "meta.txt")
     with open(md, "w") as m:
@@ -548,7 +892,20 @@ if __name__ == "__main__":
     ap.add_argument("--keep-hours", type=float, default=24)
     ap.add_argument("--abroad", action="store_true", help="test: force out-of-country path (no Weather/Local)")
     ap.add_argument("--dry-run", action="store_true", help="parse + apply rules only; no audio, no feed, no publish")
+    ap.add_argument("--local-place", action="store_true", help="print the Local News place (JSON: place, reason, current) and exit")
+    ap.add_argument("--weather", choices=["full", "24h", "auto"], help="print the auto weather text and exit (does not touch the first-of-day stamp)")
     a = ap.parse_args(); slug = f"{a.date}-{a.edition}"
+    if a.local_place:
+        print(json.dumps(local_news_place(), indent=1)); sys.exit(0)
+    if a.weather:
+        loc = load_location()
+        if loc["abroad"]: print("(abroad: weather skipped)"); sys.exit(0)
+        if a.weather == "auto": print(nws_weather(loc)[0]); sys.exit(0)
+        ua = {"User-Agent": "gumshoe-news (harry)"}
+        get = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=30))
+        p = get(f"https://api.weather.gov/points/{loc['lat']:.4f},{loc['lon']:.4f}")["properties"]
+        print(build_weather_text(loc.get("place"), get(p["forecast"])["properties"]["periods"], get(p["forecastHourly"])["properties"]["periods"][:24], a.weather == "full"))
+        sys.exit(0)
     if not a.feed_only:
         render(a.script or os.path.join(ROOT, "bulletins", slug, "script.txt"), slug, a.minutes, a.abroad, a.dry_run)
         if a.dry_run: sys.exit(0)
