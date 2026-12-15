@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 4 PM Update, Dec 15
+# description: The Tuesday 4 PM update of Gumshoe News Radio for December 15, 2026: Lumberton weather for the next 24 hours; a Border Patrol agent is charged with murder in the killing of Alex Pretti and House leaders pull the FISA vote again; the G20 adopts the Doral Declaration without Brazil as Trump heads into his news conference and Xi dinner; stocks close at the lows with the Dow down 786 points as Nvidia slides and Oracle soars; Tesla wins EU-wide approval for its assisted driving system; DeepSeek ships an open agent model and Sam Altman lobbies Congress; an AI-driven supply chain attack through DEUTZ engine software; your X feed with the Oscar shortlists, Robert Downey Jr.'s star, China's solar surge and an Age of Empires design story; Lumbee polls close tonight; and two Illinois officers who crawled onto thin ice earn the Carnegie Medal. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It's Tuesday, December fifteenth, and this is the Gumshoe News Radio four o'clock update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon, Ava. Stocks finished at the lows, with the Dow down nearly eight hundred points. And a federal agent now faces a murder charge in Minnesota.
+[ava] First, Lumberton weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Lumberton, NC (api.weather.gov), retrieved Dec 15 at airtime
+
+## US News | sting=us
+// Story 1: Pretti charges
+[ava] Story one. Minnesota prosecutors have charged a federal immigration agent with murder. Hennepin County filed two counts of second-degree murder against Border Patrol agent Jesus Ochoa, forty-four, of South Texas, in the January twenty-fourth killing of Alex Pretti, a Minneapolis VA intensive care nurse, during Operation Metro Surge. Prosecutors allege Ochoa fired eight of the ten shots that hit Pretti. It says Ochoa told federal investigators he was the masked officer who fired first after hearing someone shout that Pretti had a gun. Prosecutors say Pretti had a permit, an agent had already taken his gun, and it was never fired. A warrant is out and Ochoa is not in custody. No other agents were charged.
+[ava] Pretti's family called it an execution and says the federal government is still withholding evidence. Governor Tim Walz called it a step toward justice. On the other side, the Department of Homeland Security said at the time that an agent fired defensive shots during a struggle, and Greg Bovino, who led the Border Patrol operation in Minneapolis at the time, called Ochoa a hero charged by extremist prosecutors. The case is expected to move to federal court, where immunity claims for federal officers could be a major hurdle.
+> source: MPR News, "Border Patrol agent charged with murder in killing of Alex Pretti" (Dec 15); CBS News (Dec 15); CNN (Dec 15); Minnesota Star Tribune, "Alex Pretti murder charges: Read the complaint" (Dec 15); WIRED (Dec 15)
+
+// Story 2: FISA pulled; BBC deposition
+[ava] Story two. On Capitol Hill, House Republican leaders pulled this afternoon's procedural vote on renewing the FISA Section 702 spy program for the second time in as many weeks. Even after shortening the extension to September 2027, Freedom Caucus members were ready to block it because the bill has no warrant requirement for searching Americans' communications. Supporters say the program is a vital counterterrorism tool, and a leadership aide says they need more time to win over holdouts. The separate defense bill can still move, with the last House votes set for about eight fifteen tonight.
+> source: Washington Times, "House cancels FISA vote because Freedom Caucus planned to block the bill" (Dec 15); The Hill via NDAA.ai (Dec 15); C-SPAN's Craig Caplan on X (Dec 15)
+
+## International | sting=world
+// Story 3: G20 Doral Declaration
+[ava] Story three. The G20 summit in Florida has closed with a joint statement called the Doral Declaration. Nineteen of the twenty members signed, including China and Russia. Brazil was the only holdout. The text reflects many of President Trump's priorities: lighter regulation, a lead role for private investment, each country's right to choose its own energy mix, national control over AI, and curbing irregular migration. It calls generally for ending wars without naming Ukraine or Iran, and it doesn't mention climate change. Brazil's President Lula said the summit ignored climate for the first time in eighteen years. Britain hosts next year.
+[ava] The president's closing news conference is underway now, and he dines with Xi Jinping at five thirty. And special envoys Steve Witkoff and Jared Kushner are expected in Belarus tomorrow to watch the second stage of the big Russia-Ukraine prisoner swap.
+> source: EFE via SWI swissinfo.ch, "El G20 publica declaracion sin apoyo de Brasil" (Dec 15); The White House, "Doral Declaration" (Dec 15); South China Morning Post (Dec 15); CNN (Dec 15); Kyiv Post (Dec 15)
+
+## Markets | sting=markets
+// Story 4: Market close
+[andrew] Story four, the closing bell. Selling picked up into the close. The S&P 500 fell one point three percent to about six thousand eight hundred ninety-three. The Dow lost seven hundred eighty-six points, one point six percent, to forty-seven thousand seven hundred fourteen, its fifth straight losing day, and it finished below where it ended 2025. The Nasdaq dropped about nine tenths of a percent to twenty-three thousand one hundred six, and the Russell 2000 lost about one percent.
+[andrew] By sector, energy was the worst, down more than two percent as oil fell, followed by materials, industrials and financials. Real estate and utilities held up best but still slipped. The drivers were the same all day: this morning's hot core producer prices kept January rate hike bets high, JPMorgan and Jefferies cut their S&P targets for next year, and nervousness about AI spending and financing returned.
+[andrew] Movers. Nvidia fell about three and a half percent to around one nineteen, the most traded stock and nearly half off its record high. Oracle held a gain of almost ten percent after its forecast and forty-two billion dollars in new contracts with Google and Meta, and Cloudflare rose about ten percent. An-thropic gained almost five percent near one twenty-nine, and Tesla rose about one percent after the EU news you'll hear in a moment. Icahn Enterprises sank about twenty-five percent after Moody's downgrade.
+[andrew] The ten-year Treasury yield eased to about four point eight four percent. US crude fell about two percent to near seventy-five eighty-five a barrel, gold rose about one percent to around thirty-seven twenty-nine, and Bitcoin is down nearly three percent at about forty-five thousand three hundred. The VIX is near twenty-five. After the bell we're waiting on HEICO and Nordson results, and tomorrow brings retail sales.
+> source: isthedow.com closing data (Dec 15, 4:03 PM ET); MetaCap market board (Dec 15, 4:03 PM ET); Nexqual, "Stock Market Today, December 15, 2026" (Dec 15); Reuters, "S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises" (Dec 15); MetaCap earnings calendar (Dec 15)
+
+## Technology | sting=tech
+// Story 5: Tesla EU approval
+[andrew] Story five. Tesla has won a key vote in Europe. EU member states approved Tesla's driver assistance system, the one it sells in the US as Full Self-Driving Supervised and now calls Tesla Assisted Driving in Europe, for use across all twenty-seven countries. Rollout starts once the European Commission publishes the approval. To get there Tesla agreed to speed limits, the name change and tighter driver monitoring, after technical talks with the Dutch regulator RDW. Critics have long argued the system's branding oversells what is still a supervised feature, and drivers must keep paying attention. Tesla shares rose about two percent on the news.
+> source: TechCrunch, "Tesla gets green light to sell its assisted driving software across the EU" (Dec 15); Reuters (Dec 15); Electrek (Dec 15); BBC News (Dec 15)
+
+## Artificial Intelligence | sting=ai
+// Story 6: DeepSeek; Altman on the Hill
+[ava] Story six. China's DeepSeek has released a new version of its Flash model aimed at AI agents. It can now operate a desktop computer, clicking and typing in apps, and can run several tool calls at once to finish jobs faster. The weights are free under an open license, and the API price is unchanged at a fraction of US rivals. DeepSeek's own benchmarks show big gains on coding tasks, though it still trails top US models on most tests, and those numbers haven't been independently checked.
+[ava] Meanwhile Sam Altman and Greg Brockman spent today on Capitol Hill pitching OpenAI's idea of a federal AI agency focused on the most powerful models. Bloomberg reports Altman is discussing what he calls common limits with House and Senate members. Supporters see a path to national rules, while critics say the biggest labs would be writing their own regulations.
+> source: MarkTechPost, "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls" (Dec 14); MLQ.ai (Dec 14); Bloomberg, "Altman Discussing Common Limits with House and Senate Members" (Dec 15); Nextgov/FCW (Dec 15); Politico Pro (Dec 15)
+
+## Cybersecurity | sting=cyber
+// Story 7: DEUTZ SerDia
+[andrew] Story seven. Microsoft says hackers hijacked the update system for SerDia, diagnostic software from German engine maker DEUTZ, and pushed credential-stealing malware to more than a thousand devices at hundreds of organizations starting December second. The attackers broke into the separate website that serves the updates, not DEUTZ's main site. The malware grabbed browser logins and cookies, saved passwords, VPN and remote access settings, SSH keys and cloud credentials. What stands out is the speed. The attackers revised and re-sent their collection script seven times in under two hours, and Microsoft believes an AI agent attack framework was running the operation. If your shop uses SerDia, block the updater, rebuild affected machines and rotate every credential they touched.
+> source: SecurityWeek, "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations" (Dec 15); BleepingComputer, "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer" (Dec 15); Microsoft Threat Intelligence (Dec 14)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Variety posted the Oscar shortlists in twelve categories. The Odyssey leads with seven, La Bola Negra made five, and Dune Part Three is in five. Taylor Swift made the original song list for I Knew It I Knew You from Toy Story 5.
+[andrew] Variety also covered Robert Downey Junior getting his star on the Hollywood Walk of Fame, with Chris Evans, Chris Hemsworth, Anthony Mackie and Pedro Pascal there. He thanked Jon Favreau for taking a chance on him for Iron Man, then did push-ups on the star.
+[ava] Jesse Peltan points out that solar went from a rounding error to China's second largest power source in just a few years, and that coal use there is slowly falling even as electricity demand soars.
+[andrew] Sandy Petersen, who worked on Age of Empires, shared why he fought an idea to let players create their own civilization. His reasons: you'd end up fighting civs named by fourteen-year-olds, someone would have to balance them, and you'd lose the feeling of actually playing the Sumerians.
+> source: Harry's X feed, Dec 15 (@Variety, @JessePeltan, @SandyofCthulhu); Variety, "Oscars Shortlists Announced in 12 Categories" (Dec 15)
+
+## Local News & Events | sting=local
+// Story 9: Lumbee vote; stolen truck; beekeepers
+[ava] Story nine, around Lumberton. Lumbee tribal members have until seven thirty tonight to vote on the gaming ordinance, which could clear the way for a resort and casino on I-95 in southern Robeson County. Remember the rule: the ordinance takes effect unless at least thirty percent of eligible voters turn out and a majority vote no. Turnout in June was below that.
+[ava] Lumberton police are asking for help finding a stolen white 2002 Ford F-450 work truck, last seen heading north on Fayetteville Road with about forty thousand dollars in equipment.
+> source: WPDE, "Lumbee Tribe members vote on gaming ordinance" (Dec 15); Border Belt Independent via The Robesonian, "Tribe set for gaming referendum" (Dec 12); WMBF, "Lumberton police seek public help after work truck reported stolen" (Dec 15)
+
+## Uplifting Story | sting=feel
+// Story 10: Carnegie Medal
+[ava] And finally, story ten. Just after one thirty in the morning last December fourteenth, a car broke through the ice on a pond in Glendale Heights, Illinois. It was one degree outside. Officers Dennis Stachura and Marco Lomibao crawled out onto the cracking ice and pulled all three people from the car to safety. Now, a year to the day later, they're among eighteen people named to receive the Carnegie Medal, North America's highest civilian honor for heroism. Each also gets a financial grant. All three people they saved survived.
+> source: ABC7 Chicago, "Glendale Heights officers to receive Carnegie Medal for frozen pond rescue" (Dec 15); Daily Herald (Dec 14); Carnegie Hero Fund Commission (Dec 14)
+
+## Close | sting=close
+[ava] That's your Tuesday four o'clock update. Andrew, what's next?
+[andrew] President Trump's G20 news conference is underway and he dines with Xi at five thirty, the House has votes until about eight fifteen, Lumbee polls close at seven thirty, and HEICO and Nordson earnings are due after the bell.
+[ava] I'm Ava. This has been Gumshoe News Radio.
