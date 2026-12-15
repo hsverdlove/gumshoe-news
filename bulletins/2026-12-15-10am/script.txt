@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 10 AM Update, Dec 15
+# description: The Tuesday 10 AM update of Gumshoe News Radio for December 15, 2026: Lumberton weather for the next 24 hours; FEMA freezes disaster aid to Minnesota and a foster care bill heads to the president; a cave-in forces rescuers onto a new route at India's Chinakuri mine, Trump pitches US crude to China before tonight's Xi dinner, and Brazil mourns Raoni Metuktire; stocks open higher led by Oracle after producer prices show hot core inflation; Cloudflare's 8.6 billion dollar AI deal and Apple holding back its listening Watch features; OpenAI pitches a new federal AI agency; MetLife confirms a breach; your X feed with a 9-second Lamborghini, a smarter Tesla charging route and a security veteran's take on AI; Lumbee Heritage Week and UNC Pembroke's winter graduates; and a North Carolina couple in their 70s who adopted four siblings. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's ten o'clock on Tuesday, December fifteenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Stocks opened higher on Oracle even after a hot reading on wholesale inflation, and rescuers in India hit a new setback at that coal mine.
+[ava] First, Lumberton weather for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Lumberton, NC (api.weather.gov), retrieved Dec 15 at airtime
+
+## US News | sting=us
+// Story 1: FEMA freezes Minnesota aid
+[ava] Story one. The Trump administration has frozen all FEMA disaster aid to Minnesota. A Monday email from a regional FEMA leader told staff to stop obligating money to the state effective immediately, and other internal messages said the pause will last while the administration investigates alleged fraud and misuse of federal funds. Two days earlier White House budget director Russ Vought called Minnesota a grossly mismanaged state where fraud runs rampant. Governor Tim Walz says the state got no explanation and calls it retribution, and Attorney General Keith Ellison says withholding money Congress appropriated is illegal and promises to fight. Supporters of the move point to the state's long-running fraud scandals in federal programs. Millions of dollars in recovery grants for fires and floods are now on hold.
+> source: CNN, "Trump administration cuts off disaster aid to Minnesota" (Dec 14); Minnesota Star Tribune, "Trump administration freezes FEMA aid to Minnesota" (Dec 14); Fox News (Dec 15)
+
+// Story 2: Foster care bill
+[ava] Story two, something both parties agreed on. The Senate passed the Fostering the Future Act Monday without a roll call, sending it to the president. The bill passed the House in May. It lets states use federal foster care money more flexibly, including for housing help for young people who are in foster care or have aged out, plus support for education and job training. First Lady Melania Trump made it her top cause, so a signature is widely expected.
+> source: AP via KXL, "Senate sends foster care bill backed by Melania Trump to the president" (Dec 14); House Ways and Means Committee (Dec 14)
+
+## International | sting=world
+// Story 3: Chinakuri setback
+[ava] Story three, an update from eastern India. Rescuers trying to reach the miners trapped in the Chinakuri coal mine have had to abandon their main path. They had pushed about twelve hundred meters underground when a cave-in blocked the tunnel this morning, so a team of mine rescuers and veteran miners who know the layout is now trying another route. Carbon monoxide and methane remain dangerously high, and seven rescuers have been hospitalized. Officials now say one worker is confirmed dead and about fifty-four are still trapped, more than forty-eight hours after the blast. Outside, police used batons on relatives demanding information, and one wife told reporters she just wants to know if her husband is alive.
+> source: The Statesman, "Chinakuri blast: Rescue teams pivot to alternative tunnel route to reach 54 trapped miners" (Dec 15); The Guardian, "Teams race to rescue at least 50 trapped miners after India coalmine blast" (Dec 15); Hindustan Times (Dec 15)
+
+// Story 4: G20 latest; Raoni
+[ava] Story four. Before tonight's dinner with Xi Jinping, President Trump used the G20 floor to pitch shipping American crude oil to China for refining, without details on volumes or timing. Xi didn't respond to that directly and warned that protectionism cannot create new industries, new jobs or competitiveness, though he also said China's goals and making America great again can coexist. Analysts quoted by Radio Free Asia expect tonight's meeting to be more symbolic than substantive.
+[ava] And Brazil is mourning Raoni Metuktire, the Kayapo chief who spent decades defending the Amazon and Indigenous lands, famously touring the world with Sting in 1989. He died at an estimated age of ninety-four.
+> source: Radio Free Asia, "Trump pitches US oil exports to China at G20 as Xi warns against protectionism" (Dec 14); AP, G20 live updates (Dec 15); AP via PBS NewsHour, "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94" (Dec 14)
+
+## Markets | sting=markets
+// Story 5: PPI and the open
+[andrew] Story five, markets. First, the eight thirty number. November producer prices fell a tenth of a percent on the month, and the yearly rate eased to five point seven percent from six point three, mostly because energy prices dropped almost seven percent. But core prices, without food and energy, jumped four tenths of a percent, double what economists expected, and are up four point nine percent from a year ago. That's the part the Fed watches, and after last week's rate hike and signals of at least two more next year, it keeps a January hike in play.
+[andrew] Stocks shrugged it off at the open. About fifteen minutes in, the S&P 500 is up roughly four tenths of a percent near seven thousand ten, the Nasdaq is up about nine tenths near twenty-three thousand five hundred twenty, and the Dow is roughly flat near forty-eight thousand five hundred. Communication services and tech lead, while energy lags. The fear index, the VIX, is down almost five percent but still above twenty-three.
+[andrew] Oracle is the story, up close to ten percent on its earnings beat. Nvidia is roughly flat, still below a hundred twenty-five dollars and down about thirty-two percent this year. An-thropic's lockup ended this morning, freeing about three hundred million shares, yet the stock is up more than two percent near a hundred twenty-six. And UnitedHealth won dismissal of the Justice Department's two point one billion dollar Medicare billing fraud case after fifteen years. The judge dismissed it with prejudice, though an appeal is possible.
+[andrew] The ten-year yield is up slightly to four point eight seven percent. US crude is down more than one percent near seventy-six sixty, gold is up about half a percent near thirty-seven oh seven, and Bitcoin is hovering right around forty-five thousand. Lennar reports today, with HEICO and Nordson after the close.
+> source: Bureau of Labor Statistics, PPI news release (Dec 15); Bloomberg, "Underlying US Producer Prices Rise as Energy Shock Reverberates" (Dec 15); StockAnalysis, "US producer inflation eases from 6.3% to 5.7% in November" (Dec 15); MetaCap market board (Dec 15, 9:44 AM ET); Nexqual (Dec 15); Yahoo Finance, "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade" (Dec 15); Behind the Markets, Anthropic lockup (Dec 15); Bloomberg, "UnitedHealth Defeats DOJ's $2.1 Billion Medicare Fraud Case" (Dec 14); Coinbase spot price (Dec 15)
+
+## Technology | sting=tech
+// Story 6: Cloudflare deal; Apple Watch delay
+[andrew] Story six. Cloudflare signed a seven-year deal worth more than eight point six billion dollars to supply computing power to an unnamed US AI company. Most of it is for regular CPU servers to run AI agents and workflows, not the graphics chips everyone fights over. Cloudflare will spend about two point three billion dollars up front to build it, with capacity coming online through 2027, and it nudged up its revenue forecast.
+[andrew] And if you've been waiting on Apple's new Watch features that listen and summarize your conversations, Siri Recap and Live Rewind, Apple is holding them back from the official release after privacy complaints. At least one state attorney general is looking at whether they break recording consent laws. Apple says audio never leaves a secure part of the chip, and the features stay in beta for now.
+> source: Securities.io, "Cloudflare's Seven-Year AI Compute Pact Tops $8.6 Billion" (Dec 14); Reuters, "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts" (Dec 14); MacRumors, "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash" (Dec 14)
+
+## Artificial Intelligence | sting=ai
+// Story 7: OpenAI agency pitch
+[ava] Story seven. OpenAI's Sam Altman and Greg Brockman are in Washington today pitching Congress and the administration on a new federal AI agency, paired with an international body. Axios reports the agency would set limits on the most powerful AI systems with safety checkpoints to pass, inspect AI development directly or through outside experts, and make companies that fall short fix the risks before moving ahead. Altman pitched world leaders at the G20 and at last night's dinner. Critics argue rules like these tend to favor the biggest companies that can afford compliance, and OpenAI says it will also work with California and other states while Congress debates.
+> source: Axios, "Exclusive: OpenAI pitches new federal, global AI agencies" (Dec 15)
+
+## Cybersecurity | sting=cyber
+// Story 8: MetLife and insurers
+[andrew] Story eight. MetLife told regulators this morning that hackers stole data from its US group benefits portal in a November eighteenth cyberattack. That's the site where people with MetLife dental, health and other workplace coverage manage benefits and payment details. MetLife hasn't said what was taken or how many people will be notified, and it says benefits weren't disrupted. It's part of a run on insurers. Athene says hackers using AI tools stole data on a substantial number of people, and Principal Financial is still recovering from an attack that's kept some customers out of their retirement accounts. If you have workplace benefits through any of them, watch for official letters and be wary of calls or emails asking you to verify your account.
+> source: TechCrunch, "MetLife confirms data breach after November cyberattack" (Dec 15); MetLife Form 8-K via Stock Titan (Dec 15); Reuters, "MetLife reveals data breach as cyber hacks surge" (Dec 15)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Autoblog says a bone stock Lamborghini Temerario ran the quarter mile in nine point three one seconds. It also flagged a new Subaru WRX with a hand-built engine, but only ten will be made.
+[andrew] R Hensing, still on his long FSD road trip, says the version fifteen navigation did something new near St. Louis. Instead of the closest charger, it routed him to one farther away, arriving with five percent instead of eleven. He says he's always had to do that manually.
+[ava] And Perry Metzger, who remembers unplugging machines at Bellcore during the Morris worm in 1988, argues AI didn't create a security crisis. We've been in one for decades, he says, and AI is finally helping clear out bugs that were already there.
+> source: Harry's X feed, Dec 15 (@therealautoblog, @rhensing, @perrymetzger)
+
+## Local News & Events | sting=local
+// Story 10: Lumbee Heritage Week; UNCP grads
+[ava] Story ten, around Lumberton. This is Lumbee Heritage Week, leading up to Friday, December eighteenth, which Tribal Chairman John Lowery has declared Lumbee Sovereignty Day. It marks one year since the tribe won full federal recognition, and Lowery wants Tribal Council to make it a permanent holiday. Tribal offices will be closed Friday.
+[ava] And congratulations to UNC Pembroke's eleven hundred thirty-five winter graduates, including the first occupational therapy class at the graduate level. Among them is Red Springs native Natalie Evington, who holds two school three-point records and hopes to come home to Robeson County as an occupational therapist.
+> source: The Robesonian, "Lowery declares Dec. 18, anniversary of federal recognition, as Tribal Sovereignty Day" (Dec 10); The Robesonian, "Evington among local grads at UNCP's Winter Commencement" (Dec 14); UNC Pembroke (Dec 11)
+
+## Uplifting Story | sting=feel
+// Story 11: Revels adopt four
+[ava] And finally, story eleven, from Forsyth County, North Carolina. Brenda and Bernard Revel, seventy and seventy-seven, lost their own son years ago. When four young siblings, from eight months to seven years old, needed a home, they fostered and then adopted all four. Brenda says age is just a number. Then a stranger named Joyce White saw Brenda wrangling four kids and a stroller at the mall, ran into them again forty-five minutes later and gave Brenda her number. Now she's like family, and she's raising money to get them a van big enough for everyone. As Joyce puts it, it takes a village, and here there are four.
+> source: Sunny Skyz, "After Losing Their Son, Couple in Their 70s Adopt Four Young Children Who Needed a Family" (Dec 14); WXII 12 News (Dec 14)
+
+## Close | sting=close
+[ava] That's your Tuesday ten o'clock update. Andrew, what's next?
+[andrew] House votes on the defense and surveillance bills start around three forty-five, and Trump and Xi sit down for dinner tonight.
+[ava] I'm Ava. This has been Gumshoe News Radio.
