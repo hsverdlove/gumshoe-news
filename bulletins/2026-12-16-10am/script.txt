@@ -1,0 +1,78 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 10 AM Update, Dec 16
+# description: The Wednesday 10 AM update of Gumshoe News Radio for December 16, 2026: Londonderry weather for the next 24 hours; an AP review finds judges flagged false ICE testimony in more than 40 cases; Iran says it has begun operations to break the US naval blockade as ships are struck in the Gulf, the prisoner swap wraps up and Ebola tops 13,000 cases; stocks open mixed after flat retail sales as Jabil soars and oil jumps; Nvidia's new decision model and Sakana's coding agent; four states including New Hampshire sue nine AI companies; Allstate blames AI-driven attacks and Trend Micro is hit through NemesIIS; your X feed with Daredevil, Celine Dion, Toyota and the hunt for reading glasses; New Hampshire's swing from record warmth to snow; and new jaguar refuges in Brazil. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] It's ten o'clock on Wednesday, December sixteenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Hi Ava. Stocks are open and mixed after a flat retail sales report, and oil is jumping on new tension in the Persian Gulf.
+[ava] First, the Londonderry forecast for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 16 at airtime
+
+## US News | sting=us
+// Story 1: AP review of false ICE testimony
+[ava] Story one. An Associated Press review has found more than forty cases in which federal judges ruled that Immigration and Customs Enforcement officers gave false information in court testimony or records while pursuing deportations. The AP says the problems involved new officers as well as veterans and supervisors. One judge recently described what he called an apparent culture of outright lying to win in court.
+[ava] The Department of Homeland Security says it disagrees with many of the judges' conclusions.
+[ava] Separately the AP reports that newly elected Democratic officials in several states, including Texas, are promising to limit cooperation with ICE when they take office, though immigration enforcement remains a federal job.
+> source: Associated Press, AP News Summary at 9:24 a.m. EST (Dec 16): "Federal judges have ruled that ICE officers have provided false information in more than 40 instances" and state leadership changes and ICE cooperation
+
+## International | sting=world
+// Story 2: Iran moves to break the blockade
+[ava] Story two. Iran says it has begun operations to break the US naval blockade of its ports. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said orders have gone to the armed forces and that the effort will roll out in stages on a set timetable. He also said commanders have been told to attack American ships that come within a certain distance, without saying what that distance is.
+[ava] This morning Britain's maritime monitor UKMTO and Iraqi media reported strikes on vessels in the Gulf off Saudi Arabia and Iraq. Details on the ships and who was responsible are still unconfirmed. Iran claims nine oil tankers have hit mines recently. The US military disputes that and says the main shipping lanes through the Strait of Hormuz are clear of mines. Rezaei says reopening the strait and restarting talks depend on Washington answering seven Iranian demands. The administration says the blockade is cutting off Iran's oil revenue.
+// Story 3: Prisoner swap wraps; Ebola
+[ava] Story three. The big prisoner exchange in Belarus is complete. Russia and Ukraine swapped five hundred two prisoners of war each today after a thousand were exchanged yesterday, with two of President Trump's envoys overseeing the handover. Russia's ambassador to Belarus says another exchange is planned before the end of the year, but the two sides remain far apart on a peace settlement.
+[ava] And in Africa, the Ebola outbreak has now passed thirteen thousand cases across five countries with six thousand six hundred two deaths, according to the Africa CDC. Nearly all of the cases are in the Democratic Republic of the Congo, where fighting near displacement camps is hampering the response.
+> source: The Jerusalem Post, "Iran announces operations to break US naval blockade" (Dec 16); Al Jazeera live blog, "Vessels struck off coast of Saudi Arabia, Iraq" (Dec 16); World Ports Organization, "US Military Says No Mines in Main Shipping Lanes" (Dec 16); AP, "Russia and Ukraine swap 502 prisoners on each side" (Dec 16); Premium Times via AllAfrica, Africa CDC update (Dec 15); UN News (Dec 11)
+
+## Markets | sting=markets
+// Story 4: Market open
+[andrew] Story four, the markets. About fifteen minutes into trading the Dow is roughly flat, the S&P 500 is up about half a percent and the Nasdaq is up about nine tenths of a percent, near twenty-three thousand three hundred. Tech and AI names are leading again after Tuesday's sell-off.
+[andrew] The big economic number was November retail sales, which came in unchanged from October at seven hundred forty-nine billion dollars, in line with expectations. Sales are up six point two percent from a year ago, and October was revised up to a gain of three tenths. Bloomberg notes that cheaper gasoline dragged on the headline while spending elsewhere held up.
+[andrew] The standout stock is Jabil. The contract manufacturer's quarterly revenue jumped fifty-one percent to twelve and a half billion dollars, and it raised its full-year forecast to fifty point four billion with about twenty-seven billion of that tied to AI. The stock was up around twelve percent before the bell. Anthropic is also up about four percent, extending its record even as lockup restrictions lift on roughly three hundred million shares.
+[andrew] Elsewhere crude is up nearly three percent to about seventy-eight dollars on the Iran headlines. The ten-year Treasury yield is around four point eight eight percent. Gold is down about two percent near three thousand six hundred sixty-five, and Bitcoin is down more than four percent to about forty-three thousand four hundred. Lennar reports after the close and Micron reports tomorrow.
+> source: isthedow.com market snapshot (9:44 a.m. ET, Dec 16); US Census Bureau, Advance Monthly Sales for Retail and Food Services, November 2026 (Dec 16); Bloomberg, "US Retail Sales Flat as Cheaper Gas Masks Broad Strength" (Dec 16); Reuters headline (Dec 16); Jabil, "Jabil Posts First Quarter Results" (Dec 16); Benzinga, "Why Is Anthropic Stock Surging Wednesday?" (Dec 16); TokenPost (Dec 16); FN2, Lennar earnings date (Dec 16)
+
+## Technology | sting=tech
+// Story 5: Nvidia decision model; Sakana Code
+[andrew] Story five. Nvidia has released Nemotron 3.5 Decision, a small eight-billion-parameter model that doesn't write text at all. It picks among a fixed set of options, which Nvidia says partners have tested for security checks, routing and document workflows. Google shipped a similar decision model on Tuesday, a sign that AI agents are being built from smaller specialized parts.
+[andrew] And Japan's Sakana AI launched Sakana Code, an open-source coding agent for Mac and Linux that runs on its new Fugu Max version two model.
+> source: NVIDIA Technical Blog via AI.info, "The Daily" (Dec 16); bitwidth.ai, "AI News Dec 16, 2026" (Dec 16); Sakana AI via AI.info (Dec 16)
+
+## Artificial Intelligence | sting=ai
+// Story 6: States sue AI companies
+[andrew] Story six. Four states have sued nine of the biggest AI developers in federal court, calling advanced AI development an abnormally dangerous activity. The bipartisan group is Rhode Island, Kentucky, New Mexico and New Hampshire. The defendants are Anthropic, Google, OpenAI, Meta and SpaceX, plus China's Alibaba, DeepSeek, Moonshot AI and Z dot ai.
+[andrew] The states want a court order requiring safety practices such as independent audits of high-risk models before release. New Hampshire Attorney General John Formella says the companies have asked for rules that apply to everyone, and this would provide them. Kentucky's Russell Coleman says the target is high-risk systems that could disrupt banking, health care and infrastructure, not everyday chatbots.
+[andrew] The companies hadn't responded as of this morning.
+> source: NPR, "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks" (Dec 16); The Verge, "States sue AI giants to halt 'ultrahazardous' AI development" (Dec 16); AP (Dec 16)
+
+## Cybersecurity | sting=cyber
+// Story 7: Allstate; Trend Micro
+[andrew] Story seven. Allstate now says the outages that knocked out its app, email, payments and quoting tools before Thanksgiving followed what it believes were AI-driven cyberattacks starting November eighteenth. In a filing with the SEC the insurer says the investigation is ongoing but it doesn't expect a material financial hit. Claims and roadside help kept running, and customers whose payments were disrupted won't lose coverage.
+[andrew] And even a security company wasn't spared. Trend Micro says attackers used the NemesIIS flaw in Microsoft's IIS web server to breach a server in Japan and steal partner portal logins and contact details. The Register reports Trend had fixed about fifty thousand vulnerable machines, and the attackers found one it missed. Researchers are also tracking a self-spreading worm that hunts for unpatched IIS servers. If you run IIS, patch now.
+> source: Help Net Security, "Allstate blames AI-driven cyberattacks for widespread system outages" (Dec 16); Allstate 8-K filing; SecurityWeek, "Trend Micro Hacked via NemesIIS Vulnerability" (Dec 16); The Register (Dec 16); Infosecurity Magazine (Dec 16)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Variety posted that Charlie Cox says the cancellation of Daredevil Born Again feels different from Netflix axing the original series, because this time, he says, they ended on their own terms.
+[andrew] Variety also reports Prime Video has ordered a second Celine Dion documentary called I Will Go On, following the success of her last one.
+[ava] Autoblog posted that Toyota is teaching its cars to drive like expert human drivers. And Geiger Capital summed up this morning's open: big gap up, now imagine if we close red.
+[andrew] And luinalaska posted a moment many of us know, searching for reading glasses at four thirty in the morning in Alaska like she's clocking in for a shift.
+> source: Harry's X feed, Dec 16 (@Variety, @therealautoblog, @Geiger_Capital, @luinalaska)
+
+## Local News & Events | sting=local
+// Story 9: NH weather whiplash; Executive Council
+[ava] Story nine, around New Hampshire. After record warmth on Tuesday, colder air is moving in today. WMUR says showers will turn to snow from northwest to southeast this afternoon, with a winter weather advisory for Coos and northern Grafton counties and slow going for the evening commute north of the Lakes Region. Gusts could top forty miles an hour this evening. Thursday turns more seasonable with highs in the thirties.
+[ava] The warm spell has been rough on the ski areas. The Boston Globe reports New England skiers are despairing over the mild start to the season.
+[ava] And in Concord the Boston Globe reports the Executive Council is packing nine judicial nominee hearings into two days before newly elected Democrats take over.
+> source: WMUR, "Snow to move into New Hampshire, possibly dropping several inches in parts" (Dec 16); Boston Globe headlines via Citizens Count Daily News (Dec 16)
+
+## Uplifting Story | sting=feel
+// Story 10: Jaguar refuges
+[ava] And finally, story ten. Jaguars in South America just got a little more room to roam. Brazil's Mato Grosso state has created two new refuges in the Pantanal wetlands, filling the last major gap in a protected corridor of about three and a half million hectares, roughly eight and a half million acres. The conservation group Panthera says connected land like this lets the big cats travel, find mates and keep their populations healthy.
+> source: Mongabay, "New jaguar refuge in Brazil's Pantanal closes major gap in habitat corridor" (Dec 15); Panthera, "Brazil Creates Landmark Jaguar Wildlife Refuge" (Dec 10); Reuters (Dec 10)
+
+## Close | sting=close
+[ava] That's your ten o'clock update. Andrew, what's ahead?
+[andrew] Lennar after the bell, Micron tomorrow, and we'll keep an eye on oil and the Gulf. South Korea's president meets President Trump on Friday.
+[ava] I'm Ava. This has been Gumshoe News Radio.
