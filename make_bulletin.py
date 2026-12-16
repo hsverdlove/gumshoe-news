@@ -126,6 +126,7 @@ PRONUNCIATIONS += [(re.compile(r"\bChinakuri\b"), "Chin-uh-koo-ree"), (re.compil
 PRONUNCIATIONS += [(re.compile(r"\bRaoni\b"), "Hah-oh-nee"), (re.compile(r"\bMetuktire\b"), "Meh-took-tee-reh"), (re.compile(r"\bKayapo\b"), "Kai-ah-poh"), (re.compile(r"\bTemerario\b"), "Teh-meh-rah-ree-oh"), (re.compile(r"\bAthene\b"), "Uh-thee-nee"), (re.compile(r"\bVought\b"), "Vote")]
 PRONUNCIATIONS += [(re.compile(r"\bPeterburs\b"), "Pee-ter-burz"), (re.compile(r"\bKallas\b"), "Kah-lahs"), (re.compile(r"\bHomel\b"), "Ho-mel"), (re.compile(r"\bMcDougald\b"), "Mick-Doo-guld")]
 PRONUNCIATIONS += [(re.compile(r"\bDEUTZ\b"), "Doyts"), (re.compile(r"\bSerDia\b"), "Ser-dee-ah"), (re.compile(r"\bLomibao\b"), "Lo-mee-bow"), (re.compile(r"\bStachura\b"), "Stuh-hoo-ruh"), (re.compile(r"\bOchoa\b"), "Oh-cho-ah"), (re.compile(r"\bPeltan\b"), "Pel-tun")]
+PRONUNCIATIONS += [(re.compile(r"\bJongju\b"), "Jung-joo"), (re.compile(r"\bLyria\b"), "Leer-ee-uh"), (re.compile(r"\bOnapsis\b"), "Oh-nap-sis"), (re.compile(r"\bHuochai\b"), "Hwaw-chai"), (re.compile(r"\bJabil\b"), "Jay-bill"), (re.compile(r"\bBurchett\b"), "Bur-chet"), (re.compile(r"\bKN-23\b"), "K N twenty-three"), (re.compile(r"\bCoale\b"), "Cole"), (re.compile(r"\bSynthID\b"), "Synth I D"), (re.compile(r"\bGomel\b"), "Go-mel")]
 # Lowercase stress caps (e.g. HEG-seth -> heg-seth) after ALL additions above, so later lists are covered too.
 PRONUNCIATIONS = [(p, re.sub(r"[A-Z]{2,}", lambda m: m.group(0).lower(), r)) for p, r in PRONUNCIATIONS]
 # US states and DC, for City, ST expansion in spoken text.

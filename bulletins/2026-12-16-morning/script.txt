@@ -1,0 +1,80 @@
+// Gumshoe script format: see README.md
+# title: Wednesday Morning
+# description: The Wednesday morning edition of Gumshoe News Radio for December 16, 2026: Londonderry weather with the seven-day outlook; the annual defense bill collapses in the House and states take on prediction markets; day two of the big prisoner swap as Zelensky offers to step aside for peace; Beijing's account of the Trump-Xi dinner and new North Korean missile launches; futures bounce after the Dow's fifth straight loss, with retail sales ahead; Apple's first Texas-built Mac minis and Hyundai and GM pull back; AI companies expose a Russian recruiting scheme; Oracle24Shell and an exploited SAP flaw; your X feed with Avengers Doomsday reviews, a Harry Potter premiere, a calligraphy dog and a password joke; Londonderry field rules and the search for a missing plane up north; and MacKenzie Scott's record billion-dollar gift to Feeding America. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Wednesday, December sixteenth, and this is Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning, Ava. Stock futures are bouncing after a rough Tuesday, and the annual defense bill just hit a wall in the House.
+[ava] First, the Londonderry forecast, including the week ahead.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 16 at airtime
+
+## US News | sting=us
+// Story 1: NDAA collapses
+[ava] Story one. A sixty-five-year streak is in danger on Capitol Hill. Late yesterday afternoon the House failed to take up the annual defense policy bill, voting two hundred twelve to two hundred sixteen against the rule needed to start debate. Four Republicans joined every Democrat in opposition: Thomas Massie, Warren Davidson, Tim Burchett and Victoria Spartz. Speaker Mike Johnson held the vote open for nearly fifty minutes but couldn't flip them.
+[ava] It's the second failure in less than a week, hours after leaders pulled the FISA surveillance renewal again. Johnson blamed Democrats. Democrats say Republicans control the floor and must find their own votes, and Republican Don Bacon said the rebels should lose their committee seats. The House may leave for the year as soon as Thursday, so the bill could fall to the new Democratic-led Congress in January.
+> source: Politico, "Pentagon policy bill goes down in flames" (Dec 15); CNN, "Bill that's passed for 65 years straight collapses in House vote" (Dec 15); Stars and Stripes, "Once again, procedural vote on defense policy bill fails in House" (Dec 15); House Clerk Roll Call 359 (Dec 15)
+
+// Story 2: Prediction markets fight
+[ava] Story two. The fight over sports betting on prediction markets is heading toward the Supreme Court. Twenty-four state attorneys general have sued the Commodity Futures Trading Commission to block its new rule treating sports event contracts as federally regulated derivatives. The states call it gambling that they regulate. Yesterday Kalshi asked the Supreme Court to send several sports contract cases back to the appeals courts to weigh the new rule first. The platforms argue one federal regulator beats fifty state laws.
+> source: Reuters, "US states sue to block new federal rule governing prediction markets" (Dec 14); Quartz (Dec 15); Crypto Briefing, "Kalshi asks Supreme Court to send sports contract rulings back to appeals courts" (Dec 15)
+
+## International | sting=world
+// Story 3: Prisoner swap day two; Zelensky offer
+[ava] Story three. Day two of the largest prisoner exchange of the war is underway at the Belarus-Ukraine border. US envoys Steve Witkoff and Jared Kushner, along with Belarus envoy John Coale, landed in Gomel this morning to observe. A US official told CNN about five hundred more from each side should be exchanged today, with about seven hundred more each before the holidays.
+[ava] The swap comes amid sharp words. In a Reuters interview, President Zelensky said he'd step down and never run again if that would end the war, but only with US-backed security guarantees. He said he'd accept freezing the fighting on the current front line. President Trump said after the G20 that he believes Putin wants a deal and Zelensky doesn't, and pressed for elections, which Zelensky says would need a ceasefire first.
+> source: Reuters, "US envoys arrive in Belarus for second day of major prisoner swap" (Dec 16); CNN (Dec 16); dpa (Dec 16); Reuters, "Zelenskiy says he would be willing to step down if Russia ends the war" (Dec 15); Politico Europe (Dec 16); ABC News (Dec 16)
+
+// Story 4: Trump-Xi dinner readout; North Korea
+[ava] Story four. Beijing has released its account of last night's dinner between President Trump and Xi Jinping at Doral. China's Xinhua says the president told Xi the US is willing to export more chips to China and that US policy on Taiwan is unchanged. The White House hasn't confirmed the chip remarks, and no extension of the tariff truce, which expires January tenth, was announced. China hawks in both parties in Washington want tighter chip limits, not looser.
+[ava] Meanwhile North Korea fired several close-range ballistic missiles toward the Yellow Sea this afternoon Korea time, its third launch in a week. South Korea says they were likely KN-23 type missiles fired from the Jongju area. It comes just before South Korean President Lee Jae Myung meets President Trump in Florida on Friday.
+> source: Xinhua readout via South China Morning Post, "Beijing says Trump offers Xi more chips, affirms Taiwan stance" (Dec 16); GSM Global (Dec 16); The New York Times, "China's Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality" (Dec 16); Yonhap, "N. Korea fires close-range ballistic missiles toward Yellow Sea" (Dec 16); Reuters (Dec 16)
+
+## Markets | sting=markets
+// Story 5: Pre-market
+[andrew] Story five, markets. First, the damage from Tuesday. The S&P 500 fell one point three percent to six thousand eight hundred ninety-three. The Dow lost seven hundred eighty-six points, one point six percent, to forty-seven thousand seven hundred fourteen, a fifth straight loss that pushed it below where it ended 2025. The Nasdaq slid nine tenths of a percent to twenty-three thousand one hundred six. Energy led the losses.
+[andrew] This morning, a bounce. Nasdaq 100 futures are up about one percent, S&P futures more than half a percent and Dow futures slightly higher. Chip stocks are leading. Nvidia is up about one and a half percent after losing half its value since October, despite new reports that CEO Jensen Huang told lawmakers about more affairs with foreign nationals than previously known. Micron is up about three percent ahead of earnings tomorrow.
+[andrew] The two-year Treasury is near four point six eight percent and the ten-year near four point eight four, with traders pricing about an eighty percent chance of a Fed hike in January. The dollar index is near one hundred six, its highest in about twenty-one months. Crude is near seventy-six fifty a barrel, gold near thirty-six fifty, and Bitcoin is down about three percent near forty-four thousand.
+[andrew] Overnight earnings. HEICO beat with record sales, up twenty-one percent, and Nordson beat with record quarterly sales and rose after hours. Jabil reports this morning and Lennar tonight. On the calendar: November retail sales at eight thirty, expected flat, then industrial production and December business surveys.
+> source: Reuters, "US stock futures rise as AI trade recovers; data on tap" (Dec 16, 5:20 AM ET); Dow Jones via Morningstar, "U.S. Futures Rebound as Investor Sentiment Remains Mixed" (Dec 16); Yahoo Finance live blog (Dec 16); Reuters and CNBC on Huang testimony (Dec 15-16); HEICO press release (Dec 15); Nordson press release and Investing.com (Dec 15); FXStreet and PriceONN on DXY (Dec 16); Bitcoin Bagger (Dec 16)
+
+## Technology | sting=tech
+// Story 6: Apple Houston Mac minis; Hyundai-GM
+[andrew] Story six. Apple has started final assembly of Mac minis in Houston, the first time the desktop has been put together in the US. The first units began shipping to customers this week from the expanded factory, run by Foxconn, which already builds Apple's AI servers. Parts still come from a global supply chain, so this is final assembly, not full US manufacturing.
+[andrew] And South Korea's Maeil Business newspaper reports that Hyundai and General Motors have shelved their plan to co-develop vehicles, including an electric commercial van for North America due in 2028, part of a program once aimed at eight hundred thousand vehicles a year. Insiders cite Chinese competition and weaker US support for EVs. GM says the two companies are still working together and has no updates to share.
+> source: Apple Newsroom, "Apple begins Mac mini final assembly in Houston" (Dec 15); The Verge (Dec 15); 9to5Mac (Dec 15); electrive.com, "General Motors and Hyundai reportedly scrap joint platform collaboration" (Dec 16); Maeil Business (Dec 15); CarBuzz (Dec 15)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Russian AI recruiting scheme
+[andrew] Story seven. An-thropic, OpenAI and Meta say they disrupted a Russian network that used their AI tools to trick men from poorer countries into fighting in Ukraine. The ads, aimed at places like Zimbabwe, Congo and Ecuador, promised civilian jobs as drivers or technicians with big bonuses, but recruits were meant for the front. It counted at least sixty-one men processed for visas, fifteen who reached Russia and one enlisted. OpenAI and An-thropic tied it to a Moscow software firm called Skala Technologies, which denies involvement. The companies banned the accounts.
+> source: Al Jazeera, "Tech firms say they busted recruitment campaign for Russia's war in Ukraine" (Dec 16); Reuters, "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say" (Dec 15)
+
+## Cybersecurity | sting=cyber
+// Story 8: Oracle24Shell; SAP NetWeaver
+[andrew] Story eight. Two patches for the top of the list. First, researchers disclosed Oracle24Shell, a nine point eight rated flaw in Oracle Database that dates back to 2002. An attacker with network access and no password can run operating system commands on the database server. Oracle fixed it in its December patch update. There's no confirmed exploitation yet, but unverified exploit code has appeared online. Tenable says check what can reach the database listener, including from inside your network.
+[andrew] Second, attackers are now exploiting a maximum-severity SAP NetWeaver bug patched in November. Onapsis says it saw automated attacks last week sending forged single sign-on responses to impersonate privileged accounts, with no password needed. If you run SAP with SAML sign-on, patch now and check logs for unexpected admin logins.
+> source: Tenable, "Oracle24Shell (CVE-2026-127507): Frequently asked questions" (Dec 16); NVD CVE-2026-127507; SecurityWeek, "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks" (Dec 16); Onapsis (Dec 15)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety posted its review of Avengers Doomsday, calling it a messy but diverting piece of fan service. But it says the villain is a worthy successor to Thanos.
+[andrew] Variety also reports HBO is asking Harry Potter fans to stay away from the London world premiere of the new series, since it's invitation only with no public viewing areas. The show will also be released in American and British Sign Language versions.
+[ava] Interesting AF posted Huochai, a five-year-old Shiba Inu in China who spent two years learning to copy Chinese calligraphy with a brush held in his mouth.
+[andrew] And for the security pro in the house, a joke from slater57649. A hacker called and said he had all my passwords. I grabbed a pen and paper and said, thank God, what are they?
+> source: Harry's X feed, Dec 15-16 (@Variety, @interesting_aIl, @slater57649); Variety, "Avengers: Doomsday review" (Dec 15); Variety, "HBO Urges Fans to Stay Away From London World Premiere" (Dec 16)
+
+## Local News & Events | sting=local
+// Story 10: Londonderry field rules; missing plane
+[ava] Story ten, here in Londonderry. Recreation Director Doug Cole presented the Town Council with draft policies for town athletic fields and public spaces on Monday. They set clear priorities for who gets the fields, permits, council-set fees, insurance and injury reporting. Cole says it puts long-standing handshake deals in writing.
+[ava] Up north, the search continues for a small plane missing since Sunday. The Piper took off from Laconia Municipal Airport in Gilford bound for Berlin and vanished from tracking near the Wild River Wilderness. Fish and Game identified the pilot as thirty-one-year-old Andrew Mahn of Hill, an experienced pilot who had flown the route before. The National Guard and Civil Air Patrol have joined the search.
+> source: Eagle-Tribune, "Town seeks consistent rules for use of public spaces, athletic fields" (Dec 15); WMUR, "Officials identify pilot of missing plane as search in northern New Hampshire continues" (Dec 15-16); NBC Boston (Dec 15)
+
+## Uplifting Story | sting=feel
+// Story 11: MacKenzie Scott gift
+[ava] And finally, story eleven. MacKenzie Scott has given one billion dollars to Feeding America, the largest gift in the hunger-relief network's history and her biggest publicly disclosed donation yet. The no-strings money will be spread across more than two hundred fifty food banks. Food banks report rising demand as grocery prices stay high and SNAP rolls shrink. Scott has now given away more than twenty-six billion dollars since 2019.
+> source: AP via CNN, "MacKenzie Scott donates record $1 billion to Feeding America" (Dec 15); Feeding America, "A historic investment" (Dec 15); The New York Times (Dec 15)
+
+## Close | sting=close
+[ava] That's your Wednesday morning edition. Andrew, what's ahead?
+[andrew] Retail sales at eight thirty, more data through the morning, Lennar after the bell and Micron tomorrow. The prisoner swap continues in Belarus, and South Korea's president meets President Trump on Friday.
+[ava] I'm Ava. This has been Gumshoe News Radio.
