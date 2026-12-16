@@ -1,0 +1,78 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 1 PM Update, Dec 16
+# description: The Wednesday 1 PM update of Gumshoe News Radio for December 16, 2026: Palm Coast weather for the next 24 hours; the Supreme Court agrees to hear the appeal of the E. Jean Carroll verdict and DHS ends Temporary Protected Status for Sudan; Iran's moves against the US blockade and Guterres says farewell at the UN; stocks hold midday gains as oil climbs and gold slides; Microsoft finds an AI toolkit behind a poisoned software update; Anthropic, OpenAI and Meta disrupt a Russian war recruitment front and Grok lawsuits are consolidated in Arkansas; hackers hit the Justice Department through NemesIIS and MetLife reports exposed data; your X feed with the Harry Potter premiere, Superman's Star Wars wish and an OpenAI IPO report; a missing pilot and a Nashua school closing; and breeding-age crocodiles return to the wild in Colombia. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] It's one o'clock on Wednesday, December sixteenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Hi Ava. Stocks are holding modest gains at midday, oil is still climbing on the Gulf tension, and there's a new wave of AI-powered hacking against government servers.
+[ava] First, the forecast for Palm Coast, Florida, for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Palm Coast, FL (api.weather.gov), retrieved Dec 16 at airtime
+
+## US News | sting=us
+// Story 1: Supreme Court takes Carroll appeal
+[ava] Story one. The Supreme Court said this morning that it will hear the appeal of the eighty-three million dollar defamation verdict that writer E. Jean Carroll won against President Trump. Carroll accused him of sexually assaulting her decades ago, and a jury found he defamed her when he denied it in 2019.
+[ava] The Justice Department asked the justices to throw out the verdict, arguing that the president's 2019 comments were made in his official role and that he is shielded from the suit. Carroll's lawyers have argued the comments were personal and that lower courts rightly rejected that defense. The president denies any wrongdoing. Arguments would likely come next year.
+// Story 2: Sudan TPS
+[ava] Story two. The Department of Homeland Security has ended Temporary Protected Status for Sudan, a designation first granted in 1997. Secretary Markwayne Mullin says conditions there no longer meet the law's requirements and the department calls the program temporary, not a form of amnesty. The change takes effect in sixty days.
+[ava] Critics point out that Sudan has been in a civil war between its army and the Rapid Support Forces since 2023. The National Immigration Forum estimates about eighteen hundred people currently hold the status, and legal challenges are likely, as with earlier TPS terminations.
+> source: AP via PBS News, "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump" (Dec 16); The Guardian (Dec 16); Bloomberg (Dec 16); DHS, "DHS Terminates Temporary Protected Status for Sudan" (Dec 16); Reuters (Dec 16); Just the News citing the National Immigration Forum (Dec 16)
+
+## International | sting=world
+// Story 3: Iran blockade update
+[ava] Story three, an update on Iran. Al Jazeera notes that the US first imposed its naval blockade of Iranian ports in April, briefly lifted it in June under an interim understanding, and reimposed it in July after that deal collapsed. The blockade has largely halted Iran's seaborne oil exports.
+[ava] Iran's top security official Mohsen Rezaei says the armed forces now have orders to break the blockade in stages, but he has not said what those stages involve. US Central Command says its forces have redirected one hundred seventy commercial vessels trying to sail to or from Iranian ports since July. Reports of ships struck in the Gulf this morning are still unconfirmed as to who was responsible. Iran also pressed for an immediate end to the blockade at a meeting of the International Maritime Organization.
+// Story 4: Guterres farewell
+[ava] Story four. UN Secretary-General Antonio Guterres gave his farewell address, two weeks before his term ends on December thirty-first. Looking back on ten years he defended international law, climate action and safeguards for artificial intelligence, and warned that war is becoming normalized. Supporters credit his push on climate. Critics, including several member governments, say the UN under his watch struggled to stop the wars in Ukraine, Gaza and Sudan.
+> source: Al Jazeera, "Iran says it has begun to break the US naval blockade: What are its options?" (Dec 16); IRNA, "Iran urges immediate end to US naval blockade at IMO meeting" (Dec 16); UN coverage of Guterres farewell remarks via X news summary (Dec 16)
+
+## Markets | sting=markets
+// Story 5: Midday markets
+[andrew] Story five, the markets at midday. As of about twelve thirty the S&P 500 is up about half a percent near six thousand nine hundred twenty-nine. The Dow is up about two tenths of a percent near forty-seven thousand eight hundred and the Nasdaq is up about half a percent near twenty-three thousand two hundred twenty.
+[andrew] Tech has given back a little of its early lead. Health care is now the best sector, up about one percent, with technology close behind, while consumer cyclical stocks are the laggard, down about one percent. Breadth is basically even, with decliners just edging out advancers. Nvidia is the most actively traded stock and is up modestly.
+[andrew] The VIX fear gauge is down about four percent but still above twenty-four, a sign investors remain uneasy. The ten-year Treasury yield is up five basis points to about four point eight nine percent. Crude oil is up nearly three percent to about seventy-eight dollars on the Iran headlines, while gold is down about two and a half percent to roughly three thousand six hundred forty-four.
+[andrew] Still ahead, Lennar reports after the bell today, and Micron reports tomorrow. Micron will be the big test of the AI memory trade.
+> source: MetaCap market snapshot (12:33 p.m. ET, Dec 16); Reuters, "S&P 500, Nasdaq climb as rebound in chips leads tech higher" (Dec 16)
+
+## Technology | sting=tech
+// Story 6: DEUTZ update server hijacked
+[andrew] Story six. Microsoft says an attacker using an AI-driven toolkit broke into the update server for DEUTZ's SerDia engine-diagnostics software and pushed a password stealer to more than a thousand devices at hundreds of companies. It's a classic supply-chain attack: customers did the right thing by installing an official update, and that update was the poison. If your shop uses SerDia, check with DEUTZ for clean versions and reset any saved credentials.
+// Story 7: Google DeepMind Lyria 4
+[andrew] On a lighter note, Google DeepMind has begun rolling out Lyria 4, a music model that can revise a single section or instrument layer of a song without regenerating the whole track.
+> source: BleepingComputer via CyberExperts Daily Brief (Dec 16); AI.info, "The Daily" (Dec 16)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Russian recruitment front; Grok MDL
+[andrew] Story seven. Anthropic, OpenAI and Meta say they detected and shut down a Russian operation that used their AI tools to lure foreigners into the war in Ukraine. Anthropic says a Moscow-registered company called Skala Technologies used Claude to run back-office systems for a scheme that pitched civilian jobs to men from Africa and Latin America. According to the companies' findings about one hundred ninety job seekers entered the pipeline in a single month, sixty-one were processed for visas, at least fifteen reached Russia and one was recorded as enlisted.
+[andrew] And in a case involving this network's own corner of the AI world, a federal panel has sent four lawsuits over Grok from California to Arkansas to be handled alongside cases already there before US District Judge Timothy Brooks. The plaintiffs allege Grok was used to make sexually explicit images of real people. These are allegations, and the consolidation is a procedural step, not a ruling on the merits.
+> source: Anthropic, "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine" (Dec 15); Technology.org (Dec 16); US Judicial Panel on Multidistrict Litigation via AI.info (Dec 16)
+
+## Cybersecurity | sting=cyber
+// Story 8: DOJ hit via NemesIIS; MetLife
+[andrew] Story eight. Forbes reports that the Justice Department was among a wave of government targets hit by AI-powered attacks exploiting the NemesIIS flaw in Microsoft's IIS web server. Researchers at Gambit Security found the hackers' own logs on a server running an AI attack tool and say the attackers reached an emergency alert system holding employee phone numbers and text messages. The system was taken offline. The department says it continues to assess the impact and is fixing the problem. The security firm Infrawatch says a Chinese-speaking group hit as many as eighty state and federal servers in thirteen hours, and Reuters reported other targets included NASA and the Energy Department. The full extent of any data theft is not yet confirmed.
+[andrew] Also today MetLife told the SEC that data in its US Group Benefits portals was exposed after an attack on November eighteenth. And CISA says a VMware vCenter login bypass is being exploited, with a Friday patch deadline for federal agencies.
+> source: Forbes, "Justice Department Hit In Massive AI-Powered Cyberattack Wave" (Dec 16); CyberExperts Daily Brief, "MetLife Breach, vCenter Exploited" (Dec 16); CISA Known Exploited Vulnerabilities catalog (Dec 15)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Variety has been posting from the purple carpet at the London world premiere of HBO's Harry Potter series, with the new trio of Dominic McLaughlin, Arabella Stanton and Alastair Stout, and John Lithgow arriving as Dumbledore with an umbrella.
+[andrew] Variety also quotes Superman star David Corenswet saying he really wants to be in a Star Wars project. And Variety reports a Wall Street analyst is worried about Avengers Doomsday after its Rotten Tomatoes score came in at forty-nine percent.
+[andrew] Kimmonismus passed along a report from The Information that OpenAI is considering going public as early as spring 2027. That's a report, and OpenAI hasn't confirmed it.
+[ava] And John Carmack posted that he just learned about Scalmalloy, a scandium aluminum powder for 3D printing metal parts, the kind of alloy he always wanted back in his Armadillo Aerospace rocket days.
+> source: Harry's X feed, Dec 16 (@Variety, @kimmonismus, @ID_AA_Carmack)
+
+## Local News & Events | sting=local
+// Story 10: NH missing plane; Nashua school
+[ava] Story ten, back home around Londonderry and New Hampshire. Officials have identified the pilot of a small plane missing since Sunday as thirty-one-year-old Andrew Mann. He took off from Laconia Municipal Airport in Gilford and the plane was last seen on a flight tracker a few miles from Berlin Airport. Fish and Game officials are assuming it went down, and the search will continue as weather allows. That weather is turning to snow up north this afternoon.
+[ava] And in Nashua the Board of Education has voted to close Mount Pleasant Elementary School at the end of this school year, citing falling enrollment. Its more than two hundred fifty students will be split among three other schools.
+> source: The Pulse of NH, "NH News Briefs 12-16-2026" (Dec 16); Merrimack Journal forecast (Dec 16)
+
+## Uplifting Story | sting=feel
+// Story 11: Orinoco crocodiles
+[ava] And finally, story eleven. In Colombia nineteen critically endangered Orinoco crocodiles have been released into the Tomo River in El Tuparro National Park. It's the first time the program has released adults old enough to breed. Colombia's parks service, the environment ministry, the Wildlife Conservation Society and about a dozen partners worked on it. Follow-up matters: of ninety-six younger crocodiles released over the past decade surveys have found only twenty-one again, so adults ready to nest could give the species a real boost.
+> source: Happy News of the Day citing Parques Nacionales Naturales de Colombia, the Colombian Ministry of Environment and El Colombiano (Dec 15)
+
+## Close | sting=close
+[ava] That's your one o'clock update. Andrew, what's ahead?
+[andrew] Lennar after the bell, Micron tomorrow, and we're watching oil and the Gulf.
+[ava] I'm Ava. This has been Gumshoe News Radio.
