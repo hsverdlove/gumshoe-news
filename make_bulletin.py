@@ -589,7 +589,8 @@ def group_days(days):
             phrase = f"{label}, {g[0]['cond']}, with a high near {g[0]['high']}{g[0]['wind']}."
         else:
             conds = [x["cond"] for x in g]
-            cond = max(set(conds), key=conds.count)
+            # most common wording; ties go to the earliest day (deterministic, unlike set ordering)
+            cond = max(conds, key=lambda c: (conds.count(c), -conds.index(c)))
             phrase = f"{label}, {cond}, with {_highs_phrase([x['high'] for x in g])}."
         out.append(phrase)
     return " ".join(out)
@@ -632,14 +633,23 @@ def in_us(lat, lon):  # rough boxes: CONUS, Alaska, Hawaii, Puerto Rico
     return (24.4 <= lat <= 49.5 and -125 <= lon <= -66.8) or (51 <= lat <= 71.5 and -180 <= lon <= -129) or \
            (18.8 <= lat <= 22.4 and -160.5 <= lon <= -154.6) or (17.8 <= lat <= 18.6 and -67.4 <= lon <= -65.2)
 def load_location():
-    """Precise coords live ONLY in the private file (outside the public repo). Fallback: Londonderry, NH."""
+    """Precise coords live ONLY in the private file (outside the public repo).
+    Weather always uses Harry's real location (Dec 16, 2026): a saved reading older than 24 hours is still his last known
+    real location and is used as-is (flagged loc["stale"]), never replaced by Londonderry. Only a missing or unreadable
+    file falls back to Londonderry, NH. The Londonderry local-news rule lives only in local_news_place()."""
     try:
         loc = json.load(open(PRIVATE_LOC))
-        age = dt.datetime.now(TZ) - dt.datetime.fromisoformat(loc["updated_at"])
-        if age > dt.timedelta(hours=24): raise ValueError("stale")
         loc["lat"], loc["lon"] = float(loc["lat"]), float(loc["lon"])
+        try:
+            age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(loc["updated_at"])
+            loc["stale"] = age > dt.timedelta(hours=24)
+        except Exception:
+            loc["stale"] = False
+        if loc["stale"]:
+            print(f"location: saved reading is older than 24h; using last known real location {loc.get('place') or 'unknown'} for weather")
     except Exception as e:
-        print(f"location: using default Londonderry, NH ({e.__class__.__name__}: {e})"); loc = dict(DEFAULT_LOC)
+        print(f"location: no usable saved location, using default Londonderry, NH ({e.__class__.__name__}: {e})")
+        loc = dict(DEFAULT_LOC); loc["stale"] = False
     loc["abroad"] = (loc.get("country", "US").upper() != "US") or not in_us(loc["lat"], loc["lon"])
     return loc
 def write_public_location(loc):
@@ -718,6 +728,8 @@ def seed_history_from_git(history):
             if not place or not upd: continue
             try: d = _local_date(dt.datetime.fromisoformat(upd))
             except ValueError: continue  # unparseable old timestamp formats
+            if d >= dt.date.today().isoformat(): continue  # today comes only from the private location file; a render's
+                                                           # public location.json can carry the Londonderry fallback
             if d not in history or "," not in history[d]: history[d] = _place_label(place)  # later commit of the day wins
         except Exception: continue
     return history
@@ -734,9 +746,11 @@ def local_news_place(loc=None, today=None, history=None, seed=True, persist=True
     h = load_history() if history is None else dict(history)
     if seed: seed_history_from_git(h)
     try: obs = dt.datetime.fromisoformat(loc["updated_at"]).astimezone()
-    except Exception: obs = now
-    if current and today == now.date() and obs.date() <= today and (today - obs.date()).days <= 1:
-        h[today.isoformat()] = _place_label(current)   # the private location is <24h old, so it describes today
+    except Exception: obs = None
+    # Record today's city only from a real reading taken today. A stale reading (from an earlier day) or the
+    # Londonderry default (no updated_at) must not be written in as today's city.
+    if current and obs is not None and today == now.date() and obs.date() == today:
+        h[today.isoformat()] = _place_label(current)
     if persist: save_history(h)
     if not current:
         return {"place": LONDONDERRY, "reason": "no current city known; default Londonderry, NH", "current": "", "abroad": False}

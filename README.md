@@ -61,7 +61,7 @@ If a script ever writes weather by hand instead of @weather, follow the same sty
 ## Location & privacy
 - Precise coordinates live ONLY in `/workspace/newsfeed-private/location.json` (outside the repo; override with env
   `GUMSHOE_PRIVATE_LOC`): `{"lat","lon","place":"City, ST","country":"US","updated_at"}`. The iPhone webhook writes there.
-- make_bulletin.py falls back to Londonderry, NH (town-center coordinates) if the file is missing or older than 24h.
+- A saved location older than 24h is still Harry's last known real location: weather uses it as-is (logged as older than 24h), never Londonderry (Dec 16, 2026). make_bulletin.py falls back to Londonderry, NH (town-center coordinates) only if the file is missing or unreadable.
 - The repo's `location.json` holds only `{"place":"City, ST","updated_at"}`. Published output never contains coordinates;
   weather sources read "NWS forecast for City, ST", and build_feed refuses to write a feed.xml containing a lat,lon pair.
 - Out of country (country != "US" or coords outside the US): public place is "", and the Weather and Local News & Events
