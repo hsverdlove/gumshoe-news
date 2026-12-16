@@ -1,0 +1,75 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 4 PM Update, Dec 16
+# description: The Wednesday 4 PM update of Gumshoe News Radio for December 16, 2026: Palm Coast weather for the next 24 hours; federal charges in two violent New York subway attacks and Mitch McConnell's Senate portrait unveiled; Iran says four tankers are burning in the Strait of Hormuz while Gulf oil keeps flowing; stocks rally into the close led by chips as Micron jumps ahead of earnings; Anthropic leases a whole Sydney data center; Google's new live voice models, Claude moves into Outlook and a former Anthropic safety lead's sworn statement; a maximum-severity Cisco firewall flaw, the Dirty Wrap Linux bug and the Redis supply chain breach; your X feed with Jimmy Kimmel's renewal, X Money and Tesla's train visualization; a fatal crash at the Hooksett tolls and Bedford holiday events; and Wisdom the albatross finds a new mate. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] It's four o'clock on Wednesday, December sixteenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Hi Ava. Stocks rallied hard this afternoon behind the chipmakers, oil kept climbing as Iran claims more tankers hit in the Strait of Hormuz, and Cisco has an emergency patch for firewall owners.
+[ava] First, the forecast for Palm Coast, Florida, for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Palm Coast, FL (api.weather.gov), retrieved Dec 16 at airtime
+
+## US News | sting=us
+// Story 1: Federal charges in NYC subway attacks
+[ava] Story one. Federal prosecutors in Manhattan say they will start bringing federal charges against repeat violent offenders in New York City's subway system. US Attorney Jamie McDonald and NYPD Commissioner Jessica Tisch announced charges today against two men with prior felony convictions, using the federal crime of committing violence on a mass transportation system.
+[ava] One man is accused of attacking two people with a hammer on Monday, one of them inside the Rockefeller Center subway station. Officials say he has three prior felonies on the subway itself and was out on bail in a pending state case. The other man was arrested this morning in a separate attack in the Bronx. Tisch said that every time a violent offender is released and attacks again, it is the name of the victim that changes. Supporters see federal charges as a way to keep repeat offenders off the trains, while the move is likely to renew debate over whether federal prosecutors should be stepping in for state bail and sentencing decisions.
+// Story 2: McConnell portrait
+[ava] Story two. On Capitol Hill, former Senate Republican leader Mitch McConnell watched his official Senate portrait unveiled this afternoon as his long Senate career nears its end. Former President George W. Bush, Justices Brett Kavanaugh and Samuel Alito and former House Speaker Paul Ryan attended. Majority Leader John Thune said McConnell's greatest legacy will be reshaping the federal courts. McConnell, who is eighty-four, was hospitalized after a fall this summer and returned to the Senate in September.
+> source: CNN, "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders" (Dec 16); ABC7 New York (Dec 16); Bloomberg (Dec 16); The National News Desk, "Mitch McConnell's official portrait unveiled as decades of Senate service come to a close" (Dec 16)
+
+## International | sting=world
+// Story 3: Hormuz tankers
+[ava] Story three. Iran's Revolutionary Guards navy says four oil tankers are on fire in the Strait of Hormuz and has declared what it calls a new phase of management of the waterway. It says two tankers exploded during ship-to-ship oil transfers in the eastern part of the strait and two more hit naval mines in the west, and it claims two of them were under US military protection. Reuters could not independently verify the claims. US Central Command said on Sunday that the main shipping routes through the strait were cleared of mines earlier this year and remain clear.
+[ava] Bloomberg reports at least four ships reported attacks to the British monitoring agency UKMTO earlier this week, the most in a single day since November. Even so, Middle East oil shipments are running at or near pre-war levels, with satellite images showing at least twenty pairs of tankers swapping cargoes in the Gulf of Oman on Tuesday. That's why oil is rising, but not panicking.
+> source: Reuters via MarineLink, "Iran Announces 'New Phase of Management' As Four Tankers Burn in Hormuz" (Dec 16); Bloomberg via Yahoo Finance, "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong" (Dec 16)
+
+## Markets | sting=markets
+// Story 4: Late-day markets
+[andrew] Story four, the markets in the final minutes of trading. As of about three forty-five the S&P 500 is up about one point three percent near six thousand nine hundred eighty-four. The Nasdaq is up about one point seven percent near twenty-three thousand five hundred and the Dow is up about a half percent near forty-seven thousand nine hundred seventy-five, on track to snap a five-day losing streak. Small caps are up about one percent.
+[andrew] This was a slow build. Stocks were nearly flat late this morning after a flat November retail sales report, then the chip rebound took over. Technology is up nearly three percent, the best sector, while consumer staples are the laggard. Nvidia is the most actively traded stock, up more than three percent.
+[andrew] Micron is up about eight percent ahead of its earnings report tomorrow, helped by news that Apple has committed eight and a half billion dollars to buy memory from Micron. Xenon Pharmaceuticals is up about twenty-six percent after positive Phase 3 trial results, and Vertiv is up nearly eight percent, recovering after a Wells Fargo cut on Tuesday.
+[andrew] The VIX fear gauge is down about eight percent but still above twenty-three. The ten-year Treasury yield is up six basis points to about four point eight nine percent, which hasn't stopped the rally. Crude oil is up more than three and a half percent to nearly seventy-nine dollars on the Hormuz headlines, and gold is down nearly two percent to about three thousand six hundred seventy.
+[andrew] Lennar reports after the bell. Analysts expect earnings of about a dollar forty-four a share, down about twenty-nine percent from a year ago, so the focus is on how much the homebuilder is paying in buyer incentives. Then Micron tomorrow.
+> source: MetaCap market snapshot (3:43 p.m. ET, Dec 16); The Motley Fool, "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%" (Dec 16); Reuters, US retail sales (Dec 16); EconoTimes, "Lennar Fourth-Quarter EPS Forecast Down 29.1%" (Dec 15)
+
+## Technology | sting=tech
+// Story 5: Anthropic Sydney lease
+[andrew] Story five. Anthropic has signed a fifteen-year lease to be the only tenant of Macquarie Technology's IC3 SuperWest data center in Sydney, a fifty-five megawatt building. Macquarie's filing shows about one hundred ninety million Australian dollars in first-year rent, with capacity coming online in three phases starting in June 2027. One analysis notes the rent is more than double Macquarie's current data center sales, a sign of how much AI demand is reshaping that industry.
+> source: Reuters, "Anthropic signs 15-year lease for another Australian data centre" (Dec 15); Macquarie Technology ASX filing via Data Centre Magazine (Dec 15)
+
+## Artificial Intelligence | sting=ai
+// Story 6: Gemini Live; Claude for Outlook; Sharma statement
+[andrew] Story six. Google DeepMind released two real-time voice models today, Gemini Live 1 and Gemini Live Duplex 1, built for natural back-and-forth conversation. The benchmarking firm Artificial Analysis says Gemini Live Duplex 1 took the top spot on its speech-to-speech index with a score of about ninety-one.
+[andrew] Anthropic made Claude for Outlook available on all its paid plans, joining its add-ins for Word, Excel and PowerPoint. That puts Claude right inside the inbox where Microsoft's own Copilot already lives.
+[andrew] And a pointed one for Anthropic. Mrinank Sharma, who led Anthropic's safeguards research team until February, says in a sworn statement that he believes the company is not trustworthy enough for the power it holds, and that it loosened some internal safety rules. The declaration answered a demand from the Kentucky attorney general, one of the states now suing major AI developers. These are one former employee's views, not findings, and Anthropic has said it supports strong oversight but disputes the states' claims.
+> source: Google, "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1" (Dec 16); Artificial Analysis on X (Dec 16); Anthropic, "Advancing Claude for Microsoft 365" (Dec 16); Mrinank Sharma, "Quotes from a recent sworn statement" (Dec 16); MLQ.ai (Dec 16); BBC (Dec 16)
+
+## Cybersecurity | sting=cyber
+// Story 7: Cisco ASA, Dirty Wrap, Redis
+[andrew] Story seven. Cisco warns that a maximum-severity flaw in the VPN web server of its ASA and Firepower Threat Defense firewalls is being exploited. It lets an attacker run code as root with no login at all, and attacks go back to November. Patches are out, and if you run these firewalls with remote access VPN turned on this is a patch-tonight item.
+[andrew] On Linux, a bug called Dirty Wrap in the kernel's TLS module lets any local user become root on kernels going back to 2018, and a public exploit is out. It needs a foothold on the machine first, so the risk is highest on shared servers and containers. Watch for kernel updates from your distribution.
+[andrew] And Redis confirms that an attacker who hijacked engineers' GitHub accounts stole a small amount of backup data from twenty-six customer databases. Redis has disabled GitHub Actions across more than two hundred repositories while it investigates.
+> source: Cisco Security Advisory, Secure Firewall ASA and FTD VPN Web Server Remote Code Execution (Dec 16); oss-security, CVE-2026-145930 "Dirty Wrap" (Dec 16); Redis security update (Dec 16); The Hacker News (Dec 16)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Variety reports Jimmy Kimmel Live will stay on ABC through at least the 2027 to 2028 season, with some cost cuts. The show will go dark in the summer instead of bringing in guest hosts.
+[andrew] Benji Taylor posted that X Money is now live for all US users.
+[andrew] And Tesla's Ashok Elluswamy posted that the car's Reality View now draws trains that actually look like trains, not a string of buses. He says the self-driving model always knew they were trains, and a neural net that predicts the pixels finally made it practical to show that on screen.
+> source: Harry's X feed, Dec 16 (@Variety, @benjitaylor, @aelluswamy)
+
+## Local News & Events | sting=local
+// Story 9: Hooksett crash; Bedford events
+[ava] Story nine, back home around Londonderry. Hooksett police are investigating a fatal crash this morning between a dump truck and a Subaru at the Interstate 93 Exit 11 toll plaza on Hackett Hill Road. State troopers and the state transportation department responded. Officials had not released the names of those involved in the reports we saw.
+[ava] And if you're looking for something to do, Bedford's holiday calendar includes a holiday murder mystery dinner, a Magik Showe, a performance by the Coachmen and LEGO events for kids.
+> source: Patch, "PM Patch NH" (Dec 16); Hooksett Patch (Dec 16); Bedford Patch events (Dec 16)
+
+## Uplifting Story | sting=feel
+// Story 10: Wisdom the albatross
+[ava] And finally, story ten. Wisdom, the Laysan albatross who is at least seventy-five years old and the oldest known banded wild bird on Earth, is back at Midway Atoll. Biologists spotted her in her usual nesting area with a new partner. The two have been building a nest cup and grooming each other, which means she could lay another egg this season.
+> source: US Fish and Wildlife Service, "World's Oldest Known, Banded Wild Bird Returns to Midway Atoll for Nesting Season" (Dec 15); OGN Daily (Dec 16); Live Science (Dec 10)
+
+## Close | sting=close
+[ava] That's your four o'clock update. Andrew, what's ahead?
+[andrew] Lennar tonight, Micron tomorrow, and we're still watching the Strait of Hormuz.
+[ava] I'm Ava. This has been Gumshoe News Radio.
