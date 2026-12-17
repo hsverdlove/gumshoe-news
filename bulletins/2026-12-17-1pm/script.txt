@@ -1,0 +1,73 @@
+// Gumshoe script format: see README.md
+# title: Thursday 1 PM Update, Dec 17
+# description: The Thursday 1 PM update of Gumshoe News Radio for December 17, 2026: Palm Coast weather for the next 24 hours; the House overrides President Trump's Epstein files veto 415 to 5, Lutnick's testy Nvidia hearing wraps up and a noncitizen voting amendment falls short; Israeli fire kills four UN peacekeepers in Syria; stocks surge at midday with Nvidia up about ten percent; Micron's $25 billion New York packaging plant; Google's $1 billion FTC settlement over Gemini in schools; an AI-powered hacking wave hits the Justice Department plus Hostelworld OMEGA and Resy incidents; your X feed with Mistral's torrent drop, AI sleuths hunting bad science, Muse and Uber Eats and the case for simple appliances; Palm Coast's $160 million wastewater expansion; and the funniest wildlife photo of the year. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] It's one o'clock on Thursday, December seventeenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Hi Ava. The rally got bigger since this morning. The Nasdaq is up almost four percent and Nvidia about ten.
+[ava] First, the Palm Coast forecast for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Palm Coast, FL (api.weather.gov), retrieved Dec 17 at airtime
+
+## US News | sting=us
+// Story 1: Epstein veto override
+[ava] Story one. The House has overridden President Trump's veto of the second Epstein files bill, and it wasn't close. The vote was four hundred fifteen to five, less than twelve hours after the veto message arrived. It's the first veto override of the president's second term, and NBC News found it's the largest House override vote in history, topping a four hundred one vote override of Jimmy Carter in nineteen eighty.
+[ava] The bill would let victims, members of Congress and states sue the Justice Department over Epstein records they believe were wrongly withheld. The White House kept up its objections during the vote, calling the bill patently unconstitutional and arguing it would expose victims and innocent witnesses. Now it goes to the Senate, which passed the bill unanimously earlier this month. Majority Leader John Thune says the Senate will vote as soon as it can, and Republican Thom Tillis has hinted he could hold up other business if it doesn't. Two-thirds is needed there too.
+> source: AP, "House votes overwhelmingly to override Trump's veto of Epstein transparency bill. Senate comes next" (Dec 17); NBC News live updates (Dec 17); White House statements on X (Dec 17)
+// Story 2: Lutnick hearing wraps
+[ava] Story two. Commerce Secretary Howard Lutnick's hearing on how Nvidia chips reached China is over, and it was testy. Asked why his department didn't do more, Lutnick said smuggling happens, comparing it to drugs coming into the country. He blamed most of the chips that reached China on licenses issued under President Biden, which led Republican John Kennedy to ask whether President Biden ate his homework. Kennedy also told him he was hurting the president.
+[ava] Lutnick did offer a few things. He said he doesn't believe Nvidia chief Jensen Huang put national security at risk, said it was unlikely chips went directly from Nvidia to Megaspeed, and said Commerce is writing a rule to make chipmakers build in a way to disable chips that turn up in China. He repeated that he expects Megaspeed figure Alice Huang and her associate to be indicted very soon, though neither has been charged. His defenders say he inherited the licensing mess. Critics, and earlier Treasury Secretary Bessent, say Commerce was slow to blacklist Megaspeed.
+> source: Los Angeles Times, "'Smuggling happens, OK?' Lutnick faces intense grilling over Nvidia scandal" (Dec 17); Nacionale News citing NBC News and Yahoo Finance (Dec 17)
+// Story 3: Noncitizen voting amendment
+[ava] Story three, quickly. Late last night the House rejected a proposed constitutional amendment saying only US citizens can vote in federal elections. It got two hundred fifty votes, thirty-two short of the two-thirds needed, with thirty-four Democrats joining Republicans. Sponsor Laurel Lee of Florida says the Constitution itself doesn't spell out a citizenship requirement and should. Opponents note federal law already bars noncitizens from voting in federal elections, so they saw the amendment as unnecessary.
+> source: Washington Examiner, "173 Democrats vote to sink constitutional amendment barring noncitizens from voting" (Dec 16); Congress.gov, H.J.Res.152
+
+## International | sting=world
+// Story 4: UN peacekeepers killed in Syria
+[ava] Story four. Israeli artillery fire killed four UN peacekeepers from Nepal in southern Syria, in an area Israel occupies. Israel says the strike was accidental, and new Prime Minister Gadi Eisenkot, who ousted Benjamin Netanyahu less than a week ago, expressed deep regret and ordered an investigation. Syria's government called it a clear violation of its sovereignty, and Nepal is pressing for a full probe. Secretary-General Antonio Guterres said Israel has acknowledged its fire hit the post and that it was unintended. It's an early test for Eisenkot as he tries to repair Israel's standing abroad.
+> source: CNA with Reuters and AFP, "Israel kills 4 UN peacekeepers in Syria, new PM Eisenkot orders probe" (Dec 17); Reuters, "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe" (Dec 17)
+
+## Markets | sting=markets
+// Story 5: Midday markets
+[andrew] Story five, the midday markets. As of about twelve forty-five, the S&P 500 is up nearly three percent near seventy-one seventy-three, the Nasdaq Composite is up about three point seven percent and the Dow is up two percent, near forty-eight thousand eight hundred eighty. Small caps are up about two percent too.
+[andrew] Nvidia is the engine, up about ten percent to around one thirty-six. Investors heard Lutnick say Huang didn't put national security at risk and that chips likely didn't flow directly from Nvidia to Megaspeed, which eased fears about the company's own legal exposure. There are also reports, not confirmed, that Anthropic is in talks to buy about seventeen billion dollars of Nvidia hardware. Even with today's jump, Nvidia is still roughly half its October peak. Micron is up almost five percent ahead of its earnings after the bell, AMD and Broadcom are higher, and jobless claims at a fifty-seven-year low still help the mood.
+[andrew] Outside stocks, oil is up more than three percent to about eighty dollars and sixty cents, gold is up about two percent near thirty-seven hundred, and bitcoin is up about five percent around forty-six thousand. The ten-year Treasury yield is up to about four point nine eight percent, a reminder that rates are still a headwind after last week's Fed hike. Big intraday moves can fade by the close, so watch Micron tonight.
+> source: Yahoo Finance market data as of 12:46 PM ET (Dec 17); Nacionale News, "Why is the stock market up today? Nvidia jumps 9% during Lutnick's testimony" (Dec 17); US Department of Labor weekly claims (Dec 17)
+
+## Technology | sting=tech
+// Story 6: Micron New York plant
+[andrew] Story six. Micron says it will spend twenty-five billion dollars on an advanced packaging plant in Marcy, New York, to assemble the high-bandwidth memory that feeds AI chips. Paired with the memory fabs it's planning in nearby Clay, Micron says it will create a full memory manufacturing and packaging corridor in upstate New York. The company says the Marcy site will support eighteen thousand jobs, about three thousand of them at Micron, and run on carbon-free power. It's also partnering with Wolfspeed. Packaging is the step where the US has lagged Asia the most, so this fills a real gap if it gets built on schedule.
+> source: Micron announcement (Dec 17); WSJ, "Micron to Invest $25 Billion in U.S. Chip Packaging, Partner With Wolfspeed" (Dec 17); Reuters (Dec 17)
+
+## Artificial Intelligence | sting=ai
+// Story 7: Google FTC settlement
+[andrew] Story seven. Google will pay one billion dollars to settle Federal Trade Commission charges that it switched on its Gemini chatbot and AI search features for students by default without clearly telling parents or getting consent. Under the deal Google must give parents a way to turn Gemini on and off and offer schools plain web search without AI. The FTC called it historic and said parents, not tech companies, decide how kids use these tools. Google admitted no wrongdoing. It's the clearest sign yet that regulators will treat AI defaults for kids like a privacy issue.
+> source: ABC News, "Google to pay $1 billion, let schools opt out of AI in settlement with FTC" (Dec 16); Bloomberg (Dec 16)
+
+## Cybersecurity | sting=cyber
+// Story 8: DOJ AI-powered attack; breaches
+[andrew] Story eight. The Justice Department confirms one of its legacy systems was hit in a wave of AI-assisted attacks on government agencies and has been taken offline while it investigates. Researchers at Gambit Security say the hackers went after an emergency alert system for DOJ staff through a flaw in Microsoft's web server software, and their accidentally exposed logs show a tool that chains several AI models together to run the attack. Logs suggest they reached databases with employee phone numbers and texts, but how much was taken is still unclear.
+[andrew] Also today, Hostelworld, the watch maker OMEGA and the reservation app Resy all confirmed security incidents. Hostelworld guests are already getting scam WhatsApp messages quoting their real bookings, so be wary of anyone who knows your travel details. And a Linux kernel bug nicknamed Dirty Wrap lets a local user take over Ubuntu, Debian, Red Hat and Fedora systems. Patches are out, and so is a public exploit.
+> source: Forbes, "Justice Department Hit In Massive AI-Powered Cyberattack Wave" (Dec 16); Politico (Dec 16); CyberExperts daily brief citing The Hacker News (Dec 17)
+
+## From Your X Feed | sting=x
+// Story 9: X feed
+[ava] Story nine, from your X feed. Kimmonismus flagged that Mistral quietly dropped two new open AI models, NemoChonk Nano and Flash, with no announcement and no benchmarks, just torrent links. The smaller one has ninety-five billion parameters with seven billion active, compressed enough that it might run on a high-end laptop.
+[ava] IterIntellectus posted a thread on people using cheap AI tools to scan thousands of research papers, saying they've found reused images across Alzheimer's studies and data that looks randomly generated, including in a Nature paper. Those are his claims and the individual cases haven't been verified, but it's a trend worth watching.
+[ava] Alexandr Wang announced you can now order Uber Eats inside the Muse app. And theapplianceg made a case you might like: Speed Queen proved people will pay for simple, tough, repairable machines, and he says moisture coatings and surge protection cost pennies compared with a several-hundred-dollar fridge touchscreen.
+> source: Harry's X feed, Dec 17 (@kimmonismus, @IterIntellectus, @alexandr_wang, @theapplianceg); Frandroid on the NemoChonk release (Dec 17)
+
+## Local News & Events | sting=local
+// Story 10: Palm Coast wastewater plant
+[ava] Story ten, around Palm Coast. City Council has approved about one hundred sixty million dollars to expand the city's main wastewater plant on Utility Drive, which is about fifty years old and handles roughly three-quarters of the city's sewage. The work raises its capacity by nearly sixty percent and answers a state environmental consent order over overflows and permit problems. It wasn't unanimous: Council Member Shelley urged colleagues to pump the brakes, but the contract with Wharton-Smith passed over that lone dissent.
+> source: City of Palm Coast, "Palm Coast Advances Major Wastewater Infrastructure Improvement with $160 Million Construction Approval" (Dec 15); Palm Coast Observer (Dec 15)
+
+## Uplifting Story | sting=feel
+// Story 11: Comedy Wildlife Awards
+[ava] And finally, story eleven. The Nikon Comedy Wildlife Awards have crowned this year's winner: a photo by Kevin Lohman of a squirrel leaping straight at an unsuspecting baby owl. One judge said the squirrel had clearly committed to a plan, and the owl's look of utter astonishment says it was never consulted. The whole panel laughed out loud at once.
+> source: Only Good News Daily, "Good News Thursday" (Dec 17)
+
+## Close | sting=close
+[ava] That's your Thursday one o'clock update. Andrew, what's next?
+[andrew] The Senate override vote, Micron earnings after the bell and whether this rally holds into the close.
+[ava] I'm Ava. This has been Gumshoe News Radio.
