@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Thursday Morning, Dec 17
+# description: The Thursday morning edition of Gumshoe News Radio for December 17, 2026: Palm Coast weather and the 7-day forecast; the House moves to override President Trump's veto of the Epstein files bill and Commerce Secretary Lutnick faces senators over Nvidia chips in China; the Philippine Senate removes Vice President Sara Duterte and Maduro presses an immunity claim in New York; futures jump as the chip rally extends, Lennar misses and Micron reports tonight; Samsung's 133 billion dollar Texas expansion and a record EU fine for TikTok; Google's Gemini Titanium security model and Anthropic's jobs study; an AI-assisted breach at the Justice Department plus PHP and Barracuda alerts; your X feed with a GPU water heater, Oreo's new logo and a microwave tip; Palm Coast's sewer plant vote and holiday lights; and an Idaho snowplow driver who cleared the way for a newborn. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Thursday, December seventeenth, and this is Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning Ava. The chip rally is rolling into a second day with Nasdaq futures up almost two percent, and Micron reports after the bell tonight.
+[ava] First, the forecast for Palm Coast, Florida, with your seven-day outlook.
+@weather
+> source: National Weather Service forecast for Palm Coast, FL (api.weather.gov), retrieved Dec 17 at airtime
+
+## US News | sting=us
+// Story 1: Epstein veto and override vote
+[ava] Story one. President Trump has vetoed the bill that would have forced his administration to release more Jeffrey Epstein records, and the House plans to vote on an override as soon as members come in this morning. The Senate could follow quickly. If both chambers clear the two-thirds bar it would be the first override of a Trump veto in his second term.
+[ava] In his veto message the president called the issue old news, said he has been fully exonerated and was never a subject of the Epstein investigation, and said the Justice Department has already released every document it can without violating victims' privacy. He also argued the bill would pull resources away from fighting crime. Supporters in both parties say the public still hasn't seen the full record, and the bill passed with wide bipartisan margins. AP reports the veto is unlikely to stand for long.
+// Story 2: Lutnick hearing on Nvidia chips
+[ava] Story two. Commerce Secretary Howard Lutnick testifies this morning before the Senate Banking Committee about how Nvidia's advanced AI chips ended up in China despite export controls. The anger is bipartisan. Republican John Kennedy said export controls are leaking like the Titanic, and Democrat Mark Warner questioned whether Commerce worked hand in glove with Nvidia and wondered aloud about criminal violations. Lutnick has been calling senators ahead of the hearing and has not been accused of wrongdoing.
+// Story 3: FISA extension
+[ava] Story three. The House approved a short-term extension of the Section seven-oh-two surveillance program, overcoming members in both parties who want stronger privacy protections first. Majority Leader John Thune calls renewal a priority but with only days left in this Congress it's not clear the Senate can pass it in time.
+> source: AP, "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override" (Dec 17); AP, "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia" (Dec 17); AP, "House approves short-term extension of divisive national security surveillance measure" (Dec 17)
+
+## International | sting=world
+// Story 4: Sara Duterte removed
+[ava] Story four. In the Philippines the Senate has convicted Vice President Sara Duterte of amassing unexplained wealth, removing her from office and banning her from public office for life. Fifteen senators voted to convict, more than the required threshold. Duterte has denied wrongdoing, and her lawyer called for calm. She had been seen as a front-runner to succeed President Ferdinand Marcos Junior before their alliance collapsed, and troops and riot police were put on alert after the vote.
+// Story 5: Maduro hearing; Gulf tankers
+[ava] Story five. In New York, former Venezuelan President Nicolas Maduro and his wife Cilia Flores are back in federal court today. Their lawyers will argue that sovereign immunity protects them from the drug trafficking and torture charges they face. Both have pleaded not guilty and have been jailed since they were captured in a raid on January third.
+[ava] And in the Gulf, Reuters reports drone strikes hit tankers near Iraq's Basra port, on top of Iran's claim of four burning vessels in the Strait of Hormuz. That's pushing oil higher again this morning.
+> source: AP, "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth" (Dec 17); AP, "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims" (Dec 17); Reuters via TipRanks, "Stock Market Today, Dec. 17" (Dec 17)
+
+## Markets | sting=markets
+// Story 6: Wednesday close and pre-market
+[andrew] Story six, markets. Wednesday ended a rough stretch. The S&P 500 rose one point two percent to six thousand nine hundred seventy-four. The Nasdaq gained one and a half percent to twenty-three thousand four hundred forty-eight, and the Dow added two hundred three points, four tenths of a percent, to forty-seven thousand nine hundred sixteen, snapping a five-day losing streak. Technology was up about three percent. AMD jumped more than nine percent, Nvidia rose three point four percent and Broadcom three percent. The VIX fell to just under twenty-four.
+[andrew] This morning the rally is building. As of five thirty Nasdaq 100 futures were up nearly one point eight percent, S&P futures about one point two percent and Dow futures half a percent. Nvidia is up about five percent before the bell after Bloomberg reported Anthropic is in talks to raise about seventeen billion dollars in financing to buy Nvidia chips. AMD and Intel are each up more than three percent. Two other drivers. China's account of the Trump-Xi dinner says the US is willing to export more chips to China, and Apple's eight and a half billion dollar deal with Micron.
+[andrew] Micron is up about three percent ahead of its results after the close. Analysts expect about thirty-eight dollars a share in earnings on about sixty-two billion dollars in revenue, so memory pricing and AI demand will set the tone for chips tomorrow.
+[andrew] On the downside, homebuilder Lennar missed badly. Adjusted earnings were seventy-nine cents a share versus about a dollar forty-four expected. Revenue fell eighteen percent to seven point six five billion and new orders dropped twenty percent. The stock fell about eight percent after hours. Office furniture maker MillerKnoll cut its outlook and fell eighteen percent. Accenture and General Mills report before the open.
+[andrew] At eight thirty we get weekly jobless claims, import prices and the Philadelphia Fed factory survey. Overseas it's a big day for central banks. The Bank of England and the European Central Bank are each expected to raise rates a quarter point today after Taiwan, and the Bank of Japan is expected to hike Friday to its highest rate in thirty-one years. Brent crude is up about one and a half percent to eighty-seven forty-five and US crude is near seventy-nine seventy on the tanker attacks.
+> source: Nexqual and OurNews, US market data for Dec 16 regular session (Dec 16); Reuters, "Wall St futures rise as chips extend rally; Micron results awaited" (Dec 17); TipRanks, "Stock Market Today, Dec. 17" (Dec 17); Mint, "Nasdaq futures jump 2% as AI rally lifts sentiment" (Dec 17); Lennar Q4 and fiscal 2026 results (Dec 16); Benzinga, "Accenture, Micron Technology And 3 Stocks To Watch Heading Into Thursday" (Dec 17); Reuters, "Morning Bid" (Dec 17)
+
+## Technology | sting=tech
+// Story 7: Samsung Texas; TikTok fine
+[andrew] Story seven. Samsung says it will expand its investment in Texas chipmaking to as much as one hundred thirty-three billion dollars, adding three more plants to make advanced two-nanometer chips and handle packaging. Reuters notes the announcement comes just ahead of South Korean President Lee Jae Myung's summit with President Trump on Friday, and both governments denied a report that Washington is seeking a stake in Samsung.
+[andrew] And in Brussels, European regulators fined TikTok a record one point nine billion euros, about two billion dollars, for addictive design features like infinite scroll and autoplay. The EU says TikTok failed to assess the serious risks to its users, especially minors. TikTok can appeal.
+> source: Reuters, "Samsung to expand Texas chip investment to $133 billion, add three more plants" (Dec 16); Samsung Semiconductor announcement (Dec 16); AP, "EU hits TikTok with record 1.9 billion euro fine for breaching its digital rules" (Dec 17)
+
+## Artificial Intelligence | sting=ai
+// Story 8: Gemini Titanium; Anthropic jobs study; Google school search
+[andrew] Story eight. Google introduced Gemini Titanium, a model built to find software vulnerabilities, write fixes and simulate attacks so defenders can test their protections. Google says its Chrome team found one hundred forty previously unknown flaws with it, and that in a test with Wiz it found a path to unauthorized cloud access in fifteen minutes. Those are Google's own reported results. Access is limited to vetted partners for now.
+[andrew] Anthropic published a jobs analysis that found no clear effect of AI exposure on overall unemployment or pay so far. Productivity in the most exposed industries is up more than twenty percent since late 2022 compared with about three percent elsewhere, though the researchers say AI can't explain that whole gap, and there are signs of fewer junior hires.
+[andrew] And after a one billion dollar FTC settlement over children's privacy, Google will let schools keep Search while turning off its AI features, with similar controls coming for parents. The FTC's order still needs a judge's approval.
+> source: The Neuron, "Everything That Happened in AI Today, Thursday, December 17" (Dec 17); Google, Gemini Titanium announcement (Dec 17); Anthropic economic research (Dec 17); The Hacker News (Dec 17)
+
+## Cybersecurity | sting=cyber
+// Story 9: DOJ breach; PHP; Barracuda
+[andrew] Story nine. The Justice Department confirms that hackers got into a legacy emergency notification system used to alert its personnel. Researchers at Gambit Security found the breach after the attackers accidentally exposed logs from an AI-powered penetration testing tool. Forbes reports data on federal law enforcement personnel may have been taken, including phone numbers and text messages. DOJ says the system was already being retired, it's now offline and there's no significant disruption. The attackers used the NemesIIS flaw in Microsoft's web server, which was patched December eighth but has been hit across dozens of government agencies.
+[andrew] Two patch alerts for today. PHP will push a critical security release this morning between nine and nine thirty Eastern for all supported versions. And attackers are exploiting a critical flaw in Barracuda's Email Security Gateway to get root access and erase logs. Barracuda customers should know that patching alone won't clean a device that's already compromised.
+> source: BleepingComputer, "US Justice Department confirms cyberattack amid AI hacking wave" (Dec 16); Forbes via BleepingComputer (Dec 16); The Hacker News on X, PHP security release and Barracuda ESG exploitation (Dec 17)
+
+## From Your X Feed | sting=x
+// Story 10: X feed
+[ava] Story ten, from your X feed. Trung Phan flagged a company called Superheat that will rent you a water heater with two gaming GPUs inside. You pay seven hundred ninety-nine dollars a month, the GPUs sell AI computing on a marketplace for up to six hundred a month, and the waste heat warms a fifty-gallon tank. There's a backup heater in case the AI demand dries up, so no cold showers.
+[ava] Interesting AF posted that Oreo is changing its logo in the US for the first time in about twenty-five years.
+[andrew] And The Appliance Guy has a microwave tip. With a turntable, set your food toward the edge, not dead center, so it travels through more of the heat. In a drawer or flat-floor microwave, put it right in the middle. Either way, stir halfway and let it sit a minute.
+> source: Harry's X feed, Dec 17 (@TrungTPhan, @interesting_aIl, @theapplianceg)
+
+## Local News & Events | sting=local
+// Story 11: Palm Coast council; holiday events
+[ava] Story eleven, around Palm Coast. The City Council has approved a one hundred sixty million dollar expansion of a sewer plant and hired a broker to sell twenty-three city-owned parcels in Town Center. Members also debated which projects to ask Tallahassee to fund next year, including Seminole Woods stormwater work and saltwater canal dredging.
+[ava] If you're out tonight, the Rotary Club's Fantasy Lights Festival in Central Park in Town Center is free and runs nightly from six thirty to nine through December thirtieth. And there's a European Winter Market today at European Village.
+> source: Flagler County Buzz, "Palm Coast Approves $160M Sewer Plant Over Lone Dissent, Hires Broker to Sell Town Center Land" (Dec 15); FlaglerLive, Starlight Parade and Fantasy Lights (Dec 9); Visit Flagler, European Winter Market (Dec 17)
+
+## Uplifting Story | sting=feel
+// Story 12: Idaho snowplow driver
+[ava] And finally, story twelve. Last month a baby girl named Amaya was born in Montpelier, Idaho, needing specialized care in Pocatello almost ninety miles away, in the middle of a snowstorm. The ambulance crew couldn't risk getting stuck. So Idaho transportation foreman Deloy Kunz, with all his crews already out, climbed into a snowplow himself and cleared a path for about fifty miles with the ambulance right behind him. Amaya spent eleven days in intensive care and is now home for her first Christmas. Kunz's take? Just part of the job.
+> source: The Guardian, "'Part of the job': US snowplow driver carves 50-mile path to help baby get emergency care" (Dec 16); Idaho Transportation Department via Cowboy State Daily (Dec 11)
+
+## Close | sting=close
+[ava] That's your Thursday morning edition. Andrew, what are you watching?
+[andrew] The Epstein override vote, Lutnick on Capitol Hill, and Micron after the bell.
+[ava] I'm Ava. This has been Gumshoe News Radio.
