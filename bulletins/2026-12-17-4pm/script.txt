@@ -1,0 +1,65 @@
+// Gumshoe script format: see README.md
+# title: Thursday 4 PM Update, Dec 17
+# description: The Thursday 4 PM update of Gumshoe News Radio for December 17, 2026: Palm Coast weather for the next 24 hours; the Senate overrides President Trump's Epstein files veto 98 to 1 and the bill becomes law; deadly Russian strikes in Ukraine and the EU's 22nd sanctions package; stocks close sharply higher with Nvidia and AMD up about 12 percent ahead of Micron earnings; Thinking Machines opens Inkling Interaction; Google's restricted Gemini Titanium cyber model; the State Department takes systems offline and Finland warns of Russian Signal hijacking; your X feed with Tesla FSD version 15, GTA six fishing buddies and an X app redesign; Flagler County's budget squeeze; and a Belgium-sized jaguar corridor in Brazil. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] It's four o'clock on Thursday, December seventeenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Hi Ava. The rally held all the way to the bell, and the Epstein files bill is now law.
+[ava] First, the Palm Coast forecast for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Palm Coast, FL (api.weather.gov), retrieved Dec 17 at airtime
+
+## US News | sting=us
+// Story 1: Epstein veto override becomes law
+[ava] Story one. The Epstein files bill is now law over President Trump's objections. This afternoon the Senate voted ninety-eight to one to override his veto, just hours after the House did the same four hundred fifteen to five. It's the first veto override of his second term. The only no vote in the Senate was Republican Tommy Tuberville of Alabama. Oklahoma's Kevin Hern first voted no and then switched to yes.
+[ava] The law lets Epstein victims and state attorneys general sue the federal government if they believe records were wrongly withheld or redacted, and lets members of Congress challenge documents the Justice Department won't release. The president still calls it patently unconstitutional and says it would harm victims and innocent witnesses by publicizing private information. He posted that he would veto it again and again if it's resubmitted, but he only gets one veto, so that path is closed. Even Speaker Mike Johnson, who voted to override, called it a terrible bill with bad intent behind it.
+> source: Forbes, "Epstein Files Bill Will Become Law As Senate Overrides Trump's Veto In 98-1 Vote" (Dec 17); WSJ, "GOP-Led Senate Joins House to Override Trump's Veto of Epstein Files Bill" (Dec 17); CBS News (Dec 17); TheBlaze on X quoting Speaker Johnson (Dec 17)
+
+## International | sting=world
+// Story 2: Ukraine strikes and EU sanctions
+[ava] Story two. Russian strikes killed at least eight people in Ukraine overnight and wounded more than seventy, mostly in the Zaporizhzhia and Kharkiv regions. A child was among the dead. Ukraine hit back with drones that set an industrial site on fire in Russia's Ryazan region. In Brussels, the European Union formally adopted its twenty-second sanctions package against Russia, adding one hundred fifteen people and entities and banning Russian athletes from sporting events on EU soil. President Zelenskyy was there asking for more air defense as winter blackouts continue.
+> source: Al Jazeera with AFP and Reuters, "Russian strikes kill 8 in Ukraine as EU responds with new sanctions" (Dec 17); The Guardian, "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels" (Dec 17); RFE/RL (Dec 17)
+
+## Markets | sting=markets
+// Story 3: Market close
+[andrew] Story three, the closing bell. It was a huge day. The S&P 500 jumped about three point two percent to around seventy-one ninety-seven, the Nasdaq Composite gained about four point one percent to around twenty-four thousand four hundred twenty, and the Dow rose about two point two percent to near forty-eight thousand nine hundred seventy-five. Small caps gained about two percent, and the VIX fear gauge fell about fifteen percent to around twenty.
+[andrew] Chips led. Nvidia closed up about twelve percent near one thirty-eight after Commerce Secretary Lutnick told senators he doesn't believe Jensen Huang put national security at risk. AMD rose almost twelve percent to about five hundred seven, helped by a new Deloitte partnership, and Broadcom gained about eight. The broader lift came from hopes of more chip sales to China. Beijing says President Trump told Xi Jinping at the G20 that the US was willing to export more chips, and Treasury Secretary Bessent said Nvidia's H200 is the most advanced chip the US will sell China for now but that limit will rise. Keep in mind the semiconductor ETF had fallen about twenty-eight percent over the prior six months, so part of this is a snapback.
+[andrew] Micron rose about seven percent ahead of its earnings, which are out after the bell. The company guided to about sixty-one and a half billion dollars in quarterly revenue, and analysts expect around sixty-one point eight billion. Elsewhere, oil rose more than three percent to about eighty dollars and fifty cents, gold gained about two percent to around thirty-seven twenty, bitcoin is up almost five percent near forty-six thousand, and the ten-year Treasury yield ticked up to about four point nine seven percent. President Trump also said he's disappointed so far with Fed Chair Kevin Warsh and argued that rate cuts could help pay down the debt, which is pressure on the Fed a week after its rate hike.
+> source: Yahoo Finance closing data (Dec 17, 4:00 PM ET); Reuters, "Nvidia shares jump as Lutnick defends China chip controls" (Dec 17); AP, "Xi says Trump told him US could export more computing chips to China" (Dec 16); Reuters on Bessent and H200 limits (Dec 17); StockStory and Benzinga on AMD (Dec 17); Benzinga Micron earnings preview (Dec 10); Reuters, "Trump 'disappointed so far' with Fed's Warsh" (Dec 17)
+
+## Technology | sting=tech
+// Story 4: Thinking Machines Inkling Interaction
+[andrew] Story four. Mira Murati's Thinking Machines Lab has opened up Inkling Interaction, a real-time model that listens, watches and talks at the same time. The idea is that it follows what you're saying and seeing on screen, decides when to jump in and when to stay quiet, and spins off side tasks like searching or building while it keeps talking with you. There's a public playground now, with a developer waitlist for the API. On your X feed, Kimmonismus noted that Google's Gemini four Live held the top spot on speech-to-speech rankings for literally one day before this knocked it off. That's his read of a leaderboard, so take the ranking as a snapshot.
+> source: Thinking Machines Lab, "Introducing Inkling Interaction" (Dec 17); @kimmonismus on X (Dec 17)
+
+## Artificial Intelligence | sting=ai
+// Story 5: Gemini Titanium
+[andrew] Story five. Google DeepMind unveiled Gemini Titanium, an AI model built specifically for cyber defense, and you can't use it. Google is keeping it restricted to a new vetted tier of approved critical infrastructure operators, allied governments and authorized security researchers. Google says Titanium helped its Chrome team find five times more verified vulnerabilities than competing models, and that testers given two days with it reported more than one hundred previously unknown flaws across the internet, all going through responsible disclosure. Those are Google's own numbers. The bigger point is that the same skill that finds bugs can exploit them, which is why the labs are now gating their best cyber models.
+> source: Google blog, "Advancing frontier cyber defense with Gemini Titanium" (Dec 16); ZDNET (Dec 16)
+
+## Cybersecurity | sting=cyber
+// Story 6: State Department, Missouri, Finland Signal
+[andrew] Story six. The hacking wave against government agencies has reached the State Department. Reuters saw an internal memo saying State took some systems offline after a potential security incident and its response team is investigating. It's not yet confirmed as a hack, and the cause and impact are unknown, but it comes as roughly eighty government bodies, including NASA, the Energy Department and now the Justice Department, deal with break-ins tied to a Microsoft web server flaw disclosed December ninth. Missouri Governor Mike Kehoe has declared a state of emergency over AI-driven attacks, though the state says its systems haven't been breached.
+[andrew] Separately, Finland's intelligence service says Russian spies tried to hijack Signal accounts of government foreign and security policy staff and defense executives. The trick is posing as Signal support or a contact to get your recovery key or a login code. Signal never asks for those, so if anyone does, it's a scam.
+> source: Reuters, "US State Dept takes systems offline after 'potential security incident,' internal memo shows" (Dec 17); Missouri Governor's office, Executive Order 26-23 (Dec 15); Reuters and Meduza on Finland's SUPO warning (Dec 17)
+
+## From Your X Feed | sting=x
+// Story 7: X feed
+[ava] Story seven, from your X feed. Rhensing has been posting from the road about Tesla's Full Self-Driving version fifteen. He says it pulled over for a police car coming up behind him that he hadn't seen or heard, then did it again when the car ahead pulled over, a few seconds before a cruiser came racing the other way. He also says it left a stop-and-go highway on its own for back roads to save seven minutes. That's one driver's experience, but it's a fun read for a Model Y owner.
+[ava] The Pictures Folder account shared that Bobby Moynihan, who plays the fisherman Cal Hampton in GTA six, says every man he knows has called to check on him, because they've spent the last fifty hours fishing with him in the game. And Benji Taylor says he's building a much improved Edit Profile screen for the X iPhone app. In other news, Mark Zuckerberg and Priscilla Chan welcomed their fourth child and first son, Leo.
+> source: Harry's X feed, Dec 17 (@rhensing, @PicturesFoIder, @benjitaylor); People, "Mark Zuckerberg Welcomes His Fourth Baby, and First Boy" (Dec 17)
+
+## Local News & Events | sting=local
+// Story 8: Flagler budget
+[ava] Story eight, around Palm Coast. Flagler County is bracing for a lean year. With less property tax revenue coming, officials project about a thirty-three million dollar shortfall, and FlaglerLive reports county staff have floated cuts of around twenty-one percent across the board, including the sheriff's budget. Commissioners agreed to form a citizens budget committee to help decide what to keep, but stopped short of spelling out its membership, duties or timeline. For you, that could mean thinner county services next year if the cuts go through.
+> source: Daytona Beach News-Journal, "With a projected $33M loss, Flagler plans citizen budget committee" (Dec 17); FlaglerLive (Dec 11); Ormond Beach Observer (Dec 15)
+
+## Uplifting Story | sting=feel
+// Story 9: Jaguar corridor
+[ava] And finally, story nine. Brazil's Mato Grosso state has created a new Jaguar Wildlife Refuge in the Pantanal, the world's largest wetland. It's only about one hundred ten thousand acres, but it's the missing link between two existing parks, and together with a reserve across the border in Bolivia it completes a protected corridor larger than Belgium. About a thousand jaguars live there and can now roam the whole stretch. Ranchers can keep grazing cattle on open range instead of clearing land, which conservation group Panthera says has helped preserve most of the Pantanal's native vegetation.
+> source: Good News Network, "Key 'Missing Link' Now Connects Belgium-Sized Area of Jaguar Habitat" (Dec 17); Panthera (Dec 10)
+
+## Close | sting=close
+[ava] That's your Thursday four o'clock update. Andrew, what's next?
+[andrew] Micron's numbers tonight, whether the chip rally holds tomorrow, and fallout from the government hacking wave.
+[ava] I'm Ava. This has been Gumshoe News Radio.
