@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Thursday 10 AM Update, Dec 17
+# description: The Thursday 10 AM update of Gumshoe News Radio for December 17, 2026: Palm Coast weather for the next 24 hours; the House votes this morning on overriding President Trump's Epstein files veto while Commerce Secretary Lutnick tells senators he expects indictments soon in the Nvidia chip case; Russian strikes kill eight in Ukraine as the EU adopts new sanctions; stocks jump at the open led by Nvidia, jobless claims hit a 57-year low, the Bank of England holds and the ECB hikes; Faraday Future quits cars and OpenAI says fewer sites block its agents; four states including New Hampshire sue AI companies and a Codex-built crypto math paper; attackers hit a max-severity SAP flaw; your X feed with OpenAI's rumored speaker, a tiny electric Jimny and Villeneuve on Bond; Flagler mosquito spraying and Starlight Parade winners; and a teen who used her brand-new CPR training. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] It's ten o'clock on Thursday, December seventeenth, and this is the Gumshoe News Radio update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Hi Ava. Stocks opened sharply higher with Nvidia up about eight percent, and the jobless numbers were the best in more than half a century.
+[ava] First, the Palm Coast forecast for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Palm Coast, FL (api.weather.gov), retrieved Dec 17 at airtime
+
+## US News | sting=us
+// Story 1: Epstein override vote update
+[ava] Story one. The House is set to begin voting at ten fifteen this morning on overriding President Trump's veto of the second Epstein files bill. The measure would let victims, members of Congress and states sue the Justice Department over Epstein records they believe were wrongly withheld or redacted. The Justice Department says it has complied with the earlier law and held back material only to protect victims' identities and legal privilege.
+[ava] In his veto letter the president said the bill would undo work protecting survivors and would punish witnesses who helped law enforcement, and he vowed to veto it again and again if it comes back. Critics in both parties disagree. Republican Brian Fitzpatrick called the veto disgusting and predicted a quick override, and Senate Democratic leader Chuck Schumer called it one of the most pathetic vetoes of all time. An override needs two-thirds of both chambers, and it's not yet clear when the Senate would take it up.
+// Story 2: Lutnick hearing
+[ava] Story two. Commerce Secretary Howard Lutnick is in front of the Senate Banking Committee right now over how Nvidia's advanced chips reached China. He told senators he expects Alice Huang, the businesswoman at the center of the Megaspeed case, and her associate Kang Wei to be indicted very soon. He pushed back on claims he's been soft on Nvidia, saying Jensen Huang once texted him complaining that forty billion dollars of sales were gone because of Commerce licenses, and he agreed to hand the committee all his communications with Huang.
+[ava] The committee's top Democrat Elizabeth Warren accused him of going all in to boost Nvidia. Chairman Tim Scott told Lutnick this was his chance to tell his side of the story. Lutnick's argument is that Megaspeed was already on a private red-flag list restricting sales, while critics say his department was slow to formally blacklist it.
+> source: BBC, "Congress to vote on overriding Trump after he vetoes new Epstein bill" (Dec 17); Reuters, "Congress races to override Epstein veto in unusual rebuke to Trump" (Dec 17); CBS News live updates, Lutnick Senate hearing (Dec 17); Washington Post live updates (Dec 17)
+
+## International | sting=world
+// Story 3: Ukraine strikes; EU sanctions
+[ava] Story three. Russian attacks killed at least eight people and injured more than seventy in Ukraine's Kharkiv and Zaporizhzhia regions over the past day, according to local officials. A child was among four killed in the Zaporizhzhia region. Russia's defense ministry says it struck two bridges over the Dnipro River that it claims were used to supply Ukrainian troops. The attacks continue even as US envoys hailed this week's big prisoner swap in Belarus as a sign of progress.
+[ava] The European Union adopted its twenty-second sanctions package against Russia today. It bars Russian professional athletes from representing Russia on EU soil, targets crypto platforms and Kyrgyzstan for helping evade sanctions, and imposes a visa ban on Russian soldiers and veterans. EU countries also agreed to extend the broad economic sanctions for three years instead of renewing them every six months. Separately the Kremlin accused European countries of waging a hybrid war, after a Telegraph report that several northern European states formed a cyber unit to hit Russian infrastructure. That report has not been confirmed by the governments involved.
+> source: Al Jazeera with AFP and Reuters, "Russian strikes kill 8 in Ukraine as EU responds with new sanctions" (Dec 17); Reuters, "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv" (Dec 17)
+
+## Markets | sting=markets
+// Story 4: Open, data, central banks
+[andrew] Story four, markets. The chip rally is in full swing. Shortly after the open the S&P 500 was up about one and a half percent near seven thousand seventy-nine, the Nasdaq up about two point one percent and the Dow up nearly three hundred seventy-five points, almost eight tenths of a percent. Technology is the strongest sector, up nearly three percent. Nvidia is up about eight percent on heavy volume, Wolfspeed is up more than twenty-five percent, and MillerKnoll is down almost twenty percent after cutting its outlook. The VIX is down to about twenty-two.
+[andrew] The economic news helped. Initial jobless claims fell to one hundred eighty-one thousand last week, well under the one hundred ninety-five thousand expected. The four-week average dropped to one hundred eighty-seven thousand, the lowest since June of nineteen sixty-nine. The Philadelphia Fed's factory index was much weaker than forecast, though, at two point three.
+[andrew] Rates and commodities are moving too. The ten-year Treasury yield is up about six basis points to four point nine five percent. US crude is up more than three percent to about eighty dollars and forty cents on the Gulf tanker attacks, and gold is up more than one percent to about three thousand six hundred eighty-eight.
+[andrew] Overseas, a split on central banks. The Bank of England surprised the City and held its rate at four percent on a five to four vote, with Governor Andrew Bailey casting the deciding vote. Markets had priced roughly an eighty percent chance of a hike, and the Bank says a February increase is still possible. The European Central Bank did raise rates a quarter point, its third hike this year, citing a persistent energy shock. Its staff now see eurozone inflation averaging three point one percent this year and next. Micron and Nike report after the close.
+> source: MetaCap market data as of 9:39 AM ET (Dec 17); US Department of Labor weekly claims report (Dec 17); StockAnalysis, "US jobless claims fall from 195,000 to 181,000" (Dec 17); Wall St Engine on X, Philadelphia Fed index (Dec 17); The Guardian, "Bank of England leaves interest rates on hold at 4%" (Dec 17); ECB monetary policy decisions (Dec 17); Financial Times, "ECB raises interest rates a quarter point to 2.75%" (Dec 17)
+
+## Technology | sting=tech
+// Story 5: Faraday Future; OpenAI agents
+[andrew] Story five. Faraday Future is getting out of the car business. After twelve years and close to four billion dollars, the EV startup that built the FF ninety-one is putting its auto business up for sale and says it will focus on AI and robotics. It built only a tiny number of cars, and there's no buyer yet, which leaves FF ninety-one owners wondering about support.
+[andrew] And OpenAI says the share of top websites blocking its ChatGPT agents fell by more than half over a few weeks in November, though it didn't give the actual rates. Amazon, eBay and United Airlines still bar outside agents. OpenAI says it's working on ways to prove an agent is acting for a real person and is talking with Shopify about checkout approvals.
+> source: Electrek, "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business" (Dec 14); Carscoops (Dec 15); The Neuron, "Everything That Happened in AI Today, Thursday, December 17" (Dec 17)
+
+## Artificial Intelligence | sting=ai
+// Story 6: State AI lawsuit; Codex crypto paper
+[andrew] Story six, with a New Hampshire angle. Attorneys general from New Hampshire, Kentucky, New Mexico and Rhode Island have filed a joint federal complaint against Anthropic, Alphabet, Meta, OpenAI and SpaceX plus Chinese firms including DeepSeek and Alibaba. They call the most advanced AI ultrahazardous and want a court to require independent oversight and to pause training and release of high-risk models until they're verified safe. Anthropic said it agrees AI needs strong government oversight but disagrees with the lawsuit's claims.
+[andrew] And a math paper written largely by OpenAI's Codex is getting attention in crypto circles. A Tsinghua University researcher used it to propose a new classical method, no quantum computer needed, for the problem that protects Bitcoin and Ethereum signatures. Cryptographers say it's a real theoretical step but not a practical break. Existing attacks are still faster against Bitcoin's key size, and the project page itself notes no part has been both checked and understood by a human.
+> source: BBC, "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI" (Dec 17); The Block, "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical" (Dec 16); Unchained (Dec 16)
+
+## Cybersecurity | sting=cyber
+// Story 7: SAP NetWeaver; burned-out CISOs
+[andrew] Story seven. Attackers are now exploiting a maximum-severity flaw in SAP NetWeaver's SAML single sign-on that lets them log in as built-in privileged accounts without a password. SAP patched it in November, and Onapsis says automated attacks with purpose-built tools began about a month later. CISA added it to its exploited list and gave federal agencies until Saturday to fix it. If you run NetWeaver with SAML, patch now and keep those endpoints off the internet.
+[andrew] And a TechCrunch piece by Zack Whittaker captures the mood. Nearly a dozen security chiefs described themselves as exhausted, overwhelmed and freaked out by the volume of AI-assisted attacks this year, and several expect next year to be worse.
+> source: BleepingComputer, "Hackers now exploit max-severity SAP NetWeaver flaw in attacks" (Dec 17); SecurityWeek (Dec 16); TechCrunch, "Cybersecurity leaders are not alright" (Dec 17)
+
+## From Your X Feed | sting=x
+// Story 8: X feed
+[ava] Story eight, from your X feed. Kimmonismus passed along a report from The Information that OpenAI's first hardware device is a donut-shaped battery-powered AI speaker with no screen, priced above three hundred dollars, that can see and hear its surroundings. The launch has reportedly slipped to March or April at the earliest. OpenAI hasn't confirmed the details.
+[andrew] Autoblog found Suzuki's tiniest Jimny yet. It's a drivable remote-controlled miniature built on Suzuki's electric cart platform, with a working hood and a top speed of three point seven miles an hour. It's cruising around a Suzuki pop-up shop in Tokyo through Monday.
+[ava] And Variety has director Denis Villeneuve on Robert Pattinson as James Bond. He says this Bond will be more of a rock and roll star, magnetic with an inner darkness but a hint of humor in his eyes.
+> source: Harry's X feed, Dec 17 (@kimmonismus, @therealautoblog, @Variety)
+
+## Local News & Events | sting=local
+// Story 9: Flagler mosquito spraying; Starlight Parade
+[ava] Story nine, around Palm Coast. If you hear low-flying planes tonight, that's mosquito control. Flagler County says aerial spraying is likely to start this evening, from dusk to dawn, and continue each night through at least Saturday because mosquito numbers surged after last month's heavy rain. It's focused mostly on areas outside the East Flagler Mosquito Control District.
+[ava] And the Starlight Parade is back after last year's weather cancellation. Wadsworth Elementary won Best of Parade, Animal Emergency Hospital Palm Coast took Best Float and Rymfire Elementary won for school pride. The full replay is on the City of Palm Coast YouTube channel.
+> source: Flagler County, "Aerial Mosquito Control Treatments to begin Thursday (December 17)" (Dec 16); FlaglerLive, "Wadsworth Elementary Takes Top Honors as Starlight Parade Returns to Palm Coast's Central Park" (Dec 16)
+
+## Uplifting Story | sting=feel
+// Story 10: Teen CPR
+[ava] And finally, story ten. Just two days after sixteen-year-old Ariana Leonardis finished a CPR class, she was walking with friends in her New Jersey neighborhood when they came upon a frantic family whose three-week-old baby wasn't breathing. While someone called nine one one, Ariana started CPR and brought the baby back. Her lessons from it? Pay attention in class, and if you see something, do something.
+> source: Only Good News Daily, "Good News Thursday" (Dec 17)
+
+## Close | sting=close
+[ava] That's your Thursday ten o'clock update. Andrew, what's next?
+[andrew] The Epstein override vote, more from Lutnick, and Micron after the bell.
+[ava] I'm Ava. This has been Gumshoe News Radio.
