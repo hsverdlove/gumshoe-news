@@ -1,0 +1,72 @@
+// Gumshoe script format: see README.md
+# title: Friday 1 PM Update, Dec 18
+# description: The Friday 1 PM update of Gumshoe News Radio for December 18, 2026: Juno Beach weather for the next 24 hours; emotional victim impact statements are underway at Luigi Mangione's federal sentencing in Manhattan, DC Attorney General Brian Schwalb sues to halt a New Year's Eve vote on Trump's Washington park projects, and House Democrats immediately test the newly overridden Epstein files law as DOJ weighs a challenge; Valeriy Zaluzhny submits his resignation as Ukraine's ambassador to the UK, Romania searches for a missing tanker captain after a suspected Black Sea drone strike, and the Bank of Japan hikes rates to a 31-year high; Wall Street stages a sharp midday rally into a 7.6 trillion dollar triple witching expiration as BlackBerry, CrowdStrike, and cruise lines jump while Micron and Nike lag; Google teams with Intel, Nvidia, and Apple to speed up local Gemma 4 AI on PCs and Macs; Google releases an offline biomedical AI model while Perplexity debuts its open-weight Hydra 1 Flash research model; Mitel confirms eight actively exploited flaws in MiCollab and MiVoice and Deloitte discloses a payroll breach affecting nearly 390,000 people; your X feed with Grok Bot on CarPlay, canceled Dune Part Three screenings in China, and a wild 2001 flight flashback; Jupiter and Palm Beach County weekend events including the Full Moon Bike Ride and Holiday Hootenanny; and a New Jersey teen saves a newborn two days after CPR class alongside the Nikon Comedy Wildlife Awards winner. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] It's one o'clock on Friday, December eighteenth, and this is the Gumshoe News Radio midday update. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Hi Ava. Big turnaround on Wall Street since this morning. All three major stock indexes have swung sharply higher into a massive triple witching expiration, even as Micron and Nike stay under pressure.
+[ava] First, the Juno Beach forecast for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 18 at airtime
+
+## US News | sting=us
+// Story 1: Luigi Mangione federal sentencing hearing live update
+[ava] Story one. Emotional victim impact statements are underway in Manhattan federal court this hour at the sentencing hearing for Luigi Mangione, who pleaded guilty to federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson. Thompson's widow addressed the court, and his brother Mark Thompson said Mangione targeted Brian simply because he was a CEO, calling him a narcissistic spoiled kid who is not a victim of a flawed healthcare system and urging the judge to ensure he never spends another day free. Federal prosecutors want a life sentence, while Mangione's defense asked for no more than twenty-five years after he apologized in a letter saying he is not a hero. The judge has yet to announce the final sentence.
+// Story 2: DC sues to halt New Year's Eve vote on Trump construction projects
+[ava] Story two. District of Columbia Attorney General Brian Schwalb has sued to block the National Capital Planning Commission from holding a December thirty-first vote to fast-track three of President Donald Trump's proposed Washington construction projects. The suit covers the East Potomac Park renovation, a blueprint for two hundred fifty acres across the Tidal Basin and West Potomac Park, and a planned promenade linking the Lincoln Memorial to the Potomac River. Schwalb is seeking a temporary restraining order, arguing federal law requires a multistep public review, while supporters say the upgrades are overdue for heavily visited federal parklands.
+// Story 3: New Epstein files law immediately tests DOJ
+[ava] Story three. The newly enacted Jeffrey Epstein files transparency law is already testing the Justice Department after Congress overrode President Trump's veto on Thursday. Incoming House Oversight Committee chair Representative Robert Garcia immediately invoked the law to demand a large tranche of investigative records from the DOJ, under provisions that allow lawmakers and Epstein victims to sue for release. Attorney General Todd Blanche has threatened a legal challenge, backing the White House argument that the measure is unconstitutional.
+> source: CNN; AP News; Washington Examiner; Politico; Reuters, Dec 18, 2026
+
+## International | sting=world
+// Story 4: Valeriy Zaluzhny submits resignation as Ukraine's ambassador to the UK
+[ava] Story four. Breaking news from Kyiv and London: Valeriy Zaluzhny, Ukraine's former armed forces commander-in-chief, has submitted his resignation as ambassador to the United Kingdom. His media adviser Oksana Torop confirmed the request today, with President Volodymyr Zelenskyy to make the final decision. Zaluzhny has served in London since July 2024 after being replaced as military chief and has not yet explained his reasons, though his move is already fueling speculation in Kyiv about his political future.
+// Story 5: Tanker fire and missing captain in Romanian waters after suspected drone strike
+[ava] Story five. Romanian rescue crews are searching for the missing captain of the Panamanian-flagged chemical and oil products tanker Oris Sofi, which caught fire after a suspected drone strike six nautical miles south of Sulina in Romanian territorial waters while bound for the Ukrainian Danube port of Izmail. Thirteen of the fourteen multinational crew members were rescued. Romania's Defense Ministry also scrambled Turkish and Romanian F-16s on air-policing duty after radar contacts appeared near Romanian waters and Snake Island. Similar Black Sea strikes have been widely blamed on Russia, though regional officials say investigations continue.
+// Story 6: Bank of Japan raises interest rate to 31-year high
+[ava] Story six. The Bank of Japan raised its benchmark interest rate today to one and a half percent, its third hike of 2026 and the highest level since 1995. Governor Kazuo Ueda signaled further increases remain possible as policymakers fight inflation and support the yen, contrasting with the European Central Bank holding steady and widening the split among major central banks heading into 2027.
+> source: UNIAN; The Sofia Globe; Reuters; Bloomberg, Dec 18, 2026
+
+## Markets | sting=markets
+// Story 7: Wall Street midday surge on triple witching day
+[andrew] Story seven. What a reversal on Wall Street. After opening lower on a chip pullback, US stocks are staging a broad midday rally into a massive seven point six trillion dollar triple witching expiration of stock options, index options, and futures. Around midday Eastern, the Dow Jones Industrial Average is up roughly one point six percent near forty-nine thousand seven hundred forty, the SNP 500 is up about one point four percent near seven thousand two hundred ninety-five, and the Nasdaq Composite has gained roughly one point three percent near twenty-four thousand seven hundred forty. Every major sector in the SNP 500 is higher, led by energy and consumer cyclicals.
+// Story 8: Notable movers and cross-assets
+[andrew] Story eight. Individual earnings are driving big swings. Micron is still down roughly eight percent after cautious memory demand guidance overshadowed its quarterly beat, and Nike is sliding about four percent after reporting an eleven percent drop in second-quarter revenue. On the upside, BlackBerry is soaring nearly fourteen percent on record QNX automotive software sales, CrowdStrike is up roughly seven to eight percent as investors look to cybersecurity for steadier AI growth, and strong Carnival earnings lifted Carnival, Royal Caribbean, and Norwegian Cruise Line more than six percent each. In cross-assets, the ten-year Treasury yield eased two basis points to four point nine eight percent, gold slipped seven-tenths of a percent to about three thousand six hundred fifty-seven dollars an ounce, WTI crude oil is near eighty-one dollars and fifty cents a barrel, and Bitcoin is trading around forty-five thousand dollars after briefly dipping below forty-four thousand.
+> source: The Motley Fool; Bloomberg; CoinDesk; Fuel Data Portal, Dec 18, 2026
+
+## Technology | sting=tech
+// Story 9: Google teams with Intel, Nvidia, and Apple on local PC AI
+[andrew] Story nine. Google has partnered with Intel, Nvidia, and Apple to speed up local AI models on personal computers through new hardware backends in LiteRT, its updated runtime formerly known as TensorFlow Lite. Supporting Gemma 4 models across Windows, macOS, and Linux, benchmarks showed an Intel Core Ultra Series 3 neural processor decoding thirty percent faster at half the energy of its integrated GPU, an Nvidia RTX 5080 processing prompts up to one point six times faster than a standard baseline, and an Apple M4 Pro Neural Engine using more than thirteen times less energy than the default GPU path, aimed at offline coding, lower cloud bills, and keeping user data local.
+> source: Dataconomy; Google, Dec 18, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 10: Google offline medical AI and Perplexity Hydra 1 Flash
+[andrew] Story ten. Two open-model releases are pushing AI into specialized workflows. Google unveiled EmbeddingGemma for Biomedicine, a compact Gemma 4 model unifying medical images, clinical text, and single-cell gene-expression data so hospitals can search radiology reports and mammograms offline on their own servers without sending patient records to the cloud. Meanwhile, Perplexity released Hydra 1 Flash, a three hundred twenty-one billion parameter open-weight mixture-of-experts model for multi-agent web research with a one-million-token context window, highlighting third-party legal research benchmarks around nine cents per task, though local hosting still requires multi-GPU servers.
+> source: The Outpost; MarkTechPost; The Neuron, Dec 18, 2026
+
+## Cybersecurity | sting=cyber
+// Story 11: Mitel confirms eight actively exploited flaws
+[andrew] Story eleven. Enterprise communications vendor Mitel updated its advisory to confirm attackers are actively exploiting eight of fifteen vulnerabilities across its MiCollab and MiVoice Business Solution Virtual Instance platforms, including command injection, hard-coded credentials, SQL injection, privilege escalation, and arbitrary file upload flaws. One conferencing command-injection bug, CVE-2026-146888, can be reached remotely without authentication if an attacker knows an active conference ID. Mitel urges administrators to patch immediately to MiCollab 10.3 HF1 or MiVB SVI release 2.1.0.9-6.
+// Story 12: Deloitte discloses payroll breach affecting nearly 390,000 people
+[andrew] Story twelve. Accounting giant Deloitte disclosed in a Texas Attorney General filing that a September breach of its US payroll systems exposed data on three hundred eighty-nine thousand four hundred fifty people, including names, Social Security numbers, dates of birth, pay details, bank routing numbers, and some corporate card numbers without security codes. Deloitte managing director Jonathan Gandal told BleepingComputer the intrusion was confined to internal US payroll records and no clients or client systems were affected.
+> source: Mitel Advisory MISA-2026-0015; Abijita; BleepingComputer; The Next Web, Dec 18, 2026
+
+## From Your X Feed | sting=x
+// Story 13: X home timeline highlights
+[ava] Story thirteen. From your X feed today. Brian Roemmele posted that Grok Bot has rolled out in Apple CarPlay for hands-free voice use on the road, and noted he has now curated nearly fourteen thousand Grok Bots on his directory with over ten thousand daily visitors. Lauren, posting as poteto, echoed the multi-device rollout across desktop, phones, Apple Watch, Tesla, and CarPlay. Variety reported that advance screenings of Dune Part Three in China this weekend were canceled without an official explanation amid online buzz over costume design remarks. And from twenty-five years ago today, 2001 Live noted a Continental Airlines flight from Anchorage to Seattle turned back to Alaska after a passenger threw a beer can at a flight attendant and bit the pilot on the arm.
+> source: X home timeline (@BrianRoemmele, @poteto, @Variety, @25YearsAgoLive), Dec 18, 2026
+
+## Local News & Events | sting=local
+// Story 14: Jupiter and Palm Beach County weekend events
+[ava] Story fourteen. Around Juno Beach and northern Palm Beach County for your weekend. Tonight at six-thirty, Riverbend Park in Jupiter hosts a naturalist-led Full Moon Bike Ride for ten dollars with reservations required and your own bike. Also tonight at seven, the free Lake Osborne Holiday Boat Parade kicks off in Lantana with fifty to sixty decorated boats and fireworks. Tomorrow, Saturday December nineteenth, Busch Wildlife Sanctuary in Jupiter holds its inaugural Holiday Hootenanny from five to eight PM with live music, food trucks, cider donuts, and wildlife encounters for fifteen dollars with registration. Outdoor lovers can also catch Saturday's ten AM guided Kayak Cruise at Grassy Waters Preserve in West Palm Beach or the MacBeach Sunset Kayak Tour at MacArthur Beach State Park in North Palm Beach.
+> source: Palm Beach Post, Dec 17, 2026
+
+## Uplifting Story | sting=feel
+// Story 15: Teen saves newborn after CPR class and Nikon Comedy Wildlife winner
+[ava] Story fifteen. Two bright spots to wrap up. In New Jersey, sixteen-year-old Ariana Leonardis used her training just two days after finishing a CPR class, performing CPR to resuscitate a three-week-old baby who had stopped breathing in her neighborhood, later saying it taught her to pay attention in class and act when someone needs help. And photographer Kevin Lohman won the 2026 Nikon Comedy Wildlife Awards for a shot titled Are You Kidding Me, capturing a squirrel leaping straight toward an astonished young owl.
+> source: Only Good News Daily; Nikon Comedy Wildlife Awards, Dec 17, 2026
+
+## Close | sting=close
+[ava] That is your Friday one PM Gumshoe News Radio update.
+[andrew] Have a great Friday afternoon, Harry, and we will be back later today with the market close and any breaking news.
+[ava] Take care, and stay tuned.
