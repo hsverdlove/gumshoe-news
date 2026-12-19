@@ -1,0 +1,68 @@
+// Gumshoe script format: see README.md
+# title: Saturday Morning, Dec 19
+# description: The Saturday morning edition of Gumshoe News Radio for December 19, 2026: Juno Beach weather with the full seven-day forecast; Luigi Mangione is sentenced to 35 years in federal prison, President Trump weighs removing Fed Governor Lisa Cook, and Transportation Secretary Sean Duffy announces new oversight after November's aviation telecom outage; former Ukrainian commander Valeriy Zaluzhnyi resigns as ambassador to Britain, the US moves to advance nearly 7 billion dollars in arms to Israel, and a deadly landslide strikes Peru; the US Commerce Department adds 47 entities to its export blacklist over chip risks; Google, OpenAI, and Meta drop new models in a Foundation Friday surge while Character.ai's consumer platform sells in bankruptcy; Quest Diagnostics discloses a breach affecting 2.45 million patients as CISA adds ten exploited flaws and FreshBooks remains offline; your X feed with SpaceX's Amazon Leo launch, an AI-assisted historical archives claim, and Marques Brownlee's Cybercab bet; DuBois Park reopens for swimming, Juno Beach's Monday council meeting, and Saturday events from Loggerhead Marinelife Center to Legends on the Lawn; and Colombia's "Miracle on the Orinoco" crocodile reintroduction. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Saturday, December nineteenth, and this is Gumshoe News Radio. I'm Ava, joined by Andrew at the business and tech desk.
+[andrew] Morning Ava. Even with Wall Street closed for the weekend, tech and cyber stayed busy overnight, from a triple AI model release by Google, OpenAI, and Meta to a major patient data breach at Quest Diagnostics.
+[ava] We'll get to all of that shortly. First, here is your Juno Beach, Florida forecast, including the full seven-day outlook.
+@weather
+> source: National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 19 at airtime
+
+## US News | sting=us
+// Story 1: Luigi Mangione sentenced to 35 years
+[ava] Story one. Luigi Mangione has been sentenced to thirty-five years in federal prison in New York for the stalking and fatal shooting of UnitedHealthcare CEO Brian Thompson. Federal prosecutors had urged the judge to impose a life sentence, and the judge described the killing as an ideological assassination meant to send a message about the healthcare system. In a halting statement to the court, Mangione apologized and said he believed the US healthcare system needed to change, but that violence was not justified.
+// Story 2: Trump and Federal Reserve Governor Lisa Cook
+[ava] Story two. President Donald Trump is again saying he wants to remove Federal Reserve Governor Lisa Cook. Reuters reports that a top White House economic aide, Kevin Hassett, is preparing a report with a recommendation on whether Trump should fire her, and the president is expected to receive it soon. Critics and legal analysts have warned that removing a sitting Fed governor could test the central bank's statutory independence, while administration allies argue the president should have broader authority over senior economic officials.
+// Story 3: Aviation telecom outage oversight
+[ava] Story three. Transportation Secretary Sean Duffy says the federal government is making significant oversight changes following last month's aviation telecom outage. The November thirteenth disruption triggered a nearly five-hour nationwide ground stop that canceled more than eighteen thousand flights and affected roughly one and a half million passengers. Duffy said regulators are tightening scrutiny of critical communications infrastructure so a single telecom failure cannot snarl air travel across the country again.
+> source: Reuters (reuters.com), Bloomberg, BBC News, Dec 18-19, 2026
+
+## International | sting=world
+// Story 4: Valeriy Zaluzhnyi resigns as Ukraine's ambassador to Britain
+[ava] Story four. Former Ukrainian top military commander Valeriy Zaluzhnyi has resigned unexpectedly as Ukraine's ambassador to Britain, according to a senior Ukrainian official cited by Reuters. Zaluzhnyi was dismissed as armed forces chief earlier in the war after policy differences with President Volodymyr Zelenskyy, and he is widely viewed as Zelenskyy's strongest potential political rival. His sudden exit from London is fueling fresh speculation in Kyiv about Ukraine's wartime politics as Russian winter attacks continue.
+// Story 5: US moves to advance nearly $7 billion in arms to Israel
+[ava] Story five. The Trump administration is moving forward with a package of nearly seven billion dollars in offensive weapons for Israel, according to State Department documents reported by the New York Times and Reuters. Administration officials have defended the transfers as vital to backing a key Middle East ally, while several senior congressional Democrats have objected, arguing the package raises humanitarian and oversight concerns.
+// Story 6: Deadly landslide in Peru
+[ava] Story six. At least twenty-one people have been killed in a landslide in Peru as El Nino drives heavy rainfall and severe weather across parts of Latin America, according to The Guardian. Rescue crews have been working through unstable mud and debris to reach affected communities as meteorologists warn of more downpours in the region.
+> source: Reuters (reuters.com), New York Times via Reuters, The Independent, The Guardian, Dec 18-19, 2026
+
+## Technology | sting=tech
+// Story 7: US Commerce export blacklist and China chip rules
+[andrew] Story seven. The US Commerce Department added forty-seven entities across twelve destinations to its export blacklist effective Friday, with most of the listings tied to advanced computing and semiconductor risks. The rule requires special licenses for items subject to US export controls. Separately, President Trump said Friday that Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent met and straightened out their differences over Nvidia chip export restrictions to China. Meanwhile, WIRED reports that Commerce is also working on a rule that would require chipmakers to use tracking software capable of disabling restricted chips if they end up in China, a proposal that industry groups are watching closely for its technical and commercial impact.
+> source: AI.info Daily (ai.info/daily/2026-12-19), Reuters, WIRED, Dec 18-19, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Foundation Friday triple AI model launch
+[andrew] Story eight. Three of the biggest names in AI rolled out new models late Friday in what SiliconANGLE called Foundation Friday. Google made Gemini Helium generally available through its Gemini platform and AI Studio. Google pitches Helium as a midrange workhorse for multi-step coding and agent workflows, saying internal tests show up to thirty percent better cost efficiency and more than fifty percent fewer unrequested code changes than its prior midrange model. OpenAI launched GPT-Live-1.2, a model that can ingest live video footage while generating responses in real time, and made it the default for paid ChatGPT tiers. Rounding out the trio, Meta released Muse Glimmer 1.5, designed to run locally on consumer desktops.
+// Story 9: Character.ai bankruptcy sale and Mistral 5 previews
+[andrew] Story nine. A Delaware bankruptcy court has approved the sale of Character.ai's consumer platform to Smirks and Pangs Acquisition LLC, marking a new chapter for one of the early breakout consumer chatbot startups. Elsewhere in open-weight AI, France's Mistral AI introduced previews of Mistral 5 Nano and Mistral 5 Flash, saying both compact models were developed in partnership with Nvidia.
+> source: SiliconANGLE (siliconangle.com), AI.info Daily (ai.info/daily/2026-12-19), Dec 18-19, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Quest Diagnostics data breach
+[andrew] Story ten. Quest Diagnostics disclosed in a regulatory filing Friday that an October data breach exposed personal and medical records for roughly two point four five million patients. According to Reuters and BleepingComputer, the compromised information includes names, Social Security numbers, and lab results. Affected patients are being notified, and security analysts note that healthcare diagnostics firms remain prime targets because medical records carry long-term identity theft value.
+// Story 11: CISA adds 10 KEVs and FreshBooks offline
+[andrew] Story eleven. Federal cyber defenders at CISA added ten actively exploited vulnerabilities to their Known Exploited Vulnerabilities catalog on Friday. Eight of the flaws affect Mitel MiCollab and MiVoice communications platforms, including SQL injection, hard-coded credentials, and command injection bugs, while two affect Acronis Backup. Federal agencies face mandatory patching rules under CISA's directive, and private organizations running those tools are urged to patch immediately. Meanwhile, BleepingComputer reports that cloud accounting provider FreshBooks has kept its platform offline past twenty-four hours after taking systems down to contain a security threat, leaving small business customers temporarily unable to access invoices and payroll tools.
+> source: Reuters, BleepingComputer (bleepingcomputer.com), CISA (cisa.gov), Dec 18-19, 2026
+
+## From Your X Feed | sting=x
+// Story 12: X home timeline highlights
+[ava] Story twelve. From your X feed. SpaceX streamed a Falcon 9 launch carrying Amazon's Leo LF-04 satellite mission to orbit, followed by a clean first-stage booster landing on the droneship A Shortfall of Gravitas. Chubby shared a post about researcher Evan Armstrong reportedly using Claude Code and roughly one hundred eighty dollars in AI tokens to surface previously unknown historical court records involving Rembrandt, Milton, Chaucer, and Spenser. The post notes that more than twenty professors have offered initial confirmation, though the findings are still preliminary and have not yet gone through formal peer review, which is expected next year. Katie Miller resurfaced a 2024 clip of tech reviewer Marques Brownlee promising to shave his head on camera if Elon Musk delivered a thirty-thousand-dollar Tesla Cybercab to the general public by the end of 2026. And Beff praised Google's AI model naming scheme, saying names like Gemini Helium are far more memorable than plain version numbers.
+> source: X home timeline posts aired: @SpaceX, @kimmonismus, @KatieMiller, @beffjezos
+
+## Local News & Events | sting=local
+// Story 13: Local news for Juno Beach and Jupiter
+[ava] Story thirteen. Turning to local news for Juno Beach and nearby Jupiter. Good news for beachgoers: the Florida Department of Health in Palm Beach County lifted its no-swim water quality advisory for DuBois Park in Jupiter and Phil Foster Memorial Park in Riviera Beach after clean water tests. In town hall news, JupiterDaily notes that Juno Beach has a special Town Council meeting scheduled for Monday, December twenty-first at four PM. Last month, the council voted four to one to direct staff to draft notice and resolutions for possible non-ad valorem tax-bill fees covering stormwater, roads, lighting, and beach work to help offset an expected two-hundred-eighteen-thousand-dollar Amendment 3 property tax loss, though no actual fee or assessment has been adopted.
+// Story 14: Weekend events around Juno Beach and Jupiter
+[ava] Story fourteen. If you're looking for something to do around town today, Loggerhead Marinelife Center on US Highway 1 in Juno Beach is holding a public self-guided beach cleanup from eight-thirty to eleven-thirty this morning. In Jupiter, there's the Holiday Hootenanny plus afternoon waterfront live music, including sets at Tommy Bahama Harbourside and Leftovers Cafe. And tonight from seven to nine PM, Palm Beach County Parks' free outdoor Legends on the Lawn concert series features Soundsations; it's family-friendly, so bring lawn chairs or a blanket.
+> source: Florida Department of Health in Palm Beach County, JupiterDaily (jupiterdaily.com), Palm Beach Post, HamletHub, Dec 16-19, 2026
+
+## Uplifting Story | sting=feel
+// Story 15: Miracle on the Orinoco crocodile reintroduction
+[ava] Story fifteen. Finally, a bright spot from the conservation world. Colombian authorities have released nineteen adult Orinoco crocodiles back into the wild in what officials are calling the Miracle on the Orinoco. It's the first-ever reintroduction of large, sexually mature animals weighing more than five hundred fifty pounds into the river, capping fifteen years of recovery work for one of the world's most critically endangered reptiles. Colombia's Environment Minister Fabio Arjona said the species had once been driven to the brink of extinction, and officials say more releases are on the way.
+> source: Good News Network (goodnewsnetwork.org), Dec 18, 2026
+
+## Close | sting=close
+[ava] That's your Saturday morning edition of Gumshoe News Radio. Thanks for listening, and enjoy your weekend.
+[andrew] Have a great Saturday, Harry. We'll be back with your next update.
