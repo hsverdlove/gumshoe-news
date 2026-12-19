@@ -6,6 +6,36 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Saturday 4 PM Update, Dec 19</title><description>The Saturday 4 PM Update of Gumshoe News Radio for December 19, 2026: Juno Beach 24-hour weather; FAA officials privately push for AI in air traffic control as Congress passes an air safety bill, states pull National Guard troops from Washington DC, and MLB bans special Pride Night uniforms; France deploys 70,000 police and arrests hundreds during cost-of-living protests, Romania blames Russia for Black Sea drone strikes on three cargo ships, and Iran widens maritime attacks beyond the Strait of Hormuz; US Commerce drafts a chip-tracking rule to disable chips smuggled into China; advocacy groups ask a California court to freeze frontier AI and Google makes Gemini Helium generally available; Cisco and SonicWall warn of actively exploited critical firewall and VPN flaws; highlights from your X feed; Jupiter's DuBois Park clears water testing, Palm Beach County's Salvation Army helps over 3,600 kids, plus Legends on the Lawn and Christmas at The Park; and Race for Life Rescue flies more than 3,800 shelter pets to new homes in 2026. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+1:14 US News
+3:33 International
+5:38 Technology
+6:27 Artificial Intelligence
+7:55 Cybersecurity
+9:18 From Your X Feed
+10:21 Local News &amp; Events
+11:23 Uplifting Story
+12:09 Close
+
+Sources:
+- NWS forecast for Juno Beach, FL
+- National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 19 at airtime
+- Reuters, NPR, Associated Press, PBS News, CBS Sports, Dec 19, 2026
+- DW, Reuters, BBC News, CNN Business, The Washington Post, Dec 19, 2026
+- Reuters, TechCrunch, AI.info, Dec 17-19, 2026
+- Axios, Forbes, Google Blog, Ars Technica, AI.info, Dec 17-19, 2026
+- SecurityWeek, Censys, BleepingComputer, CISA, Dec 17-19, 2026
+- X home timeline (@SandyofCthulhu, @cremieuxrecueil, @BlastingThrough, @Variety), Dec 19, 2026
+- News Today World, WFLX, WPTV, Jupiter Daily, Dec 19, 2026
+- PR Newswire, Race for Life Rescue, Dec 18, 2026</description>
+<content:encoded><![CDATA[The Saturday 4 PM Update of Gumshoe News Radio for December 19, 2026: Juno Beach 24-hour weather; FAA officials privately push for AI in air traffic control as Congress passes an air safety bill, states pull National Guard troops from Washington DC, and MLB bans special Pride Night uniforms; France deploys 70,000 police and arrests hundreds during cost-of-living protests, Romania blames Russia for Black Sea drone strikes on three cargo ships, and Iran widens maritime attacks beyond the Strait of Hormuz; US Commerce drafts a chip-tracking rule to disable chips smuggled into China; advocacy groups ask a California court to freeze frontier AI and Google makes Gemini Helium generally available; Cisco and SonicWall warn of actively exploited critical firewall and VPN flaws; highlights from your X feed; Jupiter's DuBois Park clears water testing, Palm Beach County's Salvation Army helps over 3,600 kids, plus Legends on the Lawn and Christmas at The Park; and Race for Life Rescue flies more than 3,800 shelter pets to new homes in 2026. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:14 US News<br/>3:33 International<br/>5:38 Technology<br/>6:27 Artificial Intelligence<br/>7:55 Cybersecurity<br/>9:18 From Your X Feed<br/>10:21 Local News & Events<br/>11:23 Uplifting Story<br/>12:09 Close<br/><br/>Sources:<br/>- NWS forecast for Juno Beach, FL<br/>- National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 19 at airtime<br/>- Reuters, NPR, Associated Press, PBS News, CBS Sports, Dec 19, 2026<br/>- DW, Reuters, BBC News, CNN Business, The Washington Post, Dec 19, 2026<br/>- Reuters, TechCrunch, AI.info, Dec 17-19, 2026<br/>- Axios, Forbes, Google Blog, Ars Technica, AI.info, Dec 17-19, 2026<br/>- SecurityWeek, Censys, BleepingComputer, CISA, Dec 17-19, 2026<br/>- X home timeline (@SandyofCthulhu, @cremieuxrecueil, @BlastingThrough, @Variety), Dec 19, 2026<br/>- News Today World, WFLX, WPTV, Jupiter Daily, Dec 19, 2026<br/>- PR Newswire, Race for Life Rescue, Dec 18, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-19-4pm.mp3?v=20261219T1700" length="6067465" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-19-4pm-20261219T1700</guid><pubDate>Sat, 19 Dec 2026 17:00:43 -0400</pubDate>
+<itunes:duration>743</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-19-4pm.chapters.json?v=20261219T1700" type="application/json+chapters"/></item>
 <item><title>Saturday 1 PM Update, Dec 19</title><description>The Saturday 1 PM Update of Gumshoe News Radio for December 19, 2026: Juno Beach 24-hour weather; the US Senate passes a bipartisan five-year farm bill, a Southern California radar outage triggers an LAX ground stop, and Vice President JD Vance tests his 2028 message at AmericaFest; deadly clashes erupt in Bangladesh, Syria and Nepal push for an independent UN probe into Israeli fire that killed four peacekeepers, and the Lampedusa migrant shipwreck toll rises to 19; Chainalysis reports crypto thefts hit a record 10 billion dollars in 2026; New Jersey unveils an AI safety framework and Dario Amodei and Steve Eisman clash over AI risk; Konami discloses a breach of up to 2.24 million accounts and cyberattacks hit Polish energy giants and US state unemployment systems; highlights from your X feed; a High Surf Advisory in Juno Beach and Jupiter, Indiantown Road reopens, Chez Louise opens in Tequesta, and Loggerhead Marinelife Center hosts a beach cleanup; and village women in Odisha, India rescue 211 horseshoe crabs from ghost nets. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
@@ -128,36 +158,4 @@ Sources:
 <guid isPermaLink="false">gumshoe-2026-12-18-4pm-20261218T1701</guid><pubDate>Fri, 18 Dec 2026 17:01:12 -0400</pubDate>
 <itunes:duration>813</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-18-4pm.chapters.json?v=20261218T1701" type="application/json+chapters"/></item>
-<item><title>Friday 1 PM Update, Dec 18</title><description>The Friday 1 PM update of Gumshoe News Radio for December 18, 2026: Juno Beach weather for the next 24 hours; emotional victim impact statements are underway at Luigi Mangione's federal sentencing in Manhattan, DC Attorney General Brian Schwalb sues to halt a New Year's Eve vote on Trump's Washington park projects, and House Democrats immediately test the newly overridden Epstein files law as DOJ weighs a challenge; Valeriy Zaluzhny submits his resignation as Ukraine's ambassador to the UK, Romania searches for a missing tanker captain after a suspected Black Sea drone strike, and the Bank of Japan hikes rates to a 31-year high; Wall Street stages a sharp midday rally into a 7.6 trillion dollar triple witching expiration as BlackBerry, CrowdStrike, and cruise lines jump while Micron and Nike lag; Google teams with Intel, Nvidia, and Apple to speed up local Gemma 4 AI on PCs and Macs; Google releases an offline biomedical AI model while Perplexity debuts its open-weight Hydra 1 Flash research model; Mitel confirms eight actively exploited flaws in MiCollab and MiVoice and Deloitte discloses a payroll breach affecting nearly 390,000 people; your X feed with Grok Bot on CarPlay, canceled Dune Part Three screenings in China, and a wild 2001 flight flashback; Jupiter and Palm Beach County weekend events including the Full Moon Bike Ride and Holiday Hootenanny; and a New Jersey teen saves a newborn two days after CPR class alongside the Nikon Comedy Wildlife Awards winner. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-1:15 US News
-3:13 International
-4:56 Markets
-6:44 Technology
-7:34 Artificial Intelligence
-8:21 Cybersecurity
-9:44 From Your X Feed
-10:35 Local News &amp; Events
-11:27 Uplifting Story
-12:00 Close
-
-Sources:
-- NWS forecast for Juno Beach, FL
-- National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 18 at airtime
-- CNN; AP News; Washington Examiner; Politico; Reuters, Dec 18, 2026
-- UNIAN; The Sofia Globe; Reuters; Bloomberg, Dec 18, 2026
-- The Motley Fool; Bloomberg; CoinDesk; Fuel Data Portal, Dec 18, 2026
-- Dataconomy; Google, Dec 18, 2026
-- The Outpost; MarkTechPost; The Neuron, Dec 18, 2026
-- Mitel Advisory MISA-2026-0015; Abijita; BleepingComputer; The Next Web, Dec 18, 2026
-- X home timeline (@BrianRoemmele, @poteto, @Variety, @25YearsAgoLive), Dec 18, 2026
-- Palm Beach Post, Dec 17, 2026
-- Only Good News Daily; Nikon Comedy Wildlife Awards, Dec 17, 2026</description>
-<content:encoded><![CDATA[The Friday 1 PM update of Gumshoe News Radio for December 18, 2026: Juno Beach weather for the next 24 hours; emotional victim impact statements are underway at Luigi Mangione's federal sentencing in Manhattan, DC Attorney General Brian Schwalb sues to halt a New Year's Eve vote on Trump's Washington park projects, and House Democrats immediately test the newly overridden Epstein files law as DOJ weighs a challenge; Valeriy Zaluzhny submits his resignation as Ukraine's ambassador to the UK, Romania searches for a missing tanker captain after a suspected Black Sea drone strike, and the Bank of Japan hikes rates to a 31-year high; Wall Street stages a sharp midday rally into a 7.6 trillion dollar triple witching expiration as BlackBerry, CrowdStrike, and cruise lines jump while Micron and Nike lag; Google teams with Intel, Nvidia, and Apple to speed up local Gemma 4 AI on PCs and Macs; Google releases an offline biomedical AI model while Perplexity debuts its open-weight Hydra 1 Flash research model; Mitel confirms eight actively exploited flaws in MiCollab and MiVoice and Deloitte discloses a payroll breach affecting nearly 390,000 people; your X feed with Grok Bot on CarPlay, canceled Dune Part Three screenings in China, and a wild 2001 flight flashback; Jupiter and Palm Beach County weekend events including the Full Moon Bike Ride and Holiday Hootenanny; and a New Jersey teen saves a newborn two days after CPR class alongside the Nikon Comedy Wildlife Awards winner. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:15 US News<br/>3:13 International<br/>4:56 Markets<br/>6:44 Technology<br/>7:34 Artificial Intelligence<br/>8:21 Cybersecurity<br/>9:44 From Your X Feed<br/>10:35 Local News & Events<br/>11:27 Uplifting Story<br/>12:00 Close<br/><br/>Sources:<br/>- NWS forecast for Juno Beach, FL<br/>- National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 18 at airtime<br/>- CNN; AP News; Washington Examiner; Politico; Reuters, Dec 18, 2026<br/>- UNIAN; The Sofia Globe; Reuters; Bloomberg, Dec 18, 2026<br/>- The Motley Fool; Bloomberg; CoinDesk; Fuel Data Portal, Dec 18, 2026<br/>- Dataconomy; Google, Dec 18, 2026<br/>- The Outpost; MarkTechPost; The Neuron, Dec 18, 2026<br/>- Mitel Advisory MISA-2026-0015; Abijita; BleepingComputer; The Next Web, Dec 18, 2026<br/>- X home timeline (@BrianRoemmele, @poteto, @Variety, @25YearsAgoLive), Dec 18, 2026<br/>- Palm Beach Post, Dec 17, 2026<br/>- Only Good News Daily; Nikon Comedy Wildlife Awards, Dec 17, 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-18-1pm.mp3?v=20261218T1415" length="6023166" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-18-1pm-20261218T1415</guid><pubDate>Fri, 18 Dec 2026 14:15:22 -0400</pubDate>
-<itunes:duration>737</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-18-1pm.chapters.json?v=20261218T1415" type="application/json+chapters"/></item>
 </channel></rss>
