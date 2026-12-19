@@ -1,0 +1,68 @@
+// Gumshoe script format: see README.md
+# title: Saturday 10 AM Update, Dec 19
+# description: The Saturday 10 AM Update of Gumshoe News Radio for December 19, 2026: Juno Beach 24-hour weather; Secretary of State Marco Rubio clears the way to deport Somali refugees without permanent residence, Senator Chris Coons plans a Senate probe into the Iran war, and a court fight looms over the Epstein Files Transparency Act; Russian drones turn Kramatorsk into a kill zone, Berlin police arrest a Christmas market suspect, and an Israeli strike hits Gaza as West Bank deployments grow; SpaceX runs its first propellant test on its new Florida Starship pad; Google DeepMind interpretability lead Neel Nanda resigns over AI safety, while OpenAI adds live video to ChatGPT Voice and Thinking Machines previews Inkling Interaction; Deloitte discloses a payroll breach affecting nearly 390,000 US employees and Barracuda patches an actively exploited Email Security Gateway zero-day; highlights from your X feed; Palm Beach County rebids Juno Beach and Jupiter sand renourishment, PBSO warns of holiday DUI enforcement, and Sunday's waterfront Christmas Market at Love Street; and Atlantic bluefin tuna return to British waters after six decades. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It's Saturday, December nineteenth, and this is your ten AM update on Gumshoe News Radio. I'm Ava, joined by Andrew at the business and tech desk.
+[andrew] Good to be with you, Ava. We have fresh developments out of Washington, Ukraine, and the Space Coast, plus a major payroll breach at Deloitte and a busy stretch in real-time AI.
+[ava] First, here is your Juno Beach, Florida forecast for the next twenty-four hours.
+@weather
+> source: National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 19 at airtime
+
+## US News | sting=us
+// Story 1: Rubio clears deportation path for Somali refugees without permanent residence
+[ava] Story one. Secretary of State Marco Rubio has determined that thousands of Somali refugees admitted to the United States who have not obtained lawful permanent residence are a potential national security threat and may be deported. The State Department said Rubio made the determination Friday, opening the door for the Department of Homeland Security to begin removal proceedings. Officials did not give an exact count of those affected, noting that more than one hundred fifty thousand Somalis have been admitted as refugees over time. Administration officials point to national security and vetting concerns, while refugee advocates note these individuals entered the country through legal resettlement channels and say the broad determination is likely to face legal challenges.
+// Story 2: Senate Foreign Relations incoming chair plans Iran war probe
+[ava] Story two. Incoming Senate Foreign Relations Committee Chair Chris Coons says one of his first priorities will be investigating how President Donald Trump took the United States into war with Iran. The Delaware Democrat told Reuters that the committee plans to examine how the administration reached the decision, who advised the president, why NATO allies and Gulf partners were not consulted, and what path exists out of the conflict. Supporters of the White House have argued that the president acted within his commander-in-chief authority to respond to regional threats, setting up a sharp oversight clash when the new Senate convenes.
+// Story 3: Court fight looms over Epstein files law after veto override
+[ava] Story three. Even though Congress overrode President Trump's veto to enact the Epstein Files Transparency Act, legal analysts tell the BBC that new records are unlikely to be released anytime soon. Attorney General Todd Blanche has signaled that the Justice Department will fight parts of the law in court, arguing the statute could jeopardize victims' privacy and unfairly expose FBI and DOJ officials to criminal liability over disclosure disputes. Trump has called the law patently unconstitutional, while the bipartisan coalition behind the override maintains that Congress has the authority to mandate transparency in a case of major public interest.
+> source: Associated Press, Reuters, BBC News, Dec 19, 2026
+
+## International | sting=world
+// Story 4: Russian drones turn Kramatorsk into a kill zone
+[ava] Story four. In eastern Ukraine, the Associated Press reports that Russian drones have turned the city of Kramatorsk into an expanding kill zone for its few remaining residents. Nearly five years into Moscow's full-scale invasion, both Ukrainian and Russian forces are digging in along the front, and residents who have stayed behind face constant danger from drones firing on movement across the city.
+// Story 5: Berlin police arrest suspect over possible Christmas market plot
+[ava] Story five. In Germany, Berlin police arrested a Syrian man overnight as a precaution over concerns he could be planning an attack on a Christmas market. According to German public broadcaster ARD, authorities consider the suspect a supporter of the Islamic State group, and police intervened after he allegedly visited multiple Christmas markets despite a formal ban barring him from entering them. Investigators are also examining his reported contacts with extremists in North Rhine-Westphalia.
+// Story 6: Israeli strike in Gaza and troop buildup in the West Bank
+[ava] Story six. In the Middle East, the Associated Press reports that an Israeli strike in Gaza killed a woman and a teenager, while the Israeli military ramped up troop deployments in the occupied West Bank. The latest violence underscores the fragile security situation across both territories as regional tensions remain high.
+> source: Associated Press, Bayerischer Rundfunk / ARD, Dec 19, 2026
+
+## Technology | sting=tech
+// Story 7: SpaceX runs first propellant test on Florida Starship pad
+[andrew] Story seven. Over on the tech and space desk, SpaceX has activated its new Starship launch pad at NASA's Kennedy Space Center in Florida, bringing the giant rocket's Space Coast debut much closer. After rolling a twenty-three-story Super Heavy booster to Launch Complex 39A early Thursday, engineers ran a partial cryogenic propellant-loading test Friday morning. It is the first time SpaceX has placed a rocket on the new Starship pad since construction started about five years ago, with full fueling tests of eight million pounds of methane and liquid oxygen, engine integration, and static fires still ahead.
+> source: Ars Technica, Dec 18, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Google DeepMind interpretability lead Neel Nanda resigns
+[andrew] Story eight. In artificial intelligence, a second Google engineer this week has resigned publicly over AI safety concerns. Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, announced on X that he is stepping down because he does not believe the field is on track to solve AI safety or understand what happens inside frontier models in time. Nanda wrote that AI is moving too fast and said he is shifting his focus to buying time. Meanwhile, industry leaders and investors pushing faster deployment argue that building and fielding advanced systems rapidly is also essential for economic competitiveness and defensive research.
+// Story 9: Real-time multimodal AI heats up at OpenAI and Thinking Machines
+[andrew] Story nine. Real-time voice and video AI is taking another leap forward. OpenAI has rolled out GPT-Live-1.2, making it the default voice model for paid ChatGPT subscribers and allowing voice mode to respond to live video while listening and speaking at the same time. Meanwhile, former OpenAI executive Mira Murati's startup, Thinking Machines Lab, has opened a free US web preview of its own real-time model, called Inkling Interaction. The system handles voice, video, and screen sharing continuously, deciding when to chime in and handing heavier tasks to background agents without interrupting the conversation.
+> source: Associated Press, The Verge, TechCrunch, Dec 17-19, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Deloitte discloses payroll breach affecting nearly 390,000 US employees
+[andrew] Story ten. Turning to cybersecurity, accounting giant Deloitte has disclosed that hackers stole payroll records for nearly three hundred ninety thousand US employees in a September intrusion. According to a Texas Attorney General filing and employee notices, the exposed data for three hundred eighty-nine thousand four hundred fifty people includes names, Social Security numbers, dates of birth, compensation details, bank routing numbers, and corporate credit card numbers without expiration dates or security codes. Deloitte says it detected and blocked the unauthorized access on September twenty-first, notified law enforcement, and has found no evidence so far that the stolen data has been misused or leaked online.
+// Story 11: Barracuda patches actively exploited Email Security Gateway zero-day
+[andrew] Story eleven. Enterprise defenders have an urgent patch to apply this weekend. Barracuda Networks has released a fix for an actively exploited zero-day vulnerability in its Email Security Gateway, tracked as CVE-2026-151754 and reported by Mandiant. The flaw allows unauthenticated attackers to inject operating-system commands through a vulnerable web log endpoint. Barracuda says it has observed limited exploitation in the wild and urges customers to update to firmware version 9.4.0.033 right away.
+> source: Newsweek, BleepingComputer, Barracuda Networks, Dec 18, 2026
+
+## From Your X Feed | sting=x
+// Story 12: X home timeline highlights
+[ava] Story twelve. From your X feed this morning, a practical home tip, an AI philosophy debate, and a note on photography. First, The Appliance Guy explained why he tells homeowners never to use an oven's self-clean cycle. Cranking an oven to around nine hundred degrees for hours can fry thermal fuses, door locks, and control boards, and the fumes can even be fatal to pet birds. His advice: wipe spills once the oven cools, use a baking soda and water paste on tough spots, and leave the woven door gasket alone. Next, Eric S. Raymond weighed in on AI alignment and the orthogonality thesis, arguing that either an objective morality exists that a superintelligence would discover on its own, or no single moral truth exists to align to in the first place. And Simon Sarris shared a reflection on photography, calling a camera a device for learning to see without a camera, and writing that great portraits require genuinely liking people rather than living abstractly.
+> source: X home timeline (@theapplianceg, @esrtweet, @simonsarris), Dec 19, 2026
+
+## Local News & Events | sting=local
+// Story 13: Juno Beach and Jupiter beach renourishment rebid and holiday DUI warning
+[ava] Story thirteen. Closer to home in Juno Beach and Jupiter, Palm Beach County is moving ahead with a second round of bids for its North County Shore Protection project after rejecting a sole earlier bid. The renourishment effort calls for placing nine hundred eighty thousand cubic yards of sand along roughly three point four miles of shoreline stretching between Jupiter Reef Club and Juno Beach. Also locally, the Palm Beach County Sheriff's Office is reminding motorists that deputies are stepping up enforcement against impaired driving through the final weekend before Christmas, urging anyone heading to holiday parties to line up a sober ride home.
+// Story 14: Sunday waterfront Christmas Market at Love Street in Jupiter
+[ava] Story fourteen. And looking ahead to tomorrow, Sunday December twentieth, Charlie and Joe's at Love Street in Jupiter is hosting a free waterfront Christmas Market from eleven AM to three PM along the Jupiter Inlet. Expect local artisans, specialty food vendors, and farmers-market favorites for last-minute holiday shopping by the water.
+> source: Citizen Portal (Juno Beach Town Council records), CBS12, News Today World, Dec 18-19, 2026
+
+## Uplifting Story | sting=feel
+// Story 15: Atlantic bluefin tuna return to British waters after six decades
+[ava] Story fifteen. Finally, a bright spot from the ocean. After vanishing from British and Irish waters for more than six decades, Atlantic bluefin tuna are making a dramatic comeback. Marine researchers writing in The Conversation note that recovering populations have brought the giant fish back in large numbers off Devon, Cornwall, Ireland, and Wales, with sightings stretching as far north as Greenland. In October, Atlantic bluefin tuna were commercially caught, landed, and sold in Wales for the first time ever, and recent weeks have even brought rare whale sightings off the Welsh coast, a sign that the broader marine ecosystem is bouncing back.
+> source: The Conversation UK, BBC News, Dec 18, 2026
+
+## Close | sting=close
+[ava] That's your Saturday ten AM update on Gumshoe News Radio. Enjoy the rest of your morning, Harry.
+[andrew] Have a great Saturday, and we'll be back with your next update later today.
