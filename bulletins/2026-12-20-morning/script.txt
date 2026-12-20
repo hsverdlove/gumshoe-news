@@ -1,0 +1,68 @@
+// Gumshoe script format: see README.md
+# title: Sunday Morning, Dec 20
+# description: The Sunday morning edition of Gumshoe News Radio for December 20, 2026: Juno Beach weather with the full seven-day forecast; the Senate adjourns for the year after an overnight sprint that passed a college sports overhaul and surveillance renewal while stalling the defense bill, Vice President JD Vance faces heckles at Turning Point USA, and Ohio's Supreme Court upholds its ban on gender-affirming care for minors; Russian shelling kills four in Zaporizhzhia as Ukraine strikes Crimea's Kerch Bridge, Jordan executes nine terrorism convicts including three over October's church attack, and the Lampedusa migrant shipwreck toll rises to nineteen; federal antitrust enforcers warn on AI talent deals while Apollo backs SpaceX's massive AI compute buildout; Anthropic restricts pretraining research on its next Opus model as Nvidia and Meta drop open-weights models; Konami discloses a breach affecting up to 2.24 million accounts and CISA flags two actively exploited Acronis flaws; highlights from your X feed; Palm Beach County rebids the Jupiter and Juno Beach sand renourishment project plus Sunday events at Carlin Park and West Palm Beach; and twenty-six rare Mazama newtlets growing up at the Oregon Zoo. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It is Sunday, December twentieth, and this is Gumshoe News Radio. I'm Ava, joined by Andrew at the business and tech desk.
+[andrew] Morning Ava. Wall Street is closed for the weekend, but Washington worked until dawn on Capitol Hill, and there is plenty moving in tech, AI, and cybersecurity.
+[ava] We will get to all of that in a moment. First, here is your Juno Beach, Florida forecast, including the full seven-day outlook.
+@weather
+> source: National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 20 at airtime
+
+## US News | sting=us
+// Story 1: Senate overnight sprint passes major bills, stalls $1.15T defense bill
+[ava] Story one. The US Senate adjourned for the year at four twenty-five this morning after an overnight sprint that passed several major bills but left the annual defense policy measure stalled in rare limbo. Senators approved a sweeping overhaul of college sports that restricts athlete compensation, transfers, and international recruitment, along with an extension of health care programs and a short-term renewal of Section 702 government surveillance authority. All three bills now head to President Donald Trump's desk, and the chamber also confirmed more than one hundred Trump nominees. However, the one point one five trillion dollar National Defense Authorization Act fell short of the sixty votes needed to advance, failing fifty-six to forty-two and putting Congress on track to break a sixty-five-year streak of passing the bill every year. Supporters argued the defense package was essential for Pentagon planning, while opposing Democrats said last-minute talks with the White House failed to resolve their objections.
+// Story 2: JD Vance faces heckles at Turning Point USA convention
+[ava] Story two. Vice President JD Vance drew both cheers and audible jeers at Turning Point USA's annual convention in Phoenix as he tried to rally young conservatives following Republican midterm losses. Vance fought through boos and heckles from parts of the crowd, acknowledging disappointment on the right while dismissing critics as a few ankle biters. Urging Republicans to stay focused on economic concerns and reject amnesty for undocumented immigrants, Vance laid out themes widely viewed as groundwork for a potential twenty twenty-eight presidential bid, while critics at the event questioned the party's post-midterm direction.
+// Story 3: Ohio Supreme Court upholds ban on gender-affirming care for minors
+[ava] Story three. Ohio's Supreme Court has upheld the state's ban on hormone therapy and puberty blockers for transgender minors. Supporters of the law say the restrictions protect children from medical treatments they argue carry long-term risks, while opponents and major medical associations contend the ruling takes health care decisions away from families and doctors.
+> source: USA Today, Associated Press, The Hill, Dec 19-20, 2026
+
+## International | sting=world
+// Story 4: Russian strikes hit Zaporizhzhia as Ukraine targets Kerch Bridge
+[ava] Story four. In eastern Europe, long-range strikes have intensified even as US-mediated talks continue ahead of planned holiday ceasefires. Ukrainian President Volodymyr Zelensky said Sunday that Russian shelling killed four people and wounded sixty-five, including two children, in the southeastern city of Zaporizhzhia over the past twenty-four hours, damaging rail, power, and mobile networks. Meanwhile, Ukraine struck Crimea's landmark Kerch Bridge for the second time in three days with a large wave of drones and missiles. Both sides have traded heavy bombardments despite Wednesday's major prisoner swap attended by US delegates.
+// Story 5: Jordan executes nine terrorism convicts including three over church attack
+[ava] Story five. Authorities in Jordan executed nine people convicted of terrorism offenses at dawn Sunday, the country's largest mass execution in nearly a decade. Government spokesman Mohammad al-Momani said the group included two Jordanian brothers and their brother-in-law who were convicted of the October twenty-third mass shooting at a Greek Orthodox church funeral in Karak governorate, an attack that killed ten people and wounded dozens. The three men were arrested days after the attack and sentenced to death by hanging last month.
+// Story 6: Lampedusa migrant shipwreck death toll rises to 19
+[ava] Story six. Off southern Italy, the death toll from a migrant shipwreck near Lampedusa Island has risen to nineteen, including nine children. Rescuers say the vessel struck rocks off the coast, leaving dozens of survivors hospitalized as search and rescue teams continued working in the area.
+> source: Associated Press, BBC News, Reuters, Washington Post, Dec 19-20, 2026
+
+## Technology | sting=tech
+// Story 7: FTC and DOJ warn on AI talent and tech acquisitions
+[andrew] Story seven. Federal antitrust enforcers are putting Big Tech on notice over creative dealmaking in artificial intelligence. In a joint policy statement, the FTC and DOJ warned that companies acquiring a startup's technology and key employees without buying the entire business may still have to report those transactions under the Hart-Scott-Rodino Act. Regulators say the guidance is meant to stop firms from structuring so-called acqui-hires to sidestep antitrust review, while industry defenders have argued that talent licensing deals help fund research and bring products to market faster.
+// Story 8: Apollo backs SpaceX's massive AI compute push
+[andrew] Story eight. SpaceX is drawing major Wall Street backing as it expands aggressively into artificial intelligence infrastructure. Speaking on Yahoo Finance, Apollo Global Management partner Reed Rayman said his firm is super bullish on SpaceX, describing Elon Musk's company as effectively operating like a hyperscaler as it builds out massive compute capacity. Reports say Apollo and Goldman Sachs have been lining up roughly forty-four billion dollars in financing to help SpaceX acquire next-generation Nvidia chips.
+> source: AI.info, Yahoo Finance, Dec 19-20, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 9: Anthropic pretraining restriction alongside Nvidia and Meta open-weights drops
+[andrew] Story nine. A sharp split between closed and open AI strategies is playing out this weekend. Anthropic says its next Opus model will block research into large language model pretraining, routing affected users back to an earlier Claude model instead. At the same time, rival labs are leaning into open releases. Nvidia published Nemotron-Labs Cascade-3 on Hugging Face, a thirty-billion-parameter model built for agentic coding, while Meta released Muse Glimmer one point five, a thirty-billion-parameter open-weights model with video input. OpenAI also reported that its models engineered an Etched inference kernel reaching ninety-seven percent of its estimated performance ceiling in twenty-eight hours.
+> source: AI.info, Dec 20, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Konami discloses breach affecting up to 2.24 million accounts
+[andrew] Story ten. Japanese gaming giant Konami has disclosed a major breach of its domestic online store, Konami Style. The company says unauthorized actors accessed systems holding up to two point two four million customer registration records and up to six million shipping transaction records dating all the way back to July two thousand three. Konami also warned that attackers may have obtained previously sold digital codes for games and downloadable content.
+// Story 11: CISA adds two exploited Acronis Backup Plugin flaws to KEV
+[andrew] Story eleven. And a heads-up for Linux hosting administrators. CISA has added two high-severity vulnerabilities in the Acronis Backup plugin for cPanel and WebHost Manager to its Known Exploited Vulnerabilities catalog following reports of active exploitation. Tracked as CVE-2026-152070 and CVE-2026-152079, both flaws carry an eight point eight severity score and allow local privilege escalation through improper authorization and operating system command injection. Admins should verify they have updated to version one point nine point three HF5. Back to you Ava.
+> source: BleepingComputer, The Hacker News, CISA, Dec 19, 2026
+
+## From Your X Feed | sting=x
+// Story 12: X home timeline highlights
+[ava] Story twelve. From your X feed this morning. Chubby, posting as kimmonismus, shared a clip of Nvidia CEO Jensen Huang making the case for open-source AI, arguing that if everything stays proprietary it becomes harder for researchers, students, and industries to innovate on top of it. The same account also stirred debate over unverified reports that Anthropic quietly expanded Claude's copyright restrictions to cover things like game recreations and website clones, though Anthropic has not confirmed that claim. Elsewhere, Tansu Yegen posted two attention-grabbing videos: a cargo ship bridge camera reportedly capturing a massive one-hundred-foot rogue wave mid-storm, and a much lighter clip of a shopper in China who complained that an online mattress arrived tiny and defective before watching the vacuum-compressed bundle expand to full size. Interesting AF highlighted an experiment linking five minutes of direct contact with grass to lower blood pressure and reduced anxiety. And Visegrad 24 shared video from Germany of thousands of fans filling Borussia Dortmund's stadium to sing Silent Night and Christmas carols together.
+> source: X home timeline (@kimmonismus, @TansuYegen, @interesting_aIl, @visegrad24), Dec 19-20, 2026
+
+## Local News & Events | sting=local
+// Story 13: Palm Beach County rebids Jupiter and Juno Beach sand renourishment
+[ava] Story thirteen. Turning to local news for Juno Beach and northern Palm Beach County. The county held a second bid opening on Friday, December eighteenth, for its planned beach renourishment project covering three point four miles of shoreline between Jupiter Reef Club and Juno Beach. The work calls for placing nine hundred eighty thousand cubic yards of sand. Palm Beach County readvertised the job after rejecting the sole bid submitted in November, and if a competitive bid is accepted from Friday's round, county commissioners can take up a contract award next.
+// Story 14: Sunday holiday events in Jupiter and West Palm Beach
+[ava] Story fourteen. If you are looking to get out today, Coco Market returns to Jupiter's Carlin Park at the Seabreeze Amphitheater this morning from nine to two, with local vendors, free yoga, sound healing, and live music by the ocean. And down in West Palm Beach, The Park is hosting its annual Christmas at The Park celebration this afternoon and evening with holiday activities on the greens.
+> source: Citizen Portal (Juno Beach Town Council), HamletHub, Jupiter Daily, Dec 2026
+
+## Uplifting Story | sting=feel
+// Story 15: Oregon Zoo breeds rare Crater Lake Mazama newts for the first time
+[ava] And finally, story fifteen, something to smile about. Conservationists at the Oregon Zoo are celebrating a first-of-its-kind milestone for one of the rarest amphibians in the United States. Twenty-six gummy-worm-sized Mazama newtlets are now growing up in a zoo conservation lab after the species reproduced and hatched in human care for the very first time in twenty twenty-six. Native only to Oregon's Crater Lake, the tiny newts have been proposed for endangered listing as invasive species threaten their last wild habitat. While the young newts mature in the lab, field teams at Crater Lake National Park are working to clear out invasive predators so the next generation has a safer home waiting in the wild.
+> source: Oregon Zoo, GoodWorld, Dec 2026
+
+## Close | sting=close
+[ava] That is your Gumshoe News Radio Sunday morning edition for December twentieth. I'm Ava.
+[andrew] And I'm Andrew. Have a great Sunday, Harry.
