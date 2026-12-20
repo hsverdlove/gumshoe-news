@@ -1,0 +1,73 @@
+// Gumshoe script format: see README.md
+# title: Sunday 10 AM Update, Dec 20
+# description: The Sunday 10 AM update of Gumshoe News Radio for December 20, 2026: Juno Beach 24-hour weather; Senate Democrats prepare a January 3 Iran war hearing and outline their first-100-day agenda as Republicans push back, FAA officials privately push to expand AI in air traffic control amid the holiday travel surge, and the House rejects mandatory congressional staff background checks; Pope Leo XIV welcomes the Russia-Ukraine Christmas truce and Cuban prisoner releases, European spy agencies limit Ukraine strike intel shared with Washington as Marco Rubio defends Russia's G20 seat, and India's Parliament opens its winter session; Apple hires for on-device Siri AI agents; Elad Gil's essay on AI's widening adoption gap, Sam Altman's AGI remarks, and a 10 million dollar XPRIZE for animal communication; 1Password traces its November breach to a fake LinkedIn coding test and CISA's December 20 patch deadline hits for PingAM, Barracuda, and Drupal flaws; highlights from your X feed; DuBois Park in Jupiter reopens for swimming and the Love Street Christmas Market runs today; and 33 letters written by 1967 Massachusetts fourth graders to a wounded Navy corpsman find new life. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning, Harry. This is Gumshoe News Radio, your Sunday 10 AM update for December twentieth, twenty twenty-six. Here is a look at your twenty-four hour forecast for Juno Beach, Florida.
+@weather
+> source: National Weather Service forecast for Juno Beach, FL (api.weather.gov), retrieved Dec 20 at airtime
+
+## US News | sting=us
+// Story 1: Senate Democrats plan Jan 3 Iran war probe and first-100-day agenda as Republicans push back
+[ava] Story one. Incoming Senate Foreign Relations Committee Chairman Chris Coons says his first priority in the new Congress will be a January third hearing examining President Trump's February twenty-eighth decision to launch US and Israeli airstrikes against Iran. Alongside that push, Senate Democratic Leader Chuck Schumer and House Democratic Leader Hakeem Jeffries outlined their first-hundred-day agenda, focusing on ending the Iran conflict, raising the federal minimum wage, reversing Medicaid cuts, and restoring Affordable Care Act tax credits. Republicans are firing back hard. House Judiciary Chair Jim Jordan warned on Fox News Sunday that Democrats are gearing up for aggressive investigations and another impeachment effort targeting the Trump administration, while Senate Majority Leader John Thune defended the outgoing Congress after Republicans confirmed one hundred three Trump nominees in crowded overnight sessions before adjourning for the year.
+
+// Story 2: FAA officials privately push for AI in air traffic control amid holiday travel surge
+[ava] Story two. As millions of Americans take to the skies for the holidays, the New York Times reports that Federal Aviation Administration officials have been privately pushing to let artificial intelligence handle some air traffic control duties. The agency already rolled out its SMART routing tool nationwide in November to recommend flight paths and trim congestion delays. Transportation officials argue AI decision support can modernize strained airspace and cut cancellations for travelers. On the other side, aviation safety advocates and agency whistleblowers warn that expanding AI into safety-critical air traffic work without deeper testing and strict human oversight could introduce new risks during peak travel periods.
+
+// Story 3: House rejects mandatory background checks for congressional staffers
+[ava] Story three. On Capitol Hill, the House voted two hundred twenty to two hundred two last week to defeat a fast-track bill that would have required criminal background checks for congressional staffers, along with disclosures of foreign citizenship, government payments, and outside contracts. Supporters argued the measure would close basic national security and conflict-of-interest gaps inside congressional offices. Opponents objected to the fast-track procedure and raised concerns over the scope and administration of the new mandates.
+> source: Reuters, Associated Press, New York Times, Fox News, Dec 19-20, 2026
+
+## International | sting=world
+// Story 4: Pope Leo XIV welcomes Russia-Ukraine Christmas truce and Cuba prisoner releases
+[ava] Story four, turning overseas. Speaking to crowds in Saint Peter's Square during his Sunday Angelus address, Pope Leo the Fourteenth welcomed the announced Christmas and New Year ceasefire between Russia and Ukraine, along with recent prisoner releases in Cuba. The pontiff prayed that both sides honor their commitments so the guns truly fall silent, expressing hope that a temporary holiday pause can open the door to serious talks and a lasting peace.
+
+// Story 5: European allies limit Ukraine strike intel shared with US as Rubio defends Russia's G20 seat
+[ava] Story five. The Wall Street Journal reports that several European intelligence agencies have begun withholding details of Ukrainian strike plans against Russia from the United States, worried about potential leaks or interference as Washington pursues peace talks with Moscow. Meanwhile, Secretary of State Marco Rubio defended Russia's seat in the G20 during a Fox News interview, saying the group represents the world's twenty largest economies regardless of geopolitical disputes. Rubio pointed to recent humanitarian progress, including large prisoner exchanges, as evidence that keeping diplomatic channels open can yield results, though European officials remain wary that US peace proposals lean too close to Russian demands.
+
+// Story 6: India's Parliament opens winter session with GST reform bills
+[ava] Story six. In New Delhi, India's Parliament opens its winter session running through December thirtieth, with the government preparing to introduce three Goods and Services Tax amendment bills on Monday. Defence Minister Rajnath Singh chaired an all-party meeting with fifty-one political leaders ahead of the session to keep floor proceedings moving smoothly on the tax overhaul.
+> source: Vatican News, Reuters, Wall Street Journal, Fox News, Dec 19-20, 2026
+
+## Technology | sting=tech
+// Story 7: Apple job listing points to on-device Siri AI agents
+[andrew] Story seven, from the tech desk. Apple is offering a clear hint at where Siri is headed next. A new job listing for a Machine Learning Research Engineer on Apple's Siri team describes building the next generation of AI agents capable of reasoning and carrying out multi-step tasks directly on-device at massive scale. Running capable agents locally on iPhones rather than relying solely on cloud servers fits Apple's long-standing privacy pitch and points to a major Siri upgrade taking shape for iOS twenty-seven.
+> source: 9to5Mac, iClarified, Digital Trends, Dec 19-20, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Elad Gil essay warns of widening AI adoption gap as Sam Altman sparks debate on AGI and jobs
+[andrew] Story eight, in artificial intelligence. Two prominent Silicon Valley voices are fueling fresh debate over how fast AI is reshaping work. In a widely discussed essay, investor Elad Gil argued that AI capabilities are advancing exponentially while real-world adoption moves linearly, leaving top AI labs roughly six months ahead of the Bay Area, the Bay Area ahead of the broader tech sector, and everyone else trailing far behind. He predicts that gap will split organizations into AI haves and have-nots by twenty twenty-seven. Separately, OpenAI CEO Sam Altman drew sharp pushback online after video clips circulated of him suggesting society would freak out over artificial general intelligence for only two weeks before moving on, and that many people stay in jobs they dislike mainly for comfort. Critics called the remarks tone-deaf to workers facing real displacement, while defenders said Altman was pointing out how quickly people adapt to major technology shifts.
+
+// Story 9: AI and new 10 million dollar XPRIZE push animal communication research forward
+[andrew] Story nine. On a lighter frontier of machine learning, researchers using microphone sensors and pattern-recognition models to decode bird and whale vocalizations just got a major boost from a new ten million dollar XPRIZE aimed at achieving two-way communication with wild animals. Scientists say large audio models are already uncovering hidden structure in animal calls, though biologists caution that recognizing statistical patterns is still a long way from true conversation.
+> source: Elad Gil, X News, AI.info, Dec 17-20, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: 1Password traces November security breach to fake LinkedIn job interview
+[andrew] Story ten, in cybersecurity. Password manager 1Password has published its root-cause investigation into its November security incident, and it is a textbook social engineering warning. On November fourteenth, an attacker posing as a recruiter on LinkedIn lured a 1Password developer into downloading a malicious live coding challenge on a personal laptop. From there, the attacker stole a GitHub token, accessed source code, and pushed malicious code through the release pipeline into a production backend service. That compromised service downloaded administrative account records for a subset of US users before 1Password rolled it back twenty-four minutes after deployment. Crucially, 1Password says access logs show no evidence that encrypted vault data was accessed or downloaded, and that the exposed records cannot unlock customer accounts or vaults. CrowdStrike is independently validating the findings.
+
+// Story 11: CISA December 20 KEV patch deadline hits for PingAM, Barracuda, and Drupal flaws
+[andrew] Story eleven. Today, December twentieth, is the federal patching deadline set by the Cybersecurity and Infrastructure Security Agency for a major wave of actively exploited flaws added to its Known Exploited Vulnerabilities catalog. The list includes a newly flagged flaw in Ping Identity's PingAM tracked as CVE-2026-133146, alongside actively exploited vulnerabilities in Barracuda Email Security Gateway and Drupal core. Security teams heading into the holiday week are being urged to verify patches across identity and perimeter gear immediately.
+> source: 1Password Blog, BleepingComputer, SecurityWeek, CISA, Dec 17-20, 2026
+
+## From Your X Feed | sting=x
+// Story 12: X home timeline highlights
+[ava] Story twelve, from your X feed. Software creator DHH spotted an eye-catching Best Buy deal on an Asus laptop with a sixteen-gigabyte Snapdragon X2 Elite chip for seven hundred ninety-nine dollars, noting it hits three thousand six hundred single-core and twenty thousand multi-core on Geekbench six and runs Linux smoothly. Matt Palmer shared a handy Grok Build terminal tip, pointing out that typing slash-btw lets you ask a quick side question in a pop-up panel while your main coding agent keeps working without interruption. Autoblog noted that Subaru just teased its first all-electric Wilderness model, bringing its rugged off-road trim to its EV lineup. And Farzad posted an update on his custom C-plus-plus video stack while arguing that the best way to counter bad AI is to make good AI widely available rather than bottlenecking releases.
+> source: X home timeline (@dhh, @mattyp, @therealautoblog, @farzyness), Dec 20, 2026
+
+## Local News & Events | sting=local
+// Story 13: DuBois Park in Jupiter cleared for swimming after clean water tests
+[ava] Story thirteen, local news for the Juno Beach and Jupiter area. Good news if you are heading to the water today: DuBois Park in Jupiter is cleared for swimming again. The Florida Department of Health in Palm Beach County lifted its swim advisory after water samples taken Thursday, December seventeenth, came back cleanly within the state's safe enterococcus benchmark.
+
+// Story 14: Christmas Market at Charlie and Joe's at Love Street today in Jupiter
+[ava] Story fourteen. If you want to get out for some waterfront holiday shopping today, the Christmas Market at Charlie and Joe's at Love Street in Jupiter runs from eleven this morning until three this afternoon, featuring local crafts, gifts, and specialty food vendors. Shoppers also get ten percent off at Lucky Shuck, Topside at the Beacon, and The Beacon today and tomorrow.
+> source: Florida Department of Health in Palm Beach County, Jupiter Daily, Dec 18-20, 2026
+
+## Uplifting Story | sting=feel
+// Story 15: 33 letters written by 1967 Gloucester fourth graders to a wounded Navy corpsman resurface
+[ava] And finally, story fifteen, something to smile about. Back in nineteen sixty-seven, a class of fourth graders at Saint Ann School in Gloucester, Massachusetts, sat down to write letters to a stranger they had never met: Russell Jacobson, a Navy corpsman recovering in the hospital from wounds suffered in Vietnam. Thirty-three kids sent him jokes, drawings, and snapshots of everyday life back home. Russell kept every single letter for the rest of his life, and his wife Peggy carefully safeguarded them for decades. Now their son Dave is sharing the collection publicly, giving those former fourth graders a moving glimpse back at how a few kind words from a classroom carried a young sailor through his recovery nearly sixty years ago.
+> source: NBC10 Boston, Gloucester Daily Times, Global Positive News Network, Dec 2026
+
+## Close | sting=close
+[ava] That is your Gumshoe News Radio Sunday 10 AM update for December twentieth. I'm Ava.
+[andrew] And I'm Andrew. Enjoy the rest of your Sunday, Harry.
