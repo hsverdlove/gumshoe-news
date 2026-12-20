@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Sunday 1 PM Update, Dec 20
+# description: The Sunday 1 PM update of Gumshoe News Radio for December 20, 2026: Juno Beach 24-hour weather; the Senate wraps up 2026 by confirming 103 Trump nominees and passing a six-month FISA Section 702 renewal, plus Congress clears the Protect College Sports Act; deadly gunfire follows a massive Hezbollah protest in Beirut, violent rallies by Netanyahu supporters rock Tel Aviv, and the UN Security Council considers Catherine Pollard as interim Secretary-General; SpaceX targets Starship Flight 16 with a dual catch attempt at 4 PM Eastern and DeepSeek updates its 3FS storage system; OpenAI models build an Etched inference kernel in 28 hours and Thinking Machines Lab previews Inkling Interaction; fake GitHub fixes target OpenAI Codex and Claude Code users with PowerShell malware, CISA flags eight exploited Mitel MiCollab flaws, and a hacker gets 100 months for Russian-backed attacks on US energy firms; highlights from your X feed; proposed redevelopment for Jupiter's Harbourside Place and Palm Beach County's Salvation Army Angel Tree rally; and four critically endangered blue-winged macaw chicks hatch in Argentina. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, Harry. This is Gumshoe News Radio, your Sunday 1 PM update for December twentieth, twenty twenty-six. Here is a look at your twenty-four hour forecast for Juno Beach, Florida.
+@weather
+
+## US News | sting=us
+// Story 1: Senate wraps up 2026 with 103 Trump nominees confirmed and 6-month FISA 702 renewal
+[ava] Turning to US news, story one. The Senate closed out its twenty twenty-six session in an early Sunday sprint before Democrats retake the majority next month. In one of the Republican majority's final acts, senators confirmed a package of one hundred three executive branch nominees, including a new head of the Consumer Financial Protection Bureau, two Securities and Exchange Commission members, and five US attorneys, alongside a separate confirmation of Gregory Todd Butler to the Fifth Circuit Court of Appeals. Lawmakers also voted seventy-three to twenty-five to approve a six-month renewal of Section seven-oh-two of the Foreign Intelligence Surveillance Act, sending the measure to President Donald Trump's desk. Supporters say the temporary extension preserves vital foreign intelligence tools while giving the next Congress time to negotiate a longer-term overhaul. Civil liberties advocates across both parties pushed back, arguing that extending the program without stricter warrant requirements leaves Americans' communications exposed to backdoor searches. Meanwhile, National Cyber Director nominee Kirsten Davies was left unconfirmed as lawmakers adjourned, leaving the top White House cyber post in limbo heading into January.
+> source: Associated Press, Roll Call, Politico, The Record, Dec 20, 2026
+
+// Story 2: Congress passes Protect College Sports Act 71-27
+[ava] Story two. Also in that early Sunday Senate finale, Congress gave final approval to the Protect College Sports Act on a bipartisan seventy-one to twenty-seven vote, sending a sweeping overhaul of college athletics to President Trump's desk. Backed by Senators Ted Cruz and Maria Cantwell and hailed by the NCAA, the bill grants the association a limited exemption from federal antitrust laws so it can enforce uniform national rules over athlete compensation and roster management. Supporters say the legislation brings much-needed stability to a chaotic name, image, and likeness landscape. Critics, including some college coaches and lawmakers like Senator Tommy Tuberville, argue that proposed spending and buyout caps could squeeze smaller and non-revenue programs such as women's hockey, and legal observers expect court challenges well before key provisions take effect in twenty twenty-nine.
+> source: PBS News, Roll Call, CBS Sports, Newsweek, Dec 20, 2026
+
+## International | sting=world
+// Story 3: Deadly gunfire follows massive Hezbollah anti-government protest in Beirut
+[ava] Moving to international news, story three. Tens of thousands of Hezbollah supporters streamed into central Beirut today for the group's largest anti-government rally in weeks, intensifying a power struggle with Lebanon's government and President Joseph Aoun. Protesters gathered near government headquarters chanting in support of keeping Hezbollah's weapons arsenal. Reuters reports that two people were killed and several others wounded by unidentified gunfire following the demonstration. Hezbollah leaders vowed to escalate pressure on the state, while government officials condemned the unrest and pushed back against armed defiance in the capital.
+> source: Reuters, BBC News, Al Jazeera, Dec 20, 2026
+
+// Story 4: Violent protests by Netanyahu supporters hit Tel Aviv as PM Eisenkot vows crackdown
+[ava] Story four. In Israel, political tensions boiled over in Tel Aviv on Saturday night just ten days after Prime Minister Gadi Eisenkot ousted Benjamin Netanyahu and took office. Thousands of right-wing demonstrators rallied against the new coalition, with Netanyahu urging supporters to bring down Eisenkot's government. Clashes broke out between protesters and police, prompting Eisenkot to condemn the violence as dangerous and vow that his government will not surrender to street pressure. Some coalition officials accused Netanyahu of inciting against police officers, while Netanyahu and his allies contend the protests reflect deep public anger over the new administration's direction.
+> source: Reuters, CNN, The Times of Israel, BBC News, Dec 20, 2026
+
+// Story 5: UN Security Council turns to Catherine Pollard as potential interim Secretary-General
+[ava] Story five. At the United Nations, the Security Council's five permanent members are considering senior UN official Catherine Pollard of Guyana for an interim caretaker role as Secretary-General after months of deadlock over choosing a permanent successor to António Guterres. Diplomats say deep divisions among major powers prevented consensus on a full-term candidate before Guterres's term ends, opening the door to a rare stopgap appointment to keep the organization running while negotiations continue.
+> source: Reuters, The Hindu, The Early Bulletin, Dec 18-20, 2026
+
+## Technology | sting=tech
+// Story 6: SpaceX targets Starship Flight 16 launch and dual catch attempt today at 4 PM ET
+[andrew] Now to the technology desk, story six. SpaceX is gearing up for a landmark test flight later today, with Starship Flight sixteen scheduled for a seventy-five-minute launch window opening at four PM Eastern, three PM Central, from Starbase, Texas. Having secured its FAA launch and reentry license on December fifteenth, SpaceX is attempting full rocket recovery for the first time with a double catch attempt of both the Super Heavy booster and the Starship upper stage back at the launch site. SpaceX says live coverage starts roughly forty minutes before liftoff, though teams are watching Gulf Coast weather closely, with conditions running about forty-five percent favorable heading into the afternoon.
+> source: SpaceX, NASASpaceFlight, Spaceflight Now, Dec 20, 2026
+
+// Story 7: DeepSeek updates open-source 3FS storage system with erasure coding and inference cache
+[andrew] Story seven. Chinese AI lab DeepSeek has rolled out a next-generation development branch for its open-source three-F-S high-speed storage system. The update introduces erasure coding to protect data more efficiently across large server clusters along with a dedicated inference-cache client designed to cut latency when serving large AI models at scale, continuing the lab's push to release core infrastructure tools alongside its models.
+> source: AI.info, DeepSeek open-source repository updates, Dec 20, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: OpenAI models build custom Etched inference kernel in 28 hours
+[andrew] In artificial intelligence, story eight. OpenAI says its models wrote and optimized a custom inference kernel from scratch for Moonshot AI's Kimi K3 model running on Etched's specialized AI hardware in just twenty-eight hours. Working strictly from Etched's architecture and programming documentation with no prior training on the chip, the models produced a numerically accurate kernel that reached ninety-seven percent of the hardware's estimated performance ceiling. Hardware engineers say the milestone shows how AI coding agents are starting to compress low-level chip optimization work that normally takes human teams weeks or months.
+> source: OpenAI, AI.info, Dec 18-20, 2026
+
+// Story 9: Thinking Machines Lab previews Inkling Interaction multimodal model
+[andrew] Story nine. Thinking Machines Lab has opened a free US web preview of Inkling Interaction, an always-on multimodal AI model designed to hold a continuous conversation while running background tasks at the same time. Rather than stitching together separate chat and agent wrappers around a static model, the company says it built real-time interactivity directly into the model itself, letting users interrupt, steer, and collaborate mid-task during six-minute preview sessions.
+> source: Thinking Machines Lab, SiliconANGLE, AI.info, Dec 17-20, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Fake GitHub fixes on OpenAI Codex and Claude Code issues push PowerShell malware
+[andrew] Turning to cybersecurity, story ten. Developers using AI coding tools have a new supply-chain trap to watch out for. BleepingComputer reports that threat actors are monitoring public GitHub bug reports on repositories including OpenAI's Codex, Anthropic's Claude Code, Bambu Studio, and the proxy client v2rayN, and posting highly tailored fake fixes within minutes. A security researcher tracked fifty malicious comments from thirty-six accounts across forty-five repositories. Each reply reuses exact error strings and version numbers from the original bug report, then tells the developer to paste a one-line PowerShell command that quietly assembles a hidden domain and executes malware directly in memory. At least one developer appears to have run the command, and the researcher notes the speed and personalization suggest the comments may be AI-generated, though that has not been confirmed.
+> source: BleepingComputer, Dec 19-20, 2026
+
+// Story 11: Mitel details eight exploited MiCollab flaws as CISA issues three-day patch deadline
+[andrew] Story eleven. Enterprise communications vendor Mitel has published full technical details on eight actively exploited vulnerabilities in its MiCollab platform, following up on an initial December second warning that attackers were already abusing the flaws in the wild. CISA responded by adding all eight bugs to its Known Exploited Vulnerabilities catalog and giving federal civilian agencies an urgent three-day deadline to apply patches, a strong signal for private-sector IT teams running MiCollab to update immediately.
+> source: SecurityWeek, CISA KEV catalog, Dec 20, 2026
+
+// Story 12: Hacker sentenced to 100 months for Russian-backed attacks on US energy infrastructure
+[andrew] Story twelve. In federal court, a hacker has been sentenced to one hundred months in prison for collaborating with a Russian state-sponsored attack group to breach and disrupt systems at US oil and gas infrastructure facilities. Prosecutors say the case highlights how foreign intelligence-linked operators continue to rely on criminal affiliates to probe and disrupt American energy networks.
+> source: BleepingComputer, The Record, Dec 20, 2026
+
+## From Your X Feed | sting=x
+// Story 13: X home timeline highlights
+[ava] Story thirteen, from your X feed. World of Engineering shared a great engineering nugget about Hoover Dam: if crews had poured its three-point-two-five million cubic yards of concrete as one solid block, curing heat would have cracked it, so engineers built roughly two hundred fifteen interlocking vertical columns with more than five hundred eighty-two miles of one-inch steel pipe inside, pumping ice water from an on-site plant that made a thousand tons of ice a day until March nineteen thirty-five. Autoblog highlighted a clever new General Motors concept aimed at making flat-tire changes easier, along with a rare Ford Mustang collection heading to auction that includes a twelve-mile Cobra R. Arthur MacWaters posted two lively takes on AI and science, predicting custom medicine will reshape healthcare once delivery and regulation catch up, and arguing that AI audits of established academic studies are likely to uncover a staggering amount of research fraud. Philippe Lemoine weighed in on AI timelines in biology, agreeing AI will eventually transform the field but doubting it will match its math breakthroughs in biology by the end of twenty twenty-seven. And 2001 Live offered a quirky twenty-five-year flashback to Hartford, Connecticut, where a Dunkin' Donuts customer called police over a mysterious white powder on the floor fearing anthrax, only for investigators to confirm it was powdered sugar.
+> source: X home timeline (@engineers_feed, @therealautoblog, @ArthurMacwaters, @phl43, @25YearsAgoLive), Dec 20, 2026
+
+## Local News & Events | sting=local
+// Story 14: Harbourside Place redevelopment proposal in Jupiter and Salvation Army Angel Tree rally in West Palm Beach
+[ava] Story fourteen, local news for the Juno Beach, Jupiter, and Palm Beach County area. Big changes could be coming to Jupiter's waterfront Harbourside Place. Developers have proposed a major redevelopment that would remove the existing amphitheater and fountain, add a four-story building, expand the marina, and create new public gathering spaces. The property has faced years of debate over amphitheater noise and a tragic twenty twenty-three fountain electrocution. Jupiter's Planning and Zoning Commission voted unanimously on December eighth to recommend approval, and the Town Council is set to hold its first hearing on January nineteenth, twenty twenty-seven. Meanwhile, in West Palm Beach, the Salvation Army of Palm Beach County reports it delivered Christmas gifts to more than three thousand six hundred local children during its December eighteenth and nineteenth distribution after area residents stepped up at the last minute to close a shortfall of about five hundred children on its Angel Tree.
+> source: WFLX FOX 29, WPTV, Dec 15-19, 2026
+
+## Uplifting Story | sting=feel
+// Story 15: Four critically endangered blue-winged macaw chicks hatch in Argentina
+[ava] And finally, story fifteen, something to smile about. In Argentina, conservationists at Fundación Temaikèn in Escobar, partnering with Aves Argentinas, are celebrating the hatching of four blue-winged macaw chicks, known locally as the maracaná macaw. That is double the number raised in the program's first breeding season. The vivid green-and-red parrot is critically endangered in Argentina and has not been recorded in the wild there for nearly forty years. Biologists say the four healthy chicks mark a hopeful milestone toward eventually returning the lost parrot to the forests of Misiones.
+> source: Noticias Ambientales, National Geographic, Happy News of the Day, Dec 17-20, 2026
+
+## Close | sting=close
+[ava] That is your Gumshoe News Radio Sunday 1 PM update for December twentieth. I'm Ava.
+[andrew] And I'm Andrew. Enjoy the rest of your Sunday, Harry.
