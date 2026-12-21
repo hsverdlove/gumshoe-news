@@ -6,6 +6,42 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Monday Morning, Dec 21</title><description>The Monday morning edition of Gumshoe News Radio for December 21, 2026: Londonderry weather and the full 7-day forecast; the Senate confirms 103 Trump executive branch nominees in a 50-47 package vote ahead of January's power shift, while the House returns for an AI chip export-control vote amid fallout over President Trump's "made in China" remark on Taiwanese chips; Serbia arrests former Prime Minister Milos Vucevic in a corruption probe, a projectile strike at Saudi Arabia's Jazan port kills one worker, Pope Leo presses Vatican cardinals on clergy abuse, and European defense firms tighten security over Russian sabotage threats; Wall Street futures edge higher to kick off the shortened Christmas trading week ahead of Wednesday's PCE inflation report; NASA and SpaceX relocate the Crew-13 Dragon at the International Space Station, and Meta plans to use Muse AI conversation summaries for ad targeting in 2027; OpenAI posts an unverified preprint claiming a proof of the Birch and Swinnerton-Dyer rank conjecture; the FBI warns of North Korea's fake CITA Lab crypto firm tied to the 6.3 billion dollar Binance heist, ESET exposes AuroraEx mobile wallet malware, ServiceNow patches an exploited AI Platform flaw, and Palo Alto Networks acquires Clutch Security; highlights from your X feed; Londonderry local news including a NIOSH fire report, tonight's Town Council meeting, and a nearly 25 percent drop in New Hampshire traffic deaths; and Tulsa's BeSeen Machine connecting volunteers nationwide with neighbors in need. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+1:17 US News
+3:12 International
+5:00 Markets
+7:19 Technology
+8:36 Artificial Intelligence
+9:29 Cybersecurity
+11:06 From Your X Feed
+11:57 Local News &amp; Events
+12:59 Uplifting Story
+13:37 Close
+
+Sources:
+- NWS forecast for Londonderry, NH
+- Associated Press, Al Jazeera, Dec 20-21, 2026
+- Associated Press, Deutsche Welle, South China Morning Post, Dec 19-21, 2026
+- Reuters, Balkan Insight, ABC News, Dec 21, 2026
+- Reuters, Yahoo Finance, Dec 21, 2026
+- Reuters, Polish authorities via X, Dec 21, 2026
+- Yahoo Finance, CNBC, FXNX, Morningstar, Dec 21, 2026
+- NASA, SpaceX, Dec 21, 2026
+- AI.info, Dec 21, 2026
+- Scientific American, The Verge, The Outpost, AI.info, Dec 20-21, 2026
+- FBI, The Block, The Hacker News, Dec 18-21, 2026
+- The Hacker News, AI.info, Dec 21, 2026
+- X home timeline (@levelsio, @alexandr_wang, @interesting_aIl, @visegrad24), Dec 21, 2026
+- New Hampshire Union Leader, Town of Londonderry, WMUR, Dec 19-21, 2026
+- Global Positive News Network, Dec 20, 2026</description>
+<content:encoded><![CDATA[The Monday morning edition of Gumshoe News Radio for December 21, 2026: Londonderry weather and the full 7-day forecast; the Senate confirms 103 Trump executive branch nominees in a 50-47 package vote ahead of January's power shift, while the House returns for an AI chip export-control vote amid fallout over President Trump's "made in China" remark on Taiwanese chips; Serbia arrests former Prime Minister Milos Vucevic in a corruption probe, a projectile strike at Saudi Arabia's Jazan port kills one worker, Pope Leo presses Vatican cardinals on clergy abuse, and European defense firms tighten security over Russian sabotage threats; Wall Street futures edge higher to kick off the shortened Christmas trading week ahead of Wednesday's PCE inflation report; NASA and SpaceX relocate the Crew-13 Dragon at the International Space Station, and Meta plans to use Muse AI conversation summaries for ad targeting in 2027; OpenAI posts an unverified preprint claiming a proof of the Birch and Swinnerton-Dyer rank conjecture; the FBI warns of North Korea's fake CITA Lab crypto firm tied to the 6.3 billion dollar Binance heist, ESET exposes AuroraEx mobile wallet malware, ServiceNow patches an exploited AI Platform flaw, and Palo Alto Networks acquires Clutch Security; highlights from your X feed; Londonderry local news including a NIOSH fire report, tonight's Town Council meeting, and a nearly 25 percent drop in New Hampshire traffic deaths; and Tulsa's BeSeen Machine connecting volunteers nationwide with neighbors in need. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:17 US News<br/>3:12 International<br/>5:00 Markets<br/>7:19 Technology<br/>8:36 Artificial Intelligence<br/>9:29 Cybersecurity<br/>11:06 From Your X Feed<br/>11:57 Local News & Events<br/>12:59 Uplifting Story<br/>13:37 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- Associated Press, Al Jazeera, Dec 20-21, 2026<br/>- Associated Press, Deutsche Welle, South China Morning Post, Dec 19-21, 2026<br/>- Reuters, Balkan Insight, ABC News, Dec 21, 2026<br/>- Reuters, Yahoo Finance, Dec 21, 2026<br/>- Reuters, Polish authorities via X, Dec 21, 2026<br/>- Yahoo Finance, CNBC, FXNX, Morningstar, Dec 21, 2026<br/>- NASA, SpaceX, Dec 21, 2026<br/>- AI.info, Dec 21, 2026<br/>- Scientific American, The Verge, The Outpost, AI.info, Dec 20-21, 2026<br/>- FBI, The Block, The Hacker News, Dec 18-21, 2026<br/>- The Hacker News, AI.info, Dec 21, 2026<br/>- X home timeline (@levelsio, @alexandr_wang, @interesting_aIl, @visegrad24), Dec 21, 2026<br/>- New Hampshire Union Leader, Town of Londonderry, WMUR, Dec 19-21, 2026<br/>- Global Positive News Network, Dec 20, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-21-morning.mp3?v=20261221T0758" length="6756794" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-21-morning-20261221T0758</guid><pubDate>Mon, 21 Dec 2026 07:58:15 -0400</pubDate>
+<itunes:duration>829</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-21-morning.chapters.json?v=20261221T0758" type="application/json+chapters"/></item>
 <item><title>Sunday 4 PM Update, Dec 20</title><description>The Sunday 4 PM update of Gumshoe News Radio for December 20, 2026: Juno Beach 24-hour weather; the Senate unanimously passes sweeping AI chip export curbs aimed at China ahead of a Monday House session, a cross-country storm threatens Christmas week travel, and Rochester and Monroe County sue over renaming Lake Ontario; Serbia seeks international help probing the deadly Prva Iskra factory blast amid unconfirmed US intelligence reports pointing to Russia's GRU, and NATO weighs eastern-flank security heading into 2027; SpaceX enters the final countdown for Starship Flight 16's dual catch attempt while preparing Florida launch operations, and New York Governor Kathy Hochul plans to veto a state surveillance pricing ban while leaving New York City's law intact; Prime Intellect releases its open-weights 284-billion-parameter INTELLECT-4 coding agent model and Timothee Chalamet closes Saturday Night Live with an unscripted plea for AI guardrails; a cyberattack disrupts Libyan government websites, Polish energy giants Orlen and Tauron recover from separate cyber incidents, and Quest Diagnostics confirms a 2.45 million patient breach as FreshBooks restores systems after a security threat; highlights from your X feed; Florida's school-choice scholarship surge and tonight's Palm Beach County holiday events; and Bend, Oregon's Think Wild Wildlife Hospital treats a record 1,072 native animals in 2026. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
