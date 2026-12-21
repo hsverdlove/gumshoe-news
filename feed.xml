@@ -6,6 +6,41 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Monday Noon Update, Dec 21</title><description>The Monday noon update of Gumshoe News Radio for December 21, 2026: current Londonderry weather for the next 24 hours; the Trump administration proposes opening federal childcare funds to some stay-at-home parents, and the House prepares to vote later today on the Senate-passed AI chip export-control package; Poland says it foiled a Russian-ordered arson plot in Gdansk, Thailand rescues 240 migrants from island camps in Krabi province, and Rwanda-backed rebels push toward Uvira in eastern Congo; US stocks edge higher at midday as Alphabet rallies on Gemini Helium, Anthropic slides in its Nasdaq 100 debut, and Bitcoin dips below 45,000 dollars; MIT Technology Review examines methane emissions from gas-powered AI data centers; Google DeepMind's Gemini Helium replaces Hydrogen at the same price; Coinbase discloses a customer KYC breach via vendor AU10TIX and Eurostar reports a cybersecurity incident; highlights from your X feed; New Hampshire State Police confirm one fatality during this morning's snowy I-93 commute plus local evening events; and Prague lights up two streets with holiday installations modeled on kindergarteners' drawings. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+0:41 US News
+2:07 International
+3:48 Markets
+5:51 Technology
+6:44 Artificial Intelligence
+7:26 Cybersecurity
+8:42 From Your X Feed
+9:51 Local News &amp; Events
+10:44 Uplifting Story
+11:24 Close
+
+Sources:
+- NWS forecast for Londonderry, NH
+- Associated Press, Dec 21, 2026
+- ABC News, Reuters, Roll Call, Dec 21, 2026
+- Reuters, Dec 21, 2026
+- Reuters, Dec 21, 2026
+- Reuters, Dec 21, 2026
+- The Motley Fool, MarketWatch, CoinDesk, Corgano, Dec 21, 2026
+- MIT Technology Review, Dec 21, 2026
+- Ars Technica, Technology.org, Google DeepMind, Dec 21, 2026
+- BleepingComputer, Texas Attorney General filing, Dec 21, 2026
+- BleepingComputer, Computer Weekly, Dec 21, 2026
+- X home timeline (@Geiger_Capital, @IterIntellectus, @simonsarris, @mikepat711, @25YearsAgoLive), Dec 21, 2026
+- WMUR, New Hampshire State Police, Town of Londonderry, Eventbrite, Dec 21, 2026
+- Good News Network, Prague Daily News, Dec 21, 2026</description>
+<content:encoded><![CDATA[The Monday noon update of Gumshoe News Radio for December 21, 2026: current Londonderry weather for the next 24 hours; the Trump administration proposes opening federal childcare funds to some stay-at-home parents, and the House prepares to vote later today on the Senate-passed AI chip export-control package; Poland says it foiled a Russian-ordered arson plot in Gdansk, Thailand rescues 240 migrants from island camps in Krabi province, and Rwanda-backed rebels push toward Uvira in eastern Congo; US stocks edge higher at midday as Alphabet rallies on Gemini Helium, Anthropic slides in its Nasdaq 100 debut, and Bitcoin dips below 45,000 dollars; MIT Technology Review examines methane emissions from gas-powered AI data centers; Google DeepMind's Gemini Helium replaces Hydrogen at the same price; Coinbase discloses a customer KYC breach via vendor AU10TIX and Eurostar reports a cybersecurity incident; highlights from your X feed; New Hampshire State Police confirm one fatality during this morning's snowy I-93 commute plus local evening events; and Prague lights up two streets with holiday installations modeled on kindergarteners' drawings. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>0:41 US News<br/>2:07 International<br/>3:48 Markets<br/>5:51 Technology<br/>6:44 Artificial Intelligence<br/>7:26 Cybersecurity<br/>8:42 From Your X Feed<br/>9:51 Local News & Events<br/>10:44 Uplifting Story<br/>11:24 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- Associated Press, Dec 21, 2026<br/>- ABC News, Reuters, Roll Call, Dec 21, 2026<br/>- Reuters, Dec 21, 2026<br/>- Reuters, Dec 21, 2026<br/>- Reuters, Dec 21, 2026<br/>- The Motley Fool, MarketWatch, CoinDesk, Corgano, Dec 21, 2026<br/>- MIT Technology Review, Dec 21, 2026<br/>- Ars Technica, Technology.org, Google DeepMind, Dec 21, 2026<br/>- BleepingComputer, Texas Attorney General filing, Dec 21, 2026<br/>- BleepingComputer, Computer Weekly, Dec 21, 2026<br/>- X home timeline (@Geiger_Capital, @IterIntellectus, @simonsarris, @mikepat711, @25YearsAgoLive), Dec 21, 2026<br/>- WMUR, New Hampshire State Police, Town of Londonderry, Eventbrite, Dec 21, 2026<br/>- Good News Network, Prague Daily News, Dec 21, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-21-noon.mp3?v=20261221T1409" length="5681982" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-21-noon-20261221T1409</guid><pubDate>Mon, 21 Dec 2026 14:09:01 -0400</pubDate>
+<itunes:duration>694</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-21-noon.chapters.json?v=20261221T1409" type="application/json+chapters"/></item>
 <item><title>Monday 10 AM Update, Dec 21</title><description>The Monday 10 AM update of Gumshoe News Radio for December 21, 2026: current Londonderry weather for the next 24 hours; Four Seasons frontman Frankie Valli dies at 92, and the House prepares for an expedited vote on AI chip export controls amid Taipei and Beijing reactions to President Trump's Taiwan chip remark; rail traffic resumes on Crimea's Kerch Bridge after a massive Ukrainian drone and rocket strike, and WHO chief Tedros warns eastern Congo's Ebola outbreak is the fastest-growing on record; US stocks open higher as Anthropic joins the Nasdaq 100 and the 10-year Treasury yield tops 5 percent; Microsoft CEO Satya Nadella challenges AI labs on cyber-defense pricing, and AP and FRONTLINE test AI agents that bait scammers; OpenAI launches its Voyager enterprise early-access program with GPT-Ada; JFrog exposes nearly 5,000 fake AI agent skills spreading a Windows infostealer, Nestle confirms a one-million-account breach, and an Athens court clears Predator spyware victim testimony; highlights from your X feed; New Hampshire winter commute crashes on I-93 in Bow and Hooksett plus school delays; and Canberra's Ryan Gilligan recycles his one-millionth container for charity. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
@@ -113,40 +148,4 @@ Sources:
 <guid isPermaLink="false">gumshoe-2026-12-20-4pm-20261220T1708</guid><pubDate>Sun, 20 Dec 2026 17:08:02 -0400</pubDate>
 <itunes:duration>779</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-20-4pm.chapters.json?v=20261220T1708" type="application/json+chapters"/></item>
-<item><title>Sunday 1 PM Update, Dec 20</title><description>The Sunday 1 PM update of Gumshoe News Radio for December 20, 2026: Juno Beach 24-hour weather; the Senate wraps up 2026 by confirming 103 Trump nominees and passing a six-month FISA Section 702 renewal, plus Congress clears the Protect College Sports Act; deadly gunfire follows a massive Hezbollah protest in Beirut, violent rallies by Netanyahu supporters rock Tel Aviv, and the UN Security Council considers Catherine Pollard as interim Secretary-General; SpaceX targets Starship Flight 16 with a dual catch attempt at 4 PM Eastern and DeepSeek updates its 3FS storage system; OpenAI models build an Etched inference kernel in 28 hours and Thinking Machines Lab previews Inkling Interaction; fake GitHub fixes target OpenAI Codex and Claude Code users with PowerShell malware, CISA flags eight exploited Mitel MiCollab flaws, and a hacker gets 100 months for Russian-backed attacks on US energy firms; highlights from your X feed; proposed redevelopment for Jupiter's Harbourside Place and Palm Beach County's Salvation Army Angel Tree rally; and four critically endangered blue-winged macaw chicks hatch in Argentina. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-0:34 US News
-2:44 International
-4:38 Technology
-5:54 Artificial Intelligence
-7:06 Cybersecurity
-9:06 From Your X Feed
-10:33 Local News &amp; Events
-11:33 Uplifting Story
-12:11 Close
-
-Sources:
-- NWS forecast for Juno Beach, FL
-- Associated Press, Roll Call, Politico, The Record, Dec 20, 2026
-- PBS News, Roll Call, CBS Sports, Newsweek, Dec 20, 2026
-- Reuters, BBC News, Al Jazeera, Dec 20, 2026
-- Reuters, CNN, The Times of Israel, BBC News, Dec 20, 2026
-- Reuters, The Hindu, The Early Bulletin, Dec 18-20, 2026
-- SpaceX, NASASpaceFlight, Spaceflight Now, Dec 20, 2026
-- AI.info, DeepSeek open-source repository updates, Dec 20, 2026
-- OpenAI, AI.info, Dec 18-20, 2026
-- Thinking Machines Lab, SiliconANGLE, AI.info, Dec 17-20, 2026
-- BleepingComputer, Dec 19-20, 2026
-- SecurityWeek, CISA KEV catalog, Dec 20, 2026
-- BleepingComputer, The Record, Dec 20, 2026
-- X home timeline (@engineers_feed, @therealautoblog, @ArthurMacwaters, @phl43, @25YearsAgoLive), Dec 20, 2026
-- WFLX FOX 29, WPTV, Dec 15-19, 2026
-- Noticias Ambientales, National Geographic, Happy News of the Day, Dec 17-20, 2026</description>
-<content:encoded><![CDATA[The Sunday 1 PM update of Gumshoe News Radio for December 20, 2026: Juno Beach 24-hour weather; the Senate wraps up 2026 by confirming 103 Trump nominees and passing a six-month FISA Section 702 renewal, plus Congress clears the Protect College Sports Act; deadly gunfire follows a massive Hezbollah protest in Beirut, violent rallies by Netanyahu supporters rock Tel Aviv, and the UN Security Council considers Catherine Pollard as interim Secretary-General; SpaceX targets Starship Flight 16 with a dual catch attempt at 4 PM Eastern and DeepSeek updates its 3FS storage system; OpenAI models build an Etched inference kernel in 28 hours and Thinking Machines Lab previews Inkling Interaction; fake GitHub fixes target OpenAI Codex and Claude Code users with PowerShell malware, CISA flags eight exploited Mitel MiCollab flaws, and a hacker gets 100 months for Russian-backed attacks on US energy firms; highlights from your X feed; proposed redevelopment for Jupiter's Harbourside Place and Palm Beach County's Salvation Army Angel Tree rally; and four critically endangered blue-winged macaw chicks hatch in Argentina. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>0:34 US News<br/>2:44 International<br/>4:38 Technology<br/>5:54 Artificial Intelligence<br/>7:06 Cybersecurity<br/>9:06 From Your X Feed<br/>10:33 Local News & Events<br/>11:33 Uplifting Story<br/>12:11 Close<br/><br/>Sources:<br/>- NWS forecast for Juno Beach, FL<br/>- Associated Press, Roll Call, Politico, The Record, Dec 20, 2026<br/>- PBS News, Roll Call, CBS Sports, Newsweek, Dec 20, 2026<br/>- Reuters, BBC News, Al Jazeera, Dec 20, 2026<br/>- Reuters, CNN, The Times of Israel, BBC News, Dec 20, 2026<br/>- Reuters, The Hindu, The Early Bulletin, Dec 18-20, 2026<br/>- SpaceX, NASASpaceFlight, Spaceflight Now, Dec 20, 2026<br/>- AI.info, DeepSeek open-source repository updates, Dec 20, 2026<br/>- OpenAI, AI.info, Dec 18-20, 2026<br/>- Thinking Machines Lab, SiliconANGLE, AI.info, Dec 17-20, 2026<br/>- BleepingComputer, Dec 19-20, 2026<br/>- SecurityWeek, CISA KEV catalog, Dec 20, 2026<br/>- BleepingComputer, The Record, Dec 20, 2026<br/>- X home timeline (@engineers_feed, @therealautoblog, @ArthurMacwaters, @phl43, @25YearsAgoLive), Dec 20, 2026<br/>- WFLX FOX 29, WPTV, Dec 15-19, 2026<br/>- Noticias Ambientales, National Geographic, Happy News of the Day, Dec 17-20, 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-20-1pm.mp3?v=20261220T1359" length="6074567" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-20-1pm-20261220T1359</guid><pubDate>Sun, 20 Dec 2026 13:59:09 -0400</pubDate>
-<itunes:duration>743</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-20-1pm.chapters.json?v=20261220T1359" type="application/json+chapters"/></item>
 </channel></rss>

@@ -1,0 +1,71 @@
+// Gumshoe script format: see README.md
+# title: Monday Noon Update, Dec 21
+# description: The Monday noon update of Gumshoe News Radio for December 21, 2026: current Londonderry weather for the next 24 hours; the Trump administration proposes opening federal childcare funds to some stay-at-home parents, and the House prepares to vote later today on the Senate-passed AI chip export-control package; Poland says it foiled a Russian-ordered arson plot in Gdansk, Thailand rescues 240 migrants from island camps in Krabi province, and Rwanda-backed rebels push toward Uvira in eastern Congo; US stocks edge higher at midday as Alphabet rallies on Gemini Helium, Anthropic slides in its Nasdaq 100 debut, and Bitcoin dips below 45,000 dollars; MIT Technology Review examines methane emissions from gas-powered AI data centers; Google DeepMind's Gemini Helium replaces Hydrogen at the same price; Coinbase discloses a customer KYC breach via vendor AU10TIX and Eurostar reports a cybersecurity incident; highlights from your X feed; New Hampshire State Police confirm one fatality during this morning's snowy I-93 commute plus local evening events; and Prague lights up two streets with holiday installations modeled on kindergarteners' drawings. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, Harry. This is Gumshoe News Radio, your Monday noon update for December twenty-first, twenty twenty-six. Here is your current weather and twenty-four-hour forecast for Londonderry, New Hampshire.
+@weather
+
+## US News | sting=us
+// Story 1: Trump administration proposes childcare funds for some stay-at-home parents
+[ava] Turning to US news, story one. The Trump administration is proposing to let some stay-at-home parents receive federal childcare funds. Announced by the Department of Health and Human Services on Monday, the rule would allow married couples with one parent at home to tap the Child Care and Development Fund, a program that currently subsidizes childcare for low-income working families. Administration officials say the change is meant to support traditional family roles and give parents more flexibility to step out of the workforce and raise their children. Critics counter that redirecting money from the fund could shrink childcare subsidies for working parents who rely on the program to stay employed. The proposal opens for a sixty-day public comment period starting Tuesday.
+> source: Associated Press, Dec 21, 2026
+
+// Story 2: House prepares for late-day vote on AI chip export controls
+[ava] Story two. On Capitol Hill, House lawmakers are set to vote later this afternoon on the Senate-passed Export Controls Modernization Act, a broad bipartisan package tightening limits on Chinese access to advanced American artificial intelligence chips, cloud computing, and semiconductor manufacturing gear. The Senate approved the measure unanimously over the weekend following investigations into Nvidia hardware reaching China. Backers argue the legislation closes critical national-security loopholes, while some industry analysts caution that sweeping restrictions could create supply bottlenecks and weigh on long-term demand for US chipmakers.
+> source: ABC News, Reuters, Roll Call, Dec 21, 2026
+
+## International | sting=world
+// Story 3: Poland foils Russian-ordered arson plot in Gdansk
+[ava] Moving to international news, story three. Poland's Internal Security Agency says it foiled a Russian-ordered arson plot in the port city of Gdansk targeting a warehouse storing tires for the Ukrainian military. Tomasz Siemoniak, the minister overseeing Poland's special services, announced Monday that four Polish suspects between the ages of thirty and forty-two were detained in November and charged with offenses including espionage. A Polish court has ordered the four held in custody for three months as European governments remain on high alert for suspected Russian sabotage.
+> source: Reuters, Dec 21, 2026
+
+// Story 4: Thailand rescues 240 migrants from island camps in human trafficking probe
+[ava] Story four. Authorities in southern Thailand say they rescued two hundred forty migrants from makeshift island camps in Krabi province and opened an investigation into a suspected human trafficking network. The rescue began after two Bangladeshi men swam to a village and told locals they had been held captive for weeks. Police discovered an abandoned camp and later located groups of migrants across small islands in the popular tourist province, saying they believe the ring trafficked people from Bangladesh along with members of Myanmar's Rohingya minority.
+> source: Reuters, Dec 21, 2026
+
+// Story 5: Rwanda-backed rebels renew push toward Uvira in eastern Congo
+[ava] Story five. In eastern Democratic Republic of Congo, Rwanda-backed rebels from the Front for the Refoundation of the Nation have renewed their push south toward the strategic city of Uvira amid heavy clashes with government forces. Local residents, a civil society leader, and a military officer told Reuters that rebel fighters seized the Congolese army position of Sange on Sunday, putting them less than eighteen miles from Uvira. Provincial authorities have disputed those accounts and denied that Sange has fallen.
+> source: Reuters, Dec 21, 2026
+
+## Markets | sting=markets
+// Story 6: Midday Wall Street check — megacaps lift indexes while Anthropic and Bitcoin slide
+[andrew] Checking midday markets, story six. Wall Street is edging higher to start the shortened Christmas trading week, putting major indexes on track for a fourth straight session of gains after their strongest three-day rally since early twenty twenty-five. Around midday Eastern, the S&P 500 is up roughly a third of a percent near seven thousand three hundred thirty. The Dow Jones Industrial Average is up about a third of a percent around forty-nine thousand seven hundred seventy, and the Nasdaq Composite is slightly higher near twenty-four thousand nine hundred thirty. Energy and communication services are leading sector gainers, while consumer defensive and broader technology shares are lagging. Among individual movers, Alphabet is up about two and a half percent as investors cheer last week's debut of its lower-cost Gemini Helium artificial intelligence model. On the flip side, Anthropic is down more than seven percent after tumbling over nine percent earlier in its first session as a member of the Nasdaq one hundred, following its announcement that it plans to restrict access to its most advanced models. Elsewhere, power producer Vistra is up around seven percent on an energy partnership with Amazon, and Cars.com is surging more than thirty percent after Capital One Financial agreed to acquire the company in an all-cash deal expected to close in the first quarter of twenty twenty-seven. Nvidia is roughly flat to slightly higher, largely shrugging off today's pending House vote on chip export controls. In bonds and commodities, the ten-year Treasury yield has ticked up to roughly five point zero two percent, gold is down nearly one percent near three thousand six hundred nineteen dollars an ounce, and WTI crude oil is little changed around eighty-one dollars and twenty-five cents a barrel. In crypto, Bitcoin has slid more than three percent to dip just below forty-five thousand dollars, trading near forty-four thousand nine hundred ninety as its weekend rally fades.
+> source: The Motley Fool, MarketWatch, CoinDesk, Corgano, Dec 21, 2026
+
+## Technology | sting=tech
+// Story 7: MIT Technology Review highlights methane emissions from AI data center engines
+[andrew] Turning to technology, story seven. MIT Technology Review is highlighting a hidden environmental side effect of the artificial intelligence data center boom: methane. To bypass crowded electric grids and get computing clusters online faster for labs including Anthropic, Google, Meta, and OpenAI, some data center developers plan to rely at least partly on reciprocating natural-gas engines. Those engines release significant amounts of unburned methane into the atmosphere, and the report finds facilities powered that way can generate up to seventy percent more greenhouse gas pollution than data centers drawing power from the grid. If all proposed projects are built and run near full capacity, researchers warn they could add hundreds of millions of tons of extra climate pollution each year.
+> source: MIT Technology Review, Dec 21, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Google DeepMind's Gemini Helium replaces Hydrogen at the same price
+[andrew] In artificial intelligence, story eight. Google DeepMind's new lightweight model, Gemini Helium, is drawing wide developer attention today as it replaces the month-old Gemini Four Hydrogen at the exact same price: one dollar and fifty cents per million input tokens and seven dollars and fifty cents per million output tokens, with a one-million-token context window. Google says Helium delivers sharper gains across coding, agent, and long-context benchmarks while consuming fewer tokens overall. The release also marks a branding shift, with Google dropping traditional version numbers in favor of element names.
+> source: Ars Technica, Technology.org, Google DeepMind, Dec 21, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Coinbase discloses customer KYC breach via third-party vendor AU10TIX
+[andrew] Moving to cybersecurity, story nine. Cryptocurrency exchange Coinbase disclosed today that attackers who breached third-party identity-verification provider AU10TIX stole Know Your Customer verification records belonging to some Coinbase users. AU10TIX discovered on November twenty-fifth that an unauthorized party had exploited a vulnerability in its platform and disclosed the intrusion on December fifth. Coinbase says its own internal systems were never compromised and did not release a global victim count, though a filing with the Texas Attorney General shows seventeen thousand three hundred eighty-two Texans had their data accessed. Coinbase is warning customers to be on guard against phishing messages that could use the stolen identity records to impersonate the exchange.
+> source: BleepingComputer, Texas Attorney General filing, Dec 21, 2026
+
+// Story 10: Eurostar discloses cybersecurity incident and urges customer vigilance
+[andrew] Story ten. In Europe, high-speed rail operator Eurostar disclosed a cybersecurity incident today and urged travelers to stay alert for unexpected emails or text messages. Eurostar says its investigation so far indicates no customer data was compromised, though security watchers note that travel brands remain frequent targets for follow-on phishing campaigns.
+> source: BleepingComputer, Computer Weekly, Dec 21, 2026
+
+## From Your X Feed | sting=x
+// Story 11: Highlights from Harry's X home timeline
+[ava] Now, from your X feed, story eleven. Geiger Capital threw some technical cold water on the year-end stock rally, pointing out that even with the recent bounce, both SPY and QQQ remain below their fifty-percent retracement levels and their two-hundred-day moving averages. On the AI front, vittorio shared a quote making the rounds from a researcher who spent six years of a PhD building superhuman poker bots, only to watch OpenAI's new GPT-Ada build a better one in a weekend. Simon Sarris noted that advertising directly to AI agents is shaping up to be a wild-west market, warning that as agents roam the web gathering answers for users, marketers will look for new ways to subtly steer them. Mike P chimed in on Tesla's Full Self-Driving version fifteen update, saying it is noticeably more assertive at parking and gives up good spots far less often than version fourteen. And for a quick hit of nostalgia, 2001 Live reminded followers that twenty-five years ago today, Nickelodeon's animated film Jimmy Neutron: Boy Genius premiered in theaters.
+> source: X home timeline (@Geiger_Capital, @IterIntellectus, @simonsarris, @mikepat711, @25YearsAgoLive), Dec 21, 2026
+
+## Local News & Events | sting=local
+// Story 12: NH State Police confirm fatal I-93 Bow crash during snowy commute plus evening events
+[ava] Checking local news and events for the Londonderry area, story twelve. New Hampshire State Police have confirmed that one person died in this morning's snowy commute crash on Interstate ninety-three in Bow near the Interstate eighty-nine ramp, involving a tractor-trailer and at least two cars. Between five and nine forty-five this morning, troopers responded to thirty-four crashes in total, including three with injuries, along with twenty-seven vehicles off the road. Both the Bow and Hooksett stretches of Interstate ninety-three have since reopened, and troopers are urging drivers to leave extra time with slick spots lingering on this first day of winter. Locally this evening, Londonderry's Town Council holds its scheduled meeting at Town Hall, and nearby in Manchester, Stark Brewing Company is hosting a gingerbread Christmas ornament craft workshop from six to eight tonight.
+> source: WMUR, New Hampshire State Police, Town of Londonderry, Eventbrite, Dec 21, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Prague turns kindergarteners' Christmas drawings into festive street lights
+[ava] Finally, our uplifting story, story thirteen. Prague's third municipal district is lighting up its streets for the holidays with twelve festive light installations faithfully copied from local kindergarteners' Christmas drawings. Seven new designs joined five introduced last year along Seifertova and Hartigova streets in the historic Zizkov neighborhood, bringing kids' sketches of a reindeer, a snowman, Santa Claus, an angel, a star, and a bell to life overhead. Local residents even helped vote on the winning artwork, turning the district's youngest artists into the stars of a growing neighborhood Christmas tradition.
+> source: Good News Network, Prague Daily News, Dec 21, 2026
+
+## Close | sting=close
+[ava] That is your Monday noon update from Gumshoe News Radio. Stay safe on the roads, and I will be back with your next update soon.
