@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Monday 10 AM Update, Dec 21
+# description: The Monday 10 AM update of Gumshoe News Radio for December 21, 2026: current Londonderry weather for the next 24 hours; Four Seasons frontman Frankie Valli dies at 92, and the House prepares for an expedited vote on AI chip export controls amid Taipei and Beijing reactions to President Trump's Taiwan chip remark; rail traffic resumes on Crimea's Kerch Bridge after a massive Ukrainian drone and rocket strike, and WHO chief Tedros warns eastern Congo's Ebola outbreak is the fastest-growing on record; US stocks open higher as Anthropic joins the Nasdaq 100 and the 10-year Treasury yield tops 5 percent; Microsoft CEO Satya Nadella challenges AI labs on cyber-defense pricing, and AP and FRONTLINE test AI agents that bait scammers; OpenAI launches its Voyager enterprise early-access program with GPT-Ada; JFrog exposes nearly 5,000 fake AI agent skills spreading a Windows infostealer, Nestle confirms a one-million-account breach, and an Athens court clears Predator spyware victim testimony; highlights from your X feed; New Hampshire winter commute crashes on I-93 in Bow and Hooksett plus school delays; and Canberra's Ryan Gilligan recycles his one-millionth container for charity. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning, Harry. This is Gumshoe News Radio, your Monday ten AM update for December twenty-first, twenty twenty-six. Here is your current weather and twenty-four-hour forecast for Londonderry, New Hampshire.
+@weather
+
+## US News | sting=us
+// Story 1: Frankie Valli dies at 92
+[ava] Turning to US news, story one. Frankie Valli, the unmistakable falsetto frontman of the Four Seasons who defined nineteen-sixties pop with hits like Sherry and Big Girls Don't Cry and inspired the hit musical Jersey Boys, has died at age ninety-two. His family said in a statement that Valli died Sunday surrounded by relatives and close friends. Born in New Jersey, Valli led the Four Seasons as the swaggering East Coast counterpart to the Beach Boys and kept performing for decades before calling off his touring schedule earlier this year due to health concerns.
+> source: Associated Press, Dec 21, 2026
+
+// Story 2: House prepares for expedited AI chip export-control vote
+[ava] Story two. On Capitol Hill, the House of Representatives convenes today for a brief, expedited session to vote on the bipartisan three-bill package tightening export controls on advanced artificial intelligence chips and semiconductor manufacturing equipment. The Senate passed the measure unanimously early Sunday in the aftermath of investigations into Nvidia technology making its way to China. Meanwhile, fallout continues from President Donald Trump's Friday remark referring to Taiwanese-made chips as made in China. Chinese state media framed the comment as aligning with Beijing's claim over the self-ruled island, while Taiwan's Foreign Ministry pushed back, saying Made in Taiwan is Made in Taiwan. Administration defenders have treated the comment as offhand shorthand rather than a shift in formal US policy, though critics say loose phrasing creates anxiety for allies.
+> source: Associated Press, CBS News, Roll Call, Dec 21, 2026
+
+## International | sting=world
+// Story 3: Rail traffic resumes on Crimea's Kerch Bridge after Ukrainian strike
+[ava] In international news, story three. A Russian official says rail traffic has resumed across Crimea's Kerch Bridge a day after Ukraine launched more than two hundred drones and rockets at the strategic span linking Russia to the annexed peninsula. Ukraine's General Staff says the Sunday barrage struck the bridge more than twenty times and damaged an arch supporting the railway section. Separately, Ukrainian forces claim to have retaken roughly one hundred square kilometers, or nearly forty square miles, in the eastern Donetsk and Luhansk regions, though those battlefield gains have not been independently verified.
+> source: Associated Press, Dec 21, 2026
+
+// Story 4: WHO chief warns eastern Congo Ebola outbreak is fastest-growing on record
+[ava] Story four. World Health Organization Director-General Tedros Adhanom Ghebreyesus tells the Associated Press that ongoing violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record. Congo's government reports more than thirteen thousand five hundred infections since May, with roughly half proving fatal. Tedros says health workers have successfully halted transmission in four peaceful provinces, but active fighting keeps the virus spreading in four others. He is calling for local truces so teams can contain the outbreak until vaccines and treatments are ready.
+> source: Associated Press, Dec 21, 2026
+
+## Markets | sting=markets
+// Story 5: US stocks open higher as Anthropic joins Nasdaq 100 and 10-year yield tops 5%
+[andrew] Now to the markets desk, story five. US stocks opened higher this morning to kick off the holiday-shortened Christmas trading week, building on last week's rebound as investors look for a seasonal Santa Claus rally. In early trading, the Dow Jones Industrial Average gained about four tenths of a percent, up roughly one hundred seventy-five points near forty-nine thousand seven hundred fifty. The S&P 500 rose about seven tenths of a percent, and the Nasdaq Composite climbed nine tenths of a percent, with chip stocks advancing even as the House prepares to vote on stricter semiconductor export curbs.
+[andrew] A headline corporate milestone today is Anthropic officially joining the Nasdaq one hundred under ticker A N T. Reuters notes traders are watching closely to see whether index-fund buying holds up on day one after the stock's pre-inclusion run. In the bond market, yields are pushing higher, with the ten-year Treasury yield climbing above five percent for the first time in two weeks. In commodities and crypto, crude oil is extending last week's six percent rally on Middle East tensions and the Saudi port strike, with WTI near eighty-one dollars a barrel. Gold is softer around three thousand six hundred twenty-seven dollars an ounce, the US dollar index sits near one hundred six point two, and Bitcoin is lagging the stock rally near forty-four thousand eight hundred fifty dollars.
+[andrew] Looking ahead, Wednesday brings third-quarter US GDP and November PCE inflation, data that traders say could cement expectations for at least two more Federal Reserve rate hikes next year. Remember, US stock markets close early at one PM Eastern on Thursday for Christmas Eve and remain closed Friday for Christmas Day.
+> source: Yahoo Finance, Reuters, CoinDesk, Massive, Dec 21, 2026
+
+## Technology | sting=tech
+// Story 6: Satya Nadella challenges AI labs on cyber-defense pricing
+[andrew] Moving to technology, story six. Microsoft CEO Satya Nadella is taking aim at how artificial intelligence labs price cyber-defense tools and prioritize security research. Speaking Sunday, Nadella urged labs to give defenders early access to frontier models so security teams are not outgunned by AI-assisted attackers. He also criticized the rising cost of defending against automated incursions and proposed combining models from multiple developers to keep security spending manageable. His remarks follow recent attacks exploiting a Microsoft vulnerability and growing industry debate over how AI shifts the balance between offense and defense.
+> source: Associated Press, Dec 21, 2026
+
+// Story 7: AP and FRONTLINE deploy AI agents to bait scammers
+[andrew] Story seven. An Associated Press and FRONTLINE investigation highlights a new tactic in the fight against online fraud: turning AI agents back on scammers. Because fraudsters increasingly use automated agents to target thousands of victims at once, scam fighters are deploying their own decoy bots. In an experiment using three AI personas named Dorothy, Karen, and Travis, reporters let the agents chat with scammers around the clock to waste their time and extract bank account numbers and crypto wallet addresses that can be reported before scams spread further.
+> source: Associated Press, Dec 21, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: OpenAI launches Voyager early-access program with GPT-Ada
+[andrew] In artificial intelligence, story eight. OpenAI just unveiled Voyager, a new enterprise program giving select businesses and research organizations early access to its unreleased frontier models. OpenAI says it will work directly with Voyager partners to co-develop specialized capabilities tailored to their workflows. The first model in the program is GPT-Ada, which OpenAI says it has been testing across coding, chip design, game development, robotics, and engineering.
+> source: The Verge, Dec 21, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Nearly 5,000 fake AI agent skills flood skills.sh with Windows infostealer
+[andrew] Over to cybersecurity, story nine. JFrog Security Research has uncovered a massive supply-chain campaign it calls LeaderboardCoup, in which four thousand nine hundred eighty fake AI agent skills flooded the popular skills dot s h directory to spread a Windows infostealer. Researchers say the attackers gamed the platform's rankings so their malicious packages appeared among top-rated tools, targeting developers and teams adopting third-party agent skills without strict verification.
+> source: The Hacker News, JFrog Security Research, Dec 21, 2026
+
+// Story 10: Nestle 1M-account breach and Greek Predator spyware ruling
+[andrew] Story ten. Swiss food giant Nestle has confirmed a data breach affecting roughly one million accounts after hackers accessed employee, consumer, and partner records. Breach tracker Have I Been Pwned says stolen data includes email addresses and personal details, while dual-extortion groups claiming responsibility have reportedly demanded an eighty million dollar ransom. Separately in Europe, an Athens appeals court rejected defense challenges today from four defendants including Intellexa founder Tal Dilian, clearing the way for alleged victims to testify in Greece's Predator spyware trial.
+> source: BleepingComputer, Malwarebytes, X News, Dec 21, 2026
+
+## From Your X Feed | sting=x
+// Story 11: Highlights from Harry's X home timeline
+[ava] From your X feed, story eleven. Investor Gavin Baker posted that combined annual recurring revenue across OpenAI, Anthropic, Google, Grok, and Muse looks to have accelerated sharply in December, noting that OpenAI's Astra six point three is handling as much token volume in a single week as all of ChatGPT did back in July.
+[ava] Tech commentator kimmonismus pointed out an eyebrow-raising detail in OpenAI's new GPT-Ada benchmark release: alongside Ada, the chart quietly includes an unnamed second internal model that scores well ahead of every model OpenAI has released so far.
+[ava] Indie maker levelsio shared a quick travel observation on returning to Thailand for the first time since twenty twenty-three, saying AI-generated images have taken over virtually everything in local signs and ads.
+[ava] And Variety sparked two entertainment threads: Marvel fans pushing back against critics after Avengers Doomsday drew the lowest Rotten Tomatoes critic rating in MCU history, and Young Sheldon actress Annie Potts warning that former Los Angeles production crew members are driving Ubers, tending bar, and losing health insurance amid the local filming slowdown.
+> source: X home timeline (@GavinSBaker, @kimmonismus, @levelsio, @Variety), Dec 21, 2026
+
+## Local News & Events | sting=local
+// Story 12: NH snowy morning commute crashes and Winter Solstice
+[ava] Turning to local news for Londonderry and southern New Hampshire, story twelve. Winter weather made for a slick Monday morning commute across the state. WMUR reports crashes in Bow and Hooksett snarling traffic this morning, including a serious crash on Interstate ninety-three North in Bow near the Interstate eighty-nine ramp involving a tractor-trailer and at least two cars, forcing lane closures and backing up traffic for at least three miles. Several New Hampshire school districts also delayed morning starts because of the snow. On a brighter seasonal note, today is the Winter Solstice, meaning the longest night of the year arrives tonight and daylight begins inching longer again starting tomorrow. Looking ahead to the holiday, local forecasters are tracking rain for Christmas Eve.
+> source: WMUR, Dec 21, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Ryan Gilligan recycles one million containers for charity
+[ava] Finally, your uplifting story, story thirteen. In Canberra, Australia, Ryan Gilligan, a non-verbal autistic man, has just recycled his one-millionth bottle and can to raise money for charity. Through RecycleAbilities, a social enterprise his mother helped launch in twenty twenty-one with Australia's disability support program, Gilligan has turned a love of finishing hands-on projects into thirty-two thousand Australian dollars donated to charity and a proud, visible role in his community.
+> source: Good News Network, ABC News Australia, Dec 21, 2026
+
+## Close | sting=close
+[ava] That is your Monday ten AM update on Gumshoe News Radio. Stay safe on those slick New Hampshire roads, and we will catch you on the next refresh.
