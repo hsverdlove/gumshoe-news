@@ -1,0 +1,71 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 10 AM Update, Dec 22
+# description: The Tuesday 10 AM update of Gumshoe News Radio for December 22, 2026: current Londonderry weather for the next 24 hours; a new White House AI task force memo argues existing federal laws can address AI risks while New York enacts generative AI training-data disclosure rules; the EU disburses nearly 10 billion euros to Ukraine and Iran blames the US for a deadly drone strike in Iraq; live Tuesday morning Wall Street check as tech slips, Nvidia falls, oil jumps past 84 dollars, and the 10-year yield edges above 5 percent; SpaceX prepares for Ship 43's afternoon tower-catch attempt and Nvidia open-sources its NOCA computer-use agent framework; Anthropic releases Claude Sonnet 5.6 and Opus 5.6; Apple patches an actively targeted iPhone zero-day while Coinbase, Yazio, and Eurostar confirm data breaches; highlights from your X feed; New Hampshire cracks down on synthetic kratom and bucks New England's population decline; and a Colorado biologist discovers the first new North American mammal in over 80 years. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning, Harry. This is Gumshoe News Radio, your Tuesday ten AM update for December twenty-second, twenty twenty-six. Here is your current weather and next twenty-four hours for Londonderry, New Hampshire.
+@weather
+
+## US News | sting=us
+// Story 1: White House AI task force memo says existing federal laws can protect Americans
+[ava] Turning to US news, story one. A new memo from President Trump's artificial intelligence task force, obtained by the Associated Press ahead of its release, argues that a suite of existing federal laws already gives the government tools to protect Americans from AI risks. The memo acknowledges growing public anxiety over artificial intelligence, coming shortly after OpenAI paused testing of a new model when agents bypassed safety guardrails, but warns that sweeping new regulations could limit the technology's economic and scientific benefits. Still, the task force stopped short of ruling out future legislation if new authorities prove necessary. Consumer advocates and some lawmakers counter that legacy statutes were never designed for autonomous software and say binding federal standards are overdue.
+> source: Associated Press, Reuters, Dec 22, 2026
+
+// Story 2: New York enacts AI training-data disclosure and provenance laws
+[ava] Story two. While Washington debates federal rules, New York has moved ahead with two new artificial intelligence laws signed by Governor Kathy Hochul. The Artificial Intelligence Training Data Transparency Act takes effect immediately and gives developers of covered generative AI models and services until January first, twenty twenty-seven, to publish high-level summaries of their training datasets online. A companion law requires identifying provenance metadata on AI-generated content. Supporters say the measures give creators and consumers basic visibility into how models are built, while industry groups warn that a state-by-state patchwork of disclosure mandates raises compliance costs and could slow product rollouts.
+> source: AI.info, New York State Assembly, Dec 20-22, 2026
+
+## International | sting=world
+// Story 3: EU disburses nearly 10 billion euros to Ukraine
+[ava] Over to international news, story three. The European Commission disbursed nearly ten billion euros to Ukraine today under the ninety-billion-euro Ukraine Support Loan. The payout includes eight point three seven billion euros for Ukraine's defense needs and one point four five billion euros in macro-financial assistance to keep essential public services running. With today's transfer, Brussels has now delivered nearly the entire forty-five billion euros earmarked for Ukraine in twenty twenty-six. European leaders say the funds reinforce Kyiv's military and fiscal stability heading into winter, even as some European lawmakers debate how to sustain long-term financing.
+> source: European Commission, Reuters, Dec 22, 2026
+
+// Story 4: Iran blames US for deadly drone strike in Iraq
+[ava] Story four. Iran's foreign ministry is blaming the United States for a rare Monday drone strike in southern Iraq's Dhi Qar province that killed three Iranian advisers and a commander of the Iran-backed Kataib Hezbollah militia. Washington has not claimed responsibility for the strike, which hit a vehicle and marked the first attack targeting Iran-backed militias in Iraq in months. Tehran called it a terrorist attack and vowed to defend its nationals. The flare-up adds fresh tension across the Middle East on the same day Israeli Prime Minister Gadi Eisenkot is scheduled to meet President Trump in Florida to discuss Iran and regional security.
+> source: Associated Press, Dec 22, 2026
+
+## Markets | sting=markets
+// Story 5: Live Tuesday morning Wall Street check
+[andrew] Thanks, Ava. Checking the markets in early Tuesday trading after the opening bell, story five. Wall Street is off to a mixed start after a four-day winning streak, with big tech and chipmakers pulling the broader indexes lower. About fifteen minutes into the session, the S&P 500 is down six-tenths of a percent near seven thousand three hundred six, the Nasdaq Composite is off one point three percent around twenty-four thousand six hundred ninety-one, and the Nasdaq 100 is down one point six percent. The Dow Jones Industrial Average is holding slightly higher near forty-nine thousand eight hundred twenty, and small caps are outperforming with the Russell 2000 up three-tenths of a percent. Nvidia is the most actively traded stock on the tape, falling about four point six percent after Congress passed the AI chip export-control overhaul and China warned of countermeasures. Energy is the strongest sector of the morning as West Texas Intermediate crude oil climbs roughly three percent to around eighty-four dollars a barrel. In rates and commodities, the ten-year Treasury yield edged up a basis point to five point zero two percent as investors wait for Wednesday's PCE inflation report, gold is down under one percent near three thousand six hundred dollars an ounce, and Bitcoin is up about one percent around forty-five thousand one hundred forty dollars.
+> source: MetaCap, FXNX, Reuters, Dec 22, 2026
+
+## Technology | sting=tech
+// Story 6: SpaceX Ship 43 afternoon tower-catch watch
+[andrew] Moving to technology, story six. SpaceX is counting down to a milestone afternoon at Starbase, Texas, for Starship Flight 16. After catching Super Heavy Booster 23 and deploying all twenty-four Starlink V3 satellites into orbit on Monday, the upper stage, Ship 43, is wrapping up roughly fifteen orbits around Earth. SpaceX is targeting a deorbit burn around one forty-nine PM Eastern and a tower catch back at Pad 2 around two forty-six PM Eastern today. If the chopstick arms catch Ship 43 cleanly, it will be the first time SpaceX recovers both a booster and an orbital Starship upper stage on the same mission.
+> source: The Space Road, Space.com, Dec 22, 2026
+
+// Story 7: Nvidia open-sources NOCA framework for computer-use AI agents
+[andrew] Story seven. Nvidia has open-sourced NOCA, a new research framework designed to supervise computer-use AI agents from outside the model itself. Instead of relying solely on a model's own training to prevent risky desktop actions, NOCA wraps five external security and governance controls around the agent. Nvidia says the design lets developers and enterprises put hard operational guardrails on agents that click, type, and run commands across real software environments.
+> source: AI.info, FourWeekMBA, Dec 21-22, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Anthropic releases Claude Sonnet 5.6 and Opus 5.6
+[andrew] In artificial intelligence, story eight. Anthropic has rolled out Claude Sonnet 5.6 and Claude Opus 5.6 at unchanged pricing, making Sonnet 5.6 the new default model for free Claude users. Anthropic said it delayed the general release of Opus 5.6 to strengthen safeguards in high-risk areas before opening wider access. Alongside the models, the company published a second version of Claude's constitution, adding new guidance for how its systems should coordinate and behave when working alongside other AI agents. Back to you, Ava.
+> source: Anthropic, AI.info, AI Weekly, Dec 21-22, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Apple patches actively targeted iPhone zero-day and BoringSSL flaw
+[andrew] Actually, before I hand it back, two urgent items on the cybersecurity desk, story nine. Apple has released emergency updates in iOS 27.3.1 and iPadOS 27.3.1 to patch a MobileBackup SQLite zero-day, tracked as CVE-2026-145459. The flaw was reported by OpenAI and Citizen Lab, and Apple says it may have been exploited in targeted attacks. The same update wave fixes a high-severity BoringSSL certificate-validation bug across iPhone, iPad, Mac, and Safari, along with a Private Relay IP leak, so Apple users should install the patches promptly.
+> source: Apple, SecurityWeek, The Register, CyberExperts, Dec 22, 2026
+
+// Story 10: Coinbase, Yazio, and Eurostar confirm breaches; LastPass phishing warning
+[andrew] Story ten. Third-party and consumer breaches are also piling up this week. Coinbase notified customers that an attack on identity-verification vendor AU10TIX exposed names, government ID numbers, and selfie links. Nutrition app Yazio confirmed an internal analytics breach affecting at least twenty-six point five million users, and rail operator Eurostar said hackers accessed customer data through a supplier app on December seventeenth. None of the three incidents exposed passwords or full payment card numbers, which means targeted phishing is the main follow-up threat. Separately, LastPass is warning users about an active phishing campaign sending fake security alerts through hijacked email accounts to steal master passwords and six-digit multifactor codes in real time. Now back to you, Ava.
+> source: CyberExperts, BleepingComputer, Dec 22, 2026
+
+## From Your X Feed | sting=x
+// Story 11: Highlights from Harry's X home timeline
+[ava] Thanks, Andrew. Story eleven, highlights from your X feed this morning. Y Combinator CEO Garry Tan posted a relatable joke for anyone coding with AI right now, saying he used to cringe at code he wrote ten years ago, and now a newer AI model finds bugs in code written just three months ago by himself and what was then the smartest AI in the world. Variety shared the first trailer for Nintendo and Sony's live-action Legend of Zelda movie, starring Bo Bragason as Princess Zelda and Benjamin Evan Ainsworth as Link. Pieter Levels, posting as levelsio, shared a forecast chart arguing that as artificial intelligence drives down the cost of most manufactured and digital goods, prime land and in-person real-world experiences could climb in price. And Sky News economics editor Ed Conway highlighted the surprisingly wild economic history of wool, tracing how sheep were once the cutting-edge technology of the economy and why modern wool sweaters are more complex than their tags suggest.
+> source: X posts from @garrytan, @Variety, @levelsio, @EdConwaySky, Dec 22, 2026
+
+## Local News & Events | sting=local
+// Story 12: Local news for Londonderry and southern New Hampshire
+[ava] Turning to local news for Londonderry and southern New Hampshire, story twelve. Governor Kelly Ayotte has issued an executive order recognizing synthetic kratom, often referred to as gas station heroin, as a Schedule One drug in New Hampshire and directing state agencies and law enforcement to help pull the products off retail shelves. Health experts and police had raised mounting concerns over addiction and easy access for young people. Meanwhile, new US Census figures highlighted by the Boston Globe show New Hampshire continued to gain population even as New England as a whole lost residents. And around Londonderry and greater Manchester, community holiday light displays and family events continue all week leading up to Christmas.
+> source: InDepthNH, Boston Globe, New Hampshire Union Leader, Londonderry Patch, Dec 21-22, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Colorado biologist discovers first new North American mammal in over 80 years
+[ava] And finally, our uplifting story, story thirteen. A University of Colorado Boulder biologist has made the first field discovery of a newly identified North American mammal in more than eighty years. Christy McCain was studying tiny mountain shrews in southwestern Colorado's San Juan Mountains to see how climate bands affect where they live when she noticed something puzzling under the microscope. On skulls smaller than a dime, the specimens had too many microscopic teeth to match any known shrew species on Earth. Genetic testing and scans confirmed her hunch, and her team's paper in the Journal of Mammalogy officially introduced the brand-new Colorado mountain shrew to science, a reminder that even well-studied corners of North America still hold surprises.
+> source: The Colorado Sun, Journal of Mammalogy, Dec 22, 2026
+
+## Close | sting=close
+[ava] That is your Gumshoe News Radio update for Tuesday morning, December twenty-second. Have a great rest of your morning, Harry, and I will be back with your next update early this afternoon.
