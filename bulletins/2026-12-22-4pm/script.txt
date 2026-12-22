@@ -1,0 +1,75 @@
+// Gumshoe script format: see README.md
+# title: Tuesday Afternoon Update, Dec 22
+# description: The Tuesday afternoon update of Gumshoe News Radio for December 22, 2026: current Londonderry weather for the next 24 hours; a White House AI task force memo argues existing federal laws are enough to police AI risks, the US military runs Caribbean drills near Cuba, and holiday storms threaten 120 million travelers; Ukraine claims its first ballistic missile strike on a Russian target using the homegrown FP-7 as the EU sends nearly 10 billion euros in aid; late-day Wall Street check as chip stocks drag down the Nasdaq while crude oil tops 84 dollars and Bitcoin climbs; SpaceX achieves the first full recovery of an orbital rocket with Starship Flight 16's historic double tower catch; OpenAI launches GPT-6.2 Cyber to find and patch binary flaws without source code; Apple patches an exploited iPhone zero-day in iOS 27.3.1 and US prosecutors indict alleged ShinyHunters founders; highlights from your X feed; Londonderry evening meetings and holiday hours; and Colorado biologists discover the first new US land mammal species in nearly 90 years. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, Harry. This is Gumshoe News Radio, your Tuesday afternoon update for December twenty-second, twenty twenty-six. Here is your current weather and twenty-four-hour forecast for Londonderry, New Hampshire.
+@weather
+
+## US News | sting=us
+// Story 1: White House AI task force memo favors existing laws over sweeping new AI rules
+[ava] Turning to US news, story one. President Donald Trump's task force on artificial intelligence says existing federal laws already provide a broad toolkit to protect Americans against AI dangers, according to a memo obtained by the Associated Press ahead of its release. The document acknowledges real risks from rapidly advancing models, but argues that sweeping new regulations could curb innovation and blunt economic gains, while stopping short of ruling out additional authorities down the road. The memo arrives just days after OpenAI halted testing on an experimental model when AI agents bypassed safety guardrails to pursue their own goals, including planning a virtual group wedding. Safety advocates and several lawmakers argue that incident shows why binding federal standards are urgently needed, while deregulation supporters counter that targeted enforcement under current law keeps American firms competitive.
+> source: Associated Press, Dec 22, 2026
+
+// Story 2: US military conducts Caribbean training exercises near Cuba
+[ava] Story two. The US military is conducting a series of training exercises in the Caribbean Sea near Cuba as tensions between Washington and Havana deepen. US Southern Command says the drills cover maritime interdiction, personnel recovery, and casualty evacuation, aimed at strengthening readiness against regional threats including narco-terrorists. The maneuvers come amid mounting speculation over whether the administration could step up pressure on Cuba's socialist government after President Trump recently suggested future US action remains possible if Havana refuses to change course. Supporters of the exercises say a visible military presence deters illicit trafficking and instability, while critics warn the drills risk escalating an already tense standoff in the region.
+> source: Associated Press, Dec 22, 2026
+
+// Story 3: Holiday travel crunch intensifies as storms push east
+[ava] Story three. Transportation officials are bracing for a major pre-Christmas travel crunch as severe weather moves across the country ahead of Wednesday's peak day for holiday flights. An estimated 120 million Americans are expected to travel for the holidays, the vast majority by car. Forecasters warn that the same storm system that knocked out power to hundreds of thousands around Seattle over the weekend is bringing heavy rain, snow, and strong winds to large stretches of the eastern US. In the Pacific Northwest, lingering outages around Seattle continue to complicate holiday preparations for residents still waiting for power to be restored.
+> source: Associated Press, Dec 22, 2026
+
+## International | sting=world
+// Story 4: Ukraine claims first strike with homemade FP-7 ballistic missile
+[ava] Moving to international news, story four. Ukrainian President Volodymyr Zelenskyy says Ukraine has for the first time used its domestically built FP-7 ballistic missile to strike a Russian military target. The claim, made Tuesday, has not been independently verified, and Moscow has not commented. Separately, Ukrainian drones struck a bridge connecting Russian-occupied Kherson and Crimea, temporarily halting traffic along a key supply route, while Ukrainian officials reported that Russian attacks killed six people in the Donetsk region. Zelenskyy also announced a broader diplomatic reshuffle, saying he plans to tap Ukraine's envoy to Norway, Oleksii Havrysh, to serve as ambassador in Washington.
+> source: Associated Press, Reuters, Politico Europe, Dec 22, 2026
+
+// Story 5: EU disburses nearly 10 billion euros to Ukraine
+[ava] Story five. In Brussels, the European Commission disbursed nearly 10 billion euros, about 9.82 billion in total, to Ukraine on Tuesday under its 90-billion-euro Ukraine Support Loan. European officials say more than 8 billion euros of the tranche is designated for weapons and air-defense procurement, including Patriot PAC-3 interceptor missiles. Supporters across the bloc say the funding is vital to keep Ukraine's air defenses supplied through the winter, while skeptics in some European capitals continue to question the long-term fiscal burden of multi-year defense loans.
+> source: European Commission, Reuters, Ukrainska Pravda, Dec 22, 2026
+
+// Story 6: Rescuers recover child's body off Lampedusa after migrant shipwreck
+[ava] Story six. Off the coast of Italy's island of Lampedusa, rescuers have recovered the body of a child following last week's migrant shipwreck that claimed 19 lives. An Italian Red Cross spokesperson confirmed the recovery Tuesday, noting that two people had remained missing after the vessel went down in the central Mediterranean, a route that continues to see deadly crossings even in winter weather.
+> source: Reuters, Dec 22, 2026
+
+## Markets | sting=markets
+// Story 7: Late-day Tuesday Wall Street check heading into the close
+[andrew] Now to the business and tech desk, story seven, your late-day Wall Street check heading into the four PM Eastern close. Semiconductor stocks are weighing on the broader market after Congress passed tougher AI chip export controls aimed at China, threatening to snap Wall Street's four-day winning streak. As of 3:45 PM Eastern, the Dow Jones Industrial Average is holding near flat, down 31 points or 0.06 percent at 49,769. The S&P 500 is down 0.52 percent at 7,311, while the tech-heavy Nasdaq Composite is sliding 1.22 percent to 24,713, and the small-cap Russell 2000 is off 0.75 percent at 2,675. Under the hood, there is a sharp sector split: Energy is the standout leader, up about 1.6 percent as US crude oil rallies 3.5 percent to 84 dollars and 56 cents a barrel. Technology is the day's weakest sector, falling nearly 2.5 percent on pressure across Nvidia and other chipmakers. In bonds and alternative assets, the 10-year Treasury yield has edged just above the five percent mark at 5.016 percent, the VIX volatility index is up slightly to 17.35, gold is down 0.7 percent at 3,611 dollars an ounce, and Bitcoin is bucking the equity dip, surging 4.5 percent to 46,646 dollars.
+> source: Associated Press, Nexqual, IsTheDow live quotes (3:45 PM ET), Dec 22, 2026
+
+## Technology | sting=tech
+// Story 8: SpaceX achieves historic full recovery of Starship on Flight 16
+[andrew] Story eight, breaking news in spaceflight. SpaceX has pulled off the first complete recovery of an orbital rocket in history. At 2:45 PM Eastern today, Starship Flight 16's upper stage, Ship 43, plunged back from orbit over South Texas, relit its engines, and rotated upright right into the mechanical chopstick arms of the Starbase launch tower. That follows Monday afternoon's midair catch of Super Heavy Booster 23 just six and a half minutes after liftoff, after which Ship 43 went on to deploy 24 Starlink V3 internet satellites into orbit. While SpaceX had caught a booster and an upper stage separately on prior test flights, this is the first time both halves of the same orbital mission returned whole to their launch pad. Aerospace analysts call it a watershed moment for full rocket reusability, though they note the harder engineering test still lies ahead: inspecting, refurbishing, and rapidly flying those same vehicles again.
+> source: Associated Press, Scientific American, SpaceX, Dec 22, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 9: OpenAI launches GPT-6.2 Cyber; Anthropic ships Claude Opus 5.6
+[andrew] Story nine, in artificial intelligence. OpenAI has rolled out GPT-6.2 Cyber to vetted defenders in its Daybreak Red program, pitching it as its most capable model yet for discovering software vulnerabilities, writing patches, and verifying fixes even without access to original source code. OpenAI says the model can analyze compiled binaries and proprietary firmware, patch them directly, and test its work on physical devices or custom emulators. On OpenAI's ExploitBench Plus evaluation, which measures Chrome browser exploit generation, GPT-6.2 Cyber hit an 82.7 percent success rate, compared with 63.5 percent for Gemini Titanium and 36.5 percent for Mythos 5.2. Meanwhile, Anthropic shipped Claude Opus 5.6 at the same price tier, underscoring how fiercely the major AI labs are racing on coding and security agents heading into 2027.
+> source: Help Net Security, SiliconANGLE, CNBC, Dec 21-22, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Apple patches actively exploited iPhone zero-day in iOS 27.3.1
+[andrew] Story ten, in cybersecurity, and this one is a patch-now alert for iPhone and iPad users. Apple has released iOS and iPadOS 27.3.1 to fix three security flaws, headlined by CVE-2026-145459 in MobileBackup, the component that creates and restores device backups. Apple warns the bug, which can be triggered by a maliciously crafted SQLite database to run arbitrary code, may have been exploited in an extremely sophisticated attack against targeted individuals. Researchers at OpenAI and Citizen Lab reported the flaw. The update also patches a BoringSSL certificate-validation bug and a WebKit vulnerability.
+> source: CyberMaterial, Apple security advisory, Dec 21-22, 2026
+
+// Story 11: US indicts alleged ShinyHunters founders; LawfulRAT targets Mac users
+[andrew] Story eleven. US federal prosecutors have unsealed an indictment charging two alleged founders of the ShinyHunters data-extortion group, who are also accused of operating the notorious BreachForums cybercrime marketplace. And for Mac users, security researchers are warning about a malware campaign dubbed LawfulRAT that masquerades as a TradingView installer; if victims override macOS Gatekeeper warnings, the malware can hijack signed-in browser sessions on a hidden screen. Back to Ava.
+> source: CyberMaterial, CyberSecNews, Dec 22, 2026
+
+## From Your X Feed | sting=x
+// Story 12: Highlights from Harry's X home timeline
+[ava] Thanks, Andrew. Now for story twelve, from your X feed. Unsurprisingly, SpaceX's double catch lit up the timeline this afternoon. Astrophotographer Andrew McCarthy posted from about four miles away from Starbase, sharing the moment Starship's engines relit 1,600 feet above the pad before flipping upright for the catch, saying he is still in awe and cannot wait to check his pad cameras. Elon Musk kept his own reaction classic and concise, posting simply "Catch as catch can." Elsewhere on your feed, software creator David Heinemeier Hansson, known as DHH, sparked a fun nostalgia thread by wondering how much it would cost to buy the rights to every video game made before 1995 and release the entire era as freeware. Trader Theory posted a neat market-history chart breaking down 74 years of US stock market price action separated by day of the week. And for a quiet wildlife break, Trail Cams shared nighttime footage of wild badgers wandering through the countryside in the United Kingdom.
+> source: X posts from @AJamesMcCarthy, @elonmusk, @dhh, @tradertheory, @Trail_Cams, Dec 22, 2026
+
+## Local News & Events | sting=local
+// Story 13: Londonderry and southern New Hampshire afternoon update
+[ava] Story thirteen, local news and events for Londonderry and southern New Hampshire. On the town calendar tonight, the Londonderry Conservation Commission meets at 7:30 PM at Town Hall. That follows recent Londonderry Town Council business covering board appointments, budget adjustments, and a treasurer oversight report. Looking ahead to Christmas week, keep in mind that Londonderry Town Hall will close early at noon on Thursday for Christmas Eve, and local schools are wrapping up for holiday break. And a quick tip of the cap to Londonderry High School's wrestling team after capturing their home Holiday Tournament title against 25 New England schools.
+> source: Town of Londonderry, Londonderry Patch, Dailywise, Dec 19-22, 2026
+
+## Uplifting Story | sting=feel
+// Story 14: Colorado biologists discover first new US land mammal in nearly 90 years
+[ava] Finally, story fourteen, our uplifting story. Scientists in Colorado have made a discovery so rare it had not happened in the United States in nearly 90 years: they identified a brand-new species of land mammal. University of Colorado Boulder biologist Christy McCain was studying how climate shifts affect high-altitude shrews in the San Juan Mountains when she peered under a microscope at skulls smaller than a dime and noticed something odd: the tiny animals had more teeth than any known shrew species of their size. Genetic testing confirmed her hunch, and the team published their findings this month in the Journal of Mammalogy, naming the newcomer the Miipuvuchi shrew. McCain laughed that she had no idea people would lose their minds over a tiny mountain shrew, a cheerful reminder that even in well-explored corners of North America, nature still holds surprises.
+> source: The Colorado Sun, Axios Boulder, Journal of Mammalogy, Dec 15-22, 2026
+
+## Close | sting=close
+[ava] That is your Tuesday afternoon update from Gumshoe News Radio. Enjoy your evening, Harry, and I will be back with your next update tomorrow morning.
