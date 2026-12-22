@@ -1,0 +1,71 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 1 PM Update, Dec 22
+# description: The Tuesday 1 PM update of Gumshoe News Radio for December 22, 2026: current Londonderry weather for the next 24 hours; Congress passes tougher AI chip export controls as China warns of countermeasures, President Trump says his library foundation is buying the Red Cross headquarters for a White House expansion, and severe storms disrupt Christmas travel across the US; Israeli Prime Minister Gadi Eisenkot meets Trump at Mar-a-Lago amid Mideast tensions; live midday Wall Street check as chip curbs weigh on the Nasdaq and oil surges past 84 dollars; SpaceX clears Starship Ship 43 for an imminent tower-catch attempt; Financial Times reports Anthropic expects self-improving AI by next summer; Ivanti shuts down ITSM cloud services after an AI-driven cyberattack and hackers breach the W3C via a critical HTML validator flaw; highlights from your X feed; Londonderry Exit 4A timeline, new Leach Library director, and holiday town hours; and anonymous donors drop gold coins into Salvation Army red kettles. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, Harry. This is Gumshoe News Radio, your Tuesday one PM update for December twenty-second, twenty twenty-six. Here is your current weather and next twenty-four hours for Londonderry, New Hampshire.
+@weather
+
+## US News | sting=us
+// Story 1: Congress passes AI chip export-control bill; China warns of countermeasures
+[ava] Turning to US news, story one. Congress has passed legislation tightening restrictions on exports of advanced computer chips to China, sending the measure to President Donald Trump for his signature. The bill could require exported chips to include geographic verification technology and raises penalties for export-control violations. Supporters argue the rules are needed to preserve America's lead in artificial intelligence as China closes the gap. China's Ministry of Commerce pushed back today, warning of possible countermeasures to protect Chinese companies and criticizing Washington for overstretching national security. Industry analysts say tougher curbs could delay new Chinese AI model rollouts while also pressuring US chipmakers that rely on global demand.
+> source: Associated Press, Reuters, Dec 22, 2026
+
+// Story 2: Trump library foundation buying Red Cross headquarters for White House expansion
+[ava] Story two. President Trump announced today that the federal government is selling the century-old Washington headquarters of the American Red Cross to his presidential library foundation as part of a White House expansion project. Trump said the main purpose of the purchase is to make the neighboring Red Cross building part of the adjoining White House complex, adding that the physical structure of the White House itself would not have to be altered. Supporters of the plan see it as a way to expand executive campus space without modifying the historic mansion, while Democratic leaders condemned the transaction as corrupt.
+> source: Associated Press, Dec 22, 2026
+
+// Story 3: Severe storms threaten pre-Christmas US travel
+[ava] Story three. Severe winter weather is complicating holiday travel across the country as an estimated 120 million Americans head out for Christmas, with Wednesday expected to be the busiest day for flights. Around Seattle, residents are still dealing with extended power outages after last weekend's surprise snowstorm brought the region to a standstill. Now forecasters and transportation officials are bracing for heavy rain, snow, and high winds to disrupt roads and airports across much of the eastern US.
+> source: Associated Press, Dec 22, 2026
+
+## International | sting=world
+// Story 4: Israeli PM Gadi Eisenkot meets Trump at Mar-a-Lago amid Mideast flare-ups
+[ava] Moving to international news, story four. New Israeli Prime Minister Gadi Eisenkot, who took office on December tenth, is set to meet face-to-face for the first time with President Trump at Mar-a-Lago today. The two leaders are expected to focus on the war with Iran, along with Gaza, Syria, and Lebanon, with Trump likely to press Eisenkot on his twenty-point Gaza peace plan. Eisenkot has struck a less hard-line tone than his predecessor Benjamin Netanyahu while maintaining similar security positions. The talks come amid fresh regional tensions: Iran said it attacked Kuwaiti military bases, Gaza health officials reported four deaths in Israeli strikes that Israel said targeted a militant in one case, and the United Nations renewed calls for international monitoring in southern Lebanon as its peacekeeping mission concludes.
+> source: Associated Press, Dec 22, 2026
+
+// Story 5: Azerbaijani journalist Natig Javadli dies in detention
+[ava] Story five. Press-freedom groups are raising alarms after Azerbaijani journalist Natig Javadli died in detention at age fifty-five. Javadli, who was arrested in December twenty twenty-four in the politically sensitive Meydan TV case, died Monday of acute cardiovascular failure despite prior heart problems and repeated requests for house arrest that authorities denied. Rights advocates say his death underscores worsening conditions for independent journalists in Azerbaijan, while officials have maintained that the prosecutions involve financial and legal violations rather than reporting.
+> source: X News, press freedom reports, Dec 22, 2026
+
+## Markets | sting=markets
+// Story 6: Midday Tuesday Wall Street check
+[andrew] Thanks, Ava. Checking Wall Street at midday on Tuesday, story six. Stocks are trading lower across the board as Congress's new AI chip export curbs rattle tech and Middle East tensions drive oil higher. As of 12:47 PM Eastern, the Dow Jones Industrial Average is down 0.27 percent at 49,666. The S&P 500 is off 0.77 percent at 7,292. The Nasdaq Composite is taking the brunt of the selling, down 1.57 percent at 24,625, while the small-cap Russell 2000 is down nearly 1 percent at 2,669. Chip and cloud heavyweights including Nvidia, Broadcom, AMD, and Oracle are leading the decline on investor concern that tighter export limits will cut chip sales to China. Volatility is picking up, with the VIX up nearly 4 percent to 17.65. In bonds and commodities, the 10-year Treasury yield is holding just above 5 percent at 5.011 percent. Crude oil is jumping 3.4 percent to 84 dollars and 44 cents a barrel on the Middle East headlines, gold is down 0.9 percent at 3,603 dollars an ounce, and Bitcoin is bucking the equity dip, up about 1.1 percent around 45,102 dollars.
+> source: Reuters, WSJ, Investor's Business Daily, IsTheDow live quotes (12:47 PM ET), Dec 22, 2026
+
+## Technology | sting=tech
+// Story 7: SpaceX clears Starship Flight 16 Ship 43 for tower-catch attempt
+[andrew] In technology, story seven. SpaceX is on the verge of another milestone on Starship Flight 16. After lifting off from Starbase, Texas on Monday, catching Super Heavy Booster 23 midair about six and a half minutes after launch, and deploying 24 Starlink V3 satellites during more than 22 hours in orbit, SpaceX just confirmed that Ship 43 has cleared its final checkpoint and is go for return to the launch site. Coverage is resuming for an attempted upper-stage tower catch within the hour, which would mark a historic double catch if it succeeds.
+> source: SpaceX, SpaceTap, QuantumRun, Dec 22, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: FT reports Anthropic expects self-improving AI by next summer
+[andrew] Turning to artificial intelligence, story eight. The Financial Times reported today, citing internal company estimates, that Anthropic expects AI systems capable of significantly improving themselves without human intervention to arrive as early as next summer. According to the report, Anthropic believes this recursive self-improvement technology could build models capable of handling the most economically valuable work by the middle of twenty twenty-seven. Reuters noted that it could not immediately verify the Financial Times report. The timeline comes just as Anthropic updated its Claude constitution with new safeguards aimed at reining in risky agent autonomy, underscoring the tension between rapid capability gains and safety controls.
+> source: Financial Times, Reuters, Dec 22, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Ivanti suspends ITSM cloud environments after AI-driven cyberattack
+[andrew] In cybersecurity, story nine. Ivanti has shut down all of its IT Service Management cloud environments after an AI-powered cyberattack spread beyond the Washington data center region where it was first spotted last Thursday. Beginning December twentieth, Ivanti saw suspicious logins in additional environments initially coming from Hong Kong, China, and Singapore. The company says attackers used AI tools such as the ARTEX penetration-testing framework to abuse legitimate ITSM features. Ivanti says only a handful of customers may have had data affected, the breach is isolated to the ITSM codebase and cloud, and there is no estimated restoration time yet. Customers are advised to disable Anonymous User functionality and check published indicators of compromise.
+> source: BleepingComputer, Ivanti, Dec 22, 2026
+
+// Story 10: Hackers breach W3C via critical HTML validator flaw; Keycloak patches critical bypass
+[andrew] Story ten. The World Wide Web Consortium, the body that sets web standards, has reset every account password after an attacker exploited a critical 9.8-severity flaw in its public Nu HTML Checker validator and spent 32 hours inside internal systems before being cut off. The intruder copied hashed account passwords and accessed several staff and board mailboxes, with member records and source code also within reach. Maintainers released version 26.12.22 today and urged anyone running the checker as a web service to patch immediately and check for intrusion. Separately, open-source identity server Keycloak released version 26.8.4 fixing 18 vulnerabilities, including a critical 9.6-severity authentication bypass tracked as CVE-2026-127227 that allows account takeover through identity brokering. Back to you, Ava.
+> source: The Hacker News, W3C Status, FOSS Post, CCB Belgium, Dec 22, 2026
+
+## From Your X Feed | sting=x
+// Story 11: Highlights from Harry's X home timeline
+[ava] Thanks, Andrew. Story eleven, from your X feed. Adnaan highlighted what he called one of the most meaningful uses of AI he has seen: a wristband that lets people with chronic illnesses log symptoms simply by talking and helps them spot patterns they might otherwise miss. Variety reported big CBS ratings for The Price Is Right Live and the I Love Lucy seventy-fifth anniversary special, and also shared Chris Hemsworth's emotional reflection on nearly two decades playing Thor after the character's fate in Avengers Doomsday. Autoblog posted two helpful guides for year-end car shoppers: seven outgoing 2026 cars and SUVs that are smart buys right now, plus six new cars starting under 30,000 dollars without a CVT transmission. And 1976 Live reminded movie fans that fifty years ago today, Clint Eastwood's Dirty Harry sequel The Enforcer premiered in theaters.
+> source: X posts from @adnaannasir_, @Variety, @therealautoblog, @50YearsAgoLive, Dec 22, 2026
+
+## Local News & Events | sting=local
+// Story 12: Londonderry and southern New Hampshire update
+[ava] Story twelve, local news and events for Londonderry and southern New Hampshire. Local officials say the long-awaited Exit 4A highway connection serving Derry and Londonderry could take years longer to finish, with timelines potentially stretching to 2031 or beyond. That update appeared in a statewide transportation review that also carried welcome safety news: New Hampshire traffic deaths are down nearly 25 percent in 2026, with 99 fatalities so far compared to 130 over the same stretch last year. Closer to home, Hayley Van-Gils has been named the next director of Londonderry's Leach Library starting in January; trustees say she brings fundraising and grant-writing experience from Lee to support programming without seeking additional taxpayer money. In local high school sports, Londonderry's wrestlers captured their home Holiday Tournament title with 254 points against 25 schools from four New England states, led by six boys' individual champions and a girls' 185-pound title from Fira Shaffer. On the town calendar, the Conservation Commission meets tonight at 7:30 at Londonderry Town Hall, and remember that Town Hall closes at noon on Thursday for Christmas Eve.
+> source: Londonderry Patch, Londonderry Times, New Hampshire Union Leader, Town of Londonderry, Dec 21-22, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Anonymous donors drop gold coins into Salvation Army red kettles
+[ava] Finally, story thirteen, our uplifting story. Anonymous donors are keeping a 44-year holiday tradition alive by dropping gold coins into Salvation Army red kettles, and with gold prices up 50 percent since 2024, those surprise gifts are stretching even further. Volunteers outside a Hobby Lobby in Cranberry Township, Pennsylvania discovered a gold Liberty coin appraised at 2,000 dollars. In Springfield, a kettle turned up a 1958 British Sovereign worth around 1,000 dollars, following the season's first gold coin in Kankakee, Illinois back in November. The quiet tradition began in the Chicago area in 1982, and Salvation Army leaders say the anonymous gifts go straight toward helping neighbors meet everyday needs through the winter.
+> source: Good News Network, WPXI, Salvation Army, Dec 22, 2026
+
+## Close | sting=close
+[ava] That is your Tuesday one PM update from Gumshoe News Radio. Stay warm, enjoy your afternoon, and I will be back with your next update later today.
