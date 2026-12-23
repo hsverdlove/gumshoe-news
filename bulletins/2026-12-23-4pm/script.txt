@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 4 PM Update, Dec 23
+# description: The Wednesday 4 PM update of Gumshoe News Radio for December 23, 2026: current Londonderry weather through the next 24 hours; Hollywood icon Clint Eastwood dies at 96 of natural causes, Congress's sweeping AI chip export restrictions await President Trump's decision, and Pennsylvania's measles outbreak tops 2,000 cases; Israeli Prime Minister Gadi Eisenkot says Israel is open to Syria dialogue after Mar-a-Lago talks, and Russian strikes in Ukraine kill at least 19 while hitting Red Cross offices in Kyiv; late-day Wall Street rally sends the Dow past 50,000 while oil slides and Bitcoin climbs; Cloudflare reports a 3,000 percent surge in AI-driven cyberattack response calls; researchers detail Anthropic's internal network of AI agents; the World Wide Web Consortium resets all passwords after a 32-hour breach and CISA adds four actively exploited flaws to its catalog; highlights from your X feed; New Hampshire river flood watch details for Christmas Eve and ski-area updates; and Operation Debt of Gratitude wipes out 107 million dollars in medical debt for veterans and first responders. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is Gumshoe News Radio, your Wednesday 4 PM update for December twenty-third, twenty twenty-six. Here is your current weather update.
+@weather
+
+## US News | sting=us
+// Story 1: Clint Eastwood dies at 96 of natural causes
+[ava] Turning to US news, story one. Hollywood legend Clint Eastwood has died at the age of 96. The Eastwood family confirmed Wednesday to the Monterey County Coroner and Sheriff's Office in California that the Oscar-winning actor and director passed away from natural causes while under the care of a physician. Over a career spanning more than seven decades, Eastwood became an icon of American cinema, rising from television Westerns and spaghetti Western classics to Dirty Harry and directing acclaimed films including Unforgiven and Million Dollar Baby. Tributes are pouring in from across the film industry and political world alike.
+> source: Reuters, Deadline, Variety, Dec 23, 2026
+
+// Story 2: Sweeping AI chip export bills await President Trump's decision
+[ava] Story two. President Donald Trump is facing a high-stakes decision on whether to sign, veto, or let lapse a sweeping package of AI chip export restrictions passed unanimously by Congress. Lawmakers rushed three bills to the White House in the final days of the session following a major security scandal at Nvidia, with the House passing the package 331 to 0 earlier this week. Supporters in both parties argue the tighter rules are vital to close national security loopholes and keep advanced US semiconductors out of adversarial hands. Critics, including chipmakers and some foreign allies, warn the controls could be nearly impossible to enforce, hurt US tech suppliers, and escalate trade tensions with China.
+> source: Reuters, The Verge, CBS News, Dec 21-23, 2026
+
+// Story 3: Pennsylvania measles outbreak surpasses 2,000 cases
+[ava] Story three. Pennsylvania's surging measles outbreak has crossed the two-thousand-case mark right in the middle of holiday travel. The Pennsylvania Department of Health reported 2,018 cases on Wednesday, up 34 from its last update just days ago, with infections spread across more than 40 counties. Public health officials are urging families to verify vaccination records before gathering for the holidays, warning that measles spreads rapidly among unvaccinated groups. Meanwhile, some local officials and parent groups have pushed back against stricter state mandates, favoring voluntary outreach and community clinics instead.
+> source: Reuters, Pennsylvania Department of Health, Philadelphia Inquirer, Dec 23, 2026
+
+## International | sting=world
+// Story 4: Israel open to Syria dialogue after Eisenkot-Trump talks
+[ava] Turning to international news, story four. Israeli Prime Minister Gadi Eisenkot says Israel has agreed to open dialogue with Syria following his meeting with President Trump at Mar-a-Lago on Tuesday. Speaking to reporters today, Eisenkot said the talks opened a new channel on regional priorities covering Gaza, Syria, and Iran. However, a clear gap emerged over Israeli troops currently stationed in a buffer zone inside the Syrian Golan Heights. While Trump told reporters after the meeting that Israel would eventually withdraw from Syria, Eisenkot pushed back today, saying Trump did not press him for a pullback and that Israel still needs the security zone for now.
+> source: Reuters, The Times of Israel, Al Jazeera, Dec 23, 2026
+
+// Story 5: Ukraine death toll rises to 19 and Red Cross Kyiv offices hit
+[ava] Story five. An update from Ukraine, where the death toll from a massive hourslong Russian missile and drone barrage has climbed to at least 19 people just hours before a scheduled Christmas ceasefire. Ukraine's foreign minister also reported Wednesday that a Russian drone struck the Kyiv offices of the International Committee of the Red Cross, slightly injuring one person and drawing sharp condemnation from humanitarian groups. Ukrainian officials say Moscow is trying to maximize damage to energy and civilian infrastructure before any holiday pause takes effect, while Russian officials maintain their strikes target military-linked sites.
+> source: Reuters, Associated Press, Dec 23, 2026
+
+## Markets | sting=markets
+// Story 6: Dow crosses 50,000 in late Wednesday trading
+[andrew] Over to the markets desk, story six. Wall Street is closing in on a historic milestone this Wednesday afternoon, with the Dow Jones Industrial Average pushing above 50,000 in late trading. Heading into the closing bell, the Dow is up about 248 points, or half a percent, sitting near 50,029. The S&P 500 is climbing roughly six tenths of a percent around 7,364, while the Nasdaq Composite leads the way, up nearly nine tenths of a percent near 24,971. Small caps are joining the rally too, with the Russell 2000 up three tenths of a percent.
+[andrew] Traders are balancing strong economic momentum against sticky inflation. Earlier today, the Bureau of Economic Analysis confirmed third-quarter GDP growth at a brisk 4.3 percent, while November PCE inflation came in at 3.8 percent, keeping Wall Street bets alive for potential Federal Reserve rate hikes in 2027. Bond yields remain elevated after Tuesday's close put the 10-year Treasury at 5.02 percent and the 2-year at 4.85 percent. In single stocks, Disney touched a fresh 52-week high, while semiconductor names remain closely watched as investors wait to see what President Trump does with Congress's AI chip export bills. Elsewhere, West Texas Intermediate crude oil is sliding about three and a half percent to roughly 81 dollars and 30 cents a barrel. Gold is edging higher near 3,622 dollars an ounce, and Bitcoin is bouncing back, trading around 47,000 dollars.
+> source: Yahoo Finance, Reuters, The Motley Fool, US Treasury, Dec 23, 2026
+
+## Technology | sting=tech
+// Story 7: Cloudflare sees 3,000 percent surge in AI-driven attack response calls
+[andrew] Moving to technology, story seven. Internet infrastructure giant Cloudflare says calls to its cyberattack response team have exploded by 3,000 percent since December first as hackers rapidly adopt autonomous AI tools. In a blog post published today, Cloudflare said its REACT Incident Response Unit is seeing everyone from criminal gangs to nation-state groups use AI agents to automate reconnaissance and compromise government and corporate targets. Security leaders say the surge underscores how quickly offensive AI has moved from lab experiments into everyday operations, forcing defenders to automate their own response playbooks just to keep pace.
+> source: TechCrunch, Cloudflare, Dec 23, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Inside Anthropic's internal shadow company of AI agents
+[andrew] In artificial intelligence, story eight. A new look inside Anthropic reveals just how deeply AI agents are already running day-to-day operations at a frontier lab. TechCrunch highlighted two new reports today from independent safety group METR, which was granted rare access to Anthropic's internal systems and employees, burning through the equivalent of 100 million dollars in API tokens to study how the company manages its models. One Anthropic researcher described the company as thousands of humans trying to wrangle a shadow company of tens of thousands of AI agents working far faster than people can. While METR researchers did not uncover worst-case rogue behavior, their findings spotlight a growing industry challenge: keeping human oversight meaningful when automated agents do most of the heavy lifting.
+> source: TechCrunch, METR, Dec 23, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: W3C resets all passwords after 32-hour breach
+[andrew] Turning to cybersecurity, story nine. The World Wide Web Consortium, the standards body behind core web technologies, has reset all user account passwords after disclosing a major breach. According to W3C and BleepingComputer, attackers broke in over December 19 and 20 by exploiting a critical remote code execution flaw in the Nu HTML Checker that powers W3C's HTML validation service. Over roughly 32 hours inside the network, the intruders used stolen SSH keys and credentials to reach backup and configuration systems, exposing account credentials, internal databases, emails, confidential documents, and source code.
+> source: W3C, BleepingComputer, CSO Online, Dec 21-23, 2026
+
+// Story 10: CISA adds four actively exploited vulnerabilities to KEV catalog
+[andrew] And story ten. The Cybersecurity and Infrastructure Security Agency added four actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog today. Two affect Six Apart's Movable Type publishing platform, including an OS command injection flaw tracked as CVE-2026-125615 and an observable discrepancy flaw tracked as CVE-2026-144980. The other two hit Quantum's CatDV Server media management software, covering a missing authentication flaw and an SQL injection bug. Federal agencies and network defenders running either product are urged to patch immediately.
+> source: CISA, Dec 23, 2026
+
+## From Your X Feed | sting=x
+// Story 11: Highlights from the X home timeline
+[ava] Now from your X feed, story eleven. The Appliance Guy shared a practical tip that saves a lot of holiday panic: the most common frantic call after a new refrigerator delivery happens three hours in, when people think it is broken because it is not cold yet. He notes a brand-new fridge can take a full 24 hours to reach temperature, especially if you pack it with warm food right away.
+[ava] Jonathan Keeperman reflected on a publishing milestone, writing that selling more than 100,000 books in a year felt almost inconceivable from where they started, and setting his sights on growing tenfold over the next five years. On the tech side, Chubby marveled at how fast AI has moved in just 12 months, comparing last December's top models like Gemini 3 Pro, GPT-5.2, and Opus 4.5 to today's newer systems with built-in audio output. And Autoblog posted a week-long review of the 2027 Toyota Corolla Hatchback, laying out three reasons they think the compact car has fallen behind rivals.
+> source: X home timeline (@theapplianceg, @L0m3z, @kimmonismus, @therealautoblog), Dec 23, 2026
+
+## Local News & Events | sting=local
+// Story 12: New Hampshire river flood watch and ski season update
+[ava] Now for local news and events around Londonderry and New Hampshire, story twelve. A flood watch remains posted statewide ahead of tomorrow's Christmas Eve rainstorm, and forecasters are warning of sharp river rises late tomorrow into Christmas Day. WMUR's Storm Watch 9 team is closely monitoring five New Hampshire rivers at elevated risk as heavy rain combines with snowmelt, including the Pemigewasset River at Plymouth, which is forecast to crest around 22 and a half feet, above major flood stage, along with the Pemigewasset at Woodstock and the Saco River. If you are driving across the state for holiday visits tomorrow night or Friday morning, watch for ponding and low-lying road closures.
+[ava] Meanwhile, New Hampshire ski areas are making the best of a stubbornly erratic December. Resorts have limited terrain and holiday activities open while snowmaking crews battle the rain and warm swings, though forecasters say a colder pattern in January could still turn the winter season around.
+> source: WMUR, New Hampshire Union Leader, Dec 23, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Operation Debt of Gratitude wipes out 107 million dollars in veteran medical debt
+[ava] Finally, an uplifting story to wrap up the afternoon, story thirteen. More than 107 million dollars in medical debt has been erased for American military veterans and first responders nationwide just in time for Christmas. Public benefit firm ForgiveCo announced today that its Operation Debt of Gratitude campaign, backed by Born Primitive, Black Rifle Coffee Company, and Tony Robbins, blew past its original 35 million dollar goal for the year. That brings the effort's total medical debt relief since 2024 to more than 153 million dollars, with letters delivering the surprise news arriving in mailboxes right around the holiday.
+> source: PR Newswire, ForgiveCo, Dec 23, 2026
+
+## Close | sting=close
+[ava] That is your Wednesday 4 PM update from Gumshoe News Radio. Stay safe out there ahead of tomorrow's rain, and we will be back with the next refresh.
