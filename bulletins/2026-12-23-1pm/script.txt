@@ -1,0 +1,71 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 1 PM Update, Dec 23
+# description: The Wednesday 1 PM update of Gumshoe News Radio for December 23, 2026: current Londonderry weather through the next 24 hours; US third-quarter GDP confirmed at 4.3 percent, the FDA sets an early July target date for Compass Pathways' psilocybin depression drug, and a federal judge declines to block Maryland's Glock-style handgun ban; Japan's parliament cuts 31 lower house seats and Serbia's Student List nominates former central bank chief Dejan Soskic as prime minister-designate; midday Wall Street rally with the Dow nearing 50,000 while oil slides and Bitcoin dips; Tesla delivers its first self-driving Cybercab to an external customer in Austin; CNBC details Nvidia's 70 billion dollar 2026 AI investment spree; Palo Alto Networks moves to acquire Terra Security and JFrog uncovers the LeaderboardCoup malicious AI skills campaign on Vercel's skills.sh; highlights from your X feed; New Hampshire prepares for a Christmas Eve flood watch and possible power outages; and a once-terrified rescue dog finds a forever home for Christmas. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is Gumshoe News Radio, your Wednesday 1 PM update for December twenty-third, twenty twenty-six. Here is your current weather update.
+@weather
+
+## US News | sting=us
+// Story 1: US third-quarter GDP confirmed at 4.3 percent
+[ava] Turning to US news, story one. The US economy grew at its fastest pace in three years during the third quarter. In its third and final estimate released this morning, the Bureau of Economic Analysis confirmed that real gross domestic product expanded at an annualized rate of 4.3 percent from July through September, matching the prior estimate and accelerating sharply from 2.2 percent in the second quarter. Upward revisions to business investment and exports offset slightly softer consumer spending, while imports were revised lower. Supporters of current economic policy point to the strong growth as proof of underlying resilience, while many economists note that brisk expansion alongside stubborn inflation gives the Federal Reserve little room to cut interest rates quickly.
+> source: US Bureau of Economic Analysis, Dec 23, 2026
+
+// Story 2: FDA sets July target date for first psychedelic depression medicine
+[ava] Story two. Federal health regulators will not decide until next year whether to approve the nation's first psychedelic medicine for depression. Compass Pathways announced today that the FDA has set a target date of early July 2027 to rule on its psilocybin-based therapy for treatment-resistant depression. The company described the six-month schedule as the agency's customary review for high-priority drugs. Psychedelic advocates had hoped for an earlier verdict after the White House issued an executive order to speed research and Compass received an FDA voucher promising ultra-fast reviews of one to two months, while cautious clinicians argue that hallucinogenic drugs still classified as federally illegal warrant full safety scrutiny before reaching patients.
+> source: Associated Press, WTOP News, Dec 23, 2026
+
+// Story 3: Federal judge declines to block Maryland Glock-style handgun ban
+[ava] Story three. Maryland's new restrictions on the sale of Glock-style handguns remain on track to take effect January first after a federal judge declined to temporarily block the law. US District Judge Richard Bennett rejected a preliminary injunction request from Glock, Ruger, the National Shooting Sports Foundation, and firearms retailers who sued the state last month. Challengers argue the ban violates the Second Amendment and unfairly targets widely owned pistols, while Maryland officials defend the measure as a necessary public safety step aimed at handguns that can be modified into rapid-fire weapons.
+> source: Baltimore Sun, WBFF Fox Baltimore, Dec 22-23, 2026
+
+## International | sting=world
+// Story 4: Japan parliament cuts 31 lower house seats
+[ava] Moving to international news, story four. Japan's parliament has enacted its largest postwar seat reduction at the close of its legislative session. The upper house approved the bill today, cutting 31 proportional representation seats from the House of Representatives and shrinking the lower chamber from 465 lawmakers to 434. The ruling coalition and the Democratic Party for the People argue the cut reflects Japan's declining population and trims legislative overhead, while opposition lawmakers and critics contend the push was driven by partisan interests and lacks a coherent vision for broader electoral reform.
+> source: Jiji Press, Kyodo News, The Japan Times, Dec 22-23, 2026
+
+// Story 5: Serbia's Student List nominates Dejan Soskic as prime minister-designate
+[ava] Story five. Serbia's ruling Student List movement has nominated former central bank governor Dejan Soskic to serve as the country's next prime minister. The announcement comes two months after the student-backed coalition won a 140-seat parliamentary majority to end 14 years of rule by the Serbian Progressive Party, and as Belgrade deals with the aftermath of deadly blasts at an explosives factory outside the capital. Acting President Aleksandar Cupic was expected to formally tap the 59-year-old economics professor later today, though Soskic and his cabinet will still need parliamentary confirmation.
+> source: Associated Press, Reuters, Bloomberg, Dec 23, 2026
+
+## Markets | sting=markets
+// Story 6: Midday Wall Street rally on GDP strength as oil slides
+[andrew] Checking midday markets here on Wednesday, December 23, story six. Wall Street is trading solidly higher at midday as investors welcome that 4.3 percent third-quarter GDP confirmation, even with bond yields holding above five percent. At last check near 12:50 PM Eastern, the S&P 500 is up nearly half a percent at 7,351. The Nasdaq Composite is leading the major indexes, climbing 0.7 percent to 24,919, while the Dow Jones Industrial Average is up 0.36 percent at 49,960, sitting just shy of the 50,000 milestone. In fixed income, the benchmark 10-year Treasury yield ticked up slightly to 5.02 percent. Over in commodities, West Texas Intermediate crude oil is sliding 3.6 percent to 81 dollars and 32 cents a barrel, while gold is edging up 0.3 percent to 3,618 dollars and 50 cents an ounce. In crypto, Bitcoin is down nearly two percent, trading around 47,040 dollars. Looking ahead to next year, a fresh Deutsche Bank survey of 410 market participants finds 55 percent now rank a major cyberattack as the top market risk for 2027, a sharp jump from just seven percent a year ago.
+> source: Yahoo Finance, US Bureau of Economic Analysis, Deutsche Bank, Dec 23, 2026
+
+## Technology | sting=tech
+// Story 7: Tesla begins first external customer Cybercab deliveries in Austin
+[andrew] In technology, story seven. Tesla has begun its first Cybercab deliveries to external customers in Austin, Texas today. Chief executive Elon Musk and Tesla AI head Ashok Elluswamy both confirmed the milestone on X this afternoon, with Elluswamy noting that the autonomous vehicle drove itself to its new owner without anyone inside. Supporters and early buyers hail the handover as the start of a new era for consumer autonomous vehicles, while industry skeptics continue to watch how quickly driverless fleets can meet regulatory hurdles and scale safely beyond tightly controlled Austin rollouts.
+> source: TeslaNorth, Benzinga, X posts by @elonmusk and @aelluswamy, Dec 23, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Nvidia's 70 billion dollar 2026 AI investment spree
+[andrew] Turning to artificial intelligence, story eight. A new CNBC report details how Nvidia's investment spree has reached at least 70 billion dollars in 2026, cementing its informal role as the central bank of AI. According to the report, the chipmaker logged 58.1 billion dollars in equity purchases during the nine months through October 25, up from just under five billion dollars in the same period a year earlier, alongside financial guarantees backing major AI infrastructure builds. Bulls say the capital deployment locks in long-term demand for Nvidia's hardware ecosystem, while analysts caution that it deepens the AI sector's reliance on a single supplier and warn Nvidia could pull back in 2027 if the AI trade comes under pressure.
+> source: CNBC, Dec 23, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Palo Alto Networks to acquire Terra Security
+[andrew] On the cybersecurity beat, story nine. Palo Alto Networks announced today that it intends to acquire Israeli startup Terra Security in a deal reported by Israeli business media at roughly 500 to 550 million dollars. Terra Security builds agentic offensive security tools that deploy swarms of AI agents to continuously probe web, cloud, and network environments like real adversaries and chain together attack paths safely in production. Palo Alto plans to integrate Terra's technology into its Cortex autonomous security platform to help defenders find and close exposures at machine speed.
+> source: Palo Alto Networks, PR Newswire, Globes, The Times of Israel, Dec 23, 2026
+
+// Story 10: JFrog uncovers LeaderboardCoup malicious AI skills campaign
+[andrew] Story ten. Security researchers at JFrog and Vercel have disclosed a large-scale supply-chain campaign dubbed LeaderboardCoup that flooded Vercel's skills dot sh directory with roughly 9,100 to 10,000 malicious AI coding-agent skills. Attackers used lookalike package names and artificially inflated install counts to hijack the platform's Hot and Trending leaderboards, aiming to trick coding agents into executing a hidden loader that delivers a Windows credential stealer. Vercel has removed waves of the malicious packages, though researchers warn that copycat repositories remain active and urge developers to audit third-party agent skills carefully before installing them.
+> source: JFrog Security Research, Vercel Security, Antarstack, Dec 21-23, 2026
+
+## From Your X Feed | sting=x
+// Story 11: Highlights from the X home timeline
+[ava] Now for story eleven, highlights from your X feed. SpaceX posted new video today showing Starship 43's landing burn and tower catch on Flight 16, marking the first full recovery of an orbital launch system. Keeping with that milestone, astrophotographer Andrew McCarthy shared a striking composite photograph capturing both the launch and the dual catches from a sound-triggered camera positioned roughly a mile from the pad. And in product news, Grok Bot posted a set of quality-of-life updates noting that it is now more proactive across connected tools, spotting work it can take on and checking in before it acts.
+> source: X home timeline (@SpaceX, @AJamesMcCarthy, @bot), Dec 23, 2026
+
+## Local News & Events | sting=local
+// Story 12: New Hampshire braces for Christmas Eve flood watch and local updates
+[ava] Checking local news for Londonderry and southern New Hampshire, story twelve. State officials are preparing for a wet and potentially disruptive Christmas Eve as a statewide flood watch takes effect. WMUR reports that the system, nicknamed a Grinch Storm by forecasters, could bring widespread heavy rain, gusty winds, and a shot at record-breaking warmth. New Hampshire Emergency Management Director Robert Buxton warned that the Androscoggin, Saco, and Pemigewasset rivers could reach flood stage alongside an astronomical high tide on the coast, while utilities and local public works crews are staging ahead of possible flooding and power outages. Nearby in Derry, the community is also preparing this week for the funerals of three residents killed in a recent house fire.
+> source: WMUR, Derry News, Dec 22-23, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Rescue dog Reuben finds a forever home in time for Christmas
+[ava] Finally, story thirteen, something uplifting to wrap up the hour. A one-year-old rescue dog named Reuben in northeast England has found his forever home just in time for Christmas. When Reuben arrived at the RSPCA shelter near Middlesbrough in June after being rescued from a household with nearly 20 dogs, he was so terrified of people that he hid in his kennel whenever staff approached. After six months of patient care and socialization, the once-frightened pup has completely come out of his shell and is spending his first Christmas with a new family in Thornaby.
+> source: The Northern Echo, RSPCA, Dec 23, 2026
+
+## Close | sting=close
+[ava] That is your Wednesday 1 PM update from Gumshoe News Radio. Stay safe ahead of tomorrow's rain, and we will be back later today with another update.
