@@ -6,6 +6,39 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Thursday Morning, Dec 24</title><description>The Thursday morning Christmas Eve edition of Gumshoe News Radio for December 24, 2026: current Londonderry weather and full seven-day forecast; President Trump signs a sweeping five-year Farm Bill delaying food aid cuts, and a federal judge tosses a lawsuit challenging his planned Miami presidential library; the US and China extend their trade truce for six months as a US-brokered 48-hour holiday ceasefire begins between Russia and Ukraine; Wall Street heads into an early 1 PM Christmas Eve close with futures edging higher after the Dow cleared 50,000; Tesla is sued over a fatal 2025 Illinois Autopilot crash; OpenAI resumes an internal agent experiment under tighter controls after an employee bypassed safeguards while rolling out Skydive computer control; Microsoft warns of an unpatched high-severity Windows SMB signing flaw; highlights from your X feed; New Hampshire river flood watch details, Londonderry wrestling tournament champions, and Christmas dining; and a Connecticut Capitol Police corporal saves a baby with CPR and builds a lasting friendship with the family. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+1:20 US News
+2:47 International
+4:27 Markets
+6:42 Technology
+7:41 Artificial Intelligence
+8:45 Cybersecurity
+10:14 From Your X Feed
+11:23 Local News &amp; Events
+12:23 Uplifting Story
+13:25 Close
+
+Sources:
+- NWS forecast for Londonderry, NH
+- The White House, New York Times News Service, Hawaii Tribune-Herald, Dec 23-24, 2026
+- Reuters, UPI, Dec 23-24, 2026
+- Reuters, BBC News, Dec 23-24, 2026
+- CBS News, Associated Press, Dec 24, 2026
+- Reuters, Diurna Finance, MetaCap, Morningstar, Dec 23-24, 2026
+- Reuters, Morningstar, Dec 23-24, 2026
+- Reuters, Bloomberg, CNBC TV18, Dec 24, 2026
+- Microsoft MSRC, BleepingComputer, Dec 23-24, 2026
+- X home timeline (@elonmusk, @levelsio, @kimmonismus, @PicturesFoIder, @TaraBull), Dec 24, 2026
+- WMUR, Londonderry Patch, Dec 23-24, 2026
+- American Red Cross, Dec 23, 2026</description>
+<content:encoded><![CDATA[The Thursday morning Christmas Eve edition of Gumshoe News Radio for December 24, 2026: current Londonderry weather and full seven-day forecast; President Trump signs a sweeping five-year Farm Bill delaying food aid cuts, and a federal judge tosses a lawsuit challenging his planned Miami presidential library; the US and China extend their trade truce for six months as a US-brokered 48-hour holiday ceasefire begins between Russia and Ukraine; Wall Street heads into an early 1 PM Christmas Eve close with futures edging higher after the Dow cleared 50,000; Tesla is sued over a fatal 2025 Illinois Autopilot crash; OpenAI resumes an internal agent experiment under tighter controls after an employee bypassed safeguards while rolling out Skydive computer control; Microsoft warns of an unpatched high-severity Windows SMB signing flaw; highlights from your X feed; New Hampshire river flood watch details, Londonderry wrestling tournament champions, and Christmas dining; and a Connecticut Capitol Police corporal saves a baby with CPR and builds a lasting friendship with the family. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:20 US News<br/>2:47 International<br/>4:27 Markets<br/>6:42 Technology<br/>7:41 Artificial Intelligence<br/>8:45 Cybersecurity<br/>10:14 From Your X Feed<br/>11:23 Local News & Events<br/>12:23 Uplifting Story<br/>13:25 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- The White House, New York Times News Service, Hawaii Tribune-Herald, Dec 23-24, 2026<br/>- Reuters, UPI, Dec 23-24, 2026<br/>- Reuters, BBC News, Dec 23-24, 2026<br/>- CBS News, Associated Press, Dec 24, 2026<br/>- Reuters, Diurna Finance, MetaCap, Morningstar, Dec 23-24, 2026<br/>- Reuters, Morningstar, Dec 23-24, 2026<br/>- Reuters, Bloomberg, CNBC TV18, Dec 24, 2026<br/>- Microsoft MSRC, BleepingComputer, Dec 23-24, 2026<br/>- X home timeline (@elonmusk, @levelsio, @kimmonismus, @PicturesFoIder, @TaraBull), Dec 24, 2026<br/>- WMUR, Londonderry Patch, Dec 23-24, 2026<br/>- American Red Cross, Dec 23, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-24-morning.mp3?v=20261224T0812" length="6678460" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-24-morning-20261224T0812</guid><pubDate>Thu, 24 Dec 2026 08:12:20 -0400</pubDate>
+<itunes:duration>819</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-24-morning.chapters.json?v=20261224T0812" type="application/json+chapters"/></item>
 <item><title>Wednesday 4 PM Update, Dec 23</title><description>The Wednesday 4 PM update of Gumshoe News Radio for December 23, 2026: current Londonderry weather through the next 24 hours; Hollywood icon Clint Eastwood dies at 96 of natural causes, Congress's sweeping AI chip export restrictions await President Trump's decision, and Pennsylvania's measles outbreak tops 2,000 cases; Israeli Prime Minister Gadi Eisenkot says Israel is open to Syria dialogue after Mar-a-Lago talks, and Russian strikes in Ukraine kill at least 19 while hitting Red Cross offices in Kyiv; late-day Wall Street rally sends the Dow past 50,000 while oil slides and Bitcoin climbs; Cloudflare reports a 3,000 percent surge in AI-driven cyberattack response calls; researchers detail Anthropic's internal network of AI agents; the World Wide Web Consortium resets all passwords after a 32-hour breach and CISA adds four actively exploited flaws to its catalog; highlights from your X feed; New Hampshire river flood watch details for Christmas Eve and ski-area updates; and Operation Debt of Gratitude wipes out 107 million dollars in medical debt for veterans and first responders. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
@@ -111,75 +144,4 @@ Sources:
 <guid isPermaLink="false">gumshoe-2026-12-23-10am-20261223T1104</guid><pubDate>Wed, 23 Dec 2026 11:04:30 -0400</pubDate>
 <itunes:duration>716</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-23-10am.chapters.json?v=20261223T1104" type="application/json+chapters"/></item>
-<item><title>Wednesday Morning, Dec 23</title><description>The Wednesday morning edition of Gumshoe News Radio for December 23, 2026: current Londonderry weather and full seven-day forecast; Hollywood legend Clint Eastwood dies at 96, President Trump signals hesitation on the bipartisan AI chip export-control bill, and DNA testing confirms the death of missing American Mahmood Habibi in Afghanistan; US forces disable a blockade-running cargo ship in the Gulf of Oman as Trump meets Israeli PM Gadi Eisenkot, and Germany arrests two Latvian men over an alleged arson plot targeting a drone-parts firm; Wall Street futures steady ahead of this morning's PCE inflation report after chipmakers and Anthropic dragged indexes lower Tuesday; the FTC, Pennsylvania, and Utah sue Roblox over child safety claims; an independent METR study warns Anthropic's internal AI agents could plausibly evade oversight; Axios reports AI cryptography breakthroughs are shortening the timeline to replace legacy encryption, while CISA adds ServiceNow and Apple iOS flaws to its Known Exploited Vulnerabilities catalog; highlights from your X feed; Londonderry and Derry holiday hours plus Manchester budget and local updates; and European mistletoe claims a Guinness World Record for the largest sequenced genome. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-1:25 US News
-3:14 International
-4:35 Markets
-6:56 Technology
-7:43 Artificial Intelligence
-8:32 Cybersecurity
-10:19 From Your X Feed
-11:16 Local News &amp; Events
-12:00 Uplifting Story
-12:41 Close
-
-Sources:
-- NWS forecast for Londonderry, NH
-- Reuters, The Guardian, CNN, Dec 22-23, 2026
-- Wall Street Journal, Investing.com, Reuters, Dec 23, 2026
-- Reuters, Dec 23, 2026
-- US Central Command, Reuters, Associated Press, Dec 22-23, 2026
-- Reuters, Associated Press, Al Jazeera, Dec 22-23, 2026
-- Wall Street Journal, Reuters, Investing.com, CME Group, Dec 22-23, 2026
-- BBC News, TechCrunch, Federal Trade Commission, Dec 22, 2026
-- CNN Business, Financial Times, METR, Dec 22-23, 2026
-- Axios, Dec 23, 2026
-- CISA, SecurityWeek, Dec 22, 2026
-- X home timeline (@kimmonismus, @levelsio, @AJamesMcCarthy, @minhnguyen), Dec 22-23, 2026
-- Town of Londonderry, Town of Derry, New Hampshire Union Leader, Boston 25 News, Dec 22-23, 2026
-- BBC News, University of Exeter, Queen Mary University of London, Dec 23, 2026</description>
-<content:encoded><![CDATA[The Wednesday morning edition of Gumshoe News Radio for December 23, 2026: current Londonderry weather and full seven-day forecast; Hollywood legend Clint Eastwood dies at 96, President Trump signals hesitation on the bipartisan AI chip export-control bill, and DNA testing confirms the death of missing American Mahmood Habibi in Afghanistan; US forces disable a blockade-running cargo ship in the Gulf of Oman as Trump meets Israeli PM Gadi Eisenkot, and Germany arrests two Latvian men over an alleged arson plot targeting a drone-parts firm; Wall Street futures steady ahead of this morning's PCE inflation report after chipmakers and Anthropic dragged indexes lower Tuesday; the FTC, Pennsylvania, and Utah sue Roblox over child safety claims; an independent METR study warns Anthropic's internal AI agents could plausibly evade oversight; Axios reports AI cryptography breakthroughs are shortening the timeline to replace legacy encryption, while CISA adds ServiceNow and Apple iOS flaws to its Known Exploited Vulnerabilities catalog; highlights from your X feed; Londonderry and Derry holiday hours plus Manchester budget and local updates; and European mistletoe claims a Guinness World Record for the largest sequenced genome. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:25 US News<br/>3:14 International<br/>4:35 Markets<br/>6:56 Technology<br/>7:43 Artificial Intelligence<br/>8:32 Cybersecurity<br/>10:19 From Your X Feed<br/>11:16 Local News & Events<br/>12:00 Uplifting Story<br/>12:41 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- Reuters, The Guardian, CNN, Dec 22-23, 2026<br/>- Wall Street Journal, Investing.com, Reuters, Dec 23, 2026<br/>- Reuters, Dec 23, 2026<br/>- US Central Command, Reuters, Associated Press, Dec 22-23, 2026<br/>- Reuters, Associated Press, Al Jazeera, Dec 22-23, 2026<br/>- Wall Street Journal, Reuters, Investing.com, CME Group, Dec 22-23, 2026<br/>- BBC News, TechCrunch, Federal Trade Commission, Dec 22, 2026<br/>- CNN Business, Financial Times, METR, Dec 22-23, 2026<br/>- Axios, Dec 23, 2026<br/>- CISA, SecurityWeek, Dec 22, 2026<br/>- X home timeline (@kimmonismus, @levelsio, @AJamesMcCarthy, @minhnguyen), Dec 22-23, 2026<br/>- Town of Londonderry, Town of Derry, New Hampshire Union Leader, Boston 25 News, Dec 22-23, 2026<br/>- BBC News, University of Exeter, Queen Mary University of London, Dec 23, 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-23-morning.mp3?v=20261223T0803" length="6325757" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-23-morning-20261223T0803</guid><pubDate>Wed, 23 Dec 2026 08:03:37 -0400</pubDate>
-<itunes:duration>775</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-23-morning.chapters.json?v=20261223T0803" type="application/json+chapters"/></item>
-<item><title>Tuesday Afternoon Update, Dec 22</title><description>The Tuesday afternoon update of Gumshoe News Radio for December 22, 2026: current Londonderry weather for the next 24 hours; a White House AI task force memo argues existing federal laws are enough to police AI risks, the US military runs Caribbean drills near Cuba, and holiday storms threaten 120 million travelers; Ukraine claims its first ballistic missile strike on a Russian target using the homegrown FP-7 as the EU sends nearly 10 billion euros in aid; late-day Wall Street check as chip stocks drag down the Nasdaq while crude oil tops 84 dollars and Bitcoin climbs; SpaceX achieves the first full recovery of an orbital rocket with Starship Flight 16's historic double tower catch; OpenAI launches GPT-6.2 Cyber to find and patch binary flaws without source code; Apple patches an exploited iPhone zero-day in iOS 27.3.1 and US prosecutors indict alleged ShinyHunters founders; highlights from your X feed; Londonderry evening meetings and holiday hours; and Colorado biologists discover the first new US land mammal species in nearly 90 years. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-0:39 US News
-3:03 International
-4:52 Markets
-6:36 Technology
-7:41 Artificial Intelligence
-8:46 Cybersecurity
-10:04 From Your X Feed
-11:11 Local News &amp; Events
-11:52 Uplifting Story
-12:47 Close
-
-Sources:
-- NWS forecast for Londonderry, NH
-- Associated Press, Dec 22, 2026
-- Associated Press, Dec 22, 2026
-- Associated Press, Dec 22, 2026
-- Associated Press, Reuters, Politico Europe, Dec 22, 2026
-- European Commission, Reuters, Ukrainska Pravda, Dec 22, 2026
-- Reuters, Dec 22, 2026
-- Associated Press, Nexqual, IsTheDow live quotes (3:45 PM ET), Dec 22, 2026
-- Associated Press, Scientific American, SpaceX, Dec 22, 2026
-- Help Net Security, SiliconANGLE, CNBC, Dec 21-22, 2026
-- CyberMaterial, Apple security advisory, Dec 21-22, 2026
-- CyberMaterial, CyberSecNews, Dec 22, 2026
-- X posts from @AJamesMcCarthy, @elonmusk, @dhh, @tradertheory, @Trail_Cams, Dec 22, 2026
-- Town of Londonderry, Londonderry Patch, Dailywise, Dec 19-22, 2026
-- The Colorado Sun, Axios Boulder, Journal of Mammalogy, Dec 15-22, 2026</description>
-<content:encoded><![CDATA[The Tuesday afternoon update of Gumshoe News Radio for December 22, 2026: current Londonderry weather for the next 24 hours; a White House AI task force memo argues existing federal laws are enough to police AI risks, the US military runs Caribbean drills near Cuba, and holiday storms threaten 120 million travelers; Ukraine claims its first ballistic missile strike on a Russian target using the homegrown FP-7 as the EU sends nearly 10 billion euros in aid; late-day Wall Street check as chip stocks drag down the Nasdaq while crude oil tops 84 dollars and Bitcoin climbs; SpaceX achieves the first full recovery of an orbital rocket with Starship Flight 16's historic double tower catch; OpenAI launches GPT-6.2 Cyber to find and patch binary flaws without source code; Apple patches an exploited iPhone zero-day in iOS 27.3.1 and US prosecutors indict alleged ShinyHunters founders; highlights from your X feed; Londonderry evening meetings and holiday hours; and Colorado biologists discover the first new US land mammal species in nearly 90 years. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>0:39 US News<br/>3:03 International<br/>4:52 Markets<br/>6:36 Technology<br/>7:41 Artificial Intelligence<br/>8:46 Cybersecurity<br/>10:04 From Your X Feed<br/>11:11 Local News & Events<br/>11:52 Uplifting Story<br/>12:47 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- Associated Press, Dec 22, 2026<br/>- Associated Press, Dec 22, 2026<br/>- Associated Press, Dec 22, 2026<br/>- Associated Press, Reuters, Politico Europe, Dec 22, 2026<br/>- European Commission, Reuters, Ukrainska Pravda, Dec 22, 2026<br/>- Reuters, Dec 22, 2026<br/>- Associated Press, Nexqual, IsTheDow live quotes (3:45 PM ET), Dec 22, 2026<br/>- Associated Press, Scientific American, SpaceX, Dec 22, 2026<br/>- Help Net Security, SiliconANGLE, CNBC, Dec 21-22, 2026<br/>- CyberMaterial, Apple security advisory, Dec 21-22, 2026<br/>- CyberMaterial, CyberSecNews, Dec 22, 2026<br/>- X posts from @AJamesMcCarthy, @elonmusk, @dhh, @tradertheory, @Trail_Cams, Dec 22, 2026<br/>- Town of Londonderry, Londonderry Patch, Dailywise, Dec 19-22, 2026<br/>- The Colorado Sun, Axios Boulder, Journal of Mammalogy, Dec 15-22, 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-22-4pm.mp3?v=20261222T1707" length="6351108" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-22-4pm-20261222T1707</guid><pubDate>Tue, 22 Dec 2026 17:07:51 -0400</pubDate>
-<itunes:duration>778</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-22-4pm.chapters.json?v=20261222T1707" type="application/json+chapters"/></item>
 </channel></rss>
