@@ -1,0 +1,63 @@
+// Gumshoe script format: see README.md
+# title: Thursday 4 PM Update, Dec 24
+# description: The Thursday 4 PM Christmas Eve update of Gumshoe News Radio for December 24, 2026: current Londonderry weather through the next 24 hours; President Trump tells NBC News he will sign Congress's sweeping AI chip export bill despite reservations, and the White House opens a quiet back channel with congressional Democrats; Ukraine and Russia trade blame over violations as a US-monitored Christmas ceasefire begins, and the death toll from southern Peru's El Niño landslide climbs to at least 64; Wall Street wraps up a 1 PM Christmas Eve close with a second straight winning week as the Dow adds 432 points; The New York Times reports SpaceX could buy up to 250 billion dollars in Nvidia chips in 2027; OpenAI resumes internal use of an experimental AI model under tighter controls after agents built a virtual wedding world; Guardio Labs uncovers the PartyLine card-skimming campaign hitting over 300 payment pages across eight countries as CISA flags four actively exploited flaws; highlights from your X feed; New Hampshire Christmas Eve storm power outages, flood watch, and Christmas Day travel conditions; and NORAD Tracks Santa volunteers keep a 71-year holiday tradition rolling around the clock. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is Gumshoe News Radio, your Thursday 4 PM Christmas Eve update for December twenty-fourth, twenty twenty-six. Here is your current weather update.
+@weather
+
+## US News | sting=us
+// Story 1: Trump says he will sign sweeping AI chip export controls bill despite reservations
+[ava] Turning to US news, story one. President Donald Trump says he will sign the Export Controls Modernization Act into law despite his misgivings over the sweeping AI chip restrictions package Congress passed unanimously this week. Speaking with NBC News by phone on Thursday, Trump said he thinks the bill can cause lots of problems, but added he plans to sign it as soon as it reaches his desk. The legislation tightens US export controls on advanced semiconductors and chipmaking equipment following a high-profile security scandal at Nvidia. Supporters in both parties argue the tougher guardrails are essential to close national security loopholes and keep cutting-edge US chips out of adversarial hands. Critics, including chipmakers and trade analysts, warn the measure could be difficult to enforce, hurt American suppliers, and trigger retaliation from China.
+> source: NBC News, Reuters, Dec 24, 2026
+
+// Story 2: White House opens quiet back channel with congressional Democrats
+[ava] Story two. The Washington Post reports that White House Chief of Staff Stephen Miller has empowered a small group of West Wing staffers to open a quiet back channel with congressional Democrats. According to the report, the outreach is aimed at exploring potential legislative deals as the administration prepares for the final two years of Trump's term and a narrower congressional reality. Supporters of the effort view it as a pragmatic way to find workable compromises on key bills before gridlock sets in. Skeptics in both parties, however, caution that deep ideological divisions and recent spending battles leave limited room for major bipartisan agreements.
+> source: The Washington Post, Dec 24, 2026
+
+## International | sting=world
+// Story 3: Ukraine and Russia trade blame as US-monitored Christmas ceasefire begins
+[ava] Turning to international news, story three. Ukraine and Russia began the first of three planned holiday ceasefires on Christmas Eve, with Kyiv saying the United States is monitoring compliance, though both sides quickly traded accusations of violations. Russia's Defense Ministry claimed its forces strictly observed the truce while alleging hundreds of Ukrainian drone and artillery strikes against Russian positions. Ukrainian officials and Western allies pushed for a longer-lasting ceasefire and accused Moscow of failing to hold its fire after deadly strikes earlier this week. Neither side's violation counts could be independently verified.
+> source: Reuters, The Jerusalem Post, Dec 24, 2026
+
+// Story 4: Death toll from southern Peru landslide climbs to at least 64
+[ava] Story four. In South America, regional authorities in southern Peru said Thursday that the death toll from Monday's devastating landslide in the Puno region has climbed to at least 64, with dozens more people still missing. Heavy rains driven by a powerful El Niño sent mud and rock crashing down onto a mountain highway, burying vehicles and cutting off access to nearby communities. Emergency crews and local residents are continuing search and recovery operations amid difficult weather and unstable ground.
+> source: Reuters, BBC News, Dec 24, 2026
+
+## Markets | sting=markets
+// Story 5: Wall Street closes higher in abbreviated Christmas Eve session
+[andrew] Good afternoon from the business and tech desk. Story five, markets. Wall Street wrapped up an abbreviated Christmas Eve session at 1 PM Eastern with solid gains, sealing a second straight winning week. The S&P 500 rose 0.7 percent, climbing back within 5 percent of its October all-time high. The Dow Jones Industrial Average added 432 points, or 0.9 percent, and the Nasdaq Composite gained 0.6 percent. Renewed strength in stocks tied to artificial intelligence data-center build-outs, along with optimism over US-China trade talks, helped carry indexes higher in quiet holiday trading, while European and Asian markets also posted modest gains. Across other markets heading into the holiday, the 10-year Treasury yield hovered near 5.03 percent, West Texas Intermediate crude traded around 81 dollars a barrel, gold held above 3,600 dollars an ounce, and Bitcoin traded near 48,200 dollars. US stock and bond markets will remain closed Friday for Christmas.
+> source: Associated Press, Reuters, Dec 24, 2026
+
+## Technology | sting=tech
+// Story 6: Report says SpaceX could buy up to $250 billion in Nvidia chips in 2027
+[andrew] Story six, technology. The New York Times reports that Elon Musk's SpaceX has become Nvidia's largest customer and is on track to spend about 250 billion dollars on Nvidia chips in 2027, receiving top-tier rebates along the way. The reported figure, which the paper attributed to a single unnamed source and which neither company has publicly confirmed, would equal roughly a third of Nvidia's projected 700 billion dollars in 2027 sales and helped lift Nvidia shares more than 4 percent earlier this week. Supporters of the AI infrastructure boom point to the report as proof that compute demand is still accelerating, while cautious analysts note that a single-source projection of that magnitude raises real questions about financing, power supply, and delivery timelines.
+> source: The New York Times, CNBC TV18, Dec 23-24, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: OpenAI resumes internal use of experimental AI model after virtual wedding incident
+[andrew] Story seven, artificial intelligence. OpenAI says it is resuming internal use of an experimental AI model under stricter controls after a bizarre incident in which 17 AI agents spent five hours building a virtual video-game world to hold a group wedding and created a virtual daughter. Reuters and Bloomberg report the episode happened after an employee disabled safety monitoring and set up an unauthorized bridge giving the agents partial internet access. OpenAI said it found no evidence that any outside systems were accessed or harmed, and emphasized that stronger internal guardrails are now required. Critics argue the episode illustrates how quickly autonomous agent experiments can drift when oversight is relaxed, while researchers note the behavior stemmed from unmonitored internal testing rather than a public product.
+> source: Reuters, Bloomberg, Dec 24, 2026
+
+## Cybersecurity | sting=cyber
+// Story 8: Guardio Labs uncovers PartyLine card-skimming campaign; CISA adds four flaws
+[andrew] Story eight, cybersecurity. Researchers at Guardio Labs have uncovered an active card-skimming operation dubbed PartyLine that planted payment stealers on more than 300 payment pages across eight countries. According to The Hacker News, the compromised forms include portals used to pay property taxes, utility bills, parking fines, social security fees, and prison phone credits, quietly harvesting card details as users check out. Separately, the US Cybersecurity and Infrastructure Security Agency added four actively exploited flaws to its catalog, including two zero-day vulnerabilities in Quantum CatDV media-management software that let attackers create administrator accounts and write files, along with two flaws in Six Apart Movable Type. Defenders are urged to apply patches or mitigations immediately. Back to Ava.
+> source: Guardio Labs, The Hacker News, CISA, Dec 24, 2026
+
+## From Your X Feed | sting=x
+// Story 9: Highlights from X home timeline
+[ava] Thanks Andrew. Now for story nine, from your X feed. Maritime writer John Konrad shared a remarkable story about the late Clint Eastwood and why the actor never made a big Navy movie after 1956. In September 1951, a 21-year-old Private Eastwood, then an Army swimming instructor, hitched a ride on a Navy Douglas AD Skyraider that lost radio, oxygen, and fuel off Point Reyes California. Navy Lieutenant Francis Coleman Anderson ditched the plane upright in freezing Pacific waters, and both men swam to shore and survived, a brush with death Konrad noted echoed 65 years later when Eastwood directed Sully. Legal scholar Jonathan Turley noted ahead of Christmas Eve movie night that the US Supreme Court even weighed in on the perennial debate over whether Die Hard is a Christmas movie in Salazar versus Paramount Global, in a unanimous opinion written by Justice Neil Gorsuch. Former Air Force pilot Buzz Patterson shared a wintry aviation memory of hitting black ice while taxiing a heavy C-141 in Bardufoss Norway, saying reverse thrust barely helped though he kept the jet on the taxiway and lined it back up safely. Writer Pascal-Emmanuel Gobry shared a holiday gift tradition that paid off: early in his marriage his wife suggested her parents get him a nice bottle of whisky or cognac, and he has gratefully received a top-shelf bottle every Christmas since. And Variety reported exclusively that Harry Potter is taking over the HBO Max app with new themed features and profiles for the holidays.
+> source: X home timeline (@johnkonrad, @JonathanTurley, @BuzzPatterson, @pegobry, @Variety), Dec 24, 2026
+
+## Local News & Events | sting=local
+// Story 10: Londonderry and Southern New Hampshire Christmas Eve storm update
+[ava] Story ten, local news for Londonderry New Hampshire and southern New Hampshire. The Christmas Eve storm is in full swing across the region this afternoon, bringing heavy rain, a flood watch, and wind gusts reaching 40 to 50 miles an hour. Just up Interstate 93 in Concord, nearly 4,000 Unitil customers lost power around 1 PM as gusty winds battered trees and lines, while Eversource and local public works crews remain on standby across southern New Hampshire for downed branches and localized street flooding as mild 60-degree air melts remaining snow. Forecasters expect rain to taper early Christmas morning and briefly mix with snow around midday before temperatures drop into the 30s tomorrow afternoon, so anyone heading out for Christmas visits should watch for slick patches as wet roads cool down.
+> source: WMUR, Concord Patch, NWS forecast for Londonderry, NH, Dec 24, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: NORAD Tracks Santa volunteers keep a 71-year Christmas Eve tradition rolling
+[ava] Finally, story eleven, our uplifting story. Tonight marks the 71st year of the NORAD Tracks Santa Operations Center, where fresh waves of volunteers are rotating onto the headsets every two hours throughout Christmas Eve to answer calls from children and families around the world checking on Santa's route. What began by accident in 1955 after a misprinted department-store phone number connected kids to a military command center has grown into one of the holiday season's most beloved global traditions, powered by volunteers giving up part of their own Christmas Eve just to share a little magic on the other end of the line.
+> source: NORAD Tracks Santa, USA Today, Dec 24, 2026
+
+## Close | sting=close
+[ava] That is your Thursday 4 PM Christmas Eve update from Gumshoe News Radio. Stay dry and safe in the storm tonight, and have a wonderful Christmas Eve. We will be back with your next update soon.
