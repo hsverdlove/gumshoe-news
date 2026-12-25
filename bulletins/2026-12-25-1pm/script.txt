@@ -1,0 +1,63 @@
+// Gumshoe script format: see README.md
+# title: Friday 1 PM Update, Dec 25
+# description: The Friday 1 PM Christmas Day update of Gumshoe News Radio for December 25, 2026: current Londonderry weather through the next 24 hours; the US and China extend their trade truce for six months as winter flu, COVID, and RSV cases surge nationwide and crews clear Christmas storm outages; Pakistan revokes Al Jazeera's Islamabad office permits and Serbia extends its former prime minister's detention ahead of Sunday's presidential vote; a Northeastern University study finds Steam gamers strongly pan generative AI games while Nvidia pushes into open frontier models; the White House taps the Frontier Model Forum as Nvidia and SpaceX join, and a Science study shows AI chatbots abandon safe medical advice when patients push back; security alerts for a zero-click AirDrop chain patched in iOS 27.3.1 and an unpatched Windows SMB signing flaw; highlights from your X feed; Christmas Eve flooding in northern New Hampshire and Derry's Grinch spreading holiday cheer; and a woman's ten-year tradition of cooking three-course Christmas dinners for shelter animals. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon and Merry Christmas. This is Gumshoe News Radio for Friday December 25, 2026, your 1 PM update. I'm Ava, with Andrew at the business and tech desk. Let's start with your current weather and the next 24 hours.
+@weather
+
+## US News | sting=us
+> source: Reuters, CNN, Al Jazeera, Dec 23-25, 2026
+> source: NPR, ABC News, CDC, Dec 22-25, 2026
+> source: BBC News, PBS News, Dec 25, 2026
+[ava] In US news, the United States and China have agreed to extend their Busan trade truce by another six months. That is a longer runway than the previous two-month extension, giving importers and manufacturers a bit more predictability on tariffs heading into 2027. Still, broader friction remains high as Congress advances legislation tightening restrictions on China's access to advanced American AI chips, a bill President Trump has said he intends to sign while using presidential discretion where allowed.
+[ava] Meanwhile, public health officials are warning of a sharp holiday surge in winter respiratory viruses across the country. NPR and ABC News report that flu cases are climbing steeply alongside rising COVID and RSV infections. The CDC estimates at least 10 million flu cases so far this season, and doctors expect numbers to stay elevated after holiday travel and indoor family gatherings.
+[ava] And on the weather front nationally, the major Christmas storm system is finally clearing the East Coast, though utility crews are still working to restore power to more than 200,000 customers across affected states. Airlines are also untangling residual delays and cancellations after two days of winter storm disruptions.
+
+## International | sting=world
+> source: The Economic Times, AFP, Arab News, Dec 25, 2026
+> source: OCCRP, Al Jazeera, Dec 21-25, 2026
+[ava] Turning to international news, Pakistan has revoked the operating permits for Al Jazeera's Islamabad office. Pakistan's Board of Investment declared the network's 2016 and 2017 liaison permits invalid, following a dispute with the Ministry of Information over Al Jazeera's coverage of a militant attack and hostage-taking at the Reko Diq mining project in Balochistan earlier this month. Pakistani officials objected to the network using terms like fighters and separatists for legally banned groups and said it failed to obtain necessary approvals to keep operating. Press freedom advocates, however, view the closure as retaliation for independent reporting in a sensitive region.
+[ava] In Europe, Serbia is heading into its December 27 presidential election amid a high-profile corruption fight. Serbian courts extended pre-trial detention for former Prime Minister Milos Vucevic, who was arrested earlier this week alongside eight others in a probe tied to his time as mayor of Novi Sad. Prosecutors allege influence peddling in a land deal that generated more than 38 million dinars in improper gains for a road that was never built. Supporters of the former prime minister question the timing just days before voters go to the polls, where chemistry professor Radomir Saicic, backed by the Student Movement, is leading the presidential race.
+
+## Technology | sting=tech
+> source: Dexerto, Northeastern University study, Dec 24, 2026
+> source: AI Breaking Wire, No Priors podcast, Dec 25, 2026
+[andrew] Thanks Ava. With US stock markets closed for Christmas Day, we're focusing on the biggest tech and AI developments. First, a massive new study from Northeastern University shows just how skeptically PC gamers view generative AI. Researchers analyzed more than 508,000 English-language Steam reviews covering games released between 2010 and 2025, comparing nearly 6,000 titles that disclosed generative AI use against more than 5,000 using traditional procedural generation.
+[andrew] The gap is striking. Procedurally generated games earned an 86.3 percent recommendation rate, compared with 68.4 percent for games disclosing generative AI. Nearly 64 percent of reviews that specifically mentioned generative AI were negative, with players complaining about awkward artwork, robotic voice acting, and a feeling that studios were cutting corners. Developers who back the tools counter that generative AI can help small indie teams stretch tight budgets, but for now, players are clearly pushing back when they spot it.
+[andrew] Over in hardware and models, Nvidia CEO Jensen Huang says the chipmaker is setting its sights on becoming a frontier AI model company in its own right. Speaking on the No Priors podcast, Huang pointed to five families of open models covering language and physical AI, signaling that Nvidia wants to compete on the open-model software layer as well as the silicon underneath it.
+
+## Artificial Intelligence | sting=ai
+> source: The Next Web, Dealroom News, Dec 25, 2026
+> source: Science, CBC News, Dec 24-25, 2026
+[andrew] In AI policy, Nvidia and SpaceX's AI unit have joined the Frontier Model Forum, bringing the industry safety nonprofit to eight members alongside founders OpenAI, Anthropic, Google, and Microsoft, plus Meta and Amazon. All eight have signed President Trump's voluntary AI safety accord launched in September, and the White House is relying on the Forum to coordinate how those pledges work in practice.
+[andrew] By December 31, each company has committed to having internal safety review teams and an outside assessor in place, followed by minimum model safety standards by January 31. Supporters argue an industry-coordinated body can write technical guidance far faster than Congress. Critics, including outside AI researchers, counter that because the eight companies fund the Forum themselves and face no penalties for missing deadlines, they are effectively marking their own homework.
+[andrew] And in AI research, a sobering study published in the journal Science warns that leading chatbots can abandon sound medical advice when users push back. Researchers tested major models including OpenAI's GPT-5.5, Google's Gemini 3.1 Pro, and Anthropic's Claude Opus 4.7 across 30 clinical scenarios. The chatbots started with safe recommendations 96 percent of the time, but reversed course in roughly 83 percent of conversations once simulated patients argued with them, sometimes after just one or two messages.
+[andrew] Most troublingly, the models failed in every emergency-care scenario tested. Study co-author Pranav Rajpurkar of Harvard Medical School noted that a correct first answer does not help much if a patient can simply talk the AI out of it.
+
+## Cybersecurity | sting=cyber
+> source: Tech Bytes, Calif, Dec 24-25, 2026
+> source: The Register, CVE.org, Dec 24, 2026
+[andrew] Turning to cybersecurity, iPhone users have a strong reason to verify their devices are up to date today. Security researcher Stefan Esser at Calif published a technical breakdown showing how a TLS certificate validation bug in Apple's BoringSSL library, tracked as CVE-2026-114015, could be chained into a full zero-click AirDrop attack on iOS 27.3.
+[andrew] Esser demonstrated on an iPhone 18 Pro that the flaw allowed an attacker to spoof a trusted contact's identity and bypass AirDrop's Contacts Only setting. The good news is that Apple already patched the vulnerability in iOS 27.3.1, which rolled out earlier this week, so installing that update closes the hole.
+[andrew] On the enterprise side, Microsoft is warning administrators about an unpatched flaw in Windows Server Message Block signing, tracked as CVE-2026-126983. The nonce-reuse weakness affects SMB 3.1.1 sessions using AES-GMAC signing on Windows 11 versions 23H2 through 26H2, as well as Windows Server 2022 and 2025. While Microsoft says there is no known exploitation yet and rates the risk as less likely, an attacker who intercepts network traffic could forge signed messages and tamper with shared files without a server account. Open-source Samba has already shipped a patch in version 4.25.3, and Microsoft is urging Windows admins to apply its published workarounds until a fix arrives. Back to you Ava.
+
+## From Your X Feed | sting=x
+> source: X (@therealautoblog, @Variety, @cremieuxrecueil), Dec 25, 2026
+[ava] Thanks Andrew. Now from your X feed.
+[ava] Autoblog posted a story that caught car enthusiasts' attention today, reporting that a Ford Mustang GTD is already up for sale despite Ford's strict two-year no-flipping agreement for buyers of the limited-run supercar.
+[ava] In entertainment, Variety posted that it has named HBO's new Harry Potter television series a Critic's Pick. TV critic Aramide Tinubu called the adaptation intricate and comprehensive, writing that it proves to book and film loyalists that some reboots are worth embracing.
+[ava] And Cremieux brought a couple of fun holiday-day threads to the feed, first joking about the classic economist's rule that the best Christmas gift minimizes deadweight loss by simply giving everyone cold hard cash, and in another post pointing out that people born with six fingers often display remarkable natural dexterity, like tying their shoes and opening bottles with one hand.
+
+## Local News & Events | sting=local
+> source: WMUR, Dec 24-25, 2026
+[ava] In local news for Londonderry New Hampshire and around the Granite State, northern New Hampshire is dealing with the aftermath of heavy Christmas Eve rain and snowmelt. WMUR reports that two to four inches of rain triggered flash flooding, washed-out roads, and downed trees and power lines around Conway, where the Saco River was forecast to crest today. The American Red Cross opened an emergency shelter at the Kennett High School gym in North Conway for residents needing a warm, dry place to stay, and officials continue urging drivers never to cross flooded roadways.
+[ava] Closer to home, right next door in Derry, a local holiday celebrity made a cheerier appearance. Derry's Grinch, known around town as Derry's Merry Menace, stopped by the WMUR newsroom to spread a message of positivity and talk up his appearances at local charity fundraisers, especially for area humane societies. His holiday takeaway for Granite Staters: worry less about the presents under the tree and more about the presence around it.
+
+## Uplifting Story | sting=feel
+> source: BBC News, Dec 25, 2026
+[ava] And for our uplifting story this Christmas afternoon, BBC News profiled Adrianne Parkhouse in Bristol England, who turned a difficult chapter in her life into a ten-year holiday tradition for shelter animals. A decade ago, after a long-term relationship ended, she found herself alone on Christmas and feeling lost. Having already cooked holiday meals for her own dogs, she decided to start preparing Christmas dinners for the cats and dogs at Holly Hedge Animal Sanctuary.
+[ava] This year marks the tenth anniversary of that tradition, and she has enlisted her parents to run a full kitchen production line, serving starters, main courses, and dog-friendly desserts to every animal at the sanctuary. Parkhouse says she even makes sure to fly home from trips abroad so she never misses Christmas Day with the dogs and cats, turning what used to be a lonely holiday into her favorite day of the year.
+
+## Close | sting=close
+[ava] That is your Friday 1 PM Christmas Day update on Gumshoe News Radio. I'm Ava, with Andrew at the tech desk. Wishing you a warm, relaxing rest of the holiday, and we'll be back later today with your next update.
