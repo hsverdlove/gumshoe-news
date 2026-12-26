@@ -1,0 +1,84 @@
+// Gumshoe script format: see README.md
+# title: Saturday Morning, Dec 26
+# description: The Saturday morning edition of Gumshoe News Radio for December 26, 2026: current Londonderry weather and full seven-day forecast; post-Christmas winter storms disrupt US flights and leave tens of thousands without power, and Iraq's Kataib Hezbollah claims a drone strike on a US base in Kuwait; Russia strikes Kyiv an hour after the 48-hour Christmas ceasefire ends while Finland probes a possible Russian aircraft incursion, Boko Haram kills 56 Chadian soldiers in the Lake Chad region, and ousted Bangladesh leader Sheikh Hasina plans to return Monday; Ukraine deploys ground robots to evacuate civilians from a front-line village and OpenAI Codex users report a block on original MIDI music; open-source AI advocates organize a Washington coalition and Anthropic outlines 30-day data retention for Claude Opus 5.6; Springer Nature takes Nature.com and SpringerLink offline amid a cyber probe, PaperCut warns of AI-built print server attacks ahead of a December 28 fix, and Singapore's NHG Health discloses a breach affecting 1.1 million people; highlights from your X feed; Londonderry schools weigh leaving Manchester's trade program, former town manager Shaun Mulholland takes an interim role in Rochester, Governor Kelly Ayotte tours flooded northern New Hampshire, and holiday-week events around Londonderry; and a team at Lease End converts a 1990 Ford ambulance into Santa's sleigh for a community toy drive. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It is Saturday, December twenty-sixth, twenty twenty-six, and this is Gumshoe News Radio. I'm Ava, joined by Andrew at the business and tech desk.
+[andrew] Morning Ava. Wall Street is closed for the weekend, so we are skipping the market desk today, but tech, AI, and cybersecurity stayed busy overnight, including a major outage at Springer Nature and an urgent warning for university print servers.
+[ava] We will get to all of that shortly. First, here is your current weather and full seven-day forecast for Londonderry, New Hampshire.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 26, 2026
+
+## US News | sting=us
+// Story 1: Holiday storms disrupt post-Christmas travel and power
+[ava] Turning to US news, story one. Winter storms on both coasts are still snarling holiday travel as Americans head out for the post-Christmas weekend. FlightAware logged nearly 500 US flight delays and roughly 60 cancellations during a four-hour stretch overnight, following more than 2,600 disrupted flights on Christmas Day. PowerOutage.us reported at least 150,000 homes and businesses without power on Christmas Day, mainly in Maine, with crews still working to restore remaining outages. Forecasters warn of lake-effect snow in western New York, heavy rain and mountain snow across Northern California, Washington, and Oregon, and lingering flood warnings in parts of Florida.
+> source: Associated Press, BBC News, CBS News, FlightAware, PowerOutage.us, Dec 25-26, 2026
+
+// Story 2: Iran-backed Iraqi militia claims drone strike on US base in Kuwait
+[ava] Story two. Tensions in the Middle East are drawing attention in Washington after Iraq's most powerful Iran-backed militia, Kataib Hezbollah, claimed it launched a drone attack on a US military base in Kuwait. The group said Thursday's strike retaliated for the killing of one of its commanders, without naming the base. Kuwait's Foreign Ministry confirmed drone attacks targeting Kuwait were launched from Iraqi territory, while US officials have not publicly detailed damage or casualties. The claim comes as an Iraqi delegation visits Tehran, highlighting ongoing regional risks to US forces in the Persian Gulf.
+> source: Associated Press, Reuters, Dec 25-26, 2026
+
+## International | sting=world
+// Story 3: Russia strikes Kyiv after Christmas truce ends; Finland probes new airspace incident
+[ava] Moving to international news, story three. A Russian missile strike hit Kyiv early Saturday, killing at least one person and wounding more than a dozen, just one hour after a 48-hour US-backed Christmas ceasefire expired on Friday. Kyiv's mayor said the strike disrupted water supplies in parts of the capital. Russia's Ministry of Defense claimed it targeted a power plant supplying the Ukrainian military. Meanwhile, Finland says it is investigating a suspected Russian military aircraft violation of Finnish airspace, days after Finnish fighter jets downed an object President Alexander Stubb said was highly likely a Russian Kh-101 cruise missile. Russian officials have not commented on the Finnish incidents.
+> source: Associated Press, Dec 26, 2026
+
+// Story 4: Boko Haram kills 56 Chadian soldiers in Lake Chad attack
+[ava] Story four. In Central Africa, Chad's military says Boko Haram militants killed 56 Chadian soldiers and wounded 145 others in a Thursday assault on a patrol in the Lake Chad region. Three of the wounded troops are in critical condition. The Chadian army said its forces killed more than 200 Boko Haram fighters in the clash, including four senior commanders, as cross-border violence from Nigeria-based armed groups continues to threaten the region.
+> source: Associated Press, Dec 25-26, 2026
+
+// Story 5: Ousted Bangladesh leader Sheikh Hasina plans Monday return
+[ava] Story five. Political tensions are rising in South Asia ahead of a planned return home by Bangladesh's ousted former prime minister, Sheikh Hasina. Her party says Hasina plans to end her exile in India and return on Monday, December 28, despite legal and security risks. Supporters view her return as a rallying moment for her party, while opponents who drove her from power warn her arrival could spark renewed unrest and deepen national divisions.
+> source: Associated Press, Reuters, Dec 25-26, 2026
+
+## Technology | sting=tech
+// Story 6: Ukraine uses ground robots to evacuate civilians from front-line village
+[andrew] Now to the technology desk, story six. Battlefield robotics are taking on a humanitarian role in eastern Ukraine, where soldiers and volunteers are using remotely controlled ground robots to evacuate civilians from front-line villages. On Christmas Eve, a team in the Kharkiv region used the unmanned vehicles, originally built to haul supplies and wounded troops, to rescue four residents, including 88-year-old Nina Posunko. Planners spent days mapping the route so the low-profile robots could avoid detection by Russian drones overhead, as aerial threats make conventional rescue vehicles too risky near the front.
+> source: Associated Press, Dec 26, 2026
+
+// Story 7: OpenAI Codex users report block on writing original MIDI music
+[andrew] Story seven. Developers using OpenAI's Codex are flagging an unexpected restriction: users report the coding models now refuse to compose original music as MIDI files, notation, or code, even with no copyrighted material involved. A GitHub issue opened December 24 links the refusals to OpenAI's new Sound integration. Developers say MIDI and notation matter because they allow note-by-note editing, while Sound produces finished audio. Critics argue overly broad copyright guardrails are blocking legitimate creative coding, while OpenAI has not yet publicly clarified whether the block is intentional.
+> source: AI Breaking Wire, GitHub, Dec 24-26, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Open-source AI backers organize Washington coalition
+[andrew] Turning to artificial intelligence, story eight. A loose coalition of open-source AI advocates is organizing in Washington ahead of what they expect will be a major policy fight in the incoming Congress. Semafor reports that researchers, nonprofits, and tech firms, including Hugging Face CEO Clement Delangue, Mozilla, and the Finney Foundation, are coordinating to educate lawmakers, push back on legislation they view as misguided, and offer proposals of their own. They aim to balance the lobbying clout of heavily funded frontier labs like OpenAI and Anthropic so open-weight models remain legal to download and run. Frontier labs and safety advocates counter that guardrails are needed to prevent misuse as capabilities advance.
+> source: Semafor, AI Breaking Wire, Dec 26, 2026
+
+// Story 9: Anthropic details 30-day data retention for Claude Opus 5.6
+[andrew] Story nine. Anthropic has spelled out its data retention rules for Claude Opus 5.6 on the Claude Platform. Self-serve customers will have model data stored for 30 days before deletion, except in limited cases, while enterprise customers can use Zero Data Retention and smaller companies without an account team can apply for it. Nothing changes for Free, Pro, Max, and Ultra subscribers. Anthropic says retention helps it spot and interrupt sophisticated attacks spread across multiple sessions, though privacy-focused developers often prefer zero-retention defaults for sensitive workloads.
+> source: AI Breaking Wire, Anthropic, Dec 26, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Springer Nature probes cyber incident as Nature.com stays offline
+[andrew] Over to cybersecurity, story ten. Scientific publisher Springer Nature is investigating a cybersecurity incident that has kept platforms including Nature.com and SpringerLink offline since Christmas Eve, cutting researchers off from articles, e-books, and submission systems for more than 24 hours. On Christmas Day, Springer Nature said it proactively suspended some systems for security reasons and brought in external specialists to determine the scope of the incident. The publisher says there is currently no evidence that customer data was affected, and it has not given a timeline for restoration.
+> source: CASRAI, Secithub, Springer Nature, Dec 25-26, 2026
+
+// Story 11: PaperCut warns of AI-built print server attacks; NHG Health discloses breach
+[andrew] Story eleven. Print management vendor PaperCut is urging universities and organizations to immediately block internet access to its NG and MF print servers, even those patched earlier this month, warning of active AI-generated multi-step attacks chaining multiple flaws together. PaperCut cited confidential briefings from security intelligence groups and Anthropic's security research lab, and will release patched versions 26.0.8 and 25-series fixes at 23:00 UTC on Monday, December 28, along with CVE identifiers. Meanwhile, Singapore's public healthcare group NHG Health disclosed an intrusion affecting personal data for roughly 1.1 million people, in what Reuters reports is a suspected AI-assisted hack.
+> source: CASRAI, PaperCut, Reuters, BleepingComputer, Dec 24-26, 2026
+
+## From Your X Feed | sting=x
+[ava] Now let's check highlights from your X feed.
+[ava] Chubby posted about an industrial robotics test starting in January, noting that British startup Humanoid will trial its AI-powered humanoid robots for 16 hours a day across two German Schaeffler factories for three to six months, with Schaeffler planning to deploy up to 2,000 robots by 2032.
+[ava] Open-source pioneer Eric S. Raymond weighed in on licensing, writing that MITNC 1.1 will not pass Open Source Definition compliance because it violates Clauses 5 and 6 against discriminating by person or field of endeavor, arguing neutrality is the covenant that enabled 30 years of open-source cooperation.
+[ava] Indie maker Levelsio noted that frontier AI models including Astra 6.3 and Claude Opus 5.5 and 5.6 still struggle with sound design, producing tinny synth effects unless forced to use real audio samples.
+[ava] And for Jeep fans, Autoblog spotlighted its review titled "Living in a Class of One: The Jeep Willys 392," showcasing the V8-powered off-roader.
+> source: @kimmonismus, @esrtweet, @levelsio, @therealautoblog
+
+## Local News & Events | sting=local
+// Story 12: Londonderry school trade program, Mulholland's Rochester role, NH flood tour, and upcoming events
+[ava] Turning to local news and events for Londonderry, New Hampshire, story twelve. Londonderry's school superintendent plans to recommend leaving the Manchester School of Technology trade program after next school year, citing roughly 500,000 dollars in unbudgeted bills over three years. The district is exploring other trade programs, and residents can weigh in on the school budget at a January 14 hearing at Londonderry High School.
+[ava] In town alumni news, former Londonderry Town Manager Shaun Mulholland has been named interim city manager in Rochester starting January 4 for an initial 60-day term, with a permanent role possible afterward. Londonderry councilors dismissed Mulholland in a 3 to 2 vote in September, and his lawsuit challenging that firing remains pending.
+[ava] Statewide, Governor Kelly Ayotte visited flood-hit northern New Hampshire communities including Plymouth on Friday to thank first responders after the Christmas Eve storm brought heavy rain and road closures. Separately, the Union Leader reports New Hampshire could face a federal SNAP error-rate penalty of up to 15 million dollars, though Congress may step in to delay the sanctions.
+[ava] For holiday-break activities, kids' cooking sessions run today through Monday in Salem. In Londonderry, Leach Library hosts an adult Book Swap Party Monday at 2 PM, Cookies and Coloring Tuesday at 10 AM, and a Children's Noon Year's Eve Party Thursday at 11:30 AM. The Londonderry Senior Center offers Drop-In Tech Help Wednesday and Thursday at 10 AM, and the Stumble Inn hosts Down By Ten on New Year's Eve at 9 PM.
+> source: Londonderry Patch, New England Signal, New Hampshire Union Leader, WMUR, Dec 25-26, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Converted 1990 Ford ambulance becomes Santa's sleigh for toy drive
+[ava] And finally, our uplifting story, story thirteen. A team of car enthusiasts at auto-lease tech company Lease End decided a standard holiday toy drop-off was not festive enough, so they bought a beat-up 1990 Ford F-350 ambulance and rebuilt it into a rolling Santa's sleigh. Reversing an abandoned campervan conversion, the crew spent days stripping old decals, pulling out a bed, and rewiring the truck for Christmas lights, speakers, a snow machine, and a bright holiday paint job. Co-founder Zander Cook said the goal was to spotlight their local United Way Sub for Santa program, where thousands of families seek help each year, and neighboring businesses pitched in to pack the converted ambulance full of gifts.
+> source: Good News Network, Dec 25, 2026
+
+## Close | sting=close
+[ava] That is your Saturday morning edition of Gumshoe News Radio for December twenty-sixth, twenty twenty-six. Enjoy the sunshine today, and we will be back later with your next update.
+[andrew] Have a great Saturday.
