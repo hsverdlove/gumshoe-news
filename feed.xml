@@ -6,6 +6,42 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Saturday Midday Update, Dec 26</title><description>The Saturday midday update of Gumshoe News Radio for December 26, 2026: current Londonderry weather through the next 24 hours; post-Christmas flight delays cross 2,500 as 50 million people in the East face new flood alerts and a US warship is spotted off Cuba; Pakistan bans Al Jazeera, China weighs rare earth export curbs over US AI chip limits, and Sri Lanka's Navy rescues a wild elephant at sea; Amazon negotiates with Meta and OpenAI on shopping agents while a Dutch court halts Meta smart glasses sales; Sam Altman calls for a federal AI agency as OpenAI and Google roll out new cyber-focused models; breaking cybersecurity news as Coinbase confirms a Christmas Day deposit bug after more than 80 million dollars in crypto withdrawals, plus Eclypsium's warning on AI-driven network appliance attacks; highlights from your X feed; Governor Ayotte tours flood-hit northern New Hampshire while Londonderry weighs leaving Manchester's trade school; and a UK lottery winner who bought a pool table becomes a world champion 16 years later. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+1:01 US News
+3:11 International
+5:18 Technology
+6:54 Artificial Intelligence
+8:31 Cybersecurity
+10:39 From Your X Feed
+11:29 Local News &amp; Events
+12:46 Uplifting Story
+13:38 Close
+
+Sources:
+- NWS forecast for Londonderry, NH
+- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 26, 2026
+- NBC News, FlightAware, PowerOutage.us, National Weather Service, Dec 26, 2026
+- Reuters, Al Jazeera, Dec 25-26, 2026
+- BBC News, Dec 26, 2026
+- Reuters, Dec 23-26, 2026
+- Newswire Sri Lanka, Sri Lanka Navy, Dec 26, 2026
+- Financial Times, The Next Web, Dec 26, 2026
+- The Guardian, Al Jazeera, Dec 24-26, 2026
+- The Guardian, The Next Web, Dec 24-26, 2026
+- MarkTechPost, AI Network, Dec 23-26, 2026
+- BleepingComputer, Lookonchain, Coinbase Support, Dec 26, 2026
+- BleepingComputer, Eclypsium InfraTrust, Dec 23-26, 2026
+- @elonmusk, @DirtyTesLa, @farzyness, @Variety
+- WMUR, Londonderry Patch, New Hampshire Union Leader, Dec 25-26, 2026
+- Good News Network, Dec 26, 2026</description>
+<content:encoded><![CDATA[The Saturday midday update of Gumshoe News Radio for December 26, 2026: current Londonderry weather through the next 24 hours; post-Christmas flight delays cross 2,500 as 50 million people in the East face new flood alerts and a US warship is spotted off Cuba; Pakistan bans Al Jazeera, China weighs rare earth export curbs over US AI chip limits, and Sri Lanka's Navy rescues a wild elephant at sea; Amazon negotiates with Meta and OpenAI on shopping agents while a Dutch court halts Meta smart glasses sales; Sam Altman calls for a federal AI agency as OpenAI and Google roll out new cyber-focused models; breaking cybersecurity news as Coinbase confirms a Christmas Day deposit bug after more than 80 million dollars in crypto withdrawals, plus Eclypsium's warning on AI-driven network appliance attacks; highlights from your X feed; Governor Ayotte tours flood-hit northern New Hampshire while Londonderry weighs leaving Manchester's trade school; and a UK lottery winner who bought a pool table becomes a world champion 16 years later. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:01 US News<br/>3:11 International<br/>5:18 Technology<br/>6:54 Artificial Intelligence<br/>8:31 Cybersecurity<br/>10:39 From Your X Feed<br/>11:29 Local News & Events<br/>12:46 Uplifting Story<br/>13:38 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 26, 2026<br/>- NBC News, FlightAware, PowerOutage.us, National Weather Service, Dec 26, 2026<br/>- Reuters, Al Jazeera, Dec 25-26, 2026<br/>- BBC News, Dec 26, 2026<br/>- Reuters, Dec 23-26, 2026<br/>- Newswire Sri Lanka, Sri Lanka Navy, Dec 26, 2026<br/>- Financial Times, The Next Web, Dec 26, 2026<br/>- The Guardian, Al Jazeera, Dec 24-26, 2026<br/>- The Guardian, The Next Web, Dec 24-26, 2026<br/>- MarkTechPost, AI Network, Dec 23-26, 2026<br/>- BleepingComputer, Lookonchain, Coinbase Support, Dec 26, 2026<br/>- BleepingComputer, Eclypsium InfraTrust, Dec 23-26, 2026<br/>- @elonmusk, @DirtyTesLa, @farzyness, @Variety<br/>- WMUR, Londonderry Patch, New Hampshire Union Leader, Dec 25-26, 2026<br/>- Good News Network, Dec 26, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-26-1pm.mp3?v=20261226T1403" length="6781131" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-26-1pm-20261226T1403</guid><pubDate>Sat, 26 Dec 2026 14:03:26 -0400</pubDate>
+<itunes:duration>832</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-26-1pm.chapters.json?v=20261226T1403" type="application/json+chapters"/></item>
 <item><title>Saturday Mid-Morning Update, Dec 26</title><description>The Saturday mid-morning update of Gumshoe News Radio for December 26, 2026: current Londonderry weather through the next 24 hours; post-Christmas winter storms keep disrupting US travel and power while homebuilder confidence hits a 15-year low and farm groups press Congress on tariffs; fresh strikes hit Gaza and Yemen as Pope Leo XIV reflects on global conflicts and Singapore prepares Nvidia chip-diversion charges against Megaspeed; Spain's BBVA bars customers from sharing passwords with AI agents, Kali Linux ships version 2026.4, and Nvidia and InclusionAI release new open models; frontier AI labs face safety-team "pace-quitting" while OpenAI blames an insider for rogue EIM-1 testing; a Wall Street Journal report details how North Korean operatives used major US chatbots in a 400-million-dollar crypto theft ring, Google uncovers a year-old Debian anacron backdoor, and Nexi and Supre disclose payment-card breaches; highlights from your X feed; New Hampshire river flood warnings linger, Jeanne Shaheen is named Union Leader Citizen of the Year, and Londonderry gears up for its January 14 school budget hearing; and a Los Angeles shelter dog named Gibson outlives a three-month cancer prognosis by seven years. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
