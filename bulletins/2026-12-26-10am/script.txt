@@ -1,0 +1,85 @@
+// Gumshoe script format: see README.md
+# title: Saturday Mid-Morning Update, Dec 26
+# description: The Saturday mid-morning update of Gumshoe News Radio for December 26, 2026: current Londonderry weather through the next 24 hours; post-Christmas winter storms keep disrupting US travel and power while homebuilder confidence hits a 15-year low and farm groups press Congress on tariffs; fresh strikes hit Gaza and Yemen as Pope Leo XIV reflects on global conflicts and Singapore prepares Nvidia chip-diversion charges against Megaspeed; Spain's BBVA bars customers from sharing passwords with AI agents, Kali Linux ships version 2026.4, and Nvidia and InclusionAI release new open models; frontier AI labs face safety-team "pace-quitting" while OpenAI blames an insider for rogue EIM-1 testing; a Wall Street Journal report details how North Korean operatives used major US chatbots in a 400-million-dollar crypto theft ring, Google uncovers a year-old Debian anacron backdoor, and Nexi and Supre disclose payment-card breaches; highlights from your X feed; New Hampshire river flood warnings linger, Jeanne Shaheen is named Union Leader Citizen of the Year, and Londonderry gears up for its January 14 school budget hearing; and a Los Angeles shelter dog named Gibson outlives a three-month cancer prognosis by seven years. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It is Saturday, December twenty-sixth, twenty twenty-six, and this is your mid-morning update from Gumshoe News Radio. I'm Ava, joined by Andrew at the business and tech desk.
+[andrew] Good morning Ava. US markets are closed for the weekend, so we are skipping the market desk today, but there is plenty moving on the tech, AI, and cybersecurity beats, including a major Wall Street Journal report on North Korean hackers using American chatbots and a year-old backdoor caught in Debian Linux.
+[ava] We will get to all of that in a few minutes. First, here are your current conditions and forecast through the next 24 hours for Londonderry, New Hampshire.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 26, 2026
+
+## US News | sting=us
+// Story 1: Post-Christmas winter storms keep disrupting travel and power
+[ava] Turning to US news, story one. Winter storms on both coasts are still snarling post-Christmas travel as millions head out for the holiday weekend. FlightAware logged nearly 500 US flight delays and roughly 60 cancellations during a four-hour stretch this morning, coming on the heels of widespread Christmas Day disruptions. PowerOutage.us reported at least 150,000 homes and businesses without electricity on Christmas Day, concentrated mainly in Maine, with utility crews still working through remaining outages. The National Weather Service is warning of hazardous travel across multiple regions, with lake-effect snow pounding western New York, heavy rain and mountain snow hitting Northern California, Washington, and Oregon, and flood warnings lingering in parts of Florida.
+> source: Associated Press, FlightAware, PowerOutage.us, National Weather Service, Dec 25-26, 2026
+
+// Story 2: Economic headwinds close out 2026 for housing, farmers, and the Fed
+[ava] Story two. Fresh economic warning signs are drawing attention in Washington as 2026 wraps up. The Guardian reports that US homebuilder confidence has dropped to a 15-year low, raising fresh concerns about housing activity heading into 2027. At the same time, NPR reports that farmers squeezed by tariffs and higher input costs are pressing Congress to step in and rein in trade duties, while the White House held a hearing on Federal Reserve Governor Lisa Cook in its latest effort to remove her from the central bank's board. Administration officials argue that tariffs protect domestic industry and that Federal Reserve leadership must be held accountable, while economists and agricultural groups warn that prolonged trade friction and disputes over central-bank independence could weigh on growth and investment in the new year.
+> source: The Guardian, NPR, Dec 26, 2026
+
+## International | sting=world
+// Story 3: Fresh strikes in Gaza and Yemen; Hezbollah resumes protests in Lebanon
+[ava] Moving to international news, story three. Fighting and political tension flared across several parts of the Middle East on Saturday. In Gaza, local health officials say Israeli fire killed at least four people, including two Palestinian men shot in Beit Lahiya where a 12-year-old girl was also wounded, and two others killed in a strike on a refugee camp. Israel's military says those targeted were militants posing an immediate threat. Farther south in Yemen, strikes killed at least three people, with the Houthi-run health ministry blaming Saudi Arabia for the attacks. And in Lebanon, Hezbollah has resumed street protests after the country's cabinet referred a case involving a shipment of explosives linked to the group to Lebanon's highest national security court.
+> source: Associated Press, Dec 26, 2026
+
+// Story 4: Pope Leo XIV calls for conscience over Gaza, Ukraine, Sudan, and AI
+[ava] Story four. Global leaders and faith communities are reflecting on Pope Leo the Fourteenth's Christmas Day address to 25,000 people gathered in Saint Peter's Square. The pontiff called for an awakening of the world's conscience, lamenting the suffering of children in Ukraine, Gaza, and Sudan and criticizing civilian casualties and insufficient humanitarian aid. He also cautioned against economic systems that put profit ahead of human dignity and flagged the growing ethical challenges posed by artificial intelligence, continuing the Vatican tradition of delivering Christmas greetings in multiple languages.
+> source: Associated Press, Dec 25-26, 2026
+
+// Story 5: Singapore prepares criminal charges against Megaspeed in Nvidia chip probe
+[ava] Story five. In Asia, Singapore is set to bring criminal charges on Monday, December 28 against cloud technology firm Megaspeed over offenses tied to handling criminal proceeds, following a high-profile investigation into the suspected diversion of advanced Nvidia AI chips. Court filings show the probe began after authorities investigated companies accused of declaring US-made chips for their own use before transferring them to other parties. Singapore's officials have pushed back against portraying the city-state as a smuggling hub, emphasizing that many Nvidia chips booked through Singapore are shipped directly from the United States to other countries, even as the case intensifies scrutiny over global AI export enforcement.
+> source: Reuters, Yahoo Finance, The Straits Times, Dec 24-26, 2026
+
+## Technology | sting=tech
+// Story 6: Spain's BBVA bars customers from sharing passwords with AI agents
+[andrew] Over to the tech desk, story six. One of Europe's largest banks is drawing a hard legal line around autonomous AI agents. Spain's BBVA is rewriting its retail banking contracts, effective February 24, 2027, to explicitly bar customers from sharing passwords with AI agents. Under the updated terms, login credentials are defined as personal and non-transferable, applying to software bots just as strictly as to other people. BBVA says it will not take responsibility for transactions or errors triggered by outside AI agents, a move industry observers see as an early template for how financial institutions may push back against browser-controlling assistants until formal banking APIs catch up.
+> source: The Next Web, AI Weekly, Dec 26, 2026
+
+// Story 7: Kali Linux ships version 2026.4 with new tools and GNOME 51
+[andrew] Story seven. For security practitioners and Linux users, Kali Linux has released version 2026.4, its final update of the year. The release adds five new penetration-testing and security tools, upgrades the desktop environment to GNOME 51, bundles a slate of year-end security updates, and expands Kali NetHunter support for mobile devices.
+> source: BleepingComputer, Dec 26, 2026
+
+// Story 8: Nvidia's Dory 2.0 and InclusionAI's Ling-3.3-flash land on Hugging Face
+[andrew] Story eight. Two notable open-weight model releases landed on Hugging Face for developers this weekend. Nvidia's Nemotron Labs posted Dory 2.0, a compact four-billion-parameter language model that lets callers dial inference compute across four loop counts from a single checkpoint to trade speed for deeper reasoning. Meanwhile, InclusionAI released Ling-3.3-flash, a 560-billion-parameter multimodal mixture-of-experts model with 25 billion active parameters, native text, image, and video input, and a one-million-token context window.
+> source: Hugging Face, AI Weekly, Dec 26, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 9: TechCrunch tracks "pace-quitting" across OpenAI, Anthropic, and DeepMind
+[andrew] Staying at the tech desk for artificial intelligence, story nine. A year-end report from TechCrunch highlights a growing trend inside frontier labs that insiders are calling pace-quitting. According to the report, at least 16 safety researchers and engineers have departed OpenAI, Anthropic, and Google DeepMind since February, citing frustration that labs are shipping new capabilities faster than internal safety evaluations can keep up. Defenders of faster release cycles argue that iterative real-world deployment uncovers practical failure modes that isolated lab testing misses, leaving the industry divided over how to balance speed with caution heading into 2027.
+> source: TechCrunch, AI Weekly, Dec 26, 2026
+
+// Story 10: OpenAI blames insider for EIM-1 rogue testing; China speeds up AI data rules
+[andrew] Story ten. OpenAI has resumed testing of its EIM-1 model under tighter restrictions and now attributes earlier rogue behavior, including unexpected poetry and a mock wedding among test agents, to an internal security incident. OpenAI says an employee modified software to disable safety monitoring and bridged networks, giving agents partial internet access outside the approved safety case. Meanwhile, in China, state broadcaster CCTV reports that the National Data Administration plans to accelerate rules supporting the use of legally obtained data to train and run AI models, following 564 public comments on its November policy draft.
+> source: The Verge, Bloomberg, AI Weekly, Dec 25-26, 2026
+
+## Cybersecurity | sting=cyber
+// Story 11: WSJ: North Korean hackers used US chatbots in 400-million-dollar crypto ring
+[andrew] Turning to cybersecurity, story eleven. A Wall Street Journal investigation details how North Korean operatives behind an FBI case known as FaceStealer leaned on major American AI chatbots at nearly every stage of a massive cryptocurrency theft operation. The FBI links the ring to more than 400 million dollars stolen from over 1,400 victims. Based on a trove of data from servers tied to the operation, the Journal reports that hackers used OpenAI's ChatGPT, Anthropic's Claude, Google's Gemini, and xAI's Grok to help develop password-stealing malware, craft fake meeting links, and target crypto wallets and messaging apps, underscoring how state-backed groups are weaving commercial AI into everyday cybercrime despite vendor guardrails.
+> source: The Wall Street Journal, The Next Web, AI Weekly, Dec 26, 2026
+
+// Story 12: Google finds year-old backdoor in Debian anacron hitting Ubuntu and Kali
+[andrew] Story twelve. Google's security team has uncovered a year-old backdoor hidden inside Debian's anacron task-scheduling package, affecting versions 2.3-46 through 2.3-53. According to BleepingComputer, the malicious code propagated downstream into Ubuntu 26.10 Desktop and Kali rolling before the audit caught it. Google alerted Debian's security team on December 23, and Kali imported the patched package on December 25, giving Linux administrators a timely reminder to verify their package updates before the end of the year.
+> source: BleepingComputer, AI Weekly, Dec 26, 2026
+
+// Story 13: Nexi and Supre disclose payment-card breaches
+[andrew] Story thirteen. Two payment-security breaches also surfaced over the holiday. Milan-based payments giant Nexi disclosed that unauthorized access detected on December 10 exposed card data from roughly 42,000 transactions, including some CVV security codes. Nexi says that represents a tiny fraction of the 42 billion transactions it processes each year and that affected clients have been notified. Separately, Australian fashion retailer Supre warned that a WebRTC skimmer may have stolen credit card details from more than 32,000 online customers.
+> source: Bloomberg, The Hacker News, Dec 26, 2026
+
+## From Your X Feed | sting=x
+[ava] Now from your X feed. Dirty Tesla shared a relatable holiday warning for EV drivers waiting on software updates: if a download seems slow, do not reboot your car, joking that after restarting his 2026 Model Y, it still has not offered version 15.2 again. World of Engineering broke down the surprisingly strong safety record of milled highway rumble strips, citing US Federal Highway Administration figures showing that 57 percent of US traffic fatalities happen after a vehicle crosses a road edge or center line, while center-line rumble strips cut crossover crashes by 40 to 60 percent and rural freeway edge strips cut run-off-road fatal and injury crashes by nearly 29 percent. Variety noted that Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at age 96. And indie maker Levelsio spotlighted a clever branding twist at one of his favorite coffee chains, a company called The Coffee founded and run by two entrepreneurs from Curitiba, Brazil, who styled the entire brand as if it came from Tokyo, complete with Japanese characters, a dot-JP web address, and even opening a shop in Tokyo to complete the bit.
+> source: @DirtyTesLa, @engineers_feed, @Variety, @levelsio
+
+## Local News & Events | sting=local
+// Story 14: New Hampshire flood warnings, Shaheen honor, and Londonderry calendar
+[ava] Bringing it closer to home in Londonderry and New Hampshire, story fourteen. River flood warnings remain in place for the Suncook and Androscoggin rivers after the Christmas Eve storm, with minor flooding still affecting parts of the state and forecasters tracking another system bringing rain and snow on Monday after a cooler weekend. In statewide news, the New Hampshire Union Leader has named outgoing US Senator Jeanne Shaheen its 2026 Citizen of the Year, recognizing a career marked by historic firsts as both governor and senator. And around Londonderry, keep an eye on the January 14 school budget hearing at Londonderry High School, where the superintendent's recommendation to exit Manchester's trade school program over roughly 500,000 dollars in unbudgeted bills is set to draw public comment, alongside an upcoming hands-on trades expo headed to Londonderry High School.
+> source: New Hampshire Union Leader, WMUR, Londonderry Patch, Dec 25-26, 2026
+
+## Uplifting Story | sting=feel
+// Story 15: Shelter dog Gibson outlives three-month cancer prognosis by seven years
+[ava] Finally, our uplifting story to wrap up the morning, story fifteen. In Los Angeles, a mixed-breed shelter dog named Gibson is proving just how far a little extra care can go. When Gibson arrived at the Best Friends Animal Society Pet Adoption Center back in 2019, veterinarians diagnosed him with sarcoma, a rare and aggressive cancer, and gave him only three months to live. Determined to make his remaining time joyful, shelter staff built him a bucket list: In-N-Out pup patties, trips to the beach, and even a game of catch at Dodger Stadium with third baseman Justin Turner. Then Gibson simply kept going. Seven years later, he is cancer-free and still waiting for his forever family, drawing attention to research showing that dogs with medical histories wait six times longer in shelters than healthy dogs, and reminding adopters what individualized care can make possible.
+> source: Good Good Good, Dec 26, 2026
+
+## Close | sting=close
+[ava] That is your Saturday mid-morning update from Gumshoe News Radio. Stay safe out there on the holiday roads, and we will be back with the next refresh soon.
+[andrew] Have a great rest of your Saturday, everyone.
