@@ -1,0 +1,73 @@
+// Gumshoe script format: see README.md
+# title: Saturday Afternoon Update, Dec 26
+# description: The Saturday afternoon update of Gumshoe News Radio for December 26, 2026: current weather through the next 24 hours; the Navy hospital ship Comfort sails past Cuba on a medical mission and new AP data shows a shift toward women and children among recent migrants; Israel's prime minister warns of incitement as protesters spill onto a Tel Aviv highway, a South Sudan military helicopter crash kills 15, and Myanmar's leader heads to China; a deep-sea mining company claims a new permitting law protects it and analog chips aim at AI's power problem; the PJM grid's capacity shortfall more than doubles on data center demand and Claude can now save logins; Orlando Health says the ARTEX AI-powered cyberattack is contained; highlights from your X feed; a Monday nor'easter for New Hampshire as rivers recede; and UW-Madison expands free tuition for Wisconsin families. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. It is Saturday, December twenty-sixth, twenty twenty-six, and this is your afternoon update from Gumshoe News Radio. I'm Ava, joined by Andrew at the business and tech desk.
+[andrew] Good afternoon Ava. Markets are closed for the weekend, so no market desk today. But we have an update on that AI-powered cyberattack on a big Florida hospital system, and new numbers showing just how hard data centers are squeezing the power grid.
+[ava] We will get there. First, here are your current conditions and forecast through the next 24 hours.
+@weather
+> source: National Weather Service forecast (api.weather.gov), retrieved Dec 26, 2026
+
+## US News | sting=us
+// Story 1: Navy hospital ship Comfort sails past Cuba on medical mission
+[ava] Starting with US news, story one. The Navy hospital ship USNS Comfort left Miami late Friday afternoon after a three-day port stop, and ship-tracking data showed it heading southeast toward waters near Cuba. That fueled online speculation about a military buildup, coming right after another US Navy ship was filmed off the Cuban coast on Christmas Eve. US Southern Command says the 1,000-bed ship is on a long-planned two-month humanitarian mission called Continuing Promise, with stops in Panama, Peru, Guatemala, El Salvador and Colombia, and that Cuba is not on the schedule. It is due in Panama from January second to the eighth. Defense analysts note the normal route from Miami to Panama runs through the Florida Straits and past the island anyway. Some social media accounts are also claiming that refueling tankers have been moving into Florida air bases since Christmas. Those reports have not been confirmed by the Pentagon, so treat them as unverified for now.
+> source: Defence Blog, US Southern Command, US Embassy in Panama, Reuters, Dec 21-26, 2026
+
+// Story 2: AP data shows more women and children among recent migrants
+[ava] Story two. An Associated Press analysis of federal data finds a dramatic shift in who crossed the southern border during the most recent migration surge. From October 2018 through July 2025, nearly six in ten migrants were women and children, compared with a few years earlier when most were men. AP looked closely at Oklahoma City, where the change is especially visible. Schools there have absorbed new students and the labor market has felt the effects. At the same time some community events have become more family oriented and new businesses have opened. Supporters of tighter border policy point to the strain on schools and local services, while immigrant advocates point to the new businesses and say families are less likely to be a public safety concern. The data itself describes who arrived, not how the policy debate should come out.
+> source: Associated Press, Dec 26, 2026
+
+## International | sting=world
+// Story 3: Israel's prime minister warns of incitement as protesters spill onto Tel Aviv highway
+[ava] Turning to international news, story three. In Israel, thousands of anti-government demonstrators rallied at Kaplan Junction in Tel Aviv Saturday night, and later broke through police barriers onto the Ayalon Highway in both directions, with some masked protesters throwing fireworks. Prime Minister Gadi Eisenkot warned before the rally of dangerous incitement, saying several Israelis were arrested in recent days for threatening officials and even plotting murder, which he called a direct and immediate threat to the stability of society. Opposition leader Benjamin Netanyahu, in a recorded message played to the crowd, accused the government of endangering democracy and trying to suppress free expression. Netanyahu has encouraged the protests but discouraged violence. Earlier protests have included anti-Arab chants, and Israel's Arab citizens have reported threats as well.
+> source: Associated Press, Ynet News, Dec 26, 2026
+
+// Story 4: South Sudan military helicopter crash kills 15
+[ava] Story four. In South Sudan, a military helicopter evacuating wounded soldiers and civilians crashed on Christmas Day, killing all 15 people on board. The army says the aircraft developed a technical problem on its way back to Juba, made an emergency landing, and took off again after the problem was only partly fixed. It then exploded in midair over Warrap State. The dead include four crew members, seven national security personnel and four civilians. The evacuation came amid communal violence in the area, and the UN peacekeeping mission sent a helicopter to recover the remains.
+> source: Associated Press, Sudans Post, Dec 26, 2026
+
+// Story 5: Myanmar's military-backed leader to visit China
+[ava] Story five. Myanmar's military-backed leader Min Aung Hlaing will visit China from December twenty-seventh to the twenty-ninth for a regional summit and talks with Chinese officials. Reuters says the trip underscores closer ties with Beijing as his government prepares a peace conference meant to end years of civil war. The military has ruled Myanmar since seizing power in a 2021 coup.
+> source: Reuters, Dec 26, 2026
+
+## Technology | sting=tech
+// Story 6: Deep-sea mining company says new permitting law protects it
+[andrew] Over to the tech and business desk, story six. The Trump administration has certified The Metals Company's plan to mine the deep sea, a step toward harvesting battery minerals from a 25,000 square mile swath of the Pacific between Hawaii and Mexico known as the Clarion-Clipperton Zone. The seafloor there is covered with rock-like nodules rich in metals used in rechargeable batteries. The company still needs an environmental review before it can get a permit. But it now argues that the bipartisan permitting overhaul Congress just passed would make it harder for a future administration or a court to cancel that permit. Legal experts quoted by The Verge are skeptical of that reading. Supporters say deep-sea nodules could cut US dependence on China for critical minerals, while Democrats and other countries say the US is acting on its own while international rules are still being negotiated, with unknown risks to marine life.
+> source: The Verge, Dec 26, 2026
+
+// Story 7: Analog chips take aim at AI's power problem
+[andrew] Story seven. Analog computing is getting a second look as data centers run up against power limits. IEEE Spectrum reports that chipmaker Mythic plans to launch a device called Vanguard in 2027, aimed at large language model workloads. Instead of shuttling data back and forth between memory and processors the way GPUs do, analog chips do the math right inside the memory, which can save a lot of energy and time. The catch has always been accuracy, which kept analog limited to small edge devices. Companies like Mythic and EnCharge AI are betting they can tame the noise. As EnCharge's CEO put it, power efficiency is now the binding constraint across the industry.
+> source: IEEE Spectrum, Dec 26, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: PJM capacity shortfall more than doubles on data center demand
+[andrew] On the AI beat, story eight, and this one is about the power behind AI. PJM Interconnection, the grid operator serving 13 states from Illinois to New Jersey plus Washington, says its latest capacity auction left it 16.3 gigawatts short of its reliability target for 2029 and 2030. That is more than double the 6.8 gigawatt gap in its previous auction in July. Prices cleared at the federal cap for the fourth straight year, and forecast peak demand rose by 6 gigawatts. PJM's CEO said demand from data centers and electrification is growing twice as fast as new infrastructure can be built. PJM has about 17 gigawatts of data centers under construction, roughly 27 percent of the US total, and it has warned that parts of its network could face controlled outages at peak times as early as summer 2027.
+> source: Data Center Dynamics, PJM Interconnection, Dec 22-24, 2026
+
+// Story 9: Claude can now save logins and sign in for you
+[andrew] Story nine. Anthropic is rolling out a Saved Logins beta for Claude to paying subscribers in the US on its Pro, Max and Ultra plans. When Claude runs a browser task, you can tell it to save a login, and next time the browser fills in your password so Claude can sign in and even run scheduled tasks while you're away. Anthropic says password fields are hidden from the model itself, and you cannot view or export a saved password, so it is not meant to replace a password manager. Security reviewers have flagged the optional always-allow setting as the part to think hard about, since it lets Claude sign in without asking each time. It comes the same week a Spanish bank told customers not to share passwords with AI agents at all.
+> source: Anthropic changelog and help center, 9to5Mac, Dec 18-26, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Orlando Health says ARTEX AI-powered cyberattack is contained
+[andrew] In cybersecurity, story ten, an update from Florida. Orlando Health now confirms that the outage that began December twentieth was caused by a cyberattack using ARTEX, which it calls an AI-enabled hacking tool affecting organizations worldwide. The system took technology offline on purpose, and staff have been working on paper charts with special watermarked paper prescriptions. In a Saturday update, Orlando Health said it believes the attack is now contained and is verifying its systems are secure, though full recovery could take days to weeks. Its MyChart portal is partly back, but scheduling, bill pay and refill requests are still down, and Epic has lent it 400 Chromebooks. Six hospitals it owns in Alabama are affected too. Three proposed class action lawsuits have been filed, and two cite a claim by an extortion group called Vortex that it stole about 11 gigabytes of data. Orlando Health has not confirmed any data theft, so that claim is unverified. If you get calls or texts about the hack, get updates only from the hospital's own website or MyChart.
+> source: BleepingComputer, Orlando Sentinel, Mid Florida IT, Dec 24-26, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Elon Musk posted a hiring call for what he called the SpaceX super intelligence team, adding that the company still hires junior engineers who have shown exceptional ability. Tesla owner Mike P posted six uncut minutes of FSD version 15.2 driving itself through a multi-level parking garage, though in a follow-up he said his biggest complaint is how fiddly it is to tap the camera view while the car is moving. Naval argued that the world is splitting into two tiers of people, those with access to frontier AI models and those without. The Appliance Guy shared a handy tip: if your dishwasher seems weak, run the kitchen tap until it's hot before you press start, since a modern dishwasher only pulls about a gallon and a half on its first fill. And in entertainment, a widely shared post says HBO's new Harry Potter series has become its most watched UK show since the Game of Thrones finale.
+> source: @elonmusk, @mikepat711, @naval, @theapplianceg, @PicturesFoIder
+
+## Local News & Events | sting=local
+// Story 11: Nor'easter heads for New Hampshire Monday as rivers recede
+[ava] Checking local news for Londonderry and New Hampshire, story eleven. WMUR meteorologists say confidence is growing that a nor'easter will hit New Hampshire Monday into Tuesday. It could bring heavy wet snow to parts of the state, with the best chance of more than six inches in the highest White Mountains, while most of southeastern New Hampshire is expected to see mainly rain, possibly starting as a brief burst of snow. Inland gusts of 25 to 35 miles an hour are likely, and gusts on the Seacoast could top 50, with possible moderate to major coastal flooding around Monday's high tide at about 2:30 in the afternoon. Heavy wet snow and wind could bring down branches and cause scattered outages, so it's a good weekend to charge devices. Meanwhile, rivers are falling after the Christmas Eve deluge, which dropped almost seven and a half inches of rain on Jackson. The Pemigewasset at Plymouth and the Saco near Conway are back below flood stage, though the Suncook River at North Chichester was still slightly above flood stage this morning, with a flood warning there through tonight.
+> source: WMUR, Dec 26, 2026
+
+## Uplifting Story | sting=feel
+// Story 12: UW-Madison expands free tuition for Wisconsin families
+[ava] Finally, our uplifting story, story twelve. The University of Wisconsin at Madison is expanding Bucky's Tuition Promise, which covers tuition and fees for qualifying in-state students. Starting in the 2027 to 2028 school year, any academically qualified Wisconsin student whose family earns an adjusted gross income of 100,000 dollars or less will be able to attend tuition free. The program has already covered 8,462 students since it began in 2018. One of them, Tanner Popp from the small town of Coloma, wrote a letter in fifth grade promising his future self he would become a veterinarian and attend UW-Madison. He says the program took a weight off his shoulders and his family's.
+> source: UW-Madison News, Good News Network, Dec 22-26, 2026
+
+## Close | sting=close
+[ava] That is your Saturday afternoon update from Gumshoe News Radio. Enjoy your evening, and keep an eye on that Monday storm.
+[andrew] Have a great Saturday night, everyone.
