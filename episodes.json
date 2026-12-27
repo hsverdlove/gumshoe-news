@@ -1,5 +1,13 @@
 [
  {
+  "slug": "2026-12-27-10am",
+  "title": "Sunday Mid-Morning Update, Dec 27",
+  "pub": "2026-12-27T10:56:25.659645-04:00",
+  "duration": 643,
+  "size": 5266638,
+  "description": "The Sunday mid-morning update of Gumshoe News Radio for December 27, 2026: current Londonderry weather through the next 24 hours; Monday's nor'easter threatens Northeast travel, and runners honor the Dakota 38 in Minnesota; Russian strikes kill 10 in Ukraine as drones stray into Moldova and Poland, violent protests in Tel Aviv, a deadly stadium crush in Cameroon, and Congo's Ebola outbreak passes 7,000 deaths; a project that runs very large AI models on Macs; Claude Opus 5.6 tops a major AI leaderboard; Orlando Health names the AI hacking tool behind its outage, and Springer Nature's journals stay offline; highlights from your X feed; New Hampshire's storm outlook; and a Minnesota couple's back-road rescue on a frozen lake. Anchor Ava, with Andrew at the business and tech desk.\n\nChapters:\n0:00 Open & Weather\n0:53 US News\n2:23 International\n4:58 Technology\n5:33 Artificial Intelligence\n6:25 Cybersecurity\n7:59 From Your X Feed\n8:59 Local News & Events\n9:50 Uplifting Story\n10:31 Close\n\nSources:\n- NWS forecast for Londonderry, NH\n- National Weather Service forecast (api.weather.gov), retrieved Dec 27, 2026\n- The Watchers citing NOAA Weather Prediction Center, JetBlue travel alert, Dec 26-27, 2026\n- Associated Press, MPR News, Dec 25-27, 2026\n- Associated Press, Kyiv Independent, Dec 27, 2026\n- Associated Press, Dec 27, 2026\n- France 24, AFP, ABC News, Dec 27, 2026\n- Reuters, The Korea Times, Dec 26-27, 2026\n- AI Breaking Wire, Inferrax project on GitHub, Dec 27, 2026\n- Artificial Analysis, Notebookcheck, AI Breaking Wire, Dec 27, 2026\n- Orlando Sentinel, Spectrum News 13, ShadowMap, Dec 24-27, 2026\n- The Next Web, CASRAI, Forbes, SANS Internet Storm Center, Dec 26-27, 2026\n- @RnaudBertrand, @TrungTPhan, @mattyp, @theapplianceg\n- The Watchers citing NOAA Weather Prediction Center, WCAX via World Today News, New Hampshire Union Leader, Dec 27, 2026\n- Good News Network, CBS News, Dec 27, 2026"
+ },
+ {
   "slug": "2026-12-27-morning",
   "title": "Sunday Morning",
   "pub": "2026-12-27T08:00:27.354885-04:00",

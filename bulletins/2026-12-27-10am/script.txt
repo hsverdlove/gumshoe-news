@@ -1,0 +1,73 @@
+// Gumshoe script format: see README.md
+# title: Sunday Mid-Morning Update, Dec 27
+# description: The Sunday mid-morning update of Gumshoe News Radio for December 27, 2026: current Londonderry weather through the next 24 hours; Monday's nor'easter threatens Northeast travel, and runners honor the Dakota 38 in Minnesota; Russian strikes kill 10 in Ukraine as drones stray into Moldova and Poland, violent protests in Tel Aviv, a deadly stadium crush in Cameroon, and Congo's Ebola outbreak passes 7,000 deaths; a project that runs very large AI models on Macs; Claude Opus 5.6 tops a major AI leaderboard; Orlando Health names the AI hacking tool behind its outage, and Springer Nature's journals stay offline; highlights from your X feed; New Hampshire's storm outlook; and a Minnesota couple's back-road rescue on a frozen lake. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the Sunday mid-morning update of Gumshoe News Radio for December twenty-seventh. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning Ava. Markets are closed today so we will stick with tech and AI, plus a hospital cyberattack with an AI twist.
+[ava] First, the weather in Londonderry through the next 24 hours.
+@weather
+> source: National Weather Service forecast (api.weather.gov), retrieved Dec 27, 2026
+
+## US News | sting=us
+// Story 1: Nor'easter threatens Northeast travel Monday
+[ava] In US news, story one. A powerful nor'easter is expected to strengthen quickly off the North Carolina coast tonight and move up the East Coast through Tuesday. Rain reaches the Philadelphia area and much of New Jersey this evening, with the heaviest rain along the Interstate 95 corridor from early Monday through the afternoon. The Weather Prediction Center puts the area from Washington DC to coastal Maine at a slight risk of excessive rainfall on Monday, and moderate coastal flooding is forecast along exposed Atlantic shorelines, possibly major in parts of New Jersey at Monday's high tide. JetBlue is waiving change and cancellation fees for flights to or from 11 airports on Monday and Tuesday, so if you are flying in the Northeast early this week check your airline before heading out.
+> source: The Watchers citing NOAA Weather Prediction Center, JetBlue travel alert, Dec 26-27, 2026
+
+// Story 2: Runners honor the Dakota 38 in Minnesota
+[ava] Story two. In Minnesota, dozens of runners set out at midnight in the cold after Christmas for a 71-mile run from Fort Snelling near Minneapolis to Mankato. They were honoring 38 Dakota men hanged in Mankato on December twenty-sixth, 1862, on orders from President Abraham Lincoln after the US-Dakota War. The Associated Press notes it remains the largest single-day mass execution in US history. The route begins at the site where some 1,600 Dakota people were imprisoned after the war and ends at Reconciliation Park in Mankato, where horseback riders also arrived Saturday after a 330-mile memorial journey.
+> source: Associated Press, MPR News, Dec 25-27, 2026
+
+## International | sting=world
+// Story 3: Russian strikes kill 10 in Ukraine; drones stray into Moldova and Poland
+[ava] Turning to international news, story three. Russian attacks across Ukraine killed 10 people over the past day, Ukrainian officials said Sunday, four in the Donetsk region, four in Kharkiv, and one each in Zaporizhzhia and Ivano-Frankivsk. President Volodymyr Zelenskyy said Russia launched more than 1,750 attack drones and nearly 1,000 guided bombs over the past week, a week that included a 48-hour ceasefire that ended on Christmas Day, and that a drone partially destroyed a Red Cross warehouse in the Odesa region. Moldova says a drone resembling a Russian-used Geran crashed in a northern village, and Poland's defense minister says a drone that crashed there was likely Russian and sent off course by Ukrainian defenses. Neither Moldova's police nor its Defense Ministry said who was responsible. On a more hopeful note, AP reports Ukrainian volunteers are now using remote-controlled ground robots to evacuate civilians from front-line villages, including an 88-year-old woman rescued in the Kharkiv region on Christmas Eve.
+> source: Associated Press, Kyiv Independent, Dec 27, 2026
+
+// Story 4: Violent anti-government protests in Tel Aviv
+[ava] Story four. In Israel, a third week of large protests against Prime Minister Gadi Eisenkot's new government turned violent Saturday night, with some demonstrators clashing with police and blocking Tel Aviv's main highway. Police say 31 officers were hurt and about 100 people were arrested. Eisenkot vowed a firm hand against violence and called it a direct threat to the stability of Israeli society. AP reports the protests have included strong anti-Arab sentiment. Former Prime Minister Benjamin Netanyahu has encouraged the protests, but says the struggle should not be violent.
+> source: Associated Press, Dec 27, 2026
+
+// Story 5: Stadium crush in Cameroon before a French rapper's concert
+[ava] Story five. In Cameroon's capital Yaounde, at least nine young women were crushed to death Saturday evening as crowds pushed into a military stadium where French rapper Tiakola was to perform, according to the state broadcaster. Witnesses told AFP that people were shoving at the entrance and some fainted or struggled to breathe. The concert did not go ahead, and the government has called it a crush at the entrance without yet confirming a full casualty count.
+> source: France 24, AFP, ABC News, Dec 27, 2026
+
+// Story 6: Congo's Ebola outbreak passes 7,000 deaths
+[ava] Story six. Government data from the Democratic Republic of Congo show its Ebola outbreak has now killed 7,021 people among about 14,000 confirmed cases, Reuters reports. Violence in eastern Congo has hampered the response, with more than 130 attacks on health facilities reported since the outbreak was declared.
+> source: Reuters, The Korea Times, Dec 26-27, 2026
+
+## Technology | sting=tech
+// Story 7: Inferrax says it runs very large AI models on Macs
+[andrew] Over to the tech desk, story seven. An open source project called Inferrax says it can run 95-billion-parameter mixture-of-experts AI models in about 23 gigabytes of memory on Apple Silicon Macs, without macOS swapping to disk. The trick is keeping the most-used parts of the model in memory and pulling the rest from storage as needed. If those figures hold up, much larger local models would come within reach of Macs with around 32 gigabytes of memory. These are the project's own claims and have not been independently tested.
+> source: AI Breaking Wire, Inferrax project on GitHub, Dec 27, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Claude Opus 5.6 tops the Artificial Analysis leaderboard
+[andrew] On the AI beat, story eight. Anthropic's Claude Opus 5.6 is now number one on the Artificial Analysis Intelligence Index, scoring 65 at maximum effort, three points ahead of the previous leader, Fable 5.2. The firm says Opus 5.6 at extra-high effort matches Fable 5.2's top score for about a tenth of the cost per task, thanks to lower token use, with list prices unchanged. It is not a clean sweep, since both Claude 5.6 models trail their predecessors on a measure called AA-Briefcase. And developers should note that Anthropic's documentation now says newer models may return output that does not match a requested JSON schema, and those requests are still billed, so apps should check for a failure flag and validate responses.
+> source: Artificial Analysis, Notebookcheck, AI Breaking Wire, Dec 27, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Orlando Health names the AI hacking tool behind its outage
+[andrew] In cybersecurity, story nine. Orlando Health has confirmed that the IT outage that pushed its Florida hospitals back to paper charts was a cyberattack using Artex, an AI-enabled hacking tool. The health system took selected systems offline on the evening of December twentieth. Its emergency rooms stayed open, staff have been working with pen and paper, and parts of its MyChart patient portal came back on Christmas Eve, while scheduling, bill pay and prescription refills remain unavailable. As of Saturday the health system said it believes the attack is contained, though recovery could take days to weeks. Security researchers describe Artex as an open source AI penetration testing framework released in July that automates finding and exploiting weaknesses.
+> source: Orlando Sentinel, Spectrum News 13, ShadowMap, Dec 24-27, 2026
+
+// Story 10: Springer Nature's journals still offline
+[andrew] Story ten. The science publisher Springer Nature is still investigating a cybersecurity incident that has kept the journal Nature, SpringerLink and other sites offline since Christmas Eve, along with a paper submission system used by more than 1,000 journals. The company says it shut systems down itself as a precaution and that there is no evidence customer data was affected, but it has not said what happened or when the sites will return. Researchers note even free open access papers are unreachable if the publisher's site is the only copy. And a quick patch note: Wireshark 5.0.1 is out and fixes 17 vulnerabilities, so update if you use it.
+> source: The Next Web, CASRAI, Forbes, SANS Internet Storm Center, Dec 26-27, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Arnaud Bertrand, traveling in Nanjing, shared a fun fact: most foreigners link duck with Beijing, but inside China Nanjing is the duck capital, eating about 100 million ducks a year, more than 12 per resident. He also posted a vase from the Three Kingdoms period that is the oldest known porcelain painted under the glaze, one of only 195 Chinese artifacts so precious they may never leave the country. Trung Phan highlighted Lumafield's CT scans comparing real and counterfeit AirPods with Adam Savage, where the fakes look fine outside but use crammed-in batteries and even dead weights inside to fake the heft. The account mattyp posted a tip that you can now control Grok Build on your computer from your other devices with the slash remote command. And from the appliance desk, if your new dishwasher leaves dishes wet it is probably not broken. Use rinse aid and crack the door open when the cycle ends to let the steam out.
+> source: @RnaudBertrand, @TrungTPhan, @mattyp, @theapplianceg
+
+## Local News & Events | sting=local
+// Story 11: New Hampshire storm outlook
+[ava] Checking local news for Londonderry and New Hampshire, story eleven. Forecasters say Monday's nor'easter could bring two to three inches of rain, and up to four in places, to coastal New Hampshire, eastern Massachusetts and southern Maine by early Tuesday, with flash flooding most likely there because the ground is still saturated and rivers are still running high after the Christmas Eve storm. Gusts could reach 65 miles an hour in eastern Massachusetts. Farther north, WCAX reports computer models have trended rainier for New Hampshire and Vermont, with the heaviest wet snow now aimed at New York's Adirondacks, though the mountains could still see plain snow and the Tuesday morning commute could be hazardous. If you plan to catch Leach Library's adult book swap Monday at 2 PM, keep an eye on the weather first.
+> source: The Watchers citing NOAA Weather Prediction Center, WCAX via World Today News, New Hampshire Union Leader, Dec 27, 2026
+
+## Uplifting Story | sting=feel
+// Story 12: Minnesota couple's back-road rescue
+[ava] Finally, our uplifting story, story twelve. Just before Christmas Eve, Gabby and Andrew Ryski of Minnesota were heading home from holiday shopping when they decided, on a whim, to take the back roads. Along Pelican Lake they spotted flashing lights from a car that had slid off the road and broken through the ice, with two people stranded on its roof. Andrew had a ladder in his truck, and the stranded man set it from the car to the shore about 15 feet away, and both made it across to shore. The couple later learned the woman they helped save was their neighbor's girlfriend's daughter. As Gabby told CBS News, it's what Christmas is all about.
+> source: Good News Network, CBS News, Dec 27, 2026
+
+## Close | sting=close
+[ava] That is your Sunday mid-morning update of Gumshoe News Radio. Enjoy the quiet day before the storm.
+[andrew] Have a great Sunday, everyone.
