@@ -6,6 +6,41 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Sunday Morning</title><description>The Sunday morning edition of Gumshoe News Radio for December 27, 2026: current Londonderry weather and full seven-day forecast; a Florida stabbing that killed three children and a woman, and Cuba's president says the island will not surrender as US pressure grows; Israel kills Hezbollah's military chief of staff near Beirut, Serbia votes for president, and a landslide kills 17 in northern Ecuador; Google's Antigravity can now deploy full web apps from a chat prompt, and Google says its supply chain AI caught a data center equipment shortfall; hackers using AI hit more than 50 Chinese payment firms, and the University of Arizona locks down email after a Christmas Eve cyber incident; highlights from your X feed; a missing Mount Washington hiker found dead, the Monday nor'easter, and Londonderry library events; and Bhutan is certified malaria-free. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+1:27 US News
+3:20 International
+5:27 Technology
+6:05 Artificial Intelligence
+6:51 Cybersecurity
+8:24 From Your X Feed
+9:27 Local News &amp; Events
+11:10 Uplifting Story
+11:53 Close
+
+Sources:
+- NWS forecast for Londonderry, NH
+- National Weather Service forecast (api.weather.gov), retrieved Dec 27, 2026
+- Coinbase BTC-USD spot price, Dec 27, 2026
+- Associated Press, CNN, Dec 26-27, 2026
+- dpa international, Granma, ABC News, Dec 26-27, 2026
+- Associated Press, Al Jazeera, Reuters, Dec 26-27, 2026
+- Associated Press via CNN, Dec 27, 2026
+- Associated Press, BBC News Mundo, Dec 26-27, 2026
+- Google Antigravity announcement via Varun Mohan on X, Flavio Copes, Dec 26-27, 2026
+- Google Developers Blog, AI Breaking Wire, Dec 26, 2026
+- Reuters via The Straits Times, Caixin, South China Morning Post, Dec 26-27, 2026
+- University of Arizona IT incident page, Arizona Republic, Dec 26, 2026
+- @SpaceX, @elonmusk, @aelluswamy, @alexandr_wang, @minhnguyen, @PicturesFoIder
+- WMUR, New Hampshire Union Leader, The Watchers, Eagle-Tribune, Dec 26-27, 2026
+- Good News Network, World Health Organization, Dec 25, 2026</description>
+<content:encoded><![CDATA[The Sunday morning edition of Gumshoe News Radio for December 27, 2026: current Londonderry weather and full seven-day forecast; a Florida stabbing that killed three children and a woman, and Cuba's president says the island will not surrender as US pressure grows; Israel kills Hezbollah's military chief of staff near Beirut, Serbia votes for president, and a landslide kills 17 in northern Ecuador; Google's Antigravity can now deploy full web apps from a chat prompt, and Google says its supply chain AI caught a data center equipment shortfall; hackers using AI hit more than 50 Chinese payment firms, and the University of Arizona locks down email after a Christmas Eve cyber incident; highlights from your X feed; a missing Mount Washington hiker found dead, the Monday nor'easter, and Londonderry library events; and Bhutan is certified malaria-free. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:27 US News<br/>3:20 International<br/>5:27 Technology<br/>6:05 Artificial Intelligence<br/>6:51 Cybersecurity<br/>8:24 From Your X Feed<br/>9:27 Local News & Events<br/>11:10 Uplifting Story<br/>11:53 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- National Weather Service forecast (api.weather.gov), retrieved Dec 27, 2026<br/>- Coinbase BTC-USD spot price, Dec 27, 2026<br/>- Associated Press, CNN, Dec 26-27, 2026<br/>- dpa international, Granma, ABC News, Dec 26-27, 2026<br/>- Associated Press, Al Jazeera, Reuters, Dec 26-27, 2026<br/>- Associated Press via CNN, Dec 27, 2026<br/>- Associated Press, BBC News Mundo, Dec 26-27, 2026<br/>- Google Antigravity announcement via Varun Mohan on X, Flavio Copes, Dec 26-27, 2026<br/>- Google Developers Blog, AI Breaking Wire, Dec 26, 2026<br/>- Reuters via The Straits Times, Caixin, South China Morning Post, Dec 26-27, 2026<br/>- University of Arizona IT incident page, Arizona Republic, Dec 26, 2026<br/>- @SpaceX, @elonmusk, @aelluswamy, @alexandr_wang, @minhnguyen, @PicturesFoIder<br/>- WMUR, New Hampshire Union Leader, The Watchers, Eagle-Tribune, Dec 26-27, 2026<br/>- Good News Network, World Health Organization, Dec 25, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-27-morning.mp3?v=20261227T0800" length="5923451" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-27-morning-20261227T0800</guid><pubDate>Sun, 27 Dec 2026 08:00:27 -0400</pubDate>
+<itunes:duration>725</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-27-morning.chapters.json?v=20261227T0800" type="application/json+chapters"/></item>
 <item><title>Saturday Afternoon Update, Dec 26</title><description>The Saturday afternoon update of Gumshoe News Radio for December 26, 2026: current weather through the next 24 hours; the Navy hospital ship Comfort sails past Cuba on a medical mission and new AP data shows a shift toward women and children among recent migrants; Israel's prime minister warns of incitement as protesters spill onto a Tel Aviv highway, a South Sudan military helicopter crash kills 15, and Myanmar's leader heads to China; a deep-sea mining company claims a new permitting law protects it and analog chips aim at AI's power problem; the PJM grid's capacity shortfall more than doubles on data center demand and Claude can now save logins; Orlando Health says the ARTEX AI-powered cyberattack is contained; highlights from your X feed; a Monday nor'easter for New Hampshire as rivers recede; and UW-Madison expands free tuition for Wisconsin families. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
@@ -115,73 +150,4 @@ Sources:
 <guid isPermaLink="false">gumshoe-2026-12-26-10am-20261226T1114</guid><pubDate>Sat, 26 Dec 2026 11:14:32 -0400</pubDate>
 <itunes:duration>827</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-26-10am.chapters.json?v=20261226T1114" type="application/json+chapters"/></item>
-<item><title>Saturday Morning, Dec 26</title><description>The Saturday morning edition of Gumshoe News Radio for December 26, 2026: current Londonderry weather and full seven-day forecast; post-Christmas winter storms disrupt US flights and leave tens of thousands without power, and Iraq's Kataib Hezbollah claims a drone strike on a US base in Kuwait; Russia strikes Kyiv an hour after the 48-hour Christmas ceasefire ends while Finland probes a possible Russian aircraft incursion, Boko Haram kills 56 Chadian soldiers in the Lake Chad region, and ousted Bangladesh leader Sheikh Hasina plans to return Monday; Ukraine deploys ground robots to evacuate civilians from a front-line village and OpenAI Codex users report a block on original MIDI music; open-source AI advocates organize a Washington coalition and Anthropic outlines 30-day data retention for Claude Opus 5.6; Springer Nature takes Nature.com and SpringerLink offline amid a cyber probe, PaperCut warns of AI-built print server attacks ahead of a December 28 fix, and Singapore's NHG Health discloses a breach affecting 1.1 million people; highlights from your X feed; Londonderry schools weigh leaving Manchester's trade program, former town manager Shaun Mulholland takes an interim role in Rochester, Governor Kelly Ayotte tours flooded northern New Hampshire, and holiday-week events around Londonderry; and a team at Lease End converts a 1990 Ford ambulance into Santa's sleigh for a community toy drive. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-1:19 US News
-2:42 International
-4:26 Technology
-5:52 Artificial Intelligence
-7:23 Cybersecurity
-8:55 From Your X Feed
-10:06 Local News &amp; Events
-11:48 Uplifting Story
-12:34 Close
-
-Sources:
-- NWS forecast for Londonderry, NH
-- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 26, 2026
-- Associated Press, BBC News, CBS News, FlightAware, PowerOutage.us, Dec 25-26, 2026
-- Associated Press, Reuters, Dec 25-26, 2026
-- Associated Press, Dec 26, 2026
-- Associated Press, Dec 25-26, 2026
-- Associated Press, Reuters, Dec 25-26, 2026
-- Associated Press, Dec 26, 2026
-- AI Breaking Wire, GitHub, Dec 24-26, 2026
-- Semafor, AI Breaking Wire, Dec 26, 2026
-- AI Breaking Wire, Anthropic, Dec 26, 2026
-- CASRAI, Secithub, Springer Nature, Dec 25-26, 2026
-- CASRAI, PaperCut, Reuters, BleepingComputer, Dec 24-26, 2026
-- @kimmonismus, @esrtweet, @levelsio, @therealautoblog
-- Londonderry Patch, New England Signal, New Hampshire Union Leader, WMUR, Dec 25-26, 2026
-- Good News Network, Dec 25, 2026</description>
-<content:encoded><![CDATA[The Saturday morning edition of Gumshoe News Radio for December 26, 2026: current Londonderry weather and full seven-day forecast; post-Christmas winter storms disrupt US flights and leave tens of thousands without power, and Iraq's Kataib Hezbollah claims a drone strike on a US base in Kuwait; Russia strikes Kyiv an hour after the 48-hour Christmas ceasefire ends while Finland probes a possible Russian aircraft incursion, Boko Haram kills 56 Chadian soldiers in the Lake Chad region, and ousted Bangladesh leader Sheikh Hasina plans to return Monday; Ukraine deploys ground robots to evacuate civilians from a front-line village and OpenAI Codex users report a block on original MIDI music; open-source AI advocates organize a Washington coalition and Anthropic outlines 30-day data retention for Claude Opus 5.6; Springer Nature takes Nature.com and SpringerLink offline amid a cyber probe, PaperCut warns of AI-built print server attacks ahead of a December 28 fix, and Singapore's NHG Health discloses a breach affecting 1.1 million people; highlights from your X feed; Londonderry schools weigh leaving Manchester's trade program, former town manager Shaun Mulholland takes an interim role in Rochester, Governor Kelly Ayotte tours flooded northern New Hampshire, and holiday-week events around Londonderry; and a team at Lease End converts a 1990 Ford ambulance into Santa's sleigh for a community toy drive. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:19 US News<br/>2:42 International<br/>4:26 Technology<br/>5:52 Artificial Intelligence<br/>7:23 Cybersecurity<br/>8:55 From Your X Feed<br/>10:06 Local News & Events<br/>11:48 Uplifting Story<br/>12:34 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 26, 2026<br/>- Associated Press, BBC News, CBS News, FlightAware, PowerOutage.us, Dec 25-26, 2026<br/>- Associated Press, Reuters, Dec 25-26, 2026<br/>- Associated Press, Dec 26, 2026<br/>- Associated Press, Dec 25-26, 2026<br/>- Associated Press, Reuters, Dec 25-26, 2026<br/>- Associated Press, Dec 26, 2026<br/>- AI Breaking Wire, GitHub, Dec 24-26, 2026<br/>- Semafor, AI Breaking Wire, Dec 26, 2026<br/>- AI Breaking Wire, Anthropic, Dec 26, 2026<br/>- CASRAI, Secithub, Springer Nature, Dec 25-26, 2026<br/>- CASRAI, PaperCut, Reuters, BleepingComputer, Dec 24-26, 2026<br/>- @kimmonismus, @esrtweet, @levelsio, @therealautoblog<br/>- Londonderry Patch, New England Signal, New Hampshire Union Leader, WMUR, Dec 25-26, 2026<br/>- Good News Network, Dec 25, 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-26-morning.mp3?v=20261226T0756" length="6285189" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-26-morning-20261226T0756</guid><pubDate>Sat, 26 Dec 2026 07:56:46 -0400</pubDate>
-<itunes:duration>770</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-26-morning.chapters.json?v=20261226T0756" type="application/json+chapters"/></item>
-<item><title>Friday 4 PM Update, Dec 25</title><description>The Friday 4 PM Christmas Day update of Gumshoe News Radio for December 25, 2026: current Londonderry weather through the next 24 hours; coast-to-coast holiday flight delays continue as Beijing warns of countermeasures over Congress's AI chip bill and President Trump questions Russian sabotage claims in Serbia; a deadly Christmas Day charity stampede in Nigeria, new Israeli military findings and Gaza strikes, and Christmas messages from King Charles III and Pope Leo XIV; Amazon reportedly explores connecting OpenAI and Meta shopping agents while Baidu launches its proactive Xiaoda assistant; an Anthropic researcher uses Claude Opus 5.6 to spot a 1968 nuclear test flash in an Apollo 8 photograph; South Korea's Korea Customs Service discloses a suspected AI-assisted breach affecting 860,000 travelers and CISA orders urgent fixes for two exploited Quantum CatDV zero-days; highlights from your X feed; New Hampshire storm power restoration, Jeanne Shaheen named Union Leader Citizen of the Year, and Saturday's Candlelight Vivaldi concert in Manchester; and ferry crew members who turned a lost dinosaur toy into a Christmas adventure across the Irish Sea. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-0:50 US News
-2:29 International
-4:30 Technology
-5:58 Artificial Intelligence
-6:58 Cybersecurity
-8:48 From Your X Feed
-10:02 Local News &amp; Events
-11:07 Uplifting Story
-12:04 Close
-
-Sources:
-- NWS forecast for Londonderry, NH
-- Associated Press, FlightAware, Dec 25, 2026
-- BBC News, Associated Press, Dec 24-25, 2026
-- Reuters, Associated Press, Al Jazeera, Dec 25, 2026
-- Associated Press, Dec 25, 2026
-- Financial Times, Dec 25, 2026
-- TechNode, Dec 25, 2026
-- The New York Times, Quartz, Dec 25, 2026
-- Yonhap News Agency, Dec 25, 2026
-- SecurityWeek, CISA, Dec 24, 2026
-- X (@engineers_feed, @therealautoblog, @perrymetzger), Dec 25, 2026
-- WMUR, New Hampshire Union Leader, Visit Manchester NH, Dec 24-25, 2026
-- U105 News, Stena Line, Dec 23-25, 2026</description>
-<content:encoded><![CDATA[The Friday 4 PM Christmas Day update of Gumshoe News Radio for December 25, 2026: current Londonderry weather through the next 24 hours; coast-to-coast holiday flight delays continue as Beijing warns of countermeasures over Congress's AI chip bill and President Trump questions Russian sabotage claims in Serbia; a deadly Christmas Day charity stampede in Nigeria, new Israeli military findings and Gaza strikes, and Christmas messages from King Charles III and Pope Leo XIV; Amazon reportedly explores connecting OpenAI and Meta shopping agents while Baidu launches its proactive Xiaoda assistant; an Anthropic researcher uses Claude Opus 5.6 to spot a 1968 nuclear test flash in an Apollo 8 photograph; South Korea's Korea Customs Service discloses a suspected AI-assisted breach affecting 860,000 travelers and CISA orders urgent fixes for two exploited Quantum CatDV zero-days; highlights from your X feed; New Hampshire storm power restoration, Jeanne Shaheen named Union Leader Citizen of the Year, and Saturday's Candlelight Vivaldi concert in Manchester; and ferry crew members who turned a lost dinosaur toy into a Christmas adventure across the Irish Sea. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>0:50 US News<br/>2:29 International<br/>4:30 Technology<br/>5:58 Artificial Intelligence<br/>6:58 Cybersecurity<br/>8:48 From Your X Feed<br/>10:02 Local News & Events<br/>11:07 Uplifting Story<br/>12:04 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- Associated Press, FlightAware, Dec 25, 2026<br/>- BBC News, Associated Press, Dec 24-25, 2026<br/>- Reuters, Associated Press, Al Jazeera, Dec 25, 2026<br/>- Associated Press, Dec 25, 2026<br/>- Financial Times, Dec 25, 2026<br/>- TechNode, Dec 25, 2026<br/>- The New York Times, Quartz, Dec 25, 2026<br/>- Yonhap News Agency, Dec 25, 2026<br/>- SecurityWeek, CISA, Dec 24, 2026<br/>- X (@engineers_feed, @therealautoblog, @perrymetzger), Dec 25, 2026<br/>- WMUR, New Hampshire Union Leader, Visit Manchester NH, Dec 24-25, 2026<br/>- U105 News, Stena Line, Dec 23-25, 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-25-4pm.mp3?v=20261225T1706" length="6033095" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-25-4pm-20261225T1706</guid><pubDate>Fri, 25 Dec 2026 17:06:48 -0400</pubDate>
-<itunes:duration>738</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-25-4pm.chapters.json?v=20261225T1706" type="application/json+chapters"/></item>
 </channel></rss>

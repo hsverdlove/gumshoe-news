@@ -1,0 +1,72 @@
+// Gumshoe script format: see README.md
+# title: Sunday Morning
+# description: The Sunday morning edition of Gumshoe News Radio for December 27, 2026: current Londonderry weather and full seven-day forecast; a Florida stabbing that killed three children and a woman, and Cuba's president says the island will not surrender as US pressure grows; Israel kills Hezbollah's military chief of staff near Beirut, Serbia votes for president, and a landslide kills 17 in northern Ecuador; Google's Antigravity can now deploy full web apps from a chat prompt, and Google says its supply chain AI caught a data center equipment shortfall; hackers using AI hit more than 50 Chinese payment firms, and the University of Arizona locks down email after a Christmas Eve cyber incident; highlights from your X feed; a missing Mount Washington hiker found dead, the Monday nor'easter, and Londonderry library events; and Bhutan is certified malaria-free. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. It is Sunday, December twenty-seventh, twenty twenty-six, and this is Gumshoe News Radio. I'm Ava, joined by Andrew at the business and tech desk.
+[andrew] Morning Ava. Stock markets are closed for the weekend, so no market desk today. Stock futures reopen tonight, and Bitcoin is trading just under 50,000 dollars this morning. Meanwhile tech and cybersecurity stayed busy, including hackers using AI to hit payment firms in China.
+[ava] We will get to all of that shortly. First, here is your current weather and full seven-day forecast for Londonderry, New Hampshire.
+@weather
+> source: National Weather Service forecast (api.weather.gov), retrieved Dec 27, 2026
+> source: Coinbase BTC-USD spot price, Dec 27, 2026
+
+## US News | sting=us
+// Story 1: Florida stabbing kills three children and a woman in St. Petersburg
+[ava] Starting with US news, story one. Police in St. Petersburg, Florida say three young children and a woman were stabbed to death early Saturday at the Marisol Vista Apartments, in what police called a domestic tragedy. Officers arrived just after 6 AM after the suspect himself called 911 and said he had killed his family. Two boys, ages 7 and 13, survived with serious injuries, and the suspect had apparently self-inflicted wounds. Police identified the suspect as 38-year-old Jonathan Gilmore Haight, who is charged with four counts of first-degree murder and two counts of attempted first-degree murder. Court records cited by CNN show he had faced misdemeanor domestic battery charges in two earlier cases, neither of which ended in a conviction.
+> source: Associated Press, CNN, Dec 26-27, 2026
+
+// Story 2: Cuba's president says the island will not surrender as US pressure grows
+[ava] Story two, a development in the standoff between Washington and Havana. Cuban President Miguel Diaz-Canel said Saturday that Cuba has been preparing for a possible US military attack and that there will be no surrender or surprises, according to the state-run newspaper Granma. His comments came after video shared on social media appeared to show a US Navy ship, the USS Hershel Woody Williams, about 12 kilometers off the island on Christmas Eve. US Southern Command told ABC News it is conducting maritime and amphibious training in the Caribbean, including near the US naval base at Guantanamo Bay, and the Pentagon called such deployments routine. The German news agency dpa reports that US pressure has largely cut off Cuba's access to oil this year, causing a severe economic crisis with shortages and long power cuts. President Trump has accused Cuba's leadership of working with US adversaries, while Cuban officials cast the pressure as a threat to their sovereignty.
+> source: dpa international, Granma, ABC News, Dec 26-27, 2026
+
+## International | sting=world
+// Story 3: Israel kills Hezbollah's military chief of staff near Beirut
+[ava] Turning to international news, story three. Hezbollah confirmed early Sunday that an Israeli strike south of Beirut killed its military chief of staff, Bilal Abu Issa, also known as Mohammad Ali Sharaf. Israel's military said Saturday that it killed him at a hideout in the Mount Lebanon area to remove an immediate threat. The strike hit an apartment building in Dohet al-Hoss, the closest Israeli attack to the capital in several months. An Israeli military official told reporters that Abu Issa was the engine behind repeated attempts by Hezbollah to rebuild its military capabilities, which Israel says threaten its civilians. He is the third Hezbollah military chief Israel has targeted in its war with Lebanon. Israel's military says it is on alert for a possible response.
+> source: Associated Press, Al Jazeera, Reuters, Dec 26-27, 2026
+
+// Story 4: Serbia votes for president as factory blasts overshadow the race
+[ava] Story four. Voting is underway in Serbia's presidential election today, which the Associated Press says is expected to hand another victory to the student movement that toppled the government of Aleksandar Vucic after 14 years of his party's rule. The front-runner is Radomir Saicic, a 65-year-old chemistry academic running for the Students List, against outgoing interior minister and Socialist Party leader Ivica Dacic and businessman Bogoljub Karic. Vucic's party is boycotting the vote, and analysts expect turnout well below the nearly 70 percent in October's parliamentary election. The race is overshadowed by explosions on December twelfth at an explosives factory in Baric, which killed 20 people and injured more than 1,700. US and allied intelligence agencies suspect Russian sabotage, according to sources cited by AP, while Moscow calls that an empty accusation.
+> source: Associated Press via CNN, Dec 27, 2026
+
+// Story 5: Landslide and floods kill 17 in northern Ecuador
+[ava] Story five. In northern Ecuador, at least 17 people died after intense rains linked to El Nino caused flooding and landslides in Esmeraldas province starting on Christmas Eve, according to official figures reported by the Associated Press. Rescue teams are clearing mud and setting up shelters, and more rain is forecast.
+> source: Associated Press, BBC News Mundo, Dec 26-27, 2026
+
+## Technology | sting=tech
+// Story 6: Google Antigravity can deploy full web apps from a chat prompt
+[andrew] Over to the tech and business desk, story six. On Saturday Google introduced Antigravity Apps, a feature of its Antigravity coding tool that lets you describe a web app in a chat and have a cloud agent build it and put it online. The agent builds the front end and back end, deploys it to Google Cloud Run, and hands back a live secure web link, without you opening the Google Cloud console. If the app needs to store data or sign users in, the agent can set up a database and Google sign-in in the same chat. A free starter tier includes up to 10 live apps.
+> source: Google Antigravity announcement via Varun Mohan on X, Flavio Copes, Dec 26-27, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: Google says its supply chain AI caught a data center equipment shortfall
+[andrew] On the AI beat, story seven. Google says an internal AI platform for its data center supply chain caught a previously unflagged shortage of several chillers, the large cooling units data centers rely on, ahead of a major campus build, within weeks of launch. That matters because this kind of heavy equipment can take nine to twelve months or more to manufacture, so one missing batch can delay a server hall. Google says the relevant records were spread across more than a dozen systems, including purchase orders, supplier portals and construction schedules. The platform runs on Google Cloud and uses Google's AI agents and Gemini models. This is Google's own account of an internal tool.
+> source: Google Developers Blog, AI Breaking Wire, Dec 26, 2026
+
+## Cybersecurity | sting=cyber
+// Story 8: Hackers using AI hit more than 50 Chinese payment firms
+[andrew] In cybersecurity, story eight. Hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan, or hundreds of thousands of dollars, according to the Chinese financial news outlet Caixin, as reported by Reuters. The attacks took place on the night of December twenty-fourth. Caixin says the attackers exploited weaknesses in companies' internal management systems, changed code and sent transfer orders to banks. Caixin called it the first such case in mainland China since a global surge in AI-assisted attacks on financial systems began in late September. Chinese financial regulators issued a warning on Saturday telling institutions to strengthen their defenses.
+> source: Reuters via The Straits Times, Caixin, South China Morning Post, Dec 26-27, 2026
+
+// Story 9: University of Arizona locks down email after Christmas Eve cyber incident
+[andrew] Story nine. The University of Arizona is dealing with a cybersecurity incident that happened on Christmas Eve. As a precaution, the university has temporarily removed access to systems that require a university login, including Microsoft 365 services like Outlook email and Teams, as well as UAccess, its learning platforms and Box file storage. In a Saturday update, the university said its teams are working to resolve the situation and restore access as soon as possible. It asked anyone who sees suspicious email activity or two-factor authentication prompts they did not start to report them to its security team.
+> source: University of Arizona IT incident page, Arizona Republic, Dec 26, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. SpaceX posted video of a Falcon 9 launch carrying 27 Starlink satellites from California Saturday evening, and later confirmed they were deployed, with Elon Musk noting 27 more satellites added to the constellation. Tesla AI chief Ashok Elluswamy explained the thinking behind Reality View, the car's on-screen visualization, saying the most compelling reason to keep it, even once cars drive fully unsupervised, is communication at the destination, letting riders see where they are being dropped off. Alexander Wang joked that no interaction ever hits quite like running into your second grade teacher at the grocery store while home for the holidays. Minh Nguyen shared a playful test, running the prompt two plus two one million times on Claude 5.5 Haiku and getting four every single time. And in entertainment, a widely shared post says Margot Robbie is reportedly now the leading contender to play the next Bond girl in the upcoming James Bond film.
+> source: @SpaceX, @elonmusk, @aelluswamy, @alexandr_wang, @minhnguyen, @PicturesFoIder
+
+## Local News & Events | sting=local
+// Story 10: Mount Washington hiker found dead, Monday nor'easter, Londonderry events
+[ava] Checking local news and events for Londonderry and New Hampshire, story ten. The body of a hiker who went missing while trying to reach the summit of Mount Washington Thursday night was found Saturday around noon in the Ellis River near Gorham. The Mount Washington Avalanche Center says the hiker set out on one of the trails from Pinkham Notch, and about 30 volunteers searched for 40 hours. It said severe flooding had made rivers and streams in the area fast-moving and dangerous.
+[ava] On the weather front, WMUR meteorologists said Saturday night that confidence is increasing that a nor'easter will bring impactful weather to New Hampshire Monday into Tuesday. Heavy wet snow is possible in parts of the state, with the highest White Mountain peaks having the best chance of more than six inches, while most of southeastern New Hampshire is expected to see rain. The Weather Prediction Center warns flash flooding is most likely from eastern Massachusetts to coastal New Hampshire and southern Maine, on ground still saturated from the Christmas Eve storm. The National Weather Service has added northern Carroll County to a winter storm watch from Monday morning to Tuesday afternoon. Gusts could top 50 miles an hour on the Seacoast, with possible moderate to major coastal flooding near Monday afternoon's high tide, and the storm's track could still shift the forecast.
+[ava] For the week ahead in Londonderry, Leach Library hosts a book swap for adults Monday at 2 PM, and Cookies and Coloring Tuesday at 10 AM. On Wednesday at 3 PM there is a teen DIY sticker craft, and Thursday brings a children's Noon Year's Eve party at 11:30 AM and an evening book discussion of The Bear and the Nightingale at 6:30 PM.
+> source: WMUR, New Hampshire Union Leader, The Watchers, Eagle-Tribune, Dec 26-27, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Bhutan certified malaria-free
+[ava] Finally, our uplifting story, story eleven. The World Health Organization has certified the Himalayan kingdom of Bhutan as malaria-free, making it the 48th nation to reach that milestone, after six decades of work. Malaria was once a major public health problem in Bhutan, and at its peak in 1994 the country recorded some 40,000 cases, mostly in the subtropical southern districts bordering India. After adopting a national elimination strategy in 2010, Bhutan began treating cases the day they were diagnosed and quickly screening nearby households. Bhutan's health minister called it a historic achievement.
+> source: Good News Network, World Health Organization, Dec 25, 2026
+
+## Close | sting=close
+[ava] That is your Sunday morning edition of Gumshoe News Radio. Enjoy your Sunday, and keep an eye on Monday's storm.
+[andrew] Have a great Sunday, everyone.
