@@ -1,0 +1,70 @@
+// Gumshoe script format: see README.md
+# title: Sunday Late Afternoon Update, Dec 27
+# description: The Sunday late afternoon update of Gumshoe News Radio for December 27, 2026: current Londonderry weather through the next 24 hours; lawmakers in both parties warn against a US strike on Cuba and snow coats the North Georgia and western North Carolina mountains; Iran claims more tankers struck mines near the Strait of Hormuz and new data shows Chinese warships crossing Japan's straits far more often; what to watch when futures reopen tonight; Microsoft's no-AI remake of the Windows XP Bliss wallpaper; Google DeepMind limits Gemini help with breaking encryption; Bank of Cyprus suspends web banking and AI-assisted attacks hit Chinese payment firms; highlights from your X feed; the latest on Monday's storm for southern New Hampshire; and Algeria's thank-you trip for 38 Kansans. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Sunday late afternoon update of Gumshoe News Radio for December twenty-seventh. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good afternoon Ava. Futures reopen in a couple of hours, and Iran has new claims about tankers in the Gulf that oil traders will be watching.
+[ava] First, the weather in Londonderry through the next 24 hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 27, 2026
+
+## US News | sting=us
+// Story 1: Lawmakers in both parties warn against a strike on Cuba
+[ava] In US news, story one. A growing number of lawmakers from both parties are warning the Trump administration against military action on Cuba, after days of speculation fueled by more military flights into Guantanamo Bay and a Navy warship filmed off the Cuban coast on Christmas Eve. Republican Senator Bill Cassidy of Louisiana, who leaves the Senate in January, said a preemptive attack should be approved by Congress unless there is an imminent threat, and Republican Senator Jerry Moran of Kansas said there is no indication Cuba poses one. Democrats including Representative Jim Himes, the top Democrat on the House Intelligence Committee, said Congress has not authorized any action. On the other side, Florida Republican Carlos Gimenez, the only Cuban-born member of Congress, said Cuba's leadership belongs on the ash heap of history, and UN Ambassador Mike Waltz noted that former leader Raul Castro is under indictment. The Pentagon calls the military movements a routine part of readiness, and President Trump has said only that over the next couple of weeks we'll figure it out.
+> source: Washington Post via Anchorage Daily News, Reuters, USA Today via Nacionale, Dec 26-27, 2026
+
+// Story 2: Snow in the southern mountains
+[ava] Story two. While New England braces for rain, the southern Appalachians got a taste of winter today. After a rainy start, snow and sleet fell across the North Georgia mountains, with Sky Valley police posting pictures of snow on the hillsides and forecasters expecting four to five inches there under the heaviest bursts. In western North Carolina, Highlands and Almond reported about three inches by midday, and US 64 in Clay County turned snow-covered in under ten minutes. Officials warned that mountain roads above about 1,500 feet in 13 North Georgia counties could stay slippery into tonight, while Atlanta just got rain.
+> source: FOX 5 Atlanta, The Georgia Sun, Now Georgia, Ryan Hall Y'all, Dec 27, 2026
+
+## International | sting=world
+// Story 3: Iran claims more tankers hit mines near Hormuz
+[ava] Turning to international news, story three. Iran's Revolutionary Guard said Sunday that two more oil tankers struck naval mines west of the Strait of Hormuz, north of Oman's Umm al-Ghanam Island, after Iran's army said two others caught fire after hitting a mine east of the strait. Iran accused the ships of oil smuggling and entering a restricted area, and the Guard warned it would punish vessels that try to use an alternative southern route. Neither statement named the tankers or described casualties or damage, and the claims have not been independently verified. The strait has been at the center of tensions with Washington, which has kept a naval blockade on Iran for months.
+> source: Middle East Monitor citing Anadolu and IRNA, Dec 27, 2026
+
+// Story 4: Chinese warships crossing Japan's straits far more often
+[ava] Story four. Chinese navy ships passed through straits near Japan 605 times from 2021 through this year, more than triple the 176 passages from 2015 through 2020, according to Japan Self-Defense Force data analyzed by The Wall Street Journal. Two-thirds of this year's crossings were cruisers, destroyers and frigates sailing without an aircraft carrier, and Chinese ships now use more routes, including the waters between Taiwan and Japan's Yonaguni Island. Analysts say the pattern challenges the so-called first island chain, the line of Japan, Taiwan and the Philippines that has long hemmed in China's navy. Beijing describes such operations as routine.
+> source: Wall Street Journal via World Today News, Dec 27, 2026; X news summary
+
+## Business & Markets | sting=markets
+// Story 5: What to watch when futures reopen
+[andrew] A quick business note from me, story five. US stock futures reopen at 6 PM Eastern tonight, and oil will trade for the first time since Iran began claiming tanker strikes near the Strait of Hormuz, so energy prices are the first thing to watch. The rest of the holiday week is light: Treasury auctions of 2-year and 5-year notes on Monday, minutes from the last Federal Reserve meeting on Wednesday, jobless claims Thursday, and markets closed Friday for New Year's Day.
+> source: Middle East Monitor, US economic calendar (helious.io), Dec 27, 2026
+
+## Technology | sting=tech
+// Story 6: Microsoft remakes the Bliss wallpaper
+[andrew] Over to the tech desk, story six. Microsoft has remade Bliss, the rolling green hill under a blue sky that greeted Windows XP users starting in 2001, as a new Windows 11 wallpaper. The original was a real photo taken in 1996 by Charles O'Rear, who died in November at 84. The new version swaps the grass for glassy waves in the same blue and green, in light and dark versions available in the Microsoft Store. Microsoft design vice president Diego Baca said a small team made it as a year-end thank-you to Windows Insiders, and stressed there was no AI involved.
+> source: Windows Central, Dec 26, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: Google DeepMind restricts Gemini cryptanalysis
+[andrew] On the AI beat, story seven. Google DeepMind is rolling out safeguards that stop its newest Gemini models, Carbon and Neon, from helping to break widely used encryption. The move follows a December second advisory from the NSA, CISA and the Office of the National Cyber Director urging a faster move to post-quantum encryption, after frontier AI companies disclosed findings affecting current standards. Google says defensive security work, academic research and help porting code to post-quantum algorithms remain supported, and it expects only a small number of requests to be affected, though it admits the filters may sometimes refuse legitimate defensive work.
+> source: TechCrunch, The Decoder and Google DeepMind via Digest AI, Dec 27, 2026
+
+## Cybersecurity | sting=cyber
+// Story 8: Bank of Cyprus suspends web banking
+[andrew] In cybersecurity, story eight. Bank of Cyprus, the island's largest bank, temporarily suspended web banking, its Joey app and some insurance apps on Sunday after detecting suspicious activity that may be linked to a cyberattack. The bank says its team contained the incident and has found no sign of a personal data leak or unauthorized transactions. Its main mobile banking app and cards are working normally, and the bank warned that restoring the other services could take time while security checks finish.
+> source: Cyprus Mail, Greek Reporter, Dec 27, 2026
+
+// Story 9: AI-assisted attacks on Chinese payment firms
+[andrew] Story nine. The Chinese financial outlet Caixin reports that attackers using AI tools broke into settlement accounts at more than 50 third-party payment companies in China, with the latest wave on Christmas Eve. According to the report, they exploited weaknesses in companies' internal business and office software, changed code, and sent fraudulent transfer orders straight to banks. One company lost several million yuan, and regulators told institutions to strengthen their defenses. Caixin calls it the first such case in mainland China, and the full losses and list of victims have not been made public.
+> source: Caixin via Bloomberg and Security Affairs, Dec 26-27, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Autoblog flagged a recall of more than 15,000 new Range Rovers. Federal filings show 15,107 2027 Range Rover and Range Rover Sport SUVs built between August and November are covered because a rear suspension toe link could break, and dealers will inspect them for free. Holiday road trippers were comparing Supercharger lines. Dirty Tesla waited seven minutes to plug in at Ripley, West Virginia, his longest wait ever, and R Hensing waited about ten minutes in Zanesville, Ohio, the day after Christmas, saying that in ten years of holiday trips he can count his waits on one hand. Dirty Tesla also says his Starlink Mini 2 has been excellent on the road, especially in the mountains. Mike P says texting through Grok in his Tesla is the best hands-free texting he has used, since you just say what you want sent in plain English. And a trail camera account shared footage of an Amur tiger in Russia's Primorsky Krai.
+> source: @therealautoblog, @DirtyTesLa, @rhensing, @mikepat711, @Trail_Cams
+
+## Local News & Events | sting=local
+// Story 10: Monday's storm, the latest for southern New Hampshire
+[ava] Checking local news for Londonderry and New Hampshire, story ten. The latest Boston Globe forecast raises the rain totals for Monday's nor'easter to two to three inches, with isolated spots up to five. The heaviest rain falls from about 1 PM until 7 to 9 PM, and rates near an inch an hour could cause flash flooding, especially north of Massachusetts. Plan on torrential rain for the Monday evening commute. Wind gusts could reach 45 to 65 miles an hour in the afternoon and early evening, strongest on the coast and higher ground, and the Globe expects outages to reach farther inland than on Christmas Eve, with saturated ground making it easier for trees to fall. The strongest winds should end by midnight. If you have errands in town Monday, the morning is the better bet.
+> source: Boston Globe, Monday nor'easter forecast, Dec 27, 2026; Londonderry Patch AM, Dec 27, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Algeria returns the World Cup welcome to Lawrence, Kansas
+[ava] Finally, our uplifting story, story eleven. When Algeria's national soccer team made Lawrence, Kansas, its home base for the World Cup this past summer, people in town turned out to welcome the players. After the tournament, the Algerian government returned the favor. It invited 38 Lawrence residents to visit Algeria with their travel covered, and this time the Kansans were the guests. They toured the country, met their hosts, and watched the team play on home soil.
+> source: Global Positive News Network, Good News This Week, Dec 27, 2026
+
+## Close | sting=close
+[ava] That is your Sunday late afternoon update of Gumshoe News Radio. Enjoy your Sunday evening, and get ready for a stormy Monday.
+[andrew] Have a great evening, everyone.
