@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Sunday Afternoon Update, Dec 27
+# description: The Sunday afternoon update of Gumshoe News Radio for December 27, 2026: current Londonderry weather through the next 24 hours; an updated outlook for Monday's nor'easter and a shooting scare at New Jersey's American Dream mall; Ukraine says it hit a Russian missile parts plant with its own ballistic missiles for the first time as the death toll from Russian strikes rises, and thousands flee Sudan's border town of Gallabat; a preview of tonight's futures reopen and the week ahead; SK hynix starts mass production of HBM4E memory; a YouGov poll finds broad distrust of AI companies; Vodafone UK, Rogers and Maybank Singapore disclose cyber incidents; highlights from your X feed; New Hampshire's flood and coastal flood watches; and a South Dallas church's stolen Christmas toys replaced and then some. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Sunday afternoon update of Gumshoe News Radio for December twenty-seventh. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good afternoon Ava. Markets are closed for the weekend but futures reopen tonight, so I'll have a short look at the week ahead, along with a new memory chip milestone and a busy day of cyber disclosures.
+[ava] First, the weather in Londonderry through the next 24 hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 27, 2026
+
+## US News | sting=us
+// Story 1: Nor'easter update for Monday
+[ava] In US news, story one. An update on Monday's nor'easter. The Boston Globe reports this is the seventh coastal storm to hit New England since the start of fall, and high wind alerts now blanket all of Southern New England and coastal Northern New England through Tuesday morning, with flood watches across Southern New England. The Globe says New England should not see the overwhelming downpours of Christmas Eve, but expects one to two inches of rain, with isolated totals of three inches, and gusts of 55 to 70 miles an hour along the coast that could cause scattered power outages. Around Boston, rain is expected to develop mid-morning Monday, with the heaviest rain from about 1 PM until 7 to 9 PM, and the city should be dry for Tuesday morning's commute.
+> source: Boston Globe, nor'easter forecast maps, Dec 27, 2026; X news summary, Dec 27, 2026
+
+// Story 2: Shooting scare at American Dream mall
+[ava] Story two. Shoppers at the American Dream mall in East Rutherford, New Jersey, one of the largest malls in the country, were sent running for cover late Saturday when shots were fired inside. New Jersey State Police say they received multiple 911 calls about 7:35 PM, and that one of three men near a sports retail store apparently fired at least once before the men fled. No injuries were reported, and the mall was cleared to reopen at 12:37 AM. As of Sunday morning no one was in custody, and police say the investigation remains active.
+> source: Associated Press via The Guardian, NBC New York, Dec 27, 2026
+
+## International | sting=world
+// Story 3: Ukraine says it used its own ballistic missiles against a Russian plant; strike deaths rise
+[ava] Turning to international news, story three. An update on Ukraine. President Volodymyr Zelenskyy said Sunday that Ukraine struck the Elektrodetal plant in Russia's Bryansk region overnight, a facility he says made critical components for the Iskander and Kinzhal missiles Russia uses against Ukrainian cities. He said it was the first time Ukraine hit a target inside Russia using only its own missile and ballistic capabilities, and called that a goal Ukraine set for 2026. He did not say how badly the plant was damaged, and Russia's Defense Ministry claimed it intercepted two ballistic missiles and four cruise missiles. Meanwhile the death toll from Russian strikes across Ukraine has risen to at least 12, according to local officials cited by Al Jazeera and AP, including one person killed in Kremenchuk in the Poltava region where at least 26 were injured.
+> source: Al Jazeera and AP, Euromaidan Press, Reuters, Dec 27, 2026
+
+// Story 4: Thousands flee Sudan's Gallabat near the Ethiopian border
+[ava] Story four. In Sudan, the UN migration agency says nearly 5,000 people fled the border town of Gallabat in the eastern state of Gadarif on Friday alone, as the army and the paramilitary Rapid Support Forces battled there. The army says it repelled an RSF attack, while the RSF says it took control of the town, and the border crossing with Ethiopia was closed. Sudan's foreign ministry accused Ethiopia of supporting the RSF and of allowing attacks to be launched from its territory, and the foreign minister called Ethiopia's actions a declaration of war. Ethiopia says it is committed to stopping Sudan's warring parties from attacking from its soil, and called for an immediate ceasefire and a negotiated settlement.
+> source: Al Jazeera and Anadolu, Middle East Eye, Dec 27, 2026
+
+## Business & Markets | sting=markets
+// Story 5: Futures reopen tonight and the week ahead
+[andrew] A quick business note from me, story five. US stock futures reopen at 6 PM Eastern tonight after three days without trading. The Dow closed Thursday at 50,539, up about 5 percent for the year. Two things happened over the break that traders will be weighing. Iran's military claimed Saturday that four tankers caught fire after hitting mines near the Strait of Hormuz, a claim Reuters could not verify, and oil has not traded since. And President Trump has said he will sign a bill tightening AI chip exports to China, but had not signed it as of Sunday morning, with a deadline Reuters puts at January first. Looking at the week ahead, the Treasury sells 2-year and 5-year notes on Monday and 7-year notes on Tuesday, minutes from the last Federal Reserve meeting come out Wednesday afternoon, and weekly jobless claims arrive Thursday. Stock markets are closed Friday for New Year's Day.
+> source: FinanceFeeds citing Yahoo Finance and Reuters, Dawn citing Reuters, US economic calendar (helious.io), Dec 26-27, 2026
+
+## Technology | sting=tech
+// Story 6: SK hynix starts mass production of HBM4E
+[andrew] Over to the tech desk, story six. South Korea's SK hynix says it has finished developing HBM4E, its next generation of high-bandwidth memory used alongside AI processors, and has started mass production. The first version off the line is an eight-layer stack holding 32 gigabytes, which Yonhap calls the first HBM4E to enter mass production in the industry. SK hynix says it offers at least 16 gigabits per second per pin and at least 20 percent better power efficiency than the previous HBM4. The company says it moved the smaller stack ahead of a taller 48-gigabyte version because customer demand shifted, and that starting early lets it supply production units for qualification. Those performance figures are the company's own. Rival Samsung has said it plans to begin mass producing HBM4E in the first half of next year.
+> source: SK hynix Newsroom, Yonhap News Agency, Bloomberg, Dec 27, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: YouGov poll finds broad distrust of AI companies
+[andrew] On the AI beat, story seven. A December YouGov poll reported by The Guardian found that between 62 and 80 percent of people in Denmark, France, Germany, Italy, the UK and the US have little or no confidence that AI companies will develop the technology responsibly, with pessimists outnumbering optimists roughly two to one. In every country the most popular choice, backed by 54 to 61 percent, was to slow AI development without stopping it, and between 49 and 71 percent said AI companies face too little regulation. Only 4 to 12 percent thought AI was even fairly likely to strengthen democracy. Supporters of faster development counter that heavy regulation could slow useful tools and push the work to countries with looser rules.
+> source: The Guardian, YouGov poll on AI attitudes, Dec 26-27, 2026
+
+## Cybersecurity | sting=cyber
+// Story 8: Vodafone UK says fewer than 25,000 customers affected
+[andrew] In cybersecurity, story eight. Vodafone, the UK's largest mobile network, says a breach on December twenty-second gave an unauthorized third party access to limited information about some customers, fewer than 25,000 of them. The company says it took the affected systems offline right away and contacted each affected customer to explain what information was involved and what steps to take. Reports say the exposed data varied by customer and could include contact details, bank account numbers and partial payment card data. Vodafone says communication services were not affected and it has detected no further suspicious activity.
+> source: The Guardian, TechCrunch, Dec 27, 2026
+
+// Story 9: Rogers and Maybank Singapore disclose incidents
+[andrew] Story nine. In Canada, Rogers Communications is warning internet and TV customers about a data breach it discovered on December twentieth in an internal system used to support customers in Ontario, New Brunswick, and Newfoundland and Labrador. Rogers told BleepingComputer the exposed information includes names, addresses, email addresses, phone numbers and account numbers, but not financial information, dates of birth or passwords. It has not said how many customers were affected. And in Singapore, Maybank says about 1,160 customers were affected by a cybersecurity incident on its web banking platform, with 138 suffering unauthorized transfers totaling 227,000 Singapore dollars. The bank has restricted web banking since December twenty-fifth, lowered online transfer limits, and says it will reimburse those who lost money. Both companies urge customers to watch for phishing messages.
+> source: BleepingComputer, CNA, Dec 27, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. The engineers feed explained those giant anchor-shaped concrete blocks piled along harbor breakwaters. They are called dolosse, and along Cleveland Harbor's East Breakwater the Army Corps of Engineers installed more than 16,000 of the six-and-a-half-ton units after Superstorm Sandy. Unlike a flat wall, which reflects waves straight back, the interlocking blocks leave gaps that force waves to break apart and lose energy. Brian Roemmele noted that 58 years ago today, Apollo 8 splashed down in the Pacific after the first human trip around the Moon, and recalled Jim Lovell radioing Houston on Christmas Day 1968, please be informed, there is a Santa Claus. Variety reports Avengers Doomsday dominated the Christmas box office with 118 million dollars, while Jumanji Open World opened to 56 million, and that Frank Ocean surprise-released his first new song in nearly seven years. Tansu Yegen posted that Cooper Flagg reportedly became the youngest NBA player to record at least 40 points and 15 assists in a game, in the Mavericks' fourth straight win. And if you were thinking of taking down the tree, Sandy Petersen says hold up, because today is only the third day of Christmas, and the twelve days run through January fifth.
+> source: @engineers_feed, @BrianRoemmele, @Variety, @TansuYegen, @SandyofCthulhu
+
+## Local News & Events | sting=local
+// Story 10: New Hampshire flood watches ahead of Monday's storm
+[ava] Checking local news for Londonderry and New Hampshire, story ten. WMUR meteorologist Marissa Vigevani said early this afternoon that a Flood Watch is in effect from early Monday through midday Tuesday for central and southern New Hampshire, where heavy rain is expected. A Coastal Flood Watch begins Monday afternoon for the Seacoast, where strong winds and coastal flooding are possible near Monday's 2:26 PM high tide. The highest peaks in the White Mountains are most likely to see around six inches of heavy wet snow Monday into Tuesday. Because the storm arrives so soon after the heavy rain on December twenty-fourth, streams and rivers are still running high and soils are saturated, which could lead to localized flooding.
+> source: WMUR, Tracking heavy rain expected for Monday night, Dec 27, 2026; Boston Globe, Dec 27, 2026
+
+// Story 11: Londonderry library events this week
+[ava] Story eleven. For the week ahead in Londonderry, Leach Library's adult book swap is Monday at 2 PM, though with the storm arriving that day it is worth checking conditions before you head out. Cookies and Coloring follows Tuesday at 10 AM, and a teen DIY sticker craft is Wednesday at 3 PM. On Thursday the library hosts a children's Noon Year's Eve party at 11:30 AM and an evening discussion of The Bear and the Nightingale at 6:30 PM.
+> source: Leach Library event listings
+
+## Uplifting Story | sting=feel
+// Story 12: Stolen Christmas toys replaced in South Dallas
+[ava] Finally, our uplifting story, story twelve. A South Dallas church that runs a Christmas toy giveaway nearly three decades old lost about half its toys to thieves two days before Christmas Eve. Then Toys for Tots chapters from across North Texas, other churches and neighbors stepped in and refilled the warehouse of Dallas International Street Church on Christmas Eve. The church had expected about 1,700 children, and organizers said they ended up with enough gifts for as many as 2,500, and every family could get a bike. The pastor said the stolen toys had been replaced, and then some.
+> source: Dallas Morning News, FOX 4, WFAA, via Signal Media Good News, Dec 27, 2026
+
+## Close | sting=close
+[ava] That is your Sunday afternoon update of Gumshoe News Radio. Enjoy the rest of your Sunday, and stay safe if you are traveling tomorrow.
+[andrew] Have a great afternoon, everyone.
