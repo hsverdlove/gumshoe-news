@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Monday 10 AM Update, Dec 28
+# description: The Monday 10 AM update of Gumshoe News Radio for December 28, 2026: current Londonderry weather through the next 24 hours; Cuba cuts diplomatic ties with the US after the overnight strike and President Trump calls the attack a complete success at Mar-a-Lago, plus the nor'easter's toll of power outages and canceled flights; an apartment building collapse in Leverkusen, Germany, and reported Ukrainian strikes on Russian missile plants; stocks open lower as chip shares slide, with cruise lines, rare earths, a record goods trade deficit, yields, oil, gold and bitcoin; Singapore charges Megaspeed in its Nvidia chip probe; the Financial Times reports OpenAI missed its fourth-quarter revenue targets; Blackboard restores its learning platform after a breach, Mistral discloses a November sandbox intrusion, and RSA patches a critical Authentication Manager flaw; highlights from your X feed; storm flight waivers at Manchester-Boston Regional and Derry's new assistant fire chief; and a 99-year-old World War II veteran who became UCF's oldest graduate. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the Monday 10 AM update of Gumshoe News Radio for December twenty-eighth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning Ava. Stocks opened lower after the overnight strike on Cuba, and we'll have the open, the movers and the bond market.
+[ava] First, the weather in Londonderry through the next 24 hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 28, 2026
+
+## US News | sting=us
+// Story 1: Cuba cuts diplomatic ties; Trump press conference
+[ava] Our top story, story one, and it's an update on the overnight US strike on Cuba. This morning Cuba's foreign minister, Bruno Rodriguez Parrilla, announced that Cuba is severing diplomatic relations with the United States and ordered American diplomats to leave Havana. Rodriguez called the attack completely unjustified and denied that Cuba held talks with Washington before, during or since the strike.
+[ava] That denial matters because early Monday President Trump told Politico that Cuba wanted to talk, badly, and that his administration was ready to negotiate. He also told NBC there could be more strikes. Around 9:50, Trump began a news conference at Mar-a-Lago, flanked by Marco Rubio, Pete Hegseth and General Dan Caine, calling the strikes a complete success and a flawless performance. He said Cuba had been covertly building aerial drones, missiles and unmanned underwater attack systems. The administration still has not released evidence for those claims, and Cuba continues to deny them.
+[ava] The Federal Aviation Administration barred US airlines from Cuban airspace until at least 2 PM Eastern today, citing military activity. Criticism continued. Senate Democratic leader Chuck Schumer said neither he nor Congress was consulted, and Canada and the United Kingdom urged restraint and de-escalation.
+> source: The Guardian live coverage, Reuters via The Jerusalem Post, Politico, Defence Blog, CBS News, Dec 28, 2026
+
+// Story 2: Nor'easter outages and flight cancellations
+[ava] Story two, the nor'easter. As of Monday morning more than 500,000 customers were without power across the East Coast, most of them in Virginia and West Virginia, where heavy wet snow and strong gusts hit overnight. Parts of western Virginia saw close to two feet of snow. By 9 AM FlightAware counted more than 1,400 delayed flights and more than 800 cancellations, with LaGuardia, Kennedy and Boston Logan hit hardest.
+> source: CNN live updates, Dec 28, 2026
+
+## International | sting=world
+// Story 3: Leverkusen building collapse
+[ava] Turning to international news, story three. An explosion brought down an apartment building in the Alkenrath district of Leverkusen in western Germany at about 3:30 this morning. At least one person was killed and four were injured, and about 11 of the building's 15 residents were unaccounted for. Around 300 emergency workers are searching the rubble, and one person was pulled out alive early on. The building had no gas supply, and the cause is under investigation.
+> source: Reuters, X news summary, Dec 28, 2026
+
+// Story 4: Reported Ukrainian strikes on Russian missile plants
+[ava] Story four. Ukrainian strikes reportedly damaged two Russian plants tied to missile production. Local Russian Telegram channels said a missile hit the Smolensk Aviation Plant late Sunday, starting a large fire. Overnight into Sunday, Ukraine also struck the Elektrodetal plant in Russia's Bryansk region, which President Zelenskyy called the first strike inside Russia using only Ukrainian-made missiles. The Smolensk reports have not been independently verified.
+> source: Kyiv Post, X news summary, Dec 27-28, 2026
+
+## Business & Markets | sting=markets
+// Story 5: Stocks open lower
+[andrew] On the business desk, story five. Stocks opened lower on the first trading day after Christmas. Shortly after the open, CBS News reported the S&P 500 down about four-tenths of a percent, the Dow down two-tenths and the Nasdaq down eight-tenths. By about 9:50, delayed quotes showed the S&P 500 down about two-thirds of a percent and the Nasdaq 100 down about 1 percent. Analysts say markets are taking the Cuba news in stride, since it poses no energy supply risk.
+[andrew] Chip stocks are the weak spot, mostly because of the export bill rather than Cuba. Nvidia was down about 3 percent and Broadcom almost 4 percent. CoreWeave fell about 5 percent amid worries about AI companies' debt. On the other side, rare earth stocks rallied on fears that China could restrict exports in retaliation: Critical Metals jumped nearly 11 percent, USA Rare Earth gained 9 percent and MP Materials rose about 4 percent. Cruise lines fell after the Cuba strike around 4 percent, and Coinbase slid more than 4 percent after its Christmas Day hack.
+[andrew] There was economic news too. The Census Bureau said the US goods trade deficit widened to a record 162.7 billion dollars in November, its fifth straight monthly increase, as exports fell 3 percent and imports rose. In bonds, the 10-year Treasury yield was little changed near 5.02 percent this morning, and the 2-year yield sat near 4.85 percent. Fed minutes are due Wednesday. Oil barely reacted to Cuba, since Cuba imports most of its fuel: Brent was near 90 dollars 60 cents a barrel and US crude near 81 dollars, both close to Thursday's settle. Gold did not act as a haven, falling about nine-tenths of a percent to around 3,590 dollars an ounce at 9 AM. And bitcoin was trading near 48,400 dollars just before 10, down about 3 percent over 24 hours after dipping below 47,700 overnight.
+> source: CBS News, StockSetups, CNBC stocks moving the most, CNBC Treasury yields, StockAnalysis citing US Census Bureau, Energy News Beat citing Reuters, USA Today gold price, Coinbase spot price, Bitcoin Magazine, Dec 28, 2026
+
+## Technology | sting=tech
+// Story 6: Singapore charges Megaspeed
+[andrew] Over to the tech desk, story six. Singapore charged the cloud computing firm Megaspeed in court today with conspiring to move 576 servers containing Nvidia H800 chips, worth about 162 million dollars, that prosecutors say were the proceeds of crime. The charges are money laundering allegations that rest on claims another company made false declarations when buying the servers. Megaspeed has denied diverting chips to China and says it takes US export controls seriously. Super Micro Computer fell about 6 percent.
+> source: CASRAI, CNBC, Dec 28, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: OpenAI misses Q4 revenue targets
+[andrew] On the AI beat, story seven. The Financial Times reports that OpenAI's fourth-quarter results fell short of its own internal targets, as revenue growth cooled after the company reached an annualized run rate of 50 billion dollars in the summer. The paper says OpenAI burned 13.5 billion dollars in cash last quarter. According to the report, President Greg Brockman told employees that revenue growth and efficiency will take priority over adding users. The figures come from unnamed sources, and OpenAI has not confirmed them, but investors are asking whether revenue can keep pace with the spending.
+> source: Financial Times via Technosports and decryptingtech, Dec 28, 2026
+
+## Cybersecurity | sting=cyber
+// Story 8: Blackboard restores its platform
+[andrew] In cybersecurity, story eight. Blackboard has begun restoring its learning platform after taking it offline worldwide following a cyberattack. The company says hackers accessed the learning systems of a limited number of customers through a single sign-on configuration issue, and that data belonging to some schools may have been compromised, though it hasn't said what kind. Most customers are expected back within 24 to 36 hours.
+> source: SecurityWeek, CyberExperts Daily Brief, Dec 28, 2026
+
+// Story 9: Mistral Vibe breach and RSA flaw
+[andrew] Story nine. Mistral AI has confirmed that an unauthorized party got into a limited number of its Vibe coding sandboxes on November third and fourth, and says the access was contained within a few hours. Affected users were emailed on December twenty-fourth, 50 days later. Mistral can't say exactly what was copied and advises affected users to replace any credentials that may have been exposed. And a patch note: RSA Authentication Manager has a critical flaw, rated 9.8, that needs no login and affects its token provisioning service. Fixed versions are out.
+> source: how2shout, NVD CVE-2026-103052, Dec 26-28, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. DHH says spam couldn't kill the cold email, but AI almost certainly will, because his screener is now nothing but automated outreach. The engineers feed explained that each main cable of the Golden Gate Bridge is nearly a meter thick but is bundled from 27,572 individual steel wires, because drawing steel into thin wire boosts its strength. Trail Cams posted a Eurasian lynx caught on camera in Bosnia and Herzegovina. And the appliance guy notes that starting in 2027, Samsung will be the only appliance brand in new Meritage Homes, so check who services that brand nearby before buying a new build.
+> source: @dhh, @engineers_feed, @Trail_Cams, @theapplianceg
+
+## Local News & Events | sting=local
+// Story 10: Manchester airport waivers, Derry assistant fire chief, library events
+[ava] Checking local news for Londonderry and New Hampshire, story ten. If you're flying out of Manchester-Boston Regional Airport today, American Airlines is letting passengers change eligible flights without change fees because of the storm. Changes must be made by today for travel through December thirty-first. Next door in Derry, Patrick Haverty, a 34-year veteran of the Fitchburg Massachusetts Fire Department, is now on the job as assistant fire chief. And at Leach Library, the adult book swap is set for 2 PM today, with Cookies and Coloring for adults Tuesday at 10 AM, though with the storm it's worth checking conditions before heading out.
+> source: Manchester Patch citing MassLive, New Hampshire Union Leader, Leach Library event listings via Londonderry Patch, Dec 27-28, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Ed Cerni, 99, UCF's oldest graduate
+[ava] Finally, our uplifting story, story eleven. Ed Cerni, a 99-year-old World War II Navy veteran from Florida, has become the oldest graduate in the history of the University of Central Florida. He left school in the eighth grade during the Great Depression to help support his family, later served in the Navy, and earned an associate's degree at 54. He went back to school online, with his granddaughter Violet Durm helping him with readings and assignments. As he put it, 99 years old and I'm not done.
+> source: PEOPLE, Good News Network via The Good News Brief, Dec 2026
+
+## Close | sting=close
+[ava] That is your Monday 10 AM update of Gumshoe News Radio. We'll keep watching Cuba and the storm as the day goes on, so stay safe out there.
+[andrew] Have a good Monday, everyone.
