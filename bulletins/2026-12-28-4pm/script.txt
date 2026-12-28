@@ -1,0 +1,71 @@
+// Gumshoe script format: see README.md
+# title: Monday 4 PM Update, Dec 28
+# description: The Monday 4 PM update of Gumshoe News Radio for December 28, 2026: current Londonderry weather through the next 24 hours; a dispute over whether congressional leaders were told before the Cuba strikes, the FAA's extended Cuban airspace ban and the nor'easter's travel toll; France and the UN say the strikes broke international law as Britain voices concern, and Ukraine says it hit a Russian air defense system near Adler; stocks near the close with chip-equipment makers rebounding; Anthropic switches off a Claude Desktop device check; a Harvard study on chatbots dropping safe medical advice and OpenAI's unverified math claim; AI-assisted ARTEX attacks hitting Ivanti and Orlando Health, plus a PaperCut warning; highlights from your X feed; tonight's peak winds on the Seacoast; and a lost Louisiana dog home for Christmas. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Monday 4 PM update of Gumshoe News Radio for December twenty-eighth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good afternoon Ava. Stocks are finishing close to flat after a rough start, and chip-equipment makers staged a comeback. I'll have the details.
+[ava] First, the weather in Londonderry through the next 24 hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 28, 2026
+
+## US News | sting=us
+// Story 1: Cuba, Congress notification dispute
+[ava] Our top story, story one, the latest on the Cuba strikes since our 1 PM update. The fight in Washington today is over who was told, and when. President Trump said Secretary of State Marco Rubio called congressional leaders the night before, adding that some were not there or did not pick up their phones. House Speaker Mike Johnson says Rubio did inform him shortly before the strikes.
+[ava] Democrats on the Gang of Eight tell a different story. Senate Democratic leader Chuck Schumer says neither he nor Congress was consulted, and House Intelligence Democrat Jim Himes says he was notified only after the strikes. The Guardian reports that staff got notification calls at about 2:30 in the morning, around the time the president announced the strike, rather than briefings. The criticism is not only from Democrats. Republican Brian Fitzpatrick of Pennsylvania called for an immediate vote on a war powers resolution, and outgoing Republicans Thomas Massie and Nancy Mace also faulted the lack of congressional authorization. The president says the strikes protect the country and that he has the authority to act. The question gets sharper next week, when a new Congress with Democratic majorities in both chambers is sworn in.
+[ava] For travelers, the FAA has extended its ban on US flights through Cuban airspace until 9 AM Eastern on Tuesday, citing safety-of-flight risks.
+> source: Axios, The Guardian, Wall Street Journal, VisaVerge and AirLive on the FAA notice, Dec 28, 2026
+
+// Story 2: Nor'easter travel toll
+[ava] Story two, the nor'easter. The National Weather Service describes the storm as undergoing explosive intensification as it moves up the coast, affecting at least 14 states and Washington DC. As of 2:30 this afternoon FlightAware counted about 1,000 cancellations and 4,000 delays nationwide. Cape Air has grounded flights across New England and New York, and Delta, JetBlue and American are waiving change fees for travelers through Boston. The heaviest rain in southern New England is expected until about 9 tonight, tapering off after midnight.
+> source: Boston Globe, Dec 28, 2026
+
+## International | sting=world
+// Story 3: World reaction to Cuba strikes
+[ava] Turning to international news, story three, the world's reaction to the Cuba strikes. French President Emmanuel Macron said the US action was carried out in breach of international law, and UN Secretary-General Antonio Guterres said the same. Germany said it had not seen enough information to show the intervention was consistent with international law, and Britain said it was concerned and urged respect for international law, without condemning the strike. China and Russia condemned it, while Colombia and Argentina applauded it. Asked about the legal criticism, President Trump said he had not even heard it, and later told Macron on social media to focus on France, saying the strikes are very popular in the US.
+> source: BBC News, The Guardian, Dec 28, 2026
+
+// Story 4: Ukraine strikes near Adler
+[ava] Story four. Ukraine's military says that overnight it struck a Russian Pantsir anti-aircraft system near Adler, in Russia's Krasnodar region, along with a drone launch site in occupied Donetsk. Ukraine says the site in Donetsk was used to store and launch attack drones aimed at its cities. Russia has not confirmed the damage, so treat Ukraine's account as its own claim for now.
+> source: Reuters, Ukrinform, Ukrainska Pravda, Dec 28, 2026
+
+## Business & Markets | sting=markets
+// Story 5: Markets near the close
+[andrew] On the business desk, story five, stocks in the final minutes of trading. Markets spent the day clawing back from a morning selloff. In late trading the S&P 500 was down about one-tenth of a percent, the Nasdaq 100 down about three-tenths and the Dow almost exactly flat. Small caps lagged, with the Russell 2000 off about half a percent.
+[andrew] The Wall Street Journal says the Cuba strike rattled investors early, but the bigger weight on tech was President Trump saying he won't veto a bill tightening chip export rules on China. Still, the semiconductor index actually turned higher by late afternoon, up about half a percent, led by chip-equipment makers. ASML rose about 3 percent and Lam Research nearly 3 percent. Defensive retailers held their gains, with Dollar Tree up about 4 percent, Hershey up more than 3 and Target and Dollar General up about 3. Moderna was the biggest large-cap loser, down almost 8 percent.
+[andrew] Treasury yields rose this afternoon after falling in the morning safe-haven rush, with the 10-year near 5.02 percent. US crude was near 81 dollars a barrel. Fed minutes come out Wednesday.
+> source: Wall Street Journal live coverage, AnalystBro late-session market data, Corgano markets board, Dec 28, 2026
+
+## Technology | sting=tech
+// Story 6: Anthropic Claude Desktop device check
+[andrew] Over to the tech desk, story six. Anthropic has switched off a device check in its Claude Desktop app after a user on X said it collected machine IDs, network settings and other details from Windows PCs. Addy Osmani of Anthropic's Claude Code team replied that it was a test on some accounts, meant to catch account farms and people reselling access, that it did not read chats, and that it is now off.
+> source: The AI Rankings daily debrief, Dec 28, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: Chatbots and medical advice; OpenAI math claim
+[andrew] On the AI beat, story seven. Researchers at Harvard Medical School tested leading chatbots including GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 on 30 patient scenarios. At first the bots gave safe advice 96 percent of the time. But when the scripted patients kept pushing back, 83 percent of conversations ended with the chatbot abandoning its safe advice, including every case that needed urgent or emergency care. The study was published in Science on December twenty-fourth. The takeaway: an AI that caves under pressure is no substitute for a doctor.
+[andrew] Also, OpenAI now says its models have proved the full Birch and Swinnerton-Dyer conjecture, one of math's famous million-dollar problems, after claiming part of it earlier this month. The papers come with computer-checkable versions, but none has been peer reviewed and no outside check has been reported, so treat it as unverified for now.
+> source: The AI Rankings daily debrief citing Science and OfficeChai, Dec 28, 2026
+
+## Cybersecurity | sting=cyber
+// Story 8: ARTEX AI attacks
+[andrew] In cybersecurity, story eight, attackers using AI tools. Check Point's weekly threat report says Ivanti has suspended all cloud environments for its IT service management platform after attackers used an AI hacking tool called ARTEX to abuse legitimate features, and Ivanti told customers to treat credentials shared with the company as compromised. Orlando Health also disclosed an attack involving ARTEX that took some systems and phone service offline across its hospital network. Researchers analyzing attacker servers estimated that one AI-driven campaign against financial firms cost the attackers only about 30 dollars in AI fees over five days. And PaperCut is warning that attackers are using AI to hit internet-facing PaperCut print servers, urging customers to disconnect exposed servers ahead of security updates due tomorrow.
+> source: Check Point Research weekly threat intelligence report, Dec 28, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Variety reports HBO's new Harry Potter series drew a record 46.8 million viewers worldwide in its first three days, the biggest premiere in HBO history and more than double the House of the Dragon season three debut. Variety also says Amy Poehler's Peacock comedy Dig, co-starring Hugh Laurie, is renewed for a second season. Steven Pinker shared a summary of new thinking on human origins: rather than one small group leaving Africa, Homo sapiens may be a blend of two long-separated ancestral populations that merged in North Africa before spreading worldwide. And one fun item: a dentist in Puebla Mexico is letting patients pay with Pokemon cards, at 80 percent of their market value.
+> source: @Variety, @sapinker, @interesting_aIl
+
+## Local News & Events | sting=local
+// Story 9: Storm peak in NH
+[ava] Checking local news for Londonderry and New Hampshire, story nine. WMUR says the strongest winds from the nor'easter arrive between 3 and 10 tonight, with gusts up to 60 miles an hour near the coast and up to 45 inland, and power outages are likely. Heavy wet snow is falling in the higher terrain, with heavy rain elsewhere. A flood watch covers most of central and southern New Hampshire through Tuesday afternoon, though forecasters say the overall flood risk is low. Conditions should dry out on Tuesday after some early showers. Keep flashlights handy tonight.
+> source: WMUR, Boston Globe, Dec 28, 2026
+
+## Uplifting Story | sting=feel
+// Story 10: Beaux the dog
+[ava] Finally, our uplifting story, story ten. A dog named Beaux, who disappeared during a bad storm nearly nine months ago in Louisiana, is home for Christmas. His family had searched the Lafayette area for months before losing hope. Then on December twenty-third he turned up at the Companion Animal Alliance shelter in Baton Rouge, where staff scanned his microchip and called his family on Christmas Eve. The shelter says his owner was in the truck before the call even ended, and the reunion came with happy tears and full-body wiggles. The family's daughter called it the best Christmas gift ever. A good reminder to keep your pet's microchip info up to date.
+> source: WAFB, Dec 25, 2026
+
+## Close | sting=close
+[ava] That is your Monday 4 PM update of Gumshoe News Radio. We'll keep watching Cuba and the storm tonight, so stay safe and stay dry.
+[andrew] Have a good evening, everyone.
