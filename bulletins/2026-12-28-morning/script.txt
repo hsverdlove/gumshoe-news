@@ -1,0 +1,80 @@
+// Gumshoe script format: see README.md
+# title: Monday Morning, Dec 28
+# description: The Monday morning edition of Gumshoe News Radio for December 28, 2026: Londonderry weather with the 7-day outlook as a nor'easter arrives; the US strikes a military facility and shipyard in the Port of Havana and the reaction at home and in Cuba; Iran claims three more tankers hit mines near the Strait of Hormuz and Antonio Guterres says farewell to the UN; stock futures slip after the strike and the chip export bill becomes law without the president's signature; Harvard Dataverse stays offline into January; China's first national AI law gets its first reading and Anthropic switches off a hidden Claude Desktop device check; Samsung, Vodafone and Maybank breaches and a critical Cacti flaw; highlights from your X feed; coastal flood and wind warnings for the Seacoast and York and a rough night for the Patriots; and Texas neighbors who paved a road for a mom. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the Monday morning edition of Gumshoe News Radio for December twenty-eighth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good morning Ava. Overnight US strikes on Cuba have stock futures and the dollar moving, so we'll be busy this morning.
+[ava] First, the weather in Londonderry, with the week ahead.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 28, 2026
+
+## US News | sting=us
+// Story 1: US strikes Cuba
+[ava] Our top story, story one. The United States carried out air strikes on Cuba overnight, the first US attack on the island since the Bay of Pigs invasion in 1961. President Trump announced on Truth Social shortly after 2 AM Eastern that US forces destroyed a military facility and naval shipyard in the Port of Havana, where he said Cuba had been building and testing aerial and amphibious attack drones that could threaten the United States. He called the strike completely successful and warned that any offensive move by Cuba would bring a much more powerful attack. Defense Secretary Pete Hegseth said F-35 fighter jets carried it out. CBS News reported that no further strikes were planned, though the administration has not said so publicly.
+[ava] Cuba tells a very different story. President Miguel Diaz-Canel called the US pretext false, said Cuba has neither acquired nor developed offensive weapons, and said one person was injured and a small fire put out. He said Cuba will try to avoid escalation but that its forces are combat-ready. The administration has not released evidence for its drone claims, and Cuba's denial can't be independently checked either.
+> source: NPR, Miami Herald, The Guardian live coverage, AP, France 24, Dec 28, 2026
+
+// Story 2: Reaction in Washington and Florida
+[ava] Story two, the reaction. Secretary of State Marco Rubio called it a targeted strike on a dangerous drone program, and White House aide Stephen Miller said attack drones 90 miles from US shores are a clear and present danger. Florida Republicans Carlos Gimenez and Maria Elvira Salazar praised the strike, and there were overnight celebrations in Miami's Little Havana. Criticism crossed party lines. Republican Senator Mike Lee asked why the strikes were necessary, how long they'll continue, and why no authorization or declaration of war was sought from Congress, and Republican Senator Rand Paul had warned against starting a new war. Democratic Representative Pramila Jayapal called the strike illegal and said Cuba posed no threat. Iran's foreign ministry condemned it as a violation of international law.
+> source: Miami Herald, Benzinga, posts by @marcorubio, @StephenM and @BasedMikeLee on X, Dec 28, 2026
+
+## International | sting=world
+// Story 3: Iran claims more tankers hit mines
+[ava] Turning to international news, story three. Iran's army now says three more oil tankers caught fire after hitting naval mines east of the Strait of Hormuz between Sunday night and Monday morning, which would follow the four strikes it claimed over the weekend. Iran says the ships ignored warnings, entered a restricted zone and switched off their tracking systems. As before, Iran has not named the tankers or said whether anyone was hurt, and none of the claims have been independently verified.
+> source: Open magazine citing IRIB and Anadolu, Dec 28, 2026
+
+// Story 4: Guterres says farewell
+[ava] Story four. UN Secretary-General Antonio Guterres is saying goodbye after ten years, with his term ending Thursday. In farewell messages he called the United Nations imperfect but indispensable and urged members to keep it going. Because the Security Council deadlocked on a successor, Catherine Pollard of Guyana becomes caretaker secretary-general on January first for two months, the first woman ever to lead the UN. She takes over an organization in a cash crunch, largely because of unpaid US dues to its regular budget. Critics of the UN say it needs to cut costs, while supporters say the shortfall threatens peacekeeping and aid work.
+> source: UN News, Al Jazeera, France 24, Dec 22-28, 2026
+
+## Business & Markets | sting=markets
+// Story 5: Futures slip after the Cuba strike
+[andrew] On the business desk, story five. It's the last trading week of 2026, and it opens on a geopolitical jolt. As of about 5:30 this morning, Nasdaq futures were down nearly 1 percent, S&P 500 futures down half a percent and Dow futures down about three-tenths of a percent. The dollar rose. Oddly, gold fell almost 1 percent instead of acting as a haven, and bitcoin dropped about 3 percent to under 48 thousand dollars. Oil barely moved: Brent jumped briefly on the news, then settled back near 88 dollars a barrel, with US crude near 81, despite Iran's tanker claims.
+[andrew] Tech is under extra pressure for a second reason. Congress passed the Export Controls Modernization Act unanimously in the Senate and 331 to nothing in the House, and on Sunday President Trump said he would let it become law without his signature, calling it misguided and dangerous. It requires chip security features to verify that advanced chips aren't diverted to countries like China, and quadruples some export penalties to 1.2 million dollars. AI chip stocks fell in Asia overnight, and South Korea's Kospi lost 2 percent. For context, the S&P 500 sits within 5 percent of its record after a sharp pullback earlier this month. Today brings Treasury auctions of 2-year and 5-year notes, with Fed minutes Wednesday and markets closed Friday for New Year's Day.
+> source: Business Insider, AP via Star Tribune, BeInCrypto, Al Jazeera, Dec 28, 2026
+
+## Technology | sting=tech
+// Story 6: Harvard Dataverse stays offline
+[andrew] Over to the tech desk, story six. Harvard Dataverse, one of the world's largest free repositories of research data, will stay offline until at least the week of January fourth. It stopped accepting new datasets on the morning of December twenty-second, and Harvard's status page gives no reason. A separate notice shows Harvard's IT security office asked university groups to shut certain sites over the winter recess because of security concerns. Posts online have tied the outage to research fraud, but there's no evidence supporting that or any claim that data was deleted. Researchers who rely on Dataverse links will have to wait.
+> source: CASRAI, Harvard Dataverse status page, Dec 27, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: China's first national AI law
+[andrew] On the AI beat, story seven. China's top legislature began its first reading of a comprehensive national AI law on Monday. The draft has 81 articles covering development, governance and international cooperation, with lighter rules for low-risk uses and stricter ones for sensitive areas like health, finance and defense. Until now China has regulated AI piece by piece, including rules on generative AI and labeling AI-generated content. Lawmakers meet through Thursday, and a law like this usually takes more than one reading.
+> source: CGTN, China Daily, Global Times, Dec 28, 2026
+
+// Story 8: Anthropic turns off a hidden Claude Desktop check
+[andrew] Story eight. Anthropic has switched off a hidden check in its Claude Desktop app after outside developers took the app apart and published what it could do. They found it could gather up to 136 details about a Windows computer, including its machine ID, antivirus status, user names and open network ports, and it counted key presses and mouse movements for five seconds, though not which keys. Anthropic's Addy Osmani said it was a test on some accounts to catch account farms and people reselling access, that it did not read chats, and that he pushed to have it turned off. Critics called it spyware, while the developers who found it stressed their report was not a reason to panic.
+> source: The Next Web, Digital Trends, Dec 28, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Samsung, Vodafone and Maybank breaches
+[andrew] In cybersecurity, story nine, a round of holiday breaches. Samsung's chip division was breached after hackers got into an outside partner's code repository and stole the certificates it used to connect to Samsung systems. They downloaded a file with about 1,600 phone numbers and some names, and Samsung says no chip designs were taken. In Britain, Vodafone says an intruder accessed limited data on fewer than 25,000 customers on December twenty-second, and that phone service was never affected. And in Singapore, Maybank says about 1,160 customers saw unusual activity, with 138 losing a total of about 227,000 Singapore dollars, which the bank promises to repay.
+> source: SamMobile, The Guardian, X news summary of Maybank statement, Dec 27-28, 2026
+
+// Story 10: Critical Cacti flaw
+[andrew] Story ten, for anyone running network monitoring. A critical flaw in the Cacti monitoring tool, rated 9.8 out of 10, can let an attacker create a rogue administrator account on servers that use Nginx with PHP. It affects versions 1.2.0 through 1.2.31, there's no patch yet, and proof-of-concept code is public. The workaround is to tighten Nginx file checks, set cgi.fix_pathinfo to zero, audit admin accounts and keep Cacti off the open internet.
+> source: GitHub security advisory GHSA-qpc4-4j9q-wc9g via X news summary, Dec 28, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Casey Handmer says his automated screen of papers on ALS, Alzheimer's, Parkinson's and skin cancer has turned up about 700 more examples of duplicated images, often lightly altered so they look different at a glance, and he's only 9 percent of the way through his list. Those are his own findings, and duplicated images can be honest mistakes as well as misconduct. Arnaud Bertrand posted from the Imperial Examination Museum in Nanjing, where candidates were once locked in tiny cubicles for up to nine days to take China's imperial exam, with 20,644 of those cubicles in the largest exam hall in the empire. Pieter Levels says his back is about 95 percent healed seven weeks after a barbell injury, and he wants someone to design a suitcase you can lift symmetrically. And Robert Scoble says his news lists were going crazy overnight, and he's letting his Grok Bot watch the news channels for him.
+> source: @CJHandmer, @RnaudBertrand, @levelsio, @Scobleizer
+
+## Local News & Events | sting=local
+// Story 11: Storm warnings for the Seacoast and York
+[ava] Checking local news for Londonderry and New Hampshire, story eleven. Today's nor'easter brings a coastal flood warning from 1 to 4 this afternoon for Hampton, Rye and Portsmouth, and for York, Ogunquit, Wells and Kennebunkport in Maine, with about two feet of storm surge and high tide around 2 to 3 PM. A high wind warning covers southeast New Hampshire and the Maine coast from 1 this afternoon until 1 AM, with gusts up to 60 miles an hour and widespread outages possible. Unitil and Eversource say crews are ready, and warn that the ground is still saturated from the Christmas Eve storm, so trees come down more easily, and that freezing temperatures overnight could make roads icy.
+> source: Ryan Hall Y'all from National Weather Service data, WMUR, Dec 27-28, 2026
+
+// Story 12: Patriots shut out
+[ava] Story twelve, and New England fans may want to skip this one. The Jets shut out the Patriots 34 to nothing on Sunday at MetLife Stadium. Backup quarterback Cade Klubnik threw for 260 yards and two touchdowns after Geno Smith hurt his knee, and the Jets defense held New England to just 97 yards. NBC Sports Boston called it the worst loss of the Mike Vrabel era, less than a week after the Patriots' big win at Kansas City.
+> source: AP, Reuters, NBC Sports Boston, Dec 27, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Texas neighbors pave a road
+[ava] Finally, our uplifting story, story thirteen. Danielle Tyler, a Texas mom who uses a power wheelchair, wanted to meet her children at the school bus stop, but the cracks and potholes on her road made the trip unsafe. Her neighbors Lee Burns and his wife decided to fix that themselves, spending about 20,000 dollars to have the road paved. The county still has longer-term work planned, but Danielle can already make it to the stop to welcome her kids home.
+> source: Global Positive News Network, Good News This Week, Dec 27, 2026
+
+## Close | sting=close
+[ava] That is your Monday morning edition of Gumshoe News Radio. We'll keep watching Cuba and today's storm, so stay safe out there this afternoon.
+[andrew] Have a good Monday, everyone.
