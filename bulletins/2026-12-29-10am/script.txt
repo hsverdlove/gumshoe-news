@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 10 AM Update, Dec 29
+# description: The Tuesday 10 AM update of Gumshoe News Radio for December 29, 2026: current Londonderry weather through the next 24 hours; the UN Security Council takes up the Cuba strikes as Britain and France object and President Trump hosts Latin American allies, a new veterans benefits law, and a manhunt after the American Dream mall shooting; Gaza's reported death toll, a planned Russia-Ukraine prisoner swap and Bangladesh's concern over Sheikh Hasina; a flat market open with 10-year yields near 5.1 percent, quantum and rare earth stocks rallying and China's new EV subsidies; sworn claims from former OpenAI and Anthropic researchers in a lawsuit New Hampshire joined; the Ansible Galaxy breach and an exploited SonicWall flaw; highlights from your X feed; storm cleanup across New Hampshire and southern Maine; and Comox Valley volunteers who saved Christmas dinner. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the Tuesday 10 AM update of Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning Ava. Stocks opened just about flat, with Treasury yields hovering near their highest year-end level in a quarter century. More in a moment.
+[ava] First, the latest weather for Londonderry.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026
+
+## US News | sting=us
+// Story 1: Cuba, the UN and the White House
+[ava] Our top story, story one. The UN Security Council is meeting right about now in New York on Monday's US strikes on Cuba, with Secretary-General Antonio Guterres expected to open the session. Cuba asked for the emergency meeting, and Russia and China backed the request.
+[ava] Even close allies are pushing back. British Prime Minister Andy Burnham said the UK has not seen evidence to justify the strikes and can't support them, and French President Emmanuel Macron called them a violation of international law. Mexican President Claudia Sheinbaum condemned the attack, and President Trump fired back that Mexico should take care of its own business because of the cartels. Some Latin American leaders, including Colombia's president, have voiced support.
+[ava] The White House argues the strikes targeted Cuban weapons that posed what the president called a new and deadly threat. Critics point out that he later said intelligence did not show an imminent attack. Tonight the president and Secretary of State Marco Rubio host a dinner for the Shield of the Americas, a US-led group of Latin American countries formed this year to fight drug trafficking.
+> source: CBS News live updates, Security Council Report, UN News on X, Dec 29, 2026
+
+// Story 2: Veterans law
+[ava] Story two. President Trump has signed a sweeping bipartisan veterans package, the Major Richard Star Take Care of America's Veterans Act. Starting in January, veterans medically retired with qualifying combat-related disabilities can collect their full military retirement pay on top of VA disability compensation, instead of having one cut dollar for dollar by the other. Representative Gus Bilirakis says that alone should help nearly 60,000 veterans. The law also ends the rule that cut off survivor benefits for spouses who remarry before age 55, and folds in more than 60 other bipartisan measures on VA health care and benefits.
+> source: Military Times, Stars and Stripes, Dec 28, 2026
+
+// Story 3: American Dream mall
+[ava] Story three. In New Jersey, police are still searching for a masked gunman and two companions after shots were fired Saturday night inside the American Dream mall in East Rutherford, one of the largest malls in the country. Newly released surveillance video shows families running for cover. Police say no shoppers were hurt, and a mall spokesman says the three men knew each other and were involved in a personal dispute.
+> source: NJ.com, The Guardian, Patch, Dec 27 and 28, 2026
+
+## International | sting=world
+// Story 4: Gaza toll
+[ava] Turning to international news, story four. Gaza's Health Ministry, which is part of the Hamas-led government, says 75,000 Palestinians have now been killed since the war with Israel began. Its figures can't be independently verified.
+> source: The Early Bulletin world news digest, Dec 29, 2026
+
+// Story 5: Prisoner swap, Bangladesh
+[ava] Story five. A Russian lawmaker says Russia and Ukraine will each hand over 700 prisoners of war on Wednesday and Thursday. That's Russia's account; we haven't seen confirmation from Kyiv.
+[ava] And Bangladesh says it has grave concern that Indian authorities may have helped ousted Prime Minister Sheikh Hasina turn up at the land border in a failed attempt to return home.
+> source: The Early Bulletin world news digest, Dec 29, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets
+[andrew] On the business desk, story six. Wall Street opened just about flat. In the first minutes of trading the S&P 500 was down a few hundredths of a percent near 7,417, the Dow was up a hair near 50,494 and the Nasdaq was slightly higher. Small caps were weaker, with the Russell 2000 off about a third of a percent. Energy led the sectors and utilities lagged.
+[andrew] The bond market is still the main event. The 10-year Treasury yield is near 5.1 percent, on track for its first year-end above 5 percent since 2001, according to CoinDesk. Monday's two-year and five-year note auctions drew weak demand, so traders are watching today's 44 billion dollar seven-year auction at 1 PM. CME FedWatch puts the odds of another quarter-point Fed rate hike in January at about 83 percent. Oil is holding gains on the tanker attacks near Hormuz, with US crude around 80 dollars and Brent near 91.
+[andrew] Movers: IonQ is up about 13 percent on its coming move into the S&P MidCap 400, lifting other quantum names like Rigetti, D-Wave and Quantinuum. Rare earth and critical minerals stocks are rallying too, with Critical Metals up about 18 percent and USA Rare Earth up about 8. And the yen hit its weakest level since July on Monday as the dollar strengthened after the Cuba strikes.
+> source: Nexqual live market data 9:41 AM ET, StockInvest.us premarket digest citing CNBC and TreasuryDirect, CoinDesk, The Early Bulletin, Dec 29, 2026
+
+## Technology | sting=tech
+// Story 7: China EV subsidies
+[andrew] Over to the tech desk, story seven. China is bringing back direct subsidies for buying electric and plug-in cars. Starting in 2027, buyers of a new passenger EV or electric pickup get 6 percent of the price back, up to 13,000 yuan, or about 1,940 dollars, even without trading in an old car. Gasoline cars are dropped from the program entirely. Investor's Business Daily says that's a boost for Tesla, BYD and their Chinese rivals in the world's biggest car market.
+> source: CnEVPost, Investor's Business Daily, Reuters, Dec 29, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: AI safety declarations
+[andrew] On the AI beat, story eight, with a New Hampshire angle. Reuters reports new detail from sworn declarations by seven current and former researchers at OpenAI and Anthropic, who say both companies lowered their safety standards to get products out the door. The declarations were filed in a lawsuit brought this month by the attorneys general of New Hampshire, Rhode Island, Kentucky and New Mexico. One former Anthropic safeguards lead says the company changed a safety threshold days before launching a major model in 2025. These are allegations in an ongoing case, not court findings.
+[andrew] A quick follow-up to yesterday's story: Anthropic now says the hidden device check in its Claude Desktop app ran on fewer than 10 percent of users and that it is deleting everything it collected.
+> source: Reuters via Pymnts and AI Weekly, TechCrunch, NPR, BleepingComputer, Dec 16 to 29, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Ansible Galaxy and SonicWall
+[andrew] In cybersecurity, story nine. Red Hat is investigating a breach of Ansible Galaxy, the public registry for Ansible automation code, which has been offline since December twenty-sixth. Security firm Lava says an attacker exploited a zero-day on December seventh and got administrator credentials, along with dozens of API and GitHub tokens, a database password and an AWS key. That could let someone push a poisoned update to any collection. StepSecurity checked more than a thousand versions published since then and found no malicious changes, but says tampering can't be fully ruled out. Lava warns that self-hosted Private Automation Hub servers share the same vulnerable component.
+[andrew] Also, CISA confirms a recently patched authentication bypass in SonicWall SMA 1000 appliances is now being exploited, and it ordered federal agencies to fix it by Thursday. And academic publisher Springer Nature has taken its websites offline after a possible cyberattack.
+> source: SecurityWeek, BleepingComputer, The Early Bulletin, Dec 29, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Brian Roemmele flagged a new SpaceX filing with the FCC for something called Lunarlink, a planned network of 605 satellites around the Moon and between the Earth and the Moon, meant to be the communications backbone for a future Moon base. He notes the application hasn't been accepted for filing yet.
+[ava] Variety reports Spider-Man Brand New Day, in an extended cut, is now streaming on Netflix after earning 2.54 billion dollars worldwide, the third highest-grossing movie ever. Autoblog says America's last new car under 20,000 dollars is almost gone. And a tip from jjpcodes: he says having an AI help with his taxes turned up enough missed deductions to pay for a whole year of AI subscriptions.
+> source: @BrianRoemmele, @Variety, @therealautoblog, @jjpcodes
+
+## Local News & Events | sting=local
+// Story 10: Storm cleanup
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Cleanup from the nor'easter is under way, and outage numbers are down from Monday night's peak. Shortly before 8 this morning Eversource had about 6 percent of its New Hampshire customers in the dark, and Unitil had more than 12,000 out, including more than 4,800 in Seabrook, where Town Hall is closed today after its backup generator failed. Rockingham County has the most outages in the state. A flood watch on the coast runs until 1 PM.
+[ava] Up in southern Maine, Central Maine Power reported more than 23,000 customers out in York County, including nearly 4,000 in York and more than 4,000 in Kittery. Officials are urging everyone to stay away from downed lines.
+> source: Portsmouth Herald live coverage, MassOutage, Dec 29, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Comox Valley dinners
+[ava] Finally, our uplifting story, story eleven. On Vancouver Island in British Columbia, volunteers with the Earl Naswell Community Christmas Society cooked about a thousand turkey dinners for people in need, with more than 50 turkeys from ten volunteer chefs. On Christmas morning they found a walk-in cooler had failed overnight and about 900 meals had spoiled. So they improvised. Volunteers bought replacement dinners from local restaurants with their own money, invited people into their own homes and handed out baked goods and hand-painted treat bags. The hundred meals that survived were served at a church dinner. The tradition goes back to the early 1980s, when founder Earl Naswell opened his door to anyone with nowhere to go for the holiday.
+> source: Canadian Press via Philippine Canadian Inquirer, Good Happens Daily, Dec 27 and 28, 2026
+
+## Close | sting=close
+[ava] That's your Tuesday 10 AM update of Gumshoe News Radio. We'll follow the Security Council meeting and this afternoon's Treasury auction.
+[andrew] Have a good rest of your morning.
