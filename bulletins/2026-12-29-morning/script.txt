@@ -1,0 +1,77 @@
+// Gumshoe script format: see README.md
+# title: Tuesday Morning, Dec 29
+# description: The Tuesday morning edition of Gumshoe News Radio for December 29, 2026: Londonderry weather with the 7-day outlook after the nor'easter; President Trump warns Cuba against retaliation as calls for hearings grow, and Wyoming declares a cyberattack emergency; the UN Security Council meets on Cuba, Putin blames a malfunction for the missile in Finland's airspace, and new tanker attacks near Hormuz; stock futures edge lower with oil up and IonQ joining the S&P MidCap 400; Unitree open-sources a pen-spinning robot hand; a UK survey on letting AI agents invest; the Citrix cloud breach and an actively exploited AI agent flaw; highlights from your X feed; New Hampshire power outages and New Year's Eve events; and a Florida couple who gave their Christmas gift money to a shelter dinner. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the Tuesday morning edition of Gumshoe News Radio for December twenty-ninth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good morning Ava. Stock futures are slightly lower after yesterday's dip, oil is climbing on new tanker attacks and a quantum computing stock is jumping on index news. I'll have it all.
+[ava] First, the weather in Londonderry, with the week ahead.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026
+
+## US News | sting=us
+// Story 1: Cuba, the day after
+[ava] Our top story, story one. More than 24 hours after the US strikes on a military site and shipyard in the Port of Havana, President Trump is warning Cuba not to hit back. He told reporters that any retaliation would bring what he called a crippling, devastating and overwhelming attack, and said the US may go all the way. A source told CNN that the US does not intend to capture Cuban leaders.
+[ava] Pressure is building in Congress for answers. Democratic Senator Mark Kelly questioned the justification for the strikes and called for public hearings and the release of the intelligence behind them, and former Vice President Kamala Harris also criticized the attack. The president says the operation protects the country and that further action remains possible. Some Cuban exiles see it differently from the critics. Fidel Castro's exiled daughter Alina Fernandez told CNN the strikes give her hope that the communist government can be removed, while also voicing compassion for ordinary Cubans living through the island's economic crisis.
+[ava] For travelers, the FAA extended its flight restrictions over Cuba into this morning, citing safety risks from ongoing military activity.
+> source: CNN live coverage, Benzinga, Dec 29, 2026
+
+// Story 2: Wyoming cyber emergency
+[ava] Story two. Wyoming Governor Mark Gordon has declared a state of emergency after a string of cyberattacks on state systems, and put the Wyoming National Guard on alert. According to his order, the state's payroll and financial system vendor, CGI, took systems offline after suspicious activity in its data center on December eighth. CrowdStrike then alerted the state to a mass exploitation event, and state web servers were hit again on December twentieth and on Christmas Day. As of Monday several state websites, including the Secretary of State's office, were still down.
+> source: Cowboy State Daily, Dec 28, 2026
+
+## International | sting=world
+// Story 3: World reaction, UN meeting
+[ava] Turning to international news, story three. The UN Security Council meets today on what it calls the situation in Cuba, a session requested by China and Russia, which have both condemned the strikes. In a rare joint statement, Mexico, Brazil and Canada said they are deeply concerned, called for restraint and no further military action, and offered to help facilitate dialogue. Thousands protested across Europe, in contrast to celebrations in Miami. Cuban President Miguel Diaz-Canel, speaking at a rally near the US Embassy in Havana, vowed that the aggression would unite Cubans and denied that Cuba poses any threat to the US.
+> source: CNN live coverage, Government of Mexico joint statement, Dec 28 and 29, 2026
+
+// Story 4: Russia, Finland and Ukraine
+[ava] Story four. Vladimir Putin now admits that a Russian missile entered Finland's airspace last week, and blames a technical malfunction. Finland shot down what it says was a Kh-101 cruise missile on December twenty-third, the first reported downing of a Russian cruise missile by a NATO country over its own territory since the invasion of Ukraine. Putin says he assured Finnish President Alexander Stubb that Russia is investigating. Separately, Ukraine's military claims its drone strikes killed or wounded more than 400,000 Russian soldiers this year. Russia has not responded and doesn't report its own casualties, so treat that number as Ukraine's claim.
+> source: The Independent live coverage citing Reuters, Dec 29, 2026
+
+// Story 5: Hormuz tanker attacks
+[ava] Story five. Two more tankers were attacked off the coast of Oman on Monday, according to the UK Maritime Trade Operations center, and US forces reportedly destroyed an Iranian naval drone suspected of trying to lay mines in the Strait of Hormuz. At least nine vessels have been attacked in the region since December twenty-fourth. Iran says it won't negotiate until the US lifts its naval blockade and sanctions.
+> source: OilPrice.com citing UKMTO and Reuters, Dec 29, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets
+[andrew] On the business desk, story six. Stock futures are edging lower this morning. S&P 500 futures are down about one-tenth of a percent and Dow and Nasdaq futures about two-tenths. CNN notes the market reaction to Cuba has been fairly muted, since Cuba is barely tied into the world economy, and stocks in Europe and Asia are mostly higher.
+[andrew] Monday's close: the S&P 500 fell 0.16 percent to 7,419, about 5 percent below its October record. The Dow slipped 0.11 percent and the Nasdaq 0.38 percent. Chip names held up, with Lam Research up almost 4 percent, Intel up 2.4 and Broadcom up 1.4, while Tesla, Alphabet and Microsoft weighed on the index.
+[andrew] Rates are the bigger story. The 10-year Treasury yield is near 5.09 percent and the 2-year near 4.89. Benzinga reports the CME FedWatch tool puts the odds of a Fed rate hike after the January meeting above 80 percent. Oil is up on the tanker attacks, with Brent near 91 dollars and US crude near 81, both headed for double-digit gains this year.
+[andrew] In stocks to watch, IonQ is up almost 6 percent before the bell after S&P Dow Jones Indices said it will join the S&P MidCap 400 on January fourth. Coming up, Fed minutes are due Wednesday. And a reminder for investors: a stock sale has to trade by Thursday for the loss to count on your 2026 taxes.
+> source: CNN, Benzinga premarket report, Portfolio Terminal Dec 28 close data, OilPrice.com, Dec 29, 2026
+
+## Technology | sting=tech
+// Story 7: Unitree robot hand
+[andrew] Over to the tech desk, story seven. Chinese robot maker Unitree has open-sourced the training code that teaches its Dex5-S robot hand to spin a pen between its fingers. The 22-joint hand sells for about 6,500 dollars. Unitree says the skill succeeds in 93 percent of simulated trials, and it posted a short real-time video of a physical hand doing it. One caveat from Humanoids Daily: Unitree hasn't given a real-world success rate, and the code to run the trick on the actual hand isn't out yet.
+> source: Humanoids Daily, Dec 28, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: AI agents investing
+[andrew] On the AI beat, story eight. Would you let an AI agent invest your money without signing off on each trade? About one in eight adults surveyed for Britain's Financial Conduct Authority said they would, for a 100-pound stake, Reuters reports. It's a sign of how fast people are warming up to AI agents handling real decisions, and why regulators are paying attention to who is responsible when an agent gets it wrong.
+> source: Reuters, via an X post, Dec 29, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Citrix and UI-TARS
+[andrew] In cybersecurity, story nine. Citrix says an attacker broke into its Endpoint Management cloud service on Christmas Eve, the product formerly known as XenMobile, by exploiting a flaw in Apache Axis. The attacker copied customer data including user names, email addresses, phone numbers, device details with location history, and credentials, tokens, certificates and keys stored in the service. Citrix says it has rebuilt the environment and is telling customers to rotate tokens and API keys, replace certificates and warn users about targeted phishing.
+[andrew] Also, attackers are actively exploiting a maximum-severity flaw in ByteDance's UI-TARS desktop AI agent. Some of its MCP server packages ran without requiring any credentials, and one exposes a tool that can run commands. Researchers say the npm packages are still unpatched, so anyone running them should take them off the network.
+> source: BleepingComputer, The Hacker News, Pluto Security, Dec 29, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Autoblog marks 50 years of the Ford F-Series as America's best-selling pickup. Variety reports Macaulay Culkin says he and Catherine O'Hara had lost track of each other before his Walk of Fame ceremony, and are now talking about doing some projects together. A science account recalled the study of Maria Branyas, who lived to 117: researchers found some of her cells looked up to 23 years younger than her age, and her gut bacteria resembled a much younger person's. And from Engineers Feed, a nice bit of trivia for your next night drive: white lane lines glow in your headlights because the paint holds tiny glass beads, each acting like a little lens that bounces the light back toward the driver.
+> source: @therealautoblog, @Variety, @interesting_aIl, @engineers_feed
+
+## Local News & Events | sting=local
+// Story 10: NH outages, NYE events
+[ava] Checking local news for Londonderry and New Hampshire, story ten. The nor'easter left about 110,000 homes and businesses in New Hampshire without power late Monday night, according to Patch and WMUR, with gusts up to 60 miles an hour on the Seacoast. Downed lines started a small fire in neighboring Derry, and a tree on lines sparked another in Effingham. A flood watch covers nine of the state's ten counties, including Rockingham and Hillsborough, through this afternoon. If you're without power, report it to your utility at least once a day until it's back. Eversource's number is 1-800-662-7764.
+[ava] Looking ahead to New Year's Eve: Recycled Percussion plays the Palace Theatre in Manchester Wednesday and Thursday. The Nashua Public Library has a Noon Year's Eve for kids on Thursday, the Vanderbilt Room in Hudson hosts comedy and dancing, and Tuscan Market in Salem has a four-course wine dinner.
+> source: Patch, WMUR, Dec 27 and 28, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Shelter Christmas dinner
+[ava] Finally, our uplifting story, story eleven. In Seminole County Florida, Nikki Robinett and her husband decided they didn't need a bunch of stuff this Christmas. Instead they took the money they would have spent on gifts for each other and used it to buy, cook and serve Christmas dinner at the Rescue Outreach Mission, the county's only homeless emergency shelter, alongside members of their church. On the menu: beef roast, potato casserole and dessert. One resident said simply, I'm so happy, I feel blessed. Robinett said it makes her heart happy to feed people.
+> source: Spectrum News 13, Dec 26, 2026
+
+## Close | sting=close
+[ava] That's your Tuesday morning edition of Gumshoe News Radio. We'll keep watching the UN meeting on Cuba and the power restoration here at home.
+[andrew] Have a good morning, everyone.

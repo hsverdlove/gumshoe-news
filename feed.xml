@@ -6,6 +6,41 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Tuesday Morning, Dec 29</title><description>The Tuesday morning edition of Gumshoe News Radio for December 29, 2026: Londonderry weather with the 7-day outlook after the nor'easter; President Trump warns Cuba against retaliation as calls for hearings grow, and Wyoming declares a cyberattack emergency; the UN Security Council meets on Cuba, Putin blames a malfunction for the missile in Finland's airspace, and new tanker attacks near Hormuz; stock futures edge lower with oil up and IonQ joining the S&amp;P MidCap 400; Unitree open-sources a pen-spinning robot hand; a UK survey on letting AI agents invest; the Citrix cloud breach and an actively exploited AI agent flaw; highlights from your X feed; New Hampshire power outages and New Year's Eve events; and a Florida couple who gave their Christmas gift money to a shelter dinner. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+1:24 US News
+3:15 International
+5:03 Business &amp; Markets
+6:43 Technology
+7:21 Artificial Intelligence
+7:49 Cybersecurity
+8:51 From Your X Feed
+9:37 Local News &amp; Events
+10:39 Uplifting Story
+11:16 Close
+
+Sources:
+- NWS forecast for Londonderry, NH
+- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026
+- CNN live coverage, Benzinga, Dec 29, 2026
+- Cowboy State Daily, Dec 28, 2026
+- CNN live coverage, Government of Mexico joint statement, Dec 28 and 29, 2026
+- The Independent live coverage citing Reuters, Dec 29, 2026
+- OilPrice.com citing UKMTO and Reuters, Dec 29, 2026
+- CNN, Benzinga premarket report, Portfolio Terminal Dec 28 close data, OilPrice.com, Dec 29, 2026
+- Humanoids Daily, Dec 28, 2026
+- Reuters, via an X post, Dec 29, 2026
+- BleepingComputer, The Hacker News, Pluto Security, Dec 29, 2026
+- @therealautoblog, @Variety, @interesting_aIl, @engineers_feed
+- Patch, WMUR, Dec 27 and 28, 2026
+- Spectrum News 13, Dec 26, 2026</description>
+<content:encoded><![CDATA[The Tuesday morning edition of Gumshoe News Radio for December 29, 2026: Londonderry weather with the 7-day outlook after the nor'easter; President Trump warns Cuba against retaliation as calls for hearings grow, and Wyoming declares a cyberattack emergency; the UN Security Council meets on Cuba, Putin blames a malfunction for the missile in Finland's airspace, and new tanker attacks near Hormuz; stock futures edge lower with oil up and IonQ joining the S&P MidCap 400; Unitree open-sources a pen-spinning robot hand; a UK survey on letting AI agents invest; the Citrix cloud breach and an actively exploited AI agent flaw; highlights from your X feed; New Hampshire power outages and New Year's Eve events; and a Florida couple who gave their Christmas gift money to a shelter dinner. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:24 US News<br/>3:15 International<br/>5:03 Business & Markets<br/>6:43 Technology<br/>7:21 Artificial Intelligence<br/>7:49 Cybersecurity<br/>8:51 From Your X Feed<br/>9:37 Local News & Events<br/>10:39 Uplifting Story<br/>11:16 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026<br/>- CNN live coverage, Benzinga, Dec 29, 2026<br/>- Cowboy State Daily, Dec 28, 2026<br/>- CNN live coverage, Government of Mexico joint statement, Dec 28 and 29, 2026<br/>- The Independent live coverage citing Reuters, Dec 29, 2026<br/>- OilPrice.com citing UKMTO and Reuters, Dec 29, 2026<br/>- CNN, Benzinga premarket report, Portfolio Terminal Dec 28 close data, OilPrice.com, Dec 29, 2026<br/>- Humanoids Daily, Dec 28, 2026<br/>- Reuters, via an X post, Dec 29, 2026<br/>- BleepingComputer, The Hacker News, Pluto Security, Dec 29, 2026<br/>- @therealautoblog, @Variety, @interesting_aIl, @engineers_feed<br/>- Patch, WMUR, Dec 27 and 28, 2026<br/>- Spectrum News 13, Dec 26, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-29-morning.mp3?v=20261229T0801" length="5643974" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-29-morning-20261229T0801</guid><pubDate>Tue, 29 Dec 2026 08:01:09 -0400</pubDate>
+<itunes:duration>690</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-29-morning.chapters.json?v=20261229T0801" type="application/json+chapters"/></item>
 <item><title>Monday 4 PM Update, Dec 28</title><description>The Monday 4 PM update of Gumshoe News Radio for December 28, 2026: current Londonderry weather through the next 24 hours; a dispute over whether congressional leaders were told before the Cuba strikes, the FAA's extended Cuban airspace ban and the nor'easter's travel toll; France and the UN say the strikes broke international law as Britain voices concern, and Ukraine says it hit a Russian air defense system near Adler; stocks near the close with chip-equipment makers rebounding; Anthropic switches off a Claude Desktop device check; a Harvard study on chatbots dropping safe medical advice and OpenAI's unverified math claim; AI-assisted ARTEX attacks hitting Ivanti and Orlando Health, plus a PaperCut warning; highlights from your X feed; tonight's peak winds on the Seacoast; and a lost Louisiana dog home for Christmas. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
@@ -110,41 +145,4 @@ Sources:
 <guid isPermaLink="false">gumshoe-2026-12-28-10am-20261228T1126</guid><pubDate>Mon, 28 Dec 2026 11:26:15 -0400</pubDate>
 <itunes:duration>643</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-28-10am.chapters.json?v=20261228T1126" type="application/json+chapters"/></item>
-<item><title>Monday Morning, Dec 28</title><description>The Monday morning edition of Gumshoe News Radio for December 28, 2026: Londonderry weather with the 7-day outlook as a nor'easter arrives; the US strikes a military facility and shipyard in the Port of Havana and the reaction at home and in Cuba; Iran claims three more tankers hit mines near the Strait of Hormuz and Antonio Guterres says farewell to the UN; stock futures slip after the strike and the chip export bill becomes law without the president's signature; Harvard Dataverse stays offline into January; China's first national AI law gets its first reading and Anthropic switches off a hidden Claude Desktop device check; Samsung, Vodafone and Maybank breaches and a critical Cacti flaw; highlights from your X feed; coastal flood and wind warnings for the Seacoast and York and a rough night for the Patriots; and Texas neighbors who paved a road for a mom. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-1:12 US News
-3:18 International
-4:31 Business &amp; Markets
-6:05 Technology
-6:47 Artificial Intelligence
-8:07 Cybersecurity
-9:32 From Your X Feed
-10:32 Local News &amp; Events
-11:44 Uplifting Story
-12:14 Close
-
-Sources:
-- NWS forecast for Londonderry, NH
-- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 28, 2026
-- NPR, Miami Herald, The Guardian live coverage, AP, France 24, Dec 28, 2026
-- Miami Herald, Benzinga, posts by @marcorubio, @StephenM and @BasedMikeLee on X, Dec 28, 2026
-- Open magazine citing IRIB and Anadolu, Dec 28, 2026
-- UN News, Al Jazeera, France 24, Dec 22-28, 2026
-- Business Insider, AP via Star Tribune, BeInCrypto, Al Jazeera, Dec 28, 2026
-- CASRAI, Harvard Dataverse status page, Dec 27, 2026
-- CGTN, China Daily, Global Times, Dec 28, 2026
-- The Next Web, Digital Trends, Dec 28, 2026
-- SamMobile, The Guardian, X news summary of Maybank statement, Dec 27-28, 2026
-- GitHub security advisory GHSA-qpc4-4j9q-wc9g via X news summary, Dec 28, 2026
-- @CJHandmer, @RnaudBertrand, @levelsio, @Scobleizer
-- Ryan Hall Y'all from National Weather Service data, WMUR, Dec 27-28, 2026
-- AP, Reuters, NBC Sports Boston, Dec 27, 2026
-- Global Positive News Network, Good News This Week, Dec 27, 2026</description>
-<content:encoded><![CDATA[The Monday morning edition of Gumshoe News Radio for December 28, 2026: Londonderry weather with the 7-day outlook as a nor'easter arrives; the US strikes a military facility and shipyard in the Port of Havana and the reaction at home and in Cuba; Iran claims three more tankers hit mines near the Strait of Hormuz and Antonio Guterres says farewell to the UN; stock futures slip after the strike and the chip export bill becomes law without the president's signature; Harvard Dataverse stays offline into January; China's first national AI law gets its first reading and Anthropic switches off a hidden Claude Desktop device check; Samsung, Vodafone and Maybank breaches and a critical Cacti flaw; highlights from your X feed; coastal flood and wind warnings for the Seacoast and York and a rough night for the Patriots; and Texas neighbors who paved a road for a mom. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:12 US News<br/>3:18 International<br/>4:31 Business & Markets<br/>6:05 Technology<br/>6:47 Artificial Intelligence<br/>8:07 Cybersecurity<br/>9:32 From Your X Feed<br/>10:32 Local News & Events<br/>11:44 Uplifting Story<br/>12:14 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 28, 2026<br/>- NPR, Miami Herald, The Guardian live coverage, AP, France 24, Dec 28, 2026<br/>- Miami Herald, Benzinga, posts by @marcorubio, @StephenM and @BasedMikeLee on X, Dec 28, 2026<br/>- Open magazine citing IRIB and Anadolu, Dec 28, 2026<br/>- UN News, Al Jazeera, France 24, Dec 22-28, 2026<br/>- Business Insider, AP via Star Tribune, BeInCrypto, Al Jazeera, Dec 28, 2026<br/>- CASRAI, Harvard Dataverse status page, Dec 27, 2026<br/>- CGTN, China Daily, Global Times, Dec 28, 2026<br/>- The Next Web, Digital Trends, Dec 28, 2026<br/>- SamMobile, The Guardian, X news summary of Maybank statement, Dec 27-28, 2026<br/>- GitHub security advisory GHSA-qpc4-4j9q-wc9g via X news summary, Dec 28, 2026<br/>- @CJHandmer, @RnaudBertrand, @levelsio, @Scobleizer<br/>- Ryan Hall Y'all from National Weather Service data, WMUR, Dec 27-28, 2026<br/>- AP, Reuters, NBC Sports Boston, Dec 27, 2026<br/>- Global Positive News Network, Good News This Week, Dec 27, 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-28-morning.mp3?v=20261228T0800" length="6108997" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-28-morning-20261228T0800</guid><pubDate>Mon, 28 Dec 2026 08:00:06 -0400</pubDate>
-<itunes:duration>748</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-28-morning.chapters.json?v=20261228T0800" type="application/json+chapters"/></item>
 </channel></rss>
