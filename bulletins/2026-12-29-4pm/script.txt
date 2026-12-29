@@ -1,0 +1,87 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 4 PM Update, Dec 29
+# description: The Tuesday 4 PM update of Gumshoe News Radio for December 29, 2026: current Londonderry weather through the next 24 hours; US and Cuban diplomats spar at the UN as the administration's justifications for the strikes draw scrutiny, and the Big Island brush fire grows; Gaza's reported death toll passes 75,000 and a deadly strike in Yemen; stocks close slightly lower after a weak 7-year Treasury auction as the 10-year yield heads for its first year-end above 5 percent since 2001; regulators widen the Tesla door handle probe to 3.7 million vehicles and the space station's cooling pump is fixed; AI chiefs agree to testify before Congress and Anthropic's hidden Claude Desktop check; a Citrix cloud breach and the Springer Nature outage; highlights from your X feed; New Hampshire's storm outages and a Londonderry crash; and a son's search for the schoolgirls who wrote his father Christmas cards. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Tuesday 4 PM update of Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon Ava. The closing bell just rang, and there's news for every Tesla owner. More in a moment.
+[ava] First, the latest weather for Londonderry.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026
+
+## US News | sting=us
+// Story 1: Cuba at the UN
+[ava] Our top story, story one. At an emergency UN meeting today, a top Cuban diplomat forcefully rejected claims that his country posed a direct threat to the US homeland. That drew a sharp rebuke from a senior Trump administration official, who said I will not be lectured. Pressure abroad is mounting over Monday's US airstrikes on a naval shipyard in Havana.
+[ava] The Associated Press reports the president has justified the attack by saying Cuba was building drones missiles and even torpedoes that could be used against the United States, without offering evidence, while acknowledging there was no direct evidence of an intent to attack. He also claimed, again without evidence, that Cuba was funding protests in places like Minnesota. Supporters frame it as part of what the president calls the Donroe Doctrine, asserting US dominance in the hemisphere after this year's toppling of Venezuela's leader. Critics say the public, already weary of the Iran war, hasn't been given the case for another military action, and the AP notes the approach has divided the president's own supporters.
+> source: AP News Summary 3:32 PM ET via Northern Virginia Daily, Dec 29, 2026
+
+// Story 2: Hawaii fire
+[ava] Story two. On Hawaii's Big Island, the out-of-control brush fire north of Kailua-Kona has now grown to at least 600 acres and is threatening dozens of homes. It started Monday afternoon about 7 miles north of town, and mandatory evacuation orders remain in place.
+[ava] Meanwhile the East Coast storm's toll stands at three dead from falling trees Monday, and California is bracing for heavy rain and mountain snow next.
+> source: AP News Summary 3:32 PM ET, Dec 29, 2026
+
+## International | sting=world
+// Story 3: Gaza and Yemen
+[ava] Turning to international news, story three. Gaza's Health Ministry says the Palestinian death toll from the Israel-Hamas war has now reached 75,000. The ministry doesn't distinguish between civilians and combatants. Israel says it is targeting Hamas and other militants and responding to violations of the ceasefire that took effect in October 2025. The war began with the Hamas-led attack of October 7, 2023, which killed about 1,200 people in Israel and saw 251 taken hostage.
+[ava] In Yemen, the Houthi-run health ministry says at least 28 people were killed in a strike on Monday, which it blames on Saudi Arabia. That figure comes from the Houthis and hasn't been independently confirmed.
+> source: AP News Summary 3:32 PM ET, Dec 29, 2026
+
+// Story 4: Ukraine reminder
+[ava] Story four, a quick reminder on Ukraine. The swap of 700 prisoners of war from each side is set for Wednesday, ahead of a holiday truce starting Thursday, and Kyiv is still warning of a possible large Russian missile strike before that ceasefire begins.
+> source: AP News Summary 3:32 PM ET, Dec 29, 2026
+
+## Business & Markets | sting=markets
+// Story 5: Markets close
+[andrew] On the business desk, story five, and a quiet, slightly lower close. Around the closing bell the S&P 500 was down about a third of a percent near 7,393, the Nasdaq was off about six tenths of a percent near 24,935 and the Dow finished roughly flat near 50,460. The VIX fear gauge held around 15 and a half.
+[andrew] Energy led for a second straight session, up more than 1 percent, while communications, real estate and technology lagged. Nvidia slipped about 1 percent and Anthropic shares fell about two and a half percent on a day of AI security headlines. On the upside, Critical Metals jumped nearly 19 percent, IonQ gained more than 8 and Moderna nearly 7. Whirlpool dropped about 9 percent.
+[andrew] The bond market remains the story. The Treasury's 44 billion dollar 7-year note sale went poorly, with a high yield of 4.985 percent, about one and a half basis points above where it traded before the auction, and the lowest bid-to-cover ratio for a 7-year sale since 2021. The 10-year yield sits around 5.07 percent and is on track to end a year above 5 percent for the first time since 2001. Wednesday brings minutes from the Fed's December meeting, with futures still pricing a high chance of a rate hike in January.
+> source: Nexqual market data near 4 PM ET, Treasury auction results via helious.io and BondTerminal, TokenPost, The Wall Street Journal, CoinDesk, CNBC, Dec 29, 2026
+
+## Technology | sting=tech
+// Story 6: Tesla door handles
+[andrew] Over to the tech desk, story six, and this one hits home if you drive a Tesla. The National Highway Traffic Safety Administration has widened its probe of Tesla's electronic door handles from about 174,000 cars to an estimated 3.7 million, nearly every Tesla on US roads. It now covers the Model S, X, 3, Cybertruck and the Model Y from 2020 through 2026. The agency upgraded the case to an engineering analysis, the step that can lead to a recall request.
+[andrew] The concern is the 12-volt battery. When it dies, the exterior handles won't open without connecting external power, and NHTSA has 34 complaints of handles that stopped working, 29 of them saying someone was trapped, often a child in the back seat. There are mechanical releases inside, so it's worth knowing where yours is. Tesla had not commented in the reports we saw.
+> source: Electrek, Reuters, The Wall Street Journal, Dec 29, 2026
+
+// Story 7: ISS pump
+[andrew] And in orbit, story seven. NASA's Anil Menon and Canadian astronaut Joshua Kutryk have finished replacing a failed cooling pump on the International Space Station over a series of spacewalks. The pump failed on December 21, and Mission Control says the new one is up and running.
+> source: CBS News, Euronews, AFP, Dec 29, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: AI CEOs to testify
+[andrew] On the AI beat, story eight. Anthropic's Dario Amodei, Google's Sundar Pichai, Meta's Mark Zuckerberg, OpenAI's Sam Altman and Elon Musk have agreed to testify before the House Energy and Commerce Committee on February 9. New Jersey Democrat Frank Pallone, who is set to lead the committee, says Congress has a responsibility to set enforceable guardrails. The administration has been reluctant to slow AI development, arguing the US must win the race with China. The hearing comes as security worries grow, including Google's disclosure that hackers stole code from two Gemini models.
+> source: CBS News, The Boston Globe, The Independent, Dec 29, 2026
+
+// Story 9: Claude Desktop check
+[andrew] Story nine. Anthropic has acknowledged that Claude Desktop versions released between December 15 and 24 carried a hidden, encrypted module nicknamed Umber Finch, which researchers found could run more than 150 checks on a user's computer once Anthropic's server switched it on. Anthropic says it was a fraud prevention test run on fewer than 10 percent of accounts, and that it has deleted the data. A newer version of the app no longer includes the module. Critics say a test like that should have been disclosed up front.
+> source: AI Weekly, ShiftDelete.Net, Paulund, Dec 28-29, 2026
+
+## Cybersecurity | sting=cyber
+// Story 10: Citrix breach
+[andrew] In cybersecurity, story ten. Citrix says an attacker broke into its Endpoint Management cloud service on Christmas Eve through a known flaw in Apache Axis, a web services component from 2006 that CISA added to its exploited vulnerabilities list in November. The attacker copied customer data including device details, directory settings and credentials, tokens, certificates and keys, among them Apple device enrollment tokens and push certificates. Citrix is telling affected customers to replace those keys, reset directory passwords and watch for unusual device activity. It says it has seen no misuse so far, and customers running the on-premises XenMobile Server were not part of the theft.
+> source: CyberScoop, CyberMaterial, Dec 28-29, 2026
+
+// Story 11: Springer Nature
+[andrew] Also, the publisher Springer Nature has kept Nature, SpringerLink and its other journal sites offline since December 24 after what it calls a cybersecurity incident, cutting researchers off from millions of articles. The company says it has found no evidence research records were affected, and it plans a phased restoration starting this week.
+> source: C&EN, The Next Web, Dec 26-29, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Trung Phan shared his favorite things of 2026, and his top purchase was Tesla's Full Self-Driving, which he figures works out to about 3 dollars a day for the option of being chauffeured around.
+[ava] On the Google leak, Teortaxes offered an early prediction that it ends up a nothingburger, apart from serving as a wake-up call for AI labs to harden security, and that it probably wasn't the full model weights, if any. He also pointed out that Hangzhou and Kaifeng each had over a million people at their Song Dynasty peaks, when London was a village of about 25,000.
+[ava] Variety reports the sixth season of Emily in Paris debuted with 12.7 million views, Netflix's biggest opening weekend of 2026 for a returning scripted comedy. Autoblog says the Lucid Gravity is amazing, but there are some issues. And from the crime blotter, a story making the rounds from FLCons: a man in Lima, Ohio, wanted on a probation violation, didn't like his mugshot and sent police a nicer selfie to use instead. People recognized him from the new photo, and that's how officers found him. We haven't independently confirmed the details.
+> source: @TrungTPhan, @teortaxesTex, @Variety, @therealautoblog, @FLCons
+
+## Local News & Events | sting=local
+// Story 12: NH outages and a Londonderry crash
+[ava] Checking local news for Londonderry and New Hampshire, story twelve. New Hampshire Public Radio reported more than 75,000 homes and businesses in the state still without power at midday after the nor'easter, with the New Hampshire Electric Co-op at over 34,000, Eversource over 26,000 and Unitil about 8,700. Eversource says crews faced 168 blocked roads, and the state partially activated its Emergency Operations Center. Stay clear of downed wires and report them to 911.
+[ava] Here in town, Londonderry police are investigating a three-vehicle crash on Rockingham Road near the Interstate 93 overpass this morning involving two SUVs and a Manchester Transit Authority bus. One SUV rolled onto its side and firefighters freed the trapped driver, who was taken to Elliot Hospital with serious but non-life-threatening injuries. Another driver had minor injuries, and no one on the bus was hurt.
+> source: NHPR, Londonderry Patch, Dec 29, 2026
+
+## Uplifting Story | sting=feel
+// Story 13: Christmas cards from Hue
+[ava] Finally, our uplifting story, story thirteen. Dave Jacobson, the son of a Vietnam War veteran, is searching for the schoolgirls who mailed his father a packet of Christmas cards in 1966, thanking him as an allied warrior. The cards came from a Christian girls' school in Hue, a city that would soon be at the center of the Tet Offensive. Jacobson learned the girls' lives were upended, and many later settled in Hue diaspora communities in Boston and California, so his search has brought him much closer to home than he expected. He has already tracked down schoolchildren from Gloucester, Massachusetts who wrote to his father while he recovered from his wounds, to tell them their kindness made a difference. Sixty years later, he's hoping to say thank you one more time.
+> source: Good News Network, Dec 29, 2026
+
+## Close | sting=close
+[ava] That's your Tuesday 4 PM update of Gumshoe News Radio. Tomorrow brings the Fed's December meeting minutes and the prisoner swap in Ukraine.
+[andrew] Have a good evening.
