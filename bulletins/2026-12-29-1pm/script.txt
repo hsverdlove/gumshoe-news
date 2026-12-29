@@ -1,0 +1,77 @@
+// Gumshoe script format: see README.md
+# title: Tuesday 1 PM Update, Dec 29
+# description: The Tuesday 1 PM update of Gumshoe News Radio for December 29, 2026: current Londonderry weather through the next 24 hours; Secretary-General Guterres urges restraint as the UN Security Council debates the US strikes on Cuba and Ambassador Mike Waltz pushes back, the deadly East Coast storm and a Big Island brush fire; a confirmed Russia-Ukraine prisoner swap, mines in the Strait of Hormuz, Taiwan's pushback and Mongolia's new spiritual leader; stocks drift lower at midday ahead of the 7-year Treasury auction and Fed minutes; Nvidia's loosening grip on AI chips; Google says hackers stole code for two Gemini models; a NukeRAT campaign against Microsoft IIS servers; highlights from your X feed; Seacoast storm cleanup; and a stunning mosaic from Aristotle's school. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Tuesday 1 PM update of Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon Ava. Stocks have slipped into the red at midday, and there's a big AI security story out of Google. More in a moment.
+[ava] First, the latest weather for Londonderry.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026
+
+## US News | sting=us
+// Story 1: Cuba at the UN
+[ava] Our top story, story one. The UN Security Council has been debating Monday's US strikes on Cuba. Secretary-General Antonio Guterres urged restraint and repeated his view that the strikes violated international law. US Ambassador Mike Waltz pushed back hard, telling Cuba's ambassador he would not be lectured by what he called a serial human rights-abusing regime that flouts international law.
+[ava] The Associated Press reports the administration has offered a range of reasons for the strikes, from drones and missiles to torpedoes, without making evidence public. The president said there was no direct evidence that Cuba intended to attack, calling it a logical presumption, and said Cuba has long been a foothold for US adversaries. Cuba denies having those weapons. Supporters see a long-overdue show of strength in the hemisphere, while critics warn of another military action with little public debate. Leaders of the Shield of the Americas group are meeting the president at Mar-a-Lago today.
+> source: AP News Summary 12:30 PM ET, Associated Press via The Washington Post, UN Ambassador Mike Waltz remarks as posted on X, Dec 29, 2026
+
+// Story 2: Storm toll
+[ava] Story two. The AP says the powerful storm that swept the East Coast killed three people on Monday when trees came down. It knocked out power to more than 600,000 homes and businesses at its peak, forced more than a thousand flight cancellations and stranded drivers for hours on snowy highways in western Virginia. California is now bracing for heavy rain and snow of its own.
+> source: AP News Summary 12:30 PM ET, Dec 29, 2026
+
+// Story 3: Hawaii fire
+[ava] Story three. On Hawaii's Big Island, an out-of-control brush fire north of Kailua-Kona grew to more than 400 acres overnight and came within a few hundred feet of homes and apartments. Mandatory evacuations are in place and two shelters are open. So far there are no reports of injuries or homes burned.
+> source: AP News Summary 12:30 PM ET, Dec 29, 2026
+
+## International | sting=world
+// Story 4: Ukraine swap and truce
+[ava] Turning to international news, story four. A Ukrainian official now confirms that Russia and Ukraine plan to swap 700 more prisoners of war each this week, starting Wednesday. It's part of US-led peace efforts that include holiday truces, with the next one set to begin Thursday. President Zelenskyy warns Russia may launch a massive missile strike before that ceasefire, at a time when Ukraine is short on air defenses.
+> source: AP News Summary 12:30 PM ET, Dec 29, 2026
+
+// Story 5: Hormuz, Taiwan, Mongolia
+[ava] Story five, a quick trip around the world. Iranian state media say three oil tankers hit naval mines while trying to cross the Strait of Hormuz, and Iran's Revolutionary Guard navy blamed them for using unauthorized routes. That's Iran's account and hasn't been independently confirmed.
+[ava] Taiwan's Foreign Ministry pushed back on President Trump's recent suggestions that the island is part of China, stressing its key role in the global chip supply chain. And in Mongolia, monks enthroned an 11-year-old boy as the country's Buddhist spiritual leader, a choice backed by the Dalai Lama that has drawn criticism from Beijing.
+> source: AP News Summary 12:30 PM ET, Dec 29, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets at midday
+[andrew] On the business desk, story six. After a flat open, stocks have drifted lower. Around a quarter to one the S&P 500 was down about four tenths of a percent near 7,391, the Nasdaq was off about half a percent just under 25,000 and the Dow was down a little more than a tenth of a percent near 50,412. The VIX fear gauge ticked up to about 16.
+[andrew] Energy is the only sector meaningfully higher, up about 1 percent with oil near 80 dollars for US crude and 90 for Brent. Communications, real estate and technology are the laggards. Nvidia is down about 1 percent, while the quantum and rare earth rally continues, with IonQ up about 9 percent and Critical Metals up nearly 20. Moderna is up more than 6 percent.
+[andrew] Bonds remain the big driver. CNBC has the 10-year yield near 5.06 percent and the 30-year near 5.45. The Treasury's 44 billion dollar 7-year note sale closed at 1 PM, the last coupon auction of the year, after weak demand at Monday's sales. Wednesday brings minutes from the Fed's December meeting, and FedWatch still puts the odds of a January rate hike at about 83 percent.
+> source: Nexqual live market data 12:48 PM ET, CNBC, Reuters, Money.it, Dec 29, 2026
+
+## Technology | sting=tech
+// Story 7: Nvidia's grip
+[andrew] Over to the tech desk, story seven. Reuters reports Nvidia's grip on the AI chip market is loosening a month after Jensen Huang's abrupt departure and return as CEO. Customers are more openly weighing chips from AMD and Google. Two people familiar with Google's plans say it expects its chip output at contract makers like TSMC to roughly match Nvidia's next year, and another source says Meta agreed to lease most of the 2027 capacity of a Google and Blackstone-backed venture running Google's TPU chips. Demand for Nvidia's products remains strong, and the company didn't comment.
+> source: Reuters via Yahoo Finance, Dec 29, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Gemini code theft
+[andrew] On the AI beat, story eight, and it's a big one. Google says a hacker broke into a standalone cloud testing environment on Christmas Eve and Christmas Day and copied code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker exploited a weakness involving an employee credential. Google says it found no insider involvement, no tampering with the models and no access to customer, user or training data, and no unreleased models were touched. It's working with law enforcement and says this was one of several attempts to steal model code from Google and other AI companies.
+[andrew] What was taken still isn't clear. An AI Now Institute scientist told The Guardian that copies of code could mean the model weights themselves or the code used to train them, and either would carry different risks. Google hasn't said whether the attack was AI-assisted.
+> source: The Guardian, Reuters, AIBriefs, Dec 29, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: NukeRAT
+[andrew] In cybersecurity, story nine. If you run Microsoft IIS web servers, check your patches. ReversingLabs says attackers are exploiting the NemesIIS flaw that Microsoft fixed on December eighth to install NukeRAT, an open-source remote control tool released on GitHub last month. It found 61 distinct builds and 43 likely control servers in 19 countries, so simple file blocklists won't catch it. Microsoft has also reported a worm spreading between vulnerable IIS servers.
+> source: CyberMaterial Cyber Briefing citing ReversingLabs and Huntress, Dec 29, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Variety says the Cannes Film Festival turns 80 in 2027, and its wish list includes Martin Scorsese's What Happens at Night, with Leonardo DiCaprio and Jennifer Lawrence, plus new films from Bong Joon Ho and Todd Haynes. Variety also reports Sean Diddy Combs's prison release date has moved up to the first week of 2028.
+[ava] Autoblog notes Hyundai, Kia and Genesis picked up 18 safety awards, and Cadillac is giving its 668-horsepower manual Blackwing a proper send-off. On the AI and math front, Andrew Curran says DeepSeek appears to be getting ready to ship a new model, and he flagged an anonymous GitHub user who uploaded what are claimed to be machine-checked proofs of a core piece of the Langlands program in mathematics. Neither has been confirmed.
+[ava] Steven Pinker shared a diagram of the tangled roots of Homo sapiens, noting humans have always been mixed. And a groaner from slater57649: pulled over for speeding, the officer said he'd been waiting all day for him. The reply? I got here as fast as I could.
+> source: @Variety, @therealautoblog, @AndrewCurran_, @sapinker, @slater57649
+
+## Local News & Events | sting=local
+// Story 10: Seacoast cleanup
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Cleanup from the nor'easter continues, with the Seacoast hit hardest. Hampton police say gusts over 60 miles an hour uprooted trees in saturated ground, several trees fell into houses, and the police station opened a warming center for displaced residents. In Seabrook, Route 1 south of Route 107 was still without power as of noon, with traffic lights dark, gas pumps down and Town Hall closed. Unitil had about 12,300 customers out this morning, down from a peak near 20,000. If you're heading to the coast, expect road closures.
+> source: Seacoastonline live coverage, Dec 29, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Aristotle mosaic
+[ava] Finally, our uplifting story, story eleven. In northern Greece, archaeologists digging at the royal school at Mieza, where Aristotle taught a teenage Alexander the Great, have uncovered a remarkable pebble mosaic floor about 1,600 square feet in size. It once decorated a fourth century BC banquet hall where Aristotle and the Macedonian elite dined. Greece's culture minister calls it by far the largest and perhaps the finest artwork of its kind from the classical period. Nearly 2,400 years later, the classroom of history's most famous tutor is still teaching us something.
+> source: OGN Daily citing the Greek Ministry of Culture, Dec 29, 2026
+
+## Close | sting=close
+[ava] That's your Tuesday 1 PM update of Gumshoe News Radio. We'll have the 7-year auction results and the market close later today.
+[andrew] Enjoy your afternoon.

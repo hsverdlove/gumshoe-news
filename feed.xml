@@ -6,6 +6,41 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Tuesday 1 PM Update, Dec 29</title><description>The Tuesday 1 PM update of Gumshoe News Radio for December 29, 2026: current Londonderry weather through the next 24 hours; Secretary-General Guterres urges restraint as the UN Security Council debates the US strikes on Cuba and Ambassador Mike Waltz pushes back, the deadly East Coast storm and a Big Island brush fire; a confirmed Russia-Ukraine prisoner swap, mines in the Strait of Hormuz, Taiwan's pushback and Mongolia's new spiritual leader; stocks drift lower at midday ahead of the 7-year Treasury auction and Fed minutes; Nvidia's loosening grip on AI chips; Google says hackers stole code for two Gemini models; a NukeRAT campaign against Microsoft IIS servers; highlights from your X feed; Seacoast storm cleanup; and a stunning mosaic from Aristotle's school. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+1:10 US News
+2:57 International
+4:04 Business &amp; Markets
+5:27 Technology
+6:07 Artificial Intelligence
+7:05 Cybersecurity
+7:39 From Your X Feed
+8:51 Local News &amp; Events
+9:34 Uplifting Story
+10:15 Close
+
+Sources:
+- NWS forecast for Londonderry, NH
+- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026
+- AP News Summary 12:30 PM ET, Associated Press via The Washington Post, UN Ambassador Mike Waltz remarks as posted on X, Dec 29, 2026
+- AP News Summary 12:30 PM ET, Dec 29, 2026
+- AP News Summary 12:30 PM ET, Dec 29, 2026
+- AP News Summary 12:30 PM ET, Dec 29, 2026
+- AP News Summary 12:30 PM ET, Dec 29, 2026
+- Nexqual live market data 12:48 PM ET, CNBC, Reuters, Money.it, Dec 29, 2026
+- Reuters via Yahoo Finance, Dec 29, 2026
+- The Guardian, Reuters, AIBriefs, Dec 29, 2026
+- CyberMaterial Cyber Briefing citing ReversingLabs and Huntress, Dec 29, 2026
+- @Variety, @therealautoblog, @AndrewCurran_, @sapinker, @slater57649
+- Seacoastonline live coverage, Dec 29, 2026
+- OGN Daily citing the Greek Ministry of Culture, Dec 29, 2026</description>
+<content:encoded><![CDATA[The Tuesday 1 PM update of Gumshoe News Radio for December 29, 2026: current Londonderry weather through the next 24 hours; Secretary-General Guterres urges restraint as the UN Security Council debates the US strikes on Cuba and Ambassador Mike Waltz pushes back, the deadly East Coast storm and a Big Island brush fire; a confirmed Russia-Ukraine prisoner swap, mines in the Strait of Hormuz, Taiwan's pushback and Mongolia's new spiritual leader; stocks drift lower at midday ahead of the 7-year Treasury auction and Fed minutes; Nvidia's loosening grip on AI chips; Google says hackers stole code for two Gemini models; a NukeRAT campaign against Microsoft IIS servers; highlights from your X feed; Seacoast storm cleanup; and a stunning mosaic from Aristotle's school. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:10 US News<br/>2:57 International<br/>4:04 Business & Markets<br/>5:27 Technology<br/>6:07 Artificial Intelligence<br/>7:05 Cybersecurity<br/>7:39 From Your X Feed<br/>8:51 Local News & Events<br/>9:34 Uplifting Story<br/>10:15 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 29, 2026<br/>- AP News Summary 12:30 PM ET, Associated Press via The Washington Post, UN Ambassador Mike Waltz remarks as posted on X, Dec 29, 2026<br/>- AP News Summary 12:30 PM ET, Dec 29, 2026<br/>- AP News Summary 12:30 PM ET, Dec 29, 2026<br/>- AP News Summary 12:30 PM ET, Dec 29, 2026<br/>- AP News Summary 12:30 PM ET, Dec 29, 2026<br/>- Nexqual live market data 12:48 PM ET, CNBC, Reuters, Money.it, Dec 29, 2026<br/>- Reuters via Yahoo Finance, Dec 29, 2026<br/>- The Guardian, Reuters, AIBriefs, Dec 29, 2026<br/>- CyberMaterial Cyber Briefing citing ReversingLabs and Huntress, Dec 29, 2026<br/>- @Variety, @therealautoblog, @AndrewCurran_, @sapinker, @slater57649<br/>- Seacoastonline live coverage, Dec 29, 2026<br/>- OGN Daily citing the Greek Ministry of Culture, Dec 29, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-29-1pm.mp3?v=20261229T1409" length="5153610" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-29-1pm-20261229T1409</guid><pubDate>Tue, 29 Dec 2026 14:09:52 -0400</pubDate>
+<itunes:duration>628</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-29-1pm.chapters.json?v=20261229T1409" type="application/json+chapters"/></item>
 <item><title>Tuesday 10 AM Update, Dec 29</title><description>The Tuesday 10 AM update of Gumshoe News Radio for December 29, 2026: current Londonderry weather through the next 24 hours; the UN Security Council takes up the Cuba strikes as Britain and France object and President Trump hosts Latin American allies, a new veterans benefits law, and a manhunt after the American Dream mall shooting; Gaza's reported death toll, a planned Russia-Ukraine prisoner swap and Bangladesh's concern over Sheikh Hasina; a flat market open with 10-year yields near 5.1 percent, quantum and rare earth stocks rallying and China's new EV subsidies; sworn claims from former OpenAI and Anthropic researchers in a lawsuit New Hampshire joined; the Ansible Galaxy breach and an exploited SonicWall flaw; highlights from your X feed; storm cleanup across New Hampshire and southern Maine; and Comox Valley volunteers who saved Christmas dinner. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:
@@ -145,39 +180,4 @@ Sources:
 <guid isPermaLink="false">gumshoe-2026-12-28-1pm-20261228T1426</guid><pubDate>Mon, 28 Dec 2026 14:26:07 -0400</pubDate>
 <itunes:duration>707</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-28-1pm.chapters.json?v=20261228T1426" type="application/json+chapters"/></item>
-<item><title>Monday 10 AM Update, Dec 28</title><description>The Monday 10 AM update of Gumshoe News Radio for December 28, 2026: current Londonderry weather through the next 24 hours; Cuba cuts diplomatic ties with the US after the overnight strike and President Trump calls the attack a complete success at Mar-a-Lago, plus the nor'easter's toll of power outages and canceled flights; an apartment building collapse in Leverkusen, Germany, and reported Ukrainian strikes on Russian missile plants; stocks open lower as chip shares slide, with cruise lines, rare earths, a record goods trade deficit, yields, oil, gold and bitcoin; Singapore charges Megaspeed in its Nvidia chip probe; the Financial Times reports OpenAI missed its fourth-quarter revenue targets; Blackboard restores its learning platform after a breach, Mistral discloses a November sandbox intrusion, and RSA patches a critical Authentication Manager flaw; highlights from your X feed; storm flight waivers at Manchester-Boston Regional and Derry's new assistant fire chief; and a 99-year-old World War II veteran who became UCF's oldest graduate. Anchor Ava, with Andrew at the business and tech desk.
-
-Chapters:
-0:00 Open &amp; Weather
-1:02 US News
-2:54 International
-3:55 Business &amp; Markets
-6:07 Technology
-6:44 Artificial Intelligence
-7:24 Cybersecurity
-8:32 From Your X Feed
-9:15 Local News &amp; Events
-9:56 Uplifting Story
-10:29 Close
-
-Sources:
-- NWS forecast for Londonderry, NH
-- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 28, 2026
-- The Guardian live coverage, Reuters via The Jerusalem Post, Politico, Defence Blog, CBS News, Dec 28, 2026
-- CNN live updates, Dec 28, 2026
-- Reuters, X news summary, Dec 28, 2026
-- Kyiv Post, X news summary, Dec 27-28, 2026
-- CBS News, StockSetups, CNBC stocks moving the most, CNBC Treasury yields, StockAnalysis citing US Census Bureau, Energy News Beat citing Reuters, USA Today gold price, Coinbase spot price, Bitcoin Magazine, Dec 28, 2026
-- CASRAI, CNBC, Dec 28, 2026
-- Financial Times via Technosports and decryptingtech, Dec 28, 2026
-- SecurityWeek, CyberExperts Daily Brief, Dec 28, 2026
-- how2shout, NVD CVE-2026-103052, Dec 26-28, 2026
-- @dhh, @engineers_feed, @Trail_Cams, @theapplianceg
-- Manchester Patch citing MassLive, New Hampshire Union Leader, Leach Library event listings via Londonderry Patch, Dec 27-28, 2026
-- PEOPLE, Good News Network via The Good News Brief, Dec 2026</description>
-<content:encoded><![CDATA[The Monday 10 AM update of Gumshoe News Radio for December 28, 2026: current Londonderry weather through the next 24 hours; Cuba cuts diplomatic ties with the US after the overnight strike and President Trump calls the attack a complete success at Mar-a-Lago, plus the nor'easter's toll of power outages and canceled flights; an apartment building collapse in Leverkusen, Germany, and reported Ukrainian strikes on Russian missile plants; stocks open lower as chip shares slide, with cruise lines, rare earths, a record goods trade deficit, yields, oil, gold and bitcoin; Singapore charges Megaspeed in its Nvidia chip probe; the Financial Times reports OpenAI missed its fourth-quarter revenue targets; Blackboard restores its learning platform after a breach, Mistral discloses a November sandbox intrusion, and RSA patches a critical Authentication Manager flaw; highlights from your X feed; storm flight waivers at Manchester-Boston Regional and Derry's new assistant fire chief; and a 99-year-old World War II veteran who became UCF's oldest graduate. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>1:02 US News<br/>2:54 International<br/>3:55 Business & Markets<br/>6:07 Technology<br/>6:44 Artificial Intelligence<br/>7:24 Cybersecurity<br/>8:32 From Your X Feed<br/>9:15 Local News & Events<br/>9:56 Uplifting Story<br/>10:29 Close<br/><br/>Sources:<br/>- NWS forecast for Londonderry, NH<br/>- National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 28, 2026<br/>- The Guardian live coverage, Reuters via The Jerusalem Post, Politico, Defence Blog, CBS News, Dec 28, 2026<br/>- CNN live updates, Dec 28, 2026<br/>- Reuters, X news summary, Dec 28, 2026<br/>- Kyiv Post, X news summary, Dec 27-28, 2026<br/>- CBS News, StockSetups, CNBC stocks moving the most, CNBC Treasury yields, StockAnalysis citing US Census Bureau, Energy News Beat citing Reuters, USA Today gold price, Coinbase spot price, Bitcoin Magazine, Dec 28, 2026<br/>- CASRAI, CNBC, Dec 28, 2026<br/>- Financial Times via Technosports and decryptingtech, Dec 28, 2026<br/>- SecurityWeek, CyberExperts Daily Brief, Dec 28, 2026<br/>- how2shout, NVD CVE-2026-103052, Dec 26-28, 2026<br/>- @dhh, @engineers_feed, @Trail_Cams, @theapplianceg<br/>- Manchester Patch citing MassLive, New Hampshire Union Leader, Leach Library event listings via Londonderry Patch, Dec 27-28, 2026<br/>- PEOPLE, Good News Network via The Good News Brief, Dec 2026]]></content:encoded>
-<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-28-10am.mp3?v=20261228T1126" length="5271498" type="audio/mpeg"/>
-<guid isPermaLink="false">gumshoe-2026-12-28-10am-20261228T1126</guid><pubDate>Mon, 28 Dec 2026 11:26:15 -0400</pubDate>
-<itunes:duration>643</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-28-10am.chapters.json?v=20261228T1126" type="application/json+chapters"/></item>
 </channel></rss>
