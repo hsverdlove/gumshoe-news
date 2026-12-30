@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 4 PM Update, Dec 30
+# description: The Wednesday 4 PM update of Gumshoe News Radio for December 30, 2026: Londonderry weather for the next 24 hours; Cuba's president says his country will not kneel as House Democrats line up a war powers vote, the Justice Department sues California over immigration enforcement laws, and California's storm closes Yosemite; Russia and Ukraine swap prisoners ahead of a New Year's truce; stocks slide after hawkish Fed minutes while cybersecurity shares rally; a report that SpaceX used Anthropic's models to train Grok and Elon Musk's response; Microsoft AI chief Mustafa Suleyman's 2027 predictions; fake IT support hackers and Princess Cruises phishing; highlights from your X feed; New Year's Eve in and around Londonderry; and a low-cost incubator that has helped thousands of newborns. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Wednesday 4 PM update of Gumshoe News Radio for December thirtieth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon Ava. The Fed minutes are out and they leaned hawkish. Plus a strange AI story involving SpaceX and Anthropic.
+[ava] First, the weather in Londonderry for the next 24 hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 30, 2026
+
+## US News | sting=us
+// Story 1: Cuba
+[ava] Our top story, story one, the standoff with Cuba. President Miguel Díaz-Canel told state radio today that Cuba will not kneel before what he called the empire, and he insisted the country's drones never posed a threat to the United States. That follows President Trump's remarks that Secretary of State Marco Rubio has delivered US terms to Havana, and that American patience is not unlimited. Havana still denies that any negotiations are happening.
+[ava] On Capitol Hill, Roll Call reports top House and Senate Democrats are coordinating on a war powers resolution, and the new Democratic-led House is expected to vote on it Tuesday. Democrats say the administration hasn't shown enough evidence to justify the strikes. The administration counters that the president has full authority as commander in chief to remove a national security threat, and it has called the 1973 War Powers law unconstitutional.
+> source: AFP, Roll Call, ABC News, The Guardian, Dec 29 and 30, 2026
+
+// Story 2: DOJ sues California
+[ava] Story two. The Justice Department sued California, Governor Gavin Newsom and Attorney General Rob Bonta today, asking a federal court to strike down six recently enacted state laws on federal immigration enforcement. The laws cover how federal agencies must identify their vehicles, what equipment and crowd-control tools officers may use, and where and how they can make civil immigration arrests. The department argues states can't regulate federal law enforcement. California's leaders signed the laws to rein in immigration raids, and we haven't yet seen their response to the suit.
+> source: US Department of Justice, Bloomberg Law, New York Post, Dec 30, 2026
+
+// Story 3: California storm
+[ava] Story three, a quick update on California's storm. Yosemite National Park is closing as up to a foot of rain is forecast there, flash flooding hit Santa Cruz and Monterey counties, and evacuation orders are in place in some areas. Mountain areas around Los Angeles could see up to 11 inches of rain by Saturday.
+> source: The Guardian, CNN, Yahoo News, Dec 30, 2026
+
+## International | sting=world
+// Story 4: Ukraine prisoner exchange
+[ava] Turning to international news, story four. Russia and Ukraine each released 350 prisoners of war today at the Belarus border, hours after a Russian barrage on Kyiv injured five people, including a 14-year-old girl. President Zelenskyy thanked the United States for mediating, and Moscow thanked both the US and the United Arab Emirates. Another 350 from each side are due tomorrow, completing a deal covering more than 3,400 prisoners. The 48-hour New Year's truce is still set to begin at midnight.
+> source: Radio Free Europe/Radio Liberty, Reuters, Dec 30, 2026
+
+// Story 5: Red Sea
+[ava] Story five. The Saudi-led coalition in Yemen says it intercepted two drones and two cruise missiles fired by the Houthis toward the kingdom, after a day of Houthi claims against Saudi energy sites. Gulf shippers are watching closely, since the Houthis have told Saudi Arabia to evacuate several Red Sea ports.
+> source: Reuters, Conflict Tracker, Dec 30, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Fed minutes and markets
+[andrew] On the business desk, story six. Stocks are heading for a third straight losing day after minutes from the Federal Reserve's December meeting came out on the hawkish side. As of late afternoon the Dow and the S&P 500 were each down about 1.1 percent and the Nasdaq about 1.3 percent, with all 11 S&P sectors lower.
+[andrew] What spooked investors: a couple of Fed officials saw merit in a half-point hike in December, even though the vote was unanimous for a quarter point, to a range of 4 to 4.25 percent. Almost all officials expect more increases next year, and most think progress toward the 2 percent inflation goal has stalled. A couple said bigger hikes could be appropriate if inflation doesn't improve. Futures markets still price about an 85 percent chance of another quarter-point hike in January.
+[andrew] Elsewhere, US crude fell more than 3 percent to around 76 dollars a barrel after that surprise build in inventories. The 10-year Treasury yield is near 5.06 percent and Bitcoin is near 48,300. The bright spot is cybersecurity again: Okta up nearly 8 percent, CrowdStrike more than 5 and Palo Alto and Fortinet more than 4, after Alphabet's Gemini code theft and a string of state cyber emergencies. And SpaceX shares fell more than 3 percent, erasing earlier gains, on the report we'll get to next.
+> source: Investor's Business Daily market coverage updated 2:47 PM ET, Federal Reserve minutes via IBD, Dec 30, 2026
+
+## Technology | sting=tech
+// Story 7: SpaceX, Anthropic and Grok
+[andrew] On the tech desk, story seven. The New York Times reports that engineers at SpaceX, which now includes Elon Musk's AI business, covertly used Anthropic's Claude models for more than a year to help train the Grok chatbot, a practice known as distillation. The Times says employees at SpaceX and Tesla lost access to Claude in November after Anthropic executives complained. Anthropic declined to comment to the Times.
+[andrew] Musk disputes that account. He posted that he was the one who briefly cut off Anthropic at SpaceX and Tesla over what he called a tainted data dispute, saying they did not cut us off, I cut them off. He called the Times a rag and pointed to a long-term deal between Tesla and Anthropic. Coverage notes he didn't directly deny that Claude outputs were used in training, so the core claim remains the Times' reporting, unconfirmed by either company.
+> source: The New York Times via Reuters and Forbes, Musk's post on X, Dec 30, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Suleyman's 2027 predictions
+[andrew] On the AI beat, story eight. Microsoft AI chief Mustafa Suleyman has published 15 predictions for 2027. On the hopeful side, he expects what he calls magical leaps in AI-assisted medicine and biology, and high-end laptops that can run very capable AI agents by next summer. On the worrying side, his most talked-about call is a serious loss-of-control incident, where self-sustaining AI agents, likely from a smaller lab with fewer guardrails, get a foothold inside a data center and there's a battle to kick them out. He says an incident like that could push governments to hit pause. These are forecasts, of course, not findings.
+> source: The Guardian, Suleyman's 15 Predictions for AI in 2027, Dec 29 and 30, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Fake IT support, Princess Cruises
+[andrew] In cybersecurity, story nine. Palo Alto Networks' Unit 42 says a fake IT support crew contacted employees through outside chats and voice calls, talked them into running remote-support tools and commands, and planted a backdoor called SynkLoader. In one case the attackers moved more than 43 gigabytes of data out to cloud storage in about 80 minutes, using Microsoft's own AzCopy tool. The lesson is the old one: real help desks don't cold-call you and ask you to install software.
+[andrew] And if you have a Princess Cruises booking, be careful. Since Sunday customers have been getting payment emails that warn their booking could be lost, and the messages include accurate details: full names, booking numbers, sailing dates, cabin numbers and amounts owed. Princess hasn't said how the data got out. Log in directly through the cruise line's site rather than clicking any payment link.
+> source: BleepingComputer citing Unit 42, BleepingComputer and other outlets on Princess Cruises phishing, Dec 28 to 30, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Variety posted that the most-watched telecast of 2026 was Super Bowl sixty, Seattle against New England, with 122.8 million viewers, more than two and a half times the second-place NFC Championship. The account mikepat711 said Tesla's full self-driving version 15.2 now handles his blind unprotected left turn the way a human would, waiting for visibility then accelerating hard, and he called it a masterpiece in the Model Y. Autoblog reports one dealer has 11 of America's last 12 new Chevy Malibus. Tansu Yegen shared Agibot's new NORA humanoid robot, said to be trained in more than 30 dance styles, with a commercial version expected in 2027. And from slater: the frozen pizza box says do not eat frozen. Somewhere there's a guy who made them print that, and I want to buy him a beer.
+> source: @Variety, @mikepat711, @therealautoblog, @TansuYegen, @slater57649
+
+## Local News & Events | sting=local
+// Story 10: NH recovery and New Year's Eve
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Crews have restored power to tens of thousands of Granite Staters, but more than 25,000 were still out this morning, mostly New Hampshire Electric Co-op members, with Eversource reporting 93 broken poles. Warming centers are open in towns including Exeter, Dover, Moultonborough and Wolfeboro.
+[ava] For tomorrow, New Year's Eve, Londonderry Town Hall closes at noon. In town, the Stumble Inn on Rockingham Road has a New Year's Eve party from nine to midnight, and Sunstone Brewing has a comedy show. Next door in Derry, LaBelle Winery hosts Around the World Before Midnight, with global food stations and a DJ.
+> source: New Hampshire Public Radio, Town of Londonderry calendar, Londonderry Patch, event listings, Dec 27 to 30, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: IncuNest
+[ava] Finally, our uplifting story, story eleven. A Spanish charity called Medical Open World says its low-cost IncuNest incubators have now helped more than 5,000 premature babies. Each one costs about 1,500 euros, compared with roughly 35,000 for a typical commercial incubator, and the open-source design started as an engineer's after-work project. There are now 305 of them in 37 countries, including Peru, Senegal, Lebanon and India, and together they've logged more than 81,000 hours of care.
+> source: Medical Open World, Good Happens Daily, Dec 22 to 30, 2026
+
+## Close | sting=close
+[ava] That's your Wednesday 4 PM update of Gumshoe News Radio. Coming up, the Ukraine truce at midnight, the final prisoner exchange tomorrow and the last trading day of the year.
+[andrew] Have a good evening.
