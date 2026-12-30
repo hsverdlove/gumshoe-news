@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 10 AM Update, Dec 30
+# description: The Wednesday 10 AM update of Gumshoe News Radio for December 30, 2026: Londonderry weather for the next 24 hours; Cuba's response after Secretary Rubio delivers US terms, a House report on a Bronx hospital's foreign transplant deals, and evacuations as storms hit California; the first half of the Russia-Ukraine prisoner swap and France's warning on AI-fueled cyberattacks; stocks open quietly as chip and cybersecurity shares climb ahead of the Fed minutes; Snap's teen-safety settlement and Google's TPU push; Anthropic's apology for a hidden device check in Claude; Australia's wave of breaches; highlights from your X feed; New Hampshire power restoration; and record-low deforestation in Brazil. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the Wednesday 10 AM update of Gumshoe News Radio for December thirtieth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning Ava. Stocks are open and quiet, but chips and cybersecurity names are bouncing. I'll have that and the latest in AI.
+[ava] First, the weather in Londonderry for the next 24 hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 30, 2026
+
+## US News | sting=us
+// Story 1: Cuba talks update
+[ava] Our top story, story one, an update on Cuba. President Trump says Secretary of State Marco Rubio has delivered the US terms to Cuban officials and is talking with them daily. Rubio won't say who he's talking to. The New York Times and Bloomberg report he spoke Monday with Raúl Guillermo Rodríguez Castro, the grandson of Raúl Castro, repeating that Washington wants a political deal and warning of more strikes if Havana refuses. Neither Rubio nor the White House has confirmed that.
+[ava] Rubio says the goal is not domination but letting Cubans choose their own leaders. From Havana, CNN's bureau chief Patrick Oppmann reports the opposite effect so far: he says Cuban officials sound less willing to take any deal after the strikes, and the mood is as tense as he can remember, with armed police in the streets. Cuba's foreign minister accuses Washington of psychological war. Abroad, Germany warned against dividing the world into spheres of influence, and Pope Leo called for urgent dialogue, while Colombia's president told Rubio he backs the strikes. Britain, France and Mexico have criticized the stated rationale, noting the administration hasn't released evidence for its claims about Cuban drones and missiles.
+> source: CNN live coverage, Politico, Latin Times citing The New York Times and Bloomberg, Dec 29 and 30, 2026
+
+// Story 2: Montefiore transplant report
+[ava] Story two. A report from the Republican majority staff of the House Ways and Means Committee says Montefiore Medical Center in the Bronx signed a 2019 contract with Abu Dhabi setting what the emirate would pay for organ transplants, including four times the Medicare rate for inpatient care, plus an unsigned memo describing volume discounts for Saudi patients. National transplant rules bar contracts with foreign governments, and donated organs are supposed to go through a national match list regardless of citizenship or ability to pay. Committee chairman Jason Smith says patients are counting on a fair system.
+[ava] For balance: the report does not identify any American who lost an organ to a foreign patient, and it doesn't document a transplant performed under the Abu Dhabi deal. Montefiore told investigators it treats American and foreign candidates the same. The hospital did transplant 49 patients from overseas between 2020 and 2024, the third most in the country, according to an earlier New York Times analysis.
+> source: New York Post, Washington Examiner, House Ways and Means Committee majority staff report, Dec 29 and 30, 2026
+
+// Story 3: California storm, Uber driver case
+[ava] Story three. California's storms are getting worse before they get better. Flash flooding swamped parts of the Bay Area and the Central Coast overnight, with evacuations in at least two counties and some ski resorts closed. Forecasters have a rare level four of four flood risk for Southern California including Los Angeles on New Year's Day, with evacuation warnings near burn scars, and the Rose Parade could be affected.
+[ava] And in New Mexico, federal prosecutors say they'll seek the death penalty against 19-year-old Sheliky Sanchez, charged with carjacking and killing an Albuquerque Uber driver. Acting Attorney General Todd Blanche authorized the decision. Sanchez has not been convicted.
+> source: CNN, The Weather Channel, Albuquerque Journal, KOB, Dec 29 and 30, 2026
+
+## International | sting=world
+// Story 4: Prisoner swap begins
+[ava] Turning to international news, story four. The prisoner exchange between Russia and Ukraine is underway. About 350 prisoners from each side were handed over this morning on the Ukraine-Belarus border, with the rest due Thursday, completing the largest swap of the war, more than 3,400 people in December. President Trump says he spoke with Vladimir Putin and has the strong feeling Putin wants to end the war. Ukraine's President Zelenskiy says last night's Russian barrage left more than 420,000 households without power, and that attacks like it strip diplomacy of meaning. Russia's Kursk region governor says a Ukrainian strike on the town of Lgov killed 10 people. A New Year's truce runs from Thursday to January second.
+> source: CBS News and Associated Press, Reuters, Dec 29 and 30, 2026
+
+// Story 5: France cyberattacks
+[ava] Story five. France's Prime Minister Sébastien Lecornu says his country is facing a wave of cyberattacks of unprecedented scope and intensity, fueled by artificial intelligence. This week attackers knocked the website of the lower house of parliament offline, and it was still down this morning, and hit a tax office land registry service. Lecornu says France is working with the AI company Mistral to build homegrown cyber defenses.
+> source: Reuters via AOL, Dec 30, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets at the open
+[andrew] On the business desk, story six. Stocks opened quietly. At the bell the S&P 500 was up a twentieth of a percent near 7,397, the Nasdaq up about a sixth of a percent near 24,973, and the Dow essentially flat around 50,450.
+[andrew] Underneath, the AI trade is trying to bounce after two losing days. Chip stocks led premarket, with AMD, Broadcom, Intel and Micron solidly higher, and Anthropic shares up about two percent. Cybersecurity is the standout again: Palo Alto Networks, CrowdStrike, Fortinet and Zscaler were each up around three percent before the open, and Cisco about two, as investors bet on demand for defenses against AI-powered attacks. That's a theme you'll hear again in today's cyber segment.
+[andrew] The dollar is near a 22-month high. The big event is still the Fed minutes at 2 PM. Traders put about an 85 percent chance on another quarter-point hike in January, according to CME FedWatch, so the question is how fast after that. With two sessions left, the S&P is up about 8 percent for 2026, which would make four winning years in a row.
+> source: Reuters market snapshot, Investopedia, Unusual Whales premarket brief citing CME FedWatch, Dec 30, 2026
+
+## Technology | sting=tech
+// Story 7: Snap settlement, Google TPUs
+[andrew] Over to the tech desk, story seven. Snap, the parent of Snapchat, has settled claims from 38 state attorneys general and DC that its app was designed to hook young users. Its filing puts the payout at about 350 million dollars, rising to as much as 500 million over eight years if every eligible state joins, and Snapchat will automatically blur nude images for teen users. Snap follows Meta in reaching a deal with the states.
+[andrew] And in chips, Reuters reports Google expects the number of its TPU AI chips made by contract manufacturers to roughly match Nvidia's output next year, as Google sells TPUs beyond its own data centers. A source says Meta has agreed to lease most of the 2027 TPU capacity of Crux AI, a Google and Blackstone venture. Google declined to comment, and matching chip counts would not mean matching performance or revenue.
+> source: Reuters, Snap 8-K filing as reported by financial news sites, Reuters via AI Frontier Daily, Dec 29 and 30, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Anthropic device check
+[andrew] On the AI beat, story eight. Anthropic has apologized and shut off a hidden device check in its Claude desktop app. The test ran from December fifteenth to the twenty-seventh on fewer than 10 percent of consumer accounts, and collected machine IDs, hardware serial numbers, system details, antivirus and VPN status and location settings like time zone. Anthropic says it never read chats or files, built the check to fight a surge in bulk fake accounts being resold, and is deleting the data. An outside analysis suggested the code also tracked keyboard and mouse activity, which Anthropic's list does not mention. An Anthropic executive wrote that it wasn't okay, whatever the reasons. Business and API customers were not included.
+> source: The Decoder, CyberScoop, Engadget via AI Frontier Daily, Dec 29 and 30, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Australia breaches
+[andrew] In cybersecurity, story nine. Australia's attorney general says a wave of breaches at some of its best-known companies is part of a global, AI-fueled surge. Grocer Woolworths says it was hit twice in under a week, with the first attack touching data on 14 million customers, more than half the country. Australia Post says a hack exposed data on five million customers and 335,000 current and former staff, and the university Monash and cloud provider Megaport also reported breaches. Combined with France this morning, the pattern is the same: AI is speeding up how fast attackers find and exploit weak spots, so patching speed matters more than ever.
+> source: Reuters via Astro Awani, Dec 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Elon Musk posted that solid state transformers are the future, the power-electronics replacement for the big iron transformers on utility poles. Following up on that Google Gemini hack, kimmonismus asked why Google still won't say whether the model weights were stolen, saying it should be easy to figure out. Ben Rothke warned that YouTube is full of scam AI-generated product ads where the money-back guarantee means shipping the item back to China at your own expense. Variety reports women directed just 12 percent of the top 250 films of 2026, down from 18 percent in 2022. For car fans, Autoblog notes Porsche's all-electric 718 Boxster will get a GTS version, ahead of its February twenty-third unveiling. And from slater57649: if I can hear you chewing, we need to talk about our relationship.
+> source: @elonmusk, @kimmonismus, @benrothke, @Variety, @therealautoblog, @slater57649
+
+## Local News & Events | sting=local
+// Story 10: NH power
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Power restoration has slowed. Outage trackers this morning still show about 23,000 New Hampshire customers in the dark, most in Carroll County with about 10,000, plus Belknap and Grafton with over 4,000 each. Rockingham County is near 2,500 and Merrimack about 1,300. Unitil says it is down to about 1,900 customers out on the Seacoast.
+> source: MassOutage New Hampshire tracker, Seacoast Online live coverage on Unitil, Dec 29 and 30, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Brazil deforestation
+[ava] Finally, our uplifting story, story eleven. Brazil's space research institute says deforestation in the Amazon fell 42 percent in the latest 12-month period, to about 1,288 square miles, the lowest since 1988. The neighboring Cerrado savannah also hit its lowest recorded loss, down 24 percent. And replanting is growing: areas under restoration in the Amazon jumped 61 percent in a year. Scientists warn El Niño could bring drier, fire-prone conditions in 2027, but for now, the world's biggest rainforest is ending the year in better shape.
+> source: Good News Network citing Brazil's National Space Research Institute and the Restoration Observatory, Dec 30, 2026
+
+## Close | sting=close
+[ava] That's your Wednesday 10 AM update of Gumshoe News Radio. We'll watch the Fed minutes at 2, the rest of the prisoner swap and any word from Havana.
+[andrew] Have a good rest of your morning.
