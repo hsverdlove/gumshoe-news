@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Wednesday 1 PM Update, Dec 30
+# description: The Wednesday 1 PM update of Gumshoe News Radio for December 30, 2026: Londonderry weather for the next 24 hours; Cuba's president vows no surrender as Democrats prepare to challenge the strikes, and a judge's ruling on early access to Truth Social posts; Houthi attacks on Saudi energy sites and a Pentagon report on China's military; stocks slip for a third day as oil drops and cybersecurity shares surge ahead of the Fed minutes; Google confirms stolen Gemini code; Sony's PlayStation AI training policy; a Linux firewall bypass and an iPhone gap in Microsoft Defender; highlights from your X feed; New Hampshire outages and New Year's Eve events; and a runner's 365th charity half marathon. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Wednesday 1 PM update of Gumshoe News Radio for December thirtieth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Afternoon Ava. That early bounce in stocks didn't last. I'll explain why, and what Google now says about its stolen AI code.
+[ava] First, the weather in Londonderry for the next 24 hours.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 30, 2026
+
+## US News | sting=us
+// Story 1: Cuba
+[ava] Our top story, story one, the latest on Cuba. President Trump says Secretary of State Marco Rubio is having extremely good talks with Cuban officials on a daily and even hourly basis, and that he expects a free Cuba, hopefully quickly. Rubio still won't say who he's talking to, telling reporters diplomacy isn't a town hall meeting. Havana denies there are any negotiations. Cuba's President Miguel Díaz-Canel told state radio, surrender, never, and he cast doubt on the US case, saying many of the drones in images the US released were commercial models.
+[ava] The Associated Press notes the administration has offered a range of reasons for Monday's strike on a Havana shipyard, from drones, missiles and torpedoes to the Monroe Doctrine, without releasing evidence. The president said there was no direct evidence Cuba planned an attack but called it a logical presumption. Supporters, including many Cuban Americans in Miami, hope the pressure brings a change in leadership, though some worry about getting food and medicine to relatives now that Cuba has cut diplomatic ties. In Congress, Democrats are preparing to challenge the strikes, which were carried out without congressional approval, and want Rubio to testify. And a small sign of normality: two American Airlines jets flew over Cuba today on the way to Jamaica, the first US airline flights through Cuban airspace since the strikes.
+> source: The Guardian live coverage, Associated Press, The Early Bulletin, Dec 30, 2026
+
+// Story 2: Truth Social ruling
+[ava] Story two. A federal judge in Manhattan says President Trump is likely violating the Constitution by letting Wall Street firms pay 100,000 dollars a month to see his market-moving Truth Social posts before the public does. Judge J. Paul Oetken stopped short of blocking any posts and asked for more arguments before deciding what an order would cover. The case was brought by The Intercept and the Freedom of the Press Foundation. The White House says it will appeal and expects to win.
+> source: Associated Press, Dec 30, 2026
+
+// Story 3: California storm
+[ava] Story three. California's storm is on its second day of flash flooding in the San Francisco Bay Area, with damage to homes and businesses but no reports of serious injuries. The Sierra Nevada could see six to 12 feet of snow by the end of the week. Officials say the Rose Parade and Rose Bowl in Pasadena are still on for New Year's Day, but they're watching the forecast closely.
+> source: Associated Press, Dec 30, 2026
+
+## International | sting=world
+// Story 4: Houthis and Saudi Arabia
+[ava] Turning to international news, story four. Yemen's Houthi rebels say they attacked energy storage sites in Najran and Jazan, an Aramco pumping station near the Red Sea export hub of Yanbu, and Abha airport, in retaliation for Saudi-led coalition strikes on Houthi oil facilities. They also told Saudi Arabia to evacuate seven Red Sea ports, including Jeddah. Saudi officials did not confirm the Houthi claims, but the British maritime agency UKMTO says a tanker at a refinery in Jazan was hit by a projectile, and Saudi civil defense later lifted a danger alert there. The coalition says it is striking Houthi missile and drone workshops inside Yemen.
+> source: Al Jazeera, Reuters, The National, Dec 30, 2026
+
+// Story 5: Pentagon China report, Ukraine truce
+[ava] Story five. The Pentagon's annual report on China says the People's Liberation Army stepped up patrols around Taiwan, rehearsed parts of a blockade and held live-fire missile drills nearby, the closest since 1996, and has advanced its ability to take the island by force. And in Ukraine, a 48-hour New Year's truce is set to begin at midnight, after a heavy Russian barrage overnight cut power in Kyiv and other areas and left miners trapped underground. The second half of this week's prisoner exchange is due Thursday.
+> source: Associated Press, The Early Bulletin, Dec 30, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Midday markets
+[andrew] On the business desk, story six. The morning bounce faded and stocks are on track for a third straight losing day. As of about 12:40 the S&P 500 was down about two thirds of a percent near 7,346, the Dow down three quarters of a percent around 50,090, and the Nasdaq down about two thirds of a percent near 24,767. Small caps are hit harder, with the Russell 2000 off about one and a half percent. Roughly four out of five stocks in the S&P are lower, and consumer staples is the only sector in the green.
+[andrew] Three drivers. First, the AI chip trade rolled over again, with Nvidia down about 2 percent and Alphabet off more than 1. Second, oil fell nearly 3 percent, with US crude near 76 dollars and change, after the government reported a surprise build of five million barrels in crude inventories when analysts expected a small draw. Third, a soft read on the economy: the Chicago purchasing managers index fell to 53.9 from 57.4, below forecasts, with its production gauge slipping into contraction for the first time in months.
+[andrew] The exception is cybersecurity, a day after Google disclosed its Gemini code theft. CrowdStrike was up about 6 percent at midday and Okta about 8. The 10-year Treasury yield is around 5.06 percent and gold is down about 1 percent near 3,530 dollars an ounce. One more mover: Gucci owner Kering fell about 3 percent in Europe after its CEO apologized for telling staff that big spenders were milked like cows. The Fed minutes land at 2 PM, with investors looking for clues on the two rate hikes officials have penciled in for 2027.
+> source: MetaCap market data as of 12:40 PM ET, TipRanks citing the Associated Press and EIA, Associated Press on Kering, Dec 30, 2026
+
+## Technology | sting=tech
+// Story 7: Gemini code theft
+[andrew] Over to the tech desk, story seven. Google now confirms that a hacker stole copies of code from two of its Gemini 4 models, Hydrogen and Carbon, on Christmas Eve and Christmas Day. Google says the intruder exploited a vulnerability using an employee's credentials to get into a standalone cloud testing environment, and its security teams cut off that access. It says it sees no signs of model tampering, insider involvement or access to customer, user or training data, or to unreleased models. The Financial Times reports the FBI is investigating. What Google has not said is whether the model weights, the trained numbers that make a model work, were taken. That's the big unanswered question, and online speculation that they were is so far unconfirmed. Google called it a material cybersecurity incident in an SEC filing.
+> source: The Verge citing the Financial Times and Google's disclosure, Associated Press, Dec 30, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: PlayStation AI training, AI spending
+[andrew] On the AI beat, story eight. If you have a PlayStation account, Sony's updated privacy policy lets it use personal information to develop and train artificial intelligence and machine learning models. Owners were notified as of December twenty-sixth, The Verge reports, and Eurogamer says there's no dedicated opt-out. And a data point on the AI race: Israeli credit card company Isracard says spending on AI tools by its customers tripled from a year ago in the fourth quarter, and Anthropic's Claude overtook ChatGPT in total spending, with the average Claude charge about twice as large.
+> source: The Verge, Eurogamer, CNET, The Jerusalem Post, Dec 29 and 30, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Linux and iPhone gaps
+[andrew] In cybersecurity, story nine, two items for anyone who runs systems. Researchers at Ikotas Labs disclosed a Linux kernel bug nicknamed BunkerBuster that lets specially crafted IPv6 fragments slip past a host firewall and reach services like SSH that are supposed to be blocked. It dates back to kernel version 3.13 from 2014, Red Hat rates it 7.6 out of 10, and it needs its own patch, separate from an IPv6 fix earlier this month. Second, Microsoft warns that on iPhones running iOS 27, Apple's Connectivity Assist feature, which shifts traffic to cellular when Wi-Fi is weak, can let users open phishing sites that Defender for Endpoint should block, while Defender still logs them as blocked. Microsoft suggests turning that feature off until Apple ships a fix. Also, Red Hat's Ansible Galaxy code registry remains offline after a breach, and anyone who pulled collections between December seventh and twenty-sixth should rotate their tokens.
+> source: CyberMaterial Cyber Briefing citing Ikotas Labs, Red Hat and Microsoft advisory MC1603750, Dec 30, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Anton Chuvakin noted that security chiefs are putting autonomous AI into their purchase requirements but still blocking it in production, which he calls smart. Ben Rothke weighed in on the Gucci flap: customers paying big premiums, he said, is essentially the business model. Cremieux flagged a new tool that lets economists rerun research code that used to require a paid Stata license, a boost for checking whether studies replicate. Brian Roemmele suggested a year-end project: pick one unlabeled family photo, sit with the person who still knows the faces, and record the story. George Bhogal posted that smart people tend to be pessimists, but the smartest are optimists, because they can see the solutions too. And from gothburz: I made a million dollars with AI this year. The AI business lost 14,000. The course about the AI business made a million and 14,000.
+> source: @anton_chuvakin, @benrothke, @cremieuxrecueil, @BrianRoemmele, @G_S_Bhogal, @gothburz
+
+## Local News & Events | sting=local
+// Story 10: NH outages and NYE events
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Outages are concentrated around Lake Winnipesaukee and the Ossipee area now. The New Hampshire Electric Co-op still had just under 10,000 customers out this morning, while Eversource was down to a few dozen in that region. Moultonborough and Tuftonboro were still more than 80 percent dark, and Sandwich close behind.
+[ava] For New Year's Eve, Recycled Percussion plays the Palace Theatre in Manchester tonight and tomorrow. For families, the Nashua Public Library holds a Noon Year's Eve on Thursday, and Tuscan Village in Salem has New Year's Eve fireworks.
+> source: MWV News outage update, Londonderry Patch events roundup, Dec 27 and 30, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: 365 half marathons
+[ava] Finally, our uplifting story, story eleven. Mark Allison, a fundraiser from northeast England, has run a half marathon every single day since January first, and tomorrow, New Year's Eve, he plans to run number 365. He's raised about 10,300 dollars this year for St Benedict's Hospice in Sunderland, in memory of his parents, Margery and Terry. The hospice cared for his mother, and he has been raising money for it for 31 years.
+> source: Good News Network, Mark Allison's JustGiving page, Dec 30, 2026
+
+## Close | sting=close
+[ava] That's your Wednesday 1 PM update of Gumshoe News Radio. Coming up, the Fed minutes at 2, the Ukraine truce at midnight and any word from Havana.
+[andrew] Enjoy your afternoon.
