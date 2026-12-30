@@ -1,0 +1,79 @@
+// Gumshoe script format: see README.md
+# title: Wednesday Morning, Dec 30
+# description: The Wednesday morning edition of Gumshoe News Radio for December 30, 2026: Londonderry weather with the 7-day outlook; the White House offers several reasons for the Cuba strikes as Trump says Secretary Rubio is talking with Havana, plus a huge storm hitting California and a judge's ruling on early access to presidential posts; Russia pounds Kyiv and Odesa hours before the war's largest prisoner swap and a holiday truce; stock futures mixed ahead of the Fed minutes; SK Hynix orders 6.9 billion dollars of ASML chip tools and Sony's PlayStation AI policy; the OpenAI Foundation hits its billion-dollar grant goal early; a hacker copies Google's Gemini 4 code; highlights from your X feed; New Hampshire outages, the Londonderry school budget and New Year's Eve events; and good Samaritans with a ladder on a Minnesota lake. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the Wednesday morning edition of Gumshoe News Radio for December thirtieth. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good morning Ava. Futures are mixed with tech steadying after two down days, and all eyes are on the Fed minutes this afternoon. I'll have that and a big chip deal.
+[ava] First, the weather in Londonderry, with the week ahead.
+@weather
+> source: National Weather Service forecast for Londonderry, NH (api.weather.gov), retrieved Dec 30, 2026
+
+## US News | sting=us
+// Story 1: Cuba justifications and talks
+[ava] Our top story, story one. Two days after the US strikes on a military site and shipyard in Havana, President Trump says Secretary of State Marco Rubio is in daily, even hourly contact with Cuban officials to deliver what he called the US terms. Speaking at a Mar-a-Lago dinner with Latin American leaders Tuesday night, he said Rubio has held extremely good talks, but gave no details, and warned that US patience is not unlimited.
+[ava] The administration has offered a range of reasons for the strikes. The president says Cuba was building drones, missiles and even torpedoes that could be used against the US, and suggested some of that technology could have come from Iran. The Associated Press notes he has offered no evidence for those claims, and he acknowledged there was no direct evidence that Cuba intended to attack, calling it a logical presumption. Supporters argue Cuba has long been a foothold for US adversaries in the hemisphere. Critics in Congress want public hearings and the intelligence released, and polls suggest a public already weary of the Iran war. The AP also reports Cuba has severed diplomatic ties with the US.
+[ava] In Miami, at the National Shrine of Our Lady of Charity, many Cuban Americans told the AP they back the strikes and hope for change, but worry it will now be harder to get food and medicine to relatives on the island.
+> source: The Guardian live coverage, Associated Press, Dec 30, 2026
+
+// Story 2: California storm
+[ava] Story two. A massive winter storm hit California late Tuesday, with flooding already north of San Francisco and gusts that could reach hurricane strength in places. Forecasters say parts of the Sierra Nevada could see six to twelve feet of snow by the end of the week, which could cut off some mountain communities. Back here, the East Coast is still digging out from the nor'easter that brought outages and flooding from North Carolina to Maine.
+> source: Associated Press, Dec 30, 2026
+
+// Story 3: Truth Social ruling
+[ava] Story three. A federal judge in Manhattan says President Trump is likely violating the Constitution by letting Wall Street firms pay 100,000 dollars a month to see his market-moving Truth Social posts before the public does. Judge J Paul Oetken stopped short of blocking any posts for now and asked for more arguments on what an order should cover. The suit was brought by The Intercept and the Freedom of the Press Foundation. The White House says it will appeal and expects to win.
+> source: Associated Press, Dec 30, 2026
+
+## International | sting=world
+// Story 4: Ukraine strikes before swap and truce
+[ava] Turning to international news, story four. Russia launched around 55 missiles and nearly 350 drones at Ukraine overnight, according to President Zelenskiy. Ukraine's air force says it shot down or jammed most of them, but the barrage knocked out water and power in parts of Kyiv and much of Odesa, with outages in Dnipropetrovsk and Zaporizhzhia too. One person was killed in the Kyiv region. Russia's Defense Ministry called it a massive strike on military and energy targets.
+[ava] It came just hours before a holiday ceasefire and a planned prisoner exchange today, 700 prisoners from each side. That would be the largest swap of the nearly five-year war.
+> source: Reuters, Associated Press, Ukrainska Pravda, Dec 30, 2026
+
+// Story 5: World reaction on Cuba, Syria-Israel
+[ava] Story five, a quick look around the world. North Korea's Kim Jong Un condemned the US strikes on Cuba as the gravest violation of sovereignty, while adding that he still has an excellent personal relationship with President Trump. Protests in support of Cuba took place this week from Buenos Aires and Rio to London and Warsaw. And in the Middle East, the US envoy to Syria, Tom Barrack, says no date is set yet for new US-mediated talks between Syria and Israel, though he says both sides, including Israel's new government under Prime Minister Gadi Eisenkot, are open to dialogue.
+> source: The Guardian citing AFP and KCNA, Associated Press, Dec 30, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets
+[andrew] On the business desk, story six. Stock futures are mixed this morning. Reuters has Dow futures down less than a tenth of a percent, S&P 500 futures flat, and Nasdaq futures up about three-tenths as tech steadies after two straight losing sessions. Doubts about the AI trade are still hanging over the market.
+[andrew] Tuesday's close: the S&P 500 fell 0.34 percent to 7,393, about five and a half percent below its October record but still up 8 percent for the year. The Nasdaq lost 0.61 percent and the Dow was nearly flat. Alphabet, Nvidia and Micron did the most damage, with Micron down four and a half percent. Energy was the best sector, and cybersecurity names Palo Alto Networks and CrowdStrike gained along with Cisco.
+[andrew] Rates are the backdrop. The 10-year Treasury yield closed at 5.07 percent and is a touch higher this morning, and the 2-year is near 4.85. Brent crude dipped below 90 dollars Tuesday and is lower again this morning, in the high 80s.
+[andrew] The big event is at 2 PM, when the Fed releases the minutes from its December meeting. The Fed raised rates a quarter point to a range of 4 to 4.25 percent in a unanimous vote, but officials were split almost evenly on whether two or three more hikes are coming by the end of next year. Markets already price in a hike on January twenty-seventh, so traders will be reading for how fast after that. And one more reminder: a losing stock sale has to trade by Thursday to count on your 2026 taxes.
+> source: Reuters, Portfolio Terminal Dec 29 close data, Treasury yield and Brent price data, FOMC minutes previews, Dec 30, 2026
+
+## Technology | sting=tech
+// Story 7: SK Hynix and ASML; PlayStation AI policy
+[andrew] Over to the tech desk, story seven. South Korean memory maker SK Hynix says it will buy about 6.9 billion dollars of deep ultraviolet chipmaking scanners from the Dutch company ASML over the next two years. That's on top of a deal in March for ASML's most advanced extreme ultraviolet machines, a sign the memory boom tied to AI data centers isn't slowing.
+[andrew] And if you own a PlayStation, Sony's updated privacy policy lets it use players' personal information to develop and train AI models. The Verge reports the policy actually took effect in September, but the notice only went out around Christmas, and opting out of AI training isn't one of the privacy choices offered.
+> source: Reuters, The Verge, CNET, Dec 29 and 30, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: OpenAI Foundation grants
+[andrew] On the AI beat, story eight. The OpenAI Foundation, the nonprofit that controls OpenAI, says it has signed more than one billion dollars in grant agreements with over 200 organizations, about three months ahead of the deadline it set in March. Roughly a third has already been paid out, including more than 100 million dollars for AI research on Alzheimer's disease. The Financial Times calls it the richest charity in the US, and its pace of giving is being watched as a test of whether AI wealth turns into real public benefit.
+> source: OpenAI, Financial Times, Dec 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Gemini 4 code theft
+[andrew] In cybersecurity, story nine. Google says a hacker copied code from two of its Gemini 4 models, Gemini 4 Hydrogen and Gemini 4 Carbon, on Christmas Eve and Christmas Day. In a blog post, two of Google's top security executives said the attacker used a vulnerability involving an employee credential to get into a standalone cloud testing environment. Google says it cut off the access, found no sign of access to customer data or to unreleased models, and is working with law enforcement. Both models are already public. One open question, raised in coverage of Alphabet's filing, is whether the models' weights were taken along with the code. Google hasn't said. The takeaway for any organization: test environments and employee accounts need the same protection as production.
+> source: Associated Press, ITV News, IBTimes UK, Dec 29 and 30, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Tara Bull shared video of a world champion freediver plunging 452 feet into pitch-black water, with cameras catching every second. Developer jjpcodes built a pair of rabbits entirely in code, from a realistic skeleton up through muscle, fur and whiskers, with physics simulated right down to the ears, crediting AI coding models for the help. The same account has a travel tip if you're ever in China: sign up for the 12306 rail ticket app before you land, because registration for foreigners is slow and you can't buy a ticket for a train leaving in under ten minutes. Teortaxes says the intellectual call they're proudest of was trying DeepSeek's coding model back in November 2023 and deciding right then that the team behind it was the real deal. And the line of the morning, from slater57649: a neighbor has had a Beware of Dog sign up for six years. No one has ever seen a dog. Just a guy who really doesn't want to talk.
+> source: @TaraBull, @jjpcodes, @teortaxesTex, @slater57649
+
+## Local News & Events | sting=local
+// Story 10: NH outages, school budget, NYE
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Crews have made big progress since the nor'easter. Outage trackers this morning show a little over 20,000 New Hampshire customers still without power, most of them up north in Carroll, Belknap and Grafton counties, with about 2,600 in Rockingham County and only a handful in Hillsborough.
+[ava] In Londonderry, the proposed school budget would cut about 750,000 dollars in staffing costs, but Superintendent Dan Black told the Union Leader no one would lose their job and no student offerings would go away. The plan drops open positions and shares staff between schools. There's a public hearing January fourteenth at 7 PM in the high school cafeteria. Also, Rochester has hired Shaun Mulholland, the town manager Londonderry's Town Council fired in September, as its interim city manager starting January fourth. His lawsuit against Londonderry over the firing is still pending.
+[ava] For New Year's Eve tomorrow: First Night Portsmouth marks 40 years, with an ice sculpture going up in Market Square in the afternoon and fireworks over South Mill Pond at 7:30. In Manchester there's a gala at the DoubleTree and comedian Drew Dunn at Queen City Center, and Recycled Percussion plays the Palace Theatre.
+> source: Patch Londonderry citing the Union Leader and Foster's, MassOutage outage tracker, PortsmouthNH.com, Visit Manchester NH, Dec 29 and 30, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Ladder rescue on Pelican Lake
+[ava] Finally, our uplifting story, story eleven. Andrew and Gabby Ryski of St Michael Minnesota were out driving with their toddler near Buffalo when they came upon a car that had broken through the ice on Pelican Lake, with two people stranded on top of it. They happened to have a 20-foot work ladder with them. With help from other bystanders, they laid it across the ice as a makeshift bridge, and both people made it to shore. The Wright County Sheriff's Office says no one was hurt, and video of the rescue has drawn millions of views. Sometimes the right tool and the right people are in exactly the right place.
+> source: FOX 9 Minneapolis-St Paul, Wright County Sheriff's Office via local reports, Dec 24 to 29, 2026
+
+## Close | sting=close
+[ava] That's your Wednesday morning edition of Gumshoe News Radio. We'll watch the Fed minutes this afternoon, today's prisoner exchange in Ukraine and any word from those talks with Havana.
+[andrew] Have a good morning, everyone.
