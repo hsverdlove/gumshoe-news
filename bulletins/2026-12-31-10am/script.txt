@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Thursday 10 AM Update, Dec 31
+# description: The Thursday 10 AM update of Gumshoe News Radio for New Year's Eve, December 31, 2026: Morristown, NJ weather for the next 24 hours; Iran says its forces are locked and loaded as President Trump weighs new strikes, a new aviation safety law after last year's midair collision, and Southern California braces for the worst of its storm; Russia and Ukraine complete the war's largest prisoner exchange amid truce accusations, and a deadly avalanche in Kashmir; stocks open lower and oil jumps on the last trading day of 2026; a 15-year ban on Chinese connected cars becomes law; questions about what Claude Desktop shares with a fraud-detection firm; US agencies name the encryption to replace first for the quantum era; highlights from your X feed; New Hampshire power and toll changes; and a promising pill for pancreatic cancer. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning, and happy New Year's Eve. This is the Thursday 10 AM update of Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning Ava. The last trading session of 2026 is underway, and it's starting in the red.
+[ava] First, the weather where you are, in Morristown, New Jersey, for the next 24 hours.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Dec 31, 2026
+
+## US News | sting=us
+// Story 1: Iran
+[ava] Our top story, story one. Iran is answering reports that President Trump is weighing a new round of major strikes. Foreign Minister Abbas Araghchi told reporters this morning that Iran's armed forces are locked and loaded to confront any new aggression, and he said reports of new strikes are meant to undermine diplomacy. Axios quotes a US official saying the president is weighing strikes to push Iran back to the negotiating table but hasn't decided. The New York Times reports his advisers are divided on whether even a few days of renewed combat would get Iran to talk or stop attacking shipping near the Strait of Hormuz.
+[ava] Israel's defense minister says his country is preparing for every possibility, and Qatar and Oman, which have mediated before, say they're holding new talks to try to calm things down. Supporters of the president argue that only pressure moves Tehran. Critics warn new strikes could widen a war that has already caused a global energy crisis.
+> source: Reuters, BBC News, Axios, The New York Times, Dec 31, 2026
+
+// Story 2: ROTOR Act
+[ava] Story two. President Trump has signed the ROTOR Act, the aviation safety law written after the January 2025 midair collision near Reagan National Airport that killed 67 people. It requires most aircraft to carry ADS-B In collision-avoidance technology by the end of 2031 and ends the exemption that let routine military flights skip broadcasting their position. The bill passed the Senate unanimously and the House 413 to 9.
+> source: Reuters, aviation trade coverage, Dec 17 to 31, 2026
+
+// Story 3: California storm
+[ava] Story three. Southern California is bracing for the worst of a powerful atmospheric river. Forecasters have issued the highest level of flash-flood risk for parts of Los Angeles and San Diego, with warnings of landslides near wildfire burn scars. The heaviest rain is expected tomorrow, which is why the Rose Parade will not roll on New Year's Day for the first time in its history.
+> source: The Associated Press, ABC7 Los Angeles, Dec 30 and 31, 2026
+
+## International | sting=world
+// Story 4: Ukraine swap and truce
+[ava] Turning to international news, story four. Russia and Ukraine completed the last stage of the largest prisoner exchange of the war today, 350 for 350, in a swap mediated by the United States and the United Arab Emirates. Ukrainians shared emotional homecoming scenes on the last day of the year. But the New Year's truce is under strain. Ukraine's General Staff says Russian forces violated it hundreds of times by this afternoon, and Ukraine says a Russian drone killed a driver in Kharkiv. Moscow says it is strictly observing the truce and accuses Kyiv of violations too. The pause is scheduled to end late tomorrow afternoon Eastern time.
+> source: Reuters, The Associated Press, RBC-Ukraine, Dec 31, 2026
+
+// Story 5: Kashmir avalanche
+[ava] Story five. In Indian-administered Kashmir, an avalanche buried homes in a village in the Gurez valley near the Line of Control. Police say 31 bodies have been recovered and about 25 people are still missing, and heavy snow is hampering the rescue. Early counts varied, so those numbers may change.
+> source: The Hindu, Press Trust of India, Agence France-Presse, Dec 31, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets at the open
+[andrew] On the business desk, story six. Stocks opened lower on the final trading day of 2026. As of about 9:45 Eastern, the Dow was down about 325 points or 0.65 percent near 49,640. The S&P 500 was down about 0.6 percent near 7,286, and the Nasdaq was off about 0.8 percent. Small caps held up better, with the Russell 2000 down only about a quarter of a percent. Basic materials led, and consumer staples lagged.
+[andrew] The driver is still oil. US crude is up about 5 and a half percent to around 80 dollars a barrel on the Iran reports. Higher oil means inflation worries, and together with hawkish Fed minutes that pushed the 10-year Treasury yield up to about 5.14 percent. Bitcoin is the odd one out, up about 4 and a half percent to around 50,800 dollars. Weekly jobless claims came in low.
+[andrew] For the year, the S&P 500 started today up more than 7 percent, so it remains on track for a fourth straight annual gain unless something dramatic happens this afternoon. Stocks trade a full day, bonds close at 2 PM, and markets are closed tomorrow.
+> source: MetaCap and isthedow.com market data as of 9:47 AM ET, Dow Jones Newswires Treasury report 9:04 AM ET, Reuters, Dec 31, 2026
+
+## Technology | sting=tech
+// Story 7: Chinese connected car ban
+[andrew] On the tech desk, story seven. President Trump has signed a law banning Chinese vehicles from the US through at least 2042. It bars the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea, along with certain connected-car software and hardware. Supporters say connected cars can collect data on drivers and roads and that Chinese automakers are heavily subsidized. Critics say keeping out cheaper electric vehicles means higher prices for American buyers. The House passed it 405 to 7.
+> source: The Associated Press, Reuters, CNN, Dec 17 to 31, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: Claude Desktop and Sift
+[andrew] On the AI beat, story eight. A researcher named David Bellamy says the Claude Desktop app on his Mac sent the titles of private chats, including one about a health question, to Sift, a fraud-detection company, along with his account ID and device details. Tom's Hardware and others reported it, and one outlet reproduced the result in its own test. Important caveats: the files show chat titles, not the conversations themselves, and Sift appears to be a vendor working for Anthropic rather than an ad tracker. Anthropic had not publicly responded as of this morning.
+[andrew] Also in AI, Meta's chief AI officer Alexandr Wang has apologized for remarks at a private event last summer in which he called humans stupid and used a slur. He called his language totally dumb and wrong, while criticizing how the New York Times framed the reporting.
+> source: Tom's Hardware, CellCog analysis, The Guardian, CNN, Dec 30 and 31, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Post-quantum guidance and KEV
+[andrew] In cybersecurity, story nine. Five US agencies, including the NSA, CISA and NIST, issued a follow-up statement yesterday naming the encryption to replace first as the country moves to post-quantum cryptography. The list includes DSA, older Diffie-Hellman groups, pairing-based cryptography, and common elliptic curves like P-256 and Ed25519. The agencies say advances by US frontier AI labs have put some traditional public key encryption at risk sooner than expected.
+[andrew] And CISA added eight actively exploited flaws to its must-patch list, in Trellix HX Console, PaperCut print management and VMware vCenter. If you run any of those, patch before the long weekend.
+> source: ODNI, ONCD, NSA, CISA and NIST joint statement Dec 30, 2026, Daily CISO, CISA Known Exploited Vulnerabilities catalog, Dec 31, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Autoblog says Ford is ending the year by recalling nearly 70,000 more vehicles, and that BMW has lost a six-year legal battle over its notorious V8 engine. Fifty Years Ago Live notes that on this date in 1976 rocket engineer Wernher von Braun fully retired after a 42-year career. Engineers Feed explains that most elevator motors never lift the full load, because a counterweight equal to the empty car plus 40 to 50 percent of its rated load does most of the work. And the appliance account theapplianceg has a tip: give your dishwasher's spray arm a spin before you close the door, because a spoon or tall pan can stop it, and the arm is pushed around by water like a lawn sprinkler.
+> source: @therealautoblog, @50YearsAgoLive, @engineers_feed, @theapplianceg
+
+## Local News & Events | sting=local
+// Story 10: NH power and tolls
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Recovery from the nor'easter continues. One outage tracker this morning showed roughly 11,000 New Hampshire customers still without power, mostly up north, though counts vary between trackers and utilities.
+[ava] And a reminder for tomorrow: New Hampshire turnpike tolls double for drivers who pay cash or don't have a funded New Hampshire E-ZPass account. That means 2 dollars at the main plazas on I-93 and the Everett Turnpike. Free New Hampshire sticker transponders are available from the state.
+> source: Power outage tracker data Dec 31, 2026, New Hampshire Public Radio, New Hampshire DOT, Dec 24 to 31, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Pancreatic cancer pill
+[ava] Finally, our uplifting story, story eleven. One of the most hopeful medical stories of 2026 is a pill called daraxonrasib for pancreatic cancer, one of the hardest cancers to treat. In a late-stage trial, patients whose cancer had already spread and been treated lived a median of about 13.2 months on the pill, compared with 6.7 months on standard chemotherapy, nearly double, and without many of chemo's harsh side effects. In an early first-line study combining it with chemotherapy, tumors shrank or disappeared in about 61 percent of patients.
+> source: Scientific American, MedPath trial coverage, year-end good news roundups, Dec 22 to 31, 2026
+
+## Close | sting=close
+[ava] That's your Thursday 10 AM update of Gumshoe News Radio. We'll keep watching for any decision on Iran and the close of the 2026 market. Have a joyful New Year's Eve.
+[andrew] Happy New Year.
