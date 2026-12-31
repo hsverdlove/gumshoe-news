@@ -1,0 +1,76 @@
+// Gumshoe script format: see README.md
+# title: Thursday Morning, Dec 31
+# description: The Thursday morning edition of Gumshoe News Radio for New Year's Eve, December 31, 2026: the weather and seven-day forecast for Morristown, NJ; President Trump weighs new strikes on Iran as Tehran warns of a wider war, the Cuba war powers letter and a CIA drone assessment, and the Rose Parade postponed for the first time; the New Year's truce in Ukraine and a deadly bus crash in Turkey; stock futures slip and oil jumps on the last trading day of 2026; a judge lets California's youth social media law take effect; AI models that taught themselves to drive; breaches at Zoho and Oscar Health; highlights from your X feed; New Year's Eve in and around Londonderry; and good news about how much longer we're living. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning, and happy New Year's Eve. This is the Thursday morning edition of Gumshoe News Radio for December thirty-first, the last day of 2026. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Morning Ava. Oil is jumping on talk of new strikes on Iran, and stocks look set to end the year on a soft note.
+[ava] First, the weather where you are, in Morristown, New Jersey, including the week ahead.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Dec 31, 2026
+
+## US News | sting=us
+// Story 1: Iran
+[ava] Our top story, story one. President Trump is seriously considering a new round of major strikes on Iran. CNN and the New York Times report he held a high-level meeting Wednesday with his national security team, including Defense Secretary Pete Hegseth and Joint Chiefs Chairman Dan Caine. Officials told CNN one possible target is Pickaxe Mountain, a suspected underground nuclear site that is believed to be still under construction. No decision has been announced, and a report from Israeli diplomatic sources that a decision could come by January third is unconfirmed.
+[ava] Iran is pushing back hard. A senior Iranian security source told CNN that Tehran would unleash what he called a painful wider war across the Middle East if the US attacks again. Supporters of the president say pressure is the only language Tehran understands. Critics, including outgoing Republican Senator Thom Tillis, have called recent strikes reckless wars of choice, and Democrats who take control of Congress next week plan a war powers vote covering both Iran and Cuba.
+> source: CNN, The New York Times via Reuters, USA Today, The Jerusalem Post, Dec 30 and 31, 2026
+
+// Story 2: Cuba
+[ava] Story two, on Cuba. The president has formally notified Congress of Monday's strikes on a naval shipyard and military sites in Havana. In a two-page war powers letter to Senate President pro tempore Chuck Grassley, he called the strikes consistent with his responsibility to protect Americans and US interests. The administration says Cuba was building drones and missiles that threatened the United States. But CNN reports a recent CIA assessment found Cuba's homemade drones could not reach the continental US. Cuba's deputy foreign minister says there are no negotiations with Washington right now, even though the president says Secretary of State Marco Rubio has been talking with Cuban officials daily.
+> source: The Associated Press, NBC News, CNN, ABC News, Dec 29 to 31, 2026
+
+// Story 3: California storm and Rose Parade
+[ava] Story three. For the first time in its 137-year history, the Rose Parade will not happen on New Year's Day because of weather. Organizers in Pasadena say they hope to hold it Saturday, January second, but haven't confirmed that yet. A massive storm is slamming Southern California after bringing flash flooding to the San Francisco Bay Area and the central coast and blizzard conditions to the mountains, and Los Angeles County has opened extra emergency shelters.
+> source: The Associated Press, Pasadena Tournament of Roses, BBC News, Dec 30 and 31, 2026
+
+## International | sting=world
+// Story 4: Ukraine truce
+[ava] Turning to international news, story four. The New Year's truce between Russia and Ukraine took effect at 4 PM Eastern yesterday, and the BBC reports it appears to be holding, with a quiet night in Kyiv and no air raid sirens. It's the second of three 48-hour holiday ceasefires, and it runs until the evening of New Year's Day. Another 350 prisoners from each side are due to be exchanged today, and Kyiv says a further swap of 500 is agreed for early January. President Trump says he spoke with Vladimir Putin and came away feeling Putin would like to end the war, and US envoys are working toward new talks in Abu Dhabi as soon as January. Some Ukrainians are skeptical, noting the truces have been bookended by heavy Russian strikes.
+> source: BBC News, Reuters, Dec 30 and 31, 2026
+
+// Story 5: Turkey bus crash
+[ava] Story five. In eastern Turkey, a tour bus carrying people to Georgia for New Year's skidded off an icy highway near the city of Erzurum early this morning and plunged down a slope. Turkish state media say 23 people were killed and at least 25 injured.
+> source: The Associated Press, BBC News, The Guardian, Dec 31, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets
+[andrew] On the business desk, story six, the last trading day of 2026. Stock futures are lower this morning. Dow futures are down about half a percent, and S&P 500 and Nasdaq futures are each down about 0.4 percent. The main driver is oil. Brent crude jumped about 6 percent to near 89 dollars a barrel and US crude rose about 6 percent to around 81, on those reports of possible new strikes on Iran. That puts both benchmarks on track for their biggest annual gain since 2021.
+[andrew] Yesterday was the third straight losing day. The Dow fell about 1 percent, nearly 500 points, to just under 49,963. The S&P 500 and the Nasdaq each fell about 0.8 percent, with every sector lower. The Fed minutes showed nearly all officials expect more rate hikes, and some said increases bigger than a quarter point could be needed. Chip stocks led the decline, with Nvidia down 2.5 percent.
+[andrew] Bright spots: cybersecurity again, with Palo Alto Networks and Fortinet closing at record highs, and Anthropic shares up 2 percent. The 10-year Treasury yield is near 5.08 percent, the dollar is at its highest since early 2025, gold is near a 16-month low around 3,535 dollars an ounce, and Bitcoin is near 49,000.
+[andrew] The big picture for the year: the S&P 500 goes into today up more than 7 percent for 2026, which would be its fourth straight annual gain. But it's down slightly for December, and a loss today would make four straight monthly declines. Stocks trade a full day today, the bond market closes early at 2 PM, and everything is closed tomorrow for New Year's Day. One more thing to watch: a new chip export law that passed Congress without a single no vote, and that bans sales of Nvidia's Blackwell-class chips to China, takes effect around January first without the president's signature.
+> source: The Wall Street Journal, Reuters, Investopedia market coverage Dec 30, 2026, Yahoo Finance closing data, Arnold and Porter, Dec 30 and 31, 2026
+
+## Technology | sting=tech
+// Story 7: California youth social media law
+[andrew] On the tech desk, story seven. A federal judge has refused to block California's new youth social media law, so it takes effect tomorrow. The law bars platforms from offering kids what it calls psychologically exploitative features, like personalized recommendations and autoplay videos. Judge Edward Davila wrote that Google, Meta and TikTok were unlikely to win their free-speech arguments. Google says it will appeal, arguing parents know what's best and broad laws undermine the controls it already offers. Governor Newsom says children's safety has to come first.
+> source: Reuters, The Guardian, Dec 30 and 31, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: AI models driving cars
+[andrew] On the AI beat, story eight. Researchers report that general-purpose AI models are teaching themselves to drive real cars. In closed-course tests in a parking lot marked with orange cones, OpenAI's GPT-6 Astra drove a Toyota Corolla and Google's Gemini 4 Carbon drove a Tesla Model 3, and both earned perfect scores. The catch: they drove far more slowly than a person would, and a few months ago most models couldn't finish the course at all. Nobody is putting these on the highway, but it shows how fast chatbot-style models are learning to control things in the physical world.
+> source: Axios, New York Post, ToolSift LLM Daily Briefing, Dec 30 and 31, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Zoho and Oscar Health
+[andrew] In cybersecurity, story nine. Business software maker Zoho says attackers tricked two of its US customer-facing employees into handing over their login credentials, and used one account to copy customer records, which may include contact details, invoices, payments and contracts. Zoho says passwords, card numbers and the data stored in its apps were not exposed, and it hasn't said how many customers are affected. The real risk is convincing fake invoices, so verify any payment request from Zoho before you pay.
+[andrew] And health insurer Oscar Health has disclosed three separate breaches affecting more than 8.1 million people, according to its filing with the Texas attorney general. Exposed data includes contact information, insurance details and for some members Social Security numbers and clinical records.
+> source: Zoho security notice via ReconX, SecurityWeek, Texas Attorney General filing, Dec 28 to 31, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Autoblog reports Nissan is recalling nearly 200,000 cars over backup camera problems, and it also has a story on a Tesla engineer's simple trick to boost winter range, timely for this cold snap. Engineers Feed points out that if you double your speed from 20 to 40 miles an hour, your typical braking distance quadruples, from about 6 meters to 24, and that's before reaction time. Variety reports Susan Boyle says she wants to sing a James Bond theme. And from slater: when I'm in a Walmart parking lot and see someone holding their remote in the air because they can't find their car, I honk my horn.
+> source: @therealautoblog, @engineers_feed, @Variety, @slater57649
+
+## Local News & Events | sting=local
+// Story 10: Londonderry New Year's Eve
+[ava] Checking local news for Londonderry and New Hampshire, story ten. Power is mostly back after this week's nor'easter. Statewide outages this morning were down about 60 percent from Wednesday's peak of more than 27,000 customers, though some New Hampshire Electric Co-op members are still waiting.
+[ava] For tonight, Londonderry Town Hall closes at noon. The Stumble Inn on Rockingham Road has the band Down By Ten from nine to midnight. In Derry, LaBelle Winery hosts Around the World Before Midnight with global food stations and a DJ, and nearby there's a four-course wine dinner at Tuscan Market in Salem and a New Year's Eve party at the Vanderbilt Room in Hudson.
+> source: Power outage tracker data as of 6:30 AM ET, New Hampshire Public Radio, Town of Londonderry calendar, event listings, Dec 27 to 31, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Longer lives
+[ava] Finally, our uplifting story to end the year, story eleven. El País put together 40 reasons the world is getting better, not worse. The first two are big ones. People around the world now live about 10 percent longer than in 2000, with global life expectancy up from 66 to 73 years, and in Malawi people have gained 21 years. And the death rate for children under five is half what it was at the start of the millennium.
+> source: El País, citing United Nations data, Dec 30, 2026
+
+## Close | sting=close
+[ava] That's your Thursday morning edition of Gumshoe News Radio. Coming up, the final trading session of 2026, any decision on Iran, and the last prisoner exchange of the year. Have a wonderful New Year's Eve.
+[andrew] Happy New Year, everyone.
