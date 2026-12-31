@@ -6,6 +6,41 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Thursday 1 PM Update, Dec 31</title><description>The Thursday 1 PM update of Gumshoe News Radio for New Year's Eve, December 31, 2026: Morristown, NJ weather for the next 24 hours; new details on the Iran options President Trump is weighing and Tehran's warning of a wider war, and California's storm spreads south; the UN peacekeeping mission in Lebanon ends, Ukraine's truce largely holds, and the world starts ringing in 2027; stocks slide deeper on the last trading day of 2026 as oil and yields climb; Tesla shows its Optimus Gen 3 robot; a New York Times report on SpaceX, Claude and Grok; stolen Gemini model code and a Zoho data breach; highlights from your X feed; New Hampshire New Year's Eve fireworks; and Kosovo declared clear of landmines. Anchor Ava, with Andrew at the business and tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+0:45 US News
+2:14 International
+3:34 Business &amp; Markets
+5:05 Technology
+5:46 Artificial Intelligence
+6:41 Cybersecurity
+7:21 From Your X Feed
+8:12 Local News &amp; Events
+8:49 Uplifting Story
+9:16 Close
+
+Sources:
+- NWS forecast for Morristown, NJ
+- National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Dec 31, 2026
+- CNN, Reuters, BBC News, Dec 31, 2026
+- The Associated Press, Dec 31, 2026
+- United Nations, UNIFIL, The Associated Press, The Times of Israel, Dec 31, 2026
+- CNN, The Associated Press, Dec 31, 2026
+- The Associated Press, Dec 31, 2026
+- isthedow.com market data as of 12:40 PM ET, Pulsafi market summary as of 12:32 PM ET, Bloomberg, Reuters, Dec 31, 2026
+- Tesla post on X, Humanoids Daily, Dec 31, 2026
+- The New York Times via The Decoder, SiliconANGLE, Reuters, Ramp data via The Defiant, Dec 30 and 31, 2026
+- IHA Cloud cybersecurity roundup, ToolSift AI briefing, SecurityWeek, Dec 30 and 31, 2026
+- @BrianRoemmele, @Variety
+- SNH Vibe New Year's Eve listings, Dailywise, Dec 30 and 31, 2026
+- Sweden Herald year-end roundup, The HALO Trust, ReliefWeb, Dec 31, 2026</description>
+<content:encoded><![CDATA[The Thursday 1 PM update of Gumshoe News Radio for New Year's Eve, December 31, 2026: Morristown, NJ weather for the next 24 hours; new details on the Iran options President Trump is weighing and Tehran's warning of a wider war, and California's storm spreads south; the UN peacekeeping mission in Lebanon ends, Ukraine's truce largely holds, and the world starts ringing in 2027; stocks slide deeper on the last trading day of 2026 as oil and yields climb; Tesla shows its Optimus Gen 3 robot; a New York Times report on SpaceX, Claude and Grok; stolen Gemini model code and a Zoho data breach; highlights from your X feed; New Hampshire New Year's Eve fireworks; and Kosovo declared clear of landmines. Anchor Ava, with Andrew at the business and tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>0:45 US News<br/>2:14 International<br/>3:34 Business & Markets<br/>5:05 Technology<br/>5:46 Artificial Intelligence<br/>6:41 Cybersecurity<br/>7:21 From Your X Feed<br/>8:12 Local News & Events<br/>8:49 Uplifting Story<br/>9:16 Close<br/><br/>Sources:<br/>- NWS forecast for Morristown, NJ<br/>- National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Dec 31, 2026<br/>- CNN, Reuters, BBC News, Dec 31, 2026<br/>- The Associated Press, Dec 31, 2026<br/>- United Nations, UNIFIL, The Associated Press, The Times of Israel, Dec 31, 2026<br/>- CNN, The Associated Press, Dec 31, 2026<br/>- The Associated Press, Dec 31, 2026<br/>- isthedow.com market data as of 12:40 PM ET, Pulsafi market summary as of 12:32 PM ET, Bloomberg, Reuters, Dec 31, 2026<br/>- Tesla post on X, Humanoids Daily, Dec 31, 2026<br/>- The New York Times via The Decoder, SiliconANGLE, Reuters, Ramp data via The Defiant, Dec 30 and 31, 2026<br/>- IHA Cloud cybersecurity roundup, ToolSift AI briefing, SecurityWeek, Dec 30 and 31, 2026<br/>- @BrianRoemmele, @Variety<br/>- SNH Vibe New Year's Eve listings, Dailywise, Dec 30 and 31, 2026<br/>- Sweden Herald year-end roundup, The HALO Trust, ReliefWeb, Dec 31, 2026]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-31-1pm.mp3?v=20261231T1403" length="4702795" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2026-12-31-1pm-20261231T1403</guid><pubDate>Thu, 31 Dec 2026 14:03:24 -0400</pubDate>
+<itunes:duration>572</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2026-12-31-1pm.chapters.json?v=20261231T1403" type="application/json+chapters"/></item>
 <item><title>Thursday 10 AM Update, Dec 31</title><description>The Thursday 10 AM update of Gumshoe News Radio for New Year's Eve, December 31, 2026: Morristown, NJ weather for the next 24 hours; Iran says its forces are locked and loaded as President Trump weighs new strikes, a new aviation safety law after last year's midair collision, and Southern California braces for the worst of its storm; Russia and Ukraine complete the war's largest prisoner exchange amid truce accusations, and a deadly avalanche in Kashmir; stocks open lower and oil jumps on the last trading day of 2026; a 15-year ban on Chinese connected cars becomes law; questions about what Claude Desktop shares with a fraud-detection firm; US agencies name the encryption to replace first for the quantum era; highlights from your X feed; New Hampshire power and toll changes; and a promising pill for pancreatic cancer. Anchor Ava, with Andrew at the business and tech desk.
 
 Chapters:

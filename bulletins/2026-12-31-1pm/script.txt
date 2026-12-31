@@ -1,0 +1,78 @@
+// Gumshoe script format: see README.md
+# title: Thursday 1 PM Update, Dec 31
+# description: The Thursday 1 PM update of Gumshoe News Radio for New Year's Eve, December 31, 2026: Morristown, NJ weather for the next 24 hours; new details on the Iran options President Trump is weighing and Tehran's warning of a wider war, and California's storm spreads south; the UN peacekeeping mission in Lebanon ends, Ukraine's truce largely holds, and the world starts ringing in 2027; stocks slide deeper on the last trading day of 2026 as oil and yields climb; Tesla shows its Optimus Gen 3 robot; a New York Times report on SpaceX, Claude and Grok; stolen Gemini model code and a Zoho data breach; highlights from your X feed; New Hampshire New Year's Eve fireworks; and Kosovo declared clear of landmines. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, and happy New Year's Eve. This is the Thursday 1 PM update of Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good afternoon Ava. The market's slide has deepened since this morning, and I'll have the numbers in a moment.
+[ava] First, the weather where you are, in Morristown, New Jersey, for the next 24 hours.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Dec 31, 2026
+
+## US News | sting=us
+// Story 1: Iran
+[ava] Our top story, story one. We're learning more about the Iran options on the president's desk. CNN reports that President Trump met with his top national security team at Mar-a-Lago yesterday, including Defense Secretary Pete Hegseth and Joint Chiefs Chairman Dan Caine. Three officials told CNN he is seriously considering renewed strikes, possibly including Pickaxe Mountain, a suspected underground nuclear site where Israel believes Iran has stored part of its enriched uranium and advanced centrifuges. No decision has been announced.
+[ava] Tehran's tone has hardened through the day. Foreign Minister Abbas Araghchi said Iran is more ready for war than ever and sees no seriousness from Washington about a deal. A senior Iranian security source told CNN any new attack would bring a painful, full-scale war across the region. Qatar and Oman are trying to calm things down. The administration's view is that pressure is what brings Tehran to the table. Critics warn that renewed strikes could deepen an energy crisis already pushing up prices worldwide.
+> source: CNN, Reuters, BBC News, Dec 31, 2026
+
+// Story 2: California storm
+[ava] Story two. The powerful winter storm in California has now reached Southern California after causing flash flooding in the San Francisco Bay Area and along the central coast. The mountains are getting blinding snow with a risk of avalanches. The Associated Press says several more days of soaking rain and strong winds will disrupt New Year's plans across the state.
+> source: The Associated Press, Dec 31, 2026
+
+## International | sting=world
+// Story 3: UNIFIL ends
+[ava] Turning to international news, story three. Today is the last day of the United Nations peacekeeping mission in southern Lebanon, known as UNIFIL, after nearly 50 years. Starting tomorrow the force begins a drawdown the Security Council wants finished within a year. Lebanese officials have warned the departure could leave a security vacuum along the border. Israel has accused the force of letting Hezbollah rebuild under its watch, a charge the UN has disputed.
+[ava] Also in the region, the Saudi-led coalition says Iran-backed Houthi rebels are laying mines in the Red Sea. That is the coalition's claim and has not been independently confirmed.
+> source: United Nations, UNIFIL, The Associated Press, The Times of Israel, Dec 31, 2026
+
+// Story 4: Ukraine truce
+[ava] Story four. The two-day New Year's truce between Russia and Ukraine appeared to be largely holding this afternoon, according to CNN, even as both sides trade accusations of violations. Many Ukrainians are facing the new year without power after heavy Russian strikes before the pause. A third holiday ceasefire is planned for January 6 to 8, around Orthodox Christmas.
+> source: CNN, The Associated Press, Dec 31, 2026
+
+// Story 5: 2027 arrives
+[ava] Story five. 2027 has already arrived in parts of the world. Auckland and Sydney welcomed the new year with fireworks, with heightened security in Australia after the deadly Bondi Beach shooting.
+> source: The Associated Press, Dec 31, 2026
+
+## Business & Markets | sting=markets
+// Story 6: Markets midday
+[andrew] On the business desk, story six. Stocks have extended their losses on the final trading day of 2026. As of 12:40 Eastern, the Dow was down about 676 points or 1.35 percent at 49,287. The S&P 500 was down 1.44 percent at about 7,226, and the Nasdaq was off 1.7 percent. The Russell 2000 small caps, which held up well this morning, were down about 1.5 percent too. All 11 sectors were in the red, with energy holding up best and industrials falling the most. The VIX fear gauge was up about 14 percent, to around 19.
+[andrew] The drivers haven't changed, they've just intensified. US crude is up about 6 percent to around 81 dollars a barrel on the Iran reports. That revives inflation worries, and the 10-year Treasury yield has climbed to about 5.19 percent, the highest in a long while. Gold is up about one and a half percent. Stocks falling while yields rise usually means investors fear rates will stay high for longer.
+[andrew] This is now a fourth straight down day for the S&P 500, but it is still up a bit under 6 percent for the year, so a fourth straight annual gain is still in reach. Bonds close at 2 PM, stocks at 4, and markets are closed tomorrow.
+[ava] Thanks Andrew.
+> source: isthedow.com market data as of 12:40 PM ET, Pulsafi market summary as of 12:32 PM ET, Bloomberg, Reuters, Dec 31, 2026
+
+## Technology | sting=tech
+// Story 7: Optimus Gen 3
+[andrew] On the tech desk, story seven. Tesla posted the first official video of its Optimus Gen 3 humanoid robot today. It shows two robots playing one-on-one soccer outdoors at Tesla's Palo Alto engineering headquarters, plus robots carrying a sofa, picking an apple off the floor and moving groceries. Tesla says everything is autonomous, running on the robot's own cameras and onboard computer with no remote control. That claim has not been independently verified, and the video gives no price, specifications or delivery date. The reveal comes about nine months after Tesla's own target.
+> source: Tesla post on X, Humanoids Daily, Dec 31, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 8: SpaceX, Claude and Grok
+[andrew] On the AI beat, story eight. The New York Times reports that SpaceX teams spent more than a year comparing Grok's answers with Anthropic's Claude and sometimes used Claude's responses as training data, which Anthropic's terms forbid. According to the report, engineers turned to personal accounts and outside providers after Anthropic blocked access. Elon Musk disputes parts of that account. He says it involved a microscopic number of coding examples, that he initiated the cutoff himself and that the matter was resolved quickly. The two companies are also major business partners, with Anthropic paying SpaceX billions for computing power.
+[andrew] Also in AI, spending data from Ramp shows Anthropic still led OpenAI in business AI usage over Christmas week, 52.6 percent to 44.5 percent, but the gap has narrowed.
+> source: The New York Times via The Decoder, SiliconANGLE, Reuters, Ramp data via The Defiant, Dec 30 and 31, 2026
+
+## Cybersecurity | sting=cyber
+// Story 9: Gemini code theft and Zoho
+[andrew] In cybersecurity, story nine. Google has disclosed that an attacker copied code from two of its Gemini models from a standalone testing environment on Christmas Eve and Christmas Day. Investigations are still under way. Anthropic's chief executive Dario Amodei says security will be the company's top priority for 2027.
+[andrew] And business software company Zoho says a hacker copied records about some customers, possibly including invoice and contract details, after tricking two employees. If you use Zoho, watch out for fake invoices that look real.
+> source: IHA Cloud cybersecurity roundup, ToolSift AI briefing, SecurityWeek, Dec 30 and 31, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Brian Roemmele points out that tomorrow every US sound recording published in 1926 enters the public domain, and 1926 was the first full year the major labels recorded with electric microphones, so these are the first public domain records that capture much of the real sound of the music. Variety reports that A24 has bought the historic Los Feliz Theatre in Los Angeles and will close it for renovations next fall. Variety also says Dune Part Three earned about 4.6 million dollars on its opening day in mainland China, after its release there looked in doubt for nearly two weeks over a costume designer's comments. And Variety reports that Netflix's His and Hers was the most-watched TV series of 2026, while Dick Clark's New Year's Rockin' Eve topped the specials.
+> source: @BrianRoemmele, @Variety
+
+## Local News & Events | sting=local
+// Story 10: NH New Year's Eve
+[ava] Checking local news for Londonderry and southern New Hampshire, story ten. If you're celebrating tonight, there are plenty of early fireworks. Goffstown's First Night runs 6 to 9 PM. First Night Portsmouth has fireworks over South Mill Pond at 7:30, and Hampton Beach fires off its show at 8, weather permitting with no rain date. For a midnight show, Tuscan Village in Salem has fireworks at midnight.
+[ava] And in Londonderry, two people were hurt Tuesday in a crash involving two SUVs and a Manchester Transit Authority bus.
+> source: SNH Vibe New Year's Eve listings, Dailywise, Dec 30 and 31, 2026
+
+## Uplifting Story | sting=feel
+// Story 11: Kosovo landmines
+[ava] Finally, our uplifting story, story eleven. After 27 years of work, Kosovo's minefields are gone. The HALO Trust completed its mine clearance there this year, work that began after the war ended in 1999. In the first month after that war, an estimated 150 people were killed or injured by landmines. Today that land is farm fields and safe roads again.
+> source: Sweden Herald year-end roundup, The HALO Trust, ReliefWeb, Dec 31, 2026
+
+## Close | sting=close
+[ava] That's your Thursday 1 PM update of Gumshoe News Radio. We'll keep watching Iran and the final hours of the 2026 market. Have a wonderful New Year's Eve celebration.
+[andrew] Happy New Year.
