@@ -1,0 +1,71 @@
+// Gumshoe script format: see README.md
+# title: Thursday 4 PM Update, Dec 31
+# description: The Thursday 4 PM update of Gumshoe News Radio for New Year's Eve, December 31, 2026: Morristown, NJ weather for the next 24 hours; President Trump says no decision yet on Iran, and Ray Dalio's 60 million dollar gift lands in Connecticut kids' Trump Accounts; the Kashmir avalanche rescue and Asia welcomes 2027; the closing bell on 2026 with a new copper tariff, oil and yields; GTA 6's estimated 65 million copies; River AI's giant open-weight model; at least 18 European banks restrict online services amid cyberattacks; highlights from your X feed; Londonderry's budget hearing and New Hampshire First Day Hikes; and a lost dog lured home with hot dogs. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon, and happy New Year's Eve. This is the Thursday 4 PM update of Gumshoe News Radio. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Good afternoon Ava. The closing bell has rung on 2026, and I'll have the final numbers in a moment.
+[ava] First, the weather where you are, in Morristown, New Jersey, for the next 24 hours.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Dec 31, 2026
+
+## US News | sting=us
+// Story 1: Iran
+[ava] Our top story, story one. President Trump says he has not decided whether to resume major military action against Iran. Asked by Axios today about Wednesday's meeting with his national security team at Mar-a-Lago, he said, quote, no decisions yet. CNN and Reuters report that renewed strikes are under serious consideration, and the Associated Press says frustration has been growing in the administration over attacks on ships in the Strait of Hormuz.
+[ava] Iran's foreign minister says his country is more ready for war than at any time before and sees no seriousness from Washington about a deal. Qatar and Oman say they are holding new talks to ease tensions. Supporters of the president say pressure is what brings Tehran to the table, while critics warn new strikes could widen the war and deepen the global energy crunch.
+> source: Axios via CNN, Reuters, The Associated Press via The Philadelphia Inquirer, Dec 31, 2026
+
+// Story 2: Dalio gift
+[ava] Story two. Billionaire investor Ray Dalio and his wife Barbara have deposited nearly 60 million dollars into the new Trump Accounts of almost 230,000 Connecticut children. Each eligible child gets 250 dollars. The gift covers kids born from 2016 through 2024 in Connecticut ZIP codes with lower median family incomes. The donation was first announced a year ago, and the Treasury Department says the money has now landed in the accounts.
+> source: US Treasury Trump Accounts release, Hartford Business Journal, Dec 29 to 31, 2026
+
+## International | sting=world
+// Story 3: Kashmir avalanche
+[ava] Turning to international news, story three. In Indian-administered Kashmir, rescuers are still digging after an avalanche buried homes in Gigi Sheikh village in the remote Gurez valley. Police say 31 bodies have been recovered and 25 people are still missing, many from the same families. There was one piece of good news. Police say a child named Suhail was rescued alive. Heavy snow and rough terrain are slowing the search.
+> source: Jammu and Kashmir Police via Kashmir Dot Com, Tribune News Service, Dec 31, 2026
+
+// Story 4: Asia welcomes 2027
+[ava] Story four. Much of Asia has now rung in 2027. In Seoul the traditional bell at the Bosingak pavilion was struck 33 times, and the Lotte World Tower launched about 28,000 fireworks in a 16-minute show. China, Singapore, Hong Kong and the Philippines followed an hour later. Europe is next, with London's midnight arriving at 7 PM our time.
+> source: The Guardian live coverage, Reuters, Dec 31, 2026
+
+## Business & Markets | sting=markets
+// Story 5: Closing bell on 2026
+[andrew] On the business desk, story five, the closing bell on 2026. Stocks finished lower for a fourth straight day, though they came back a bit from the afternoon lows. Early closing figures vary slightly by source, but the Dow fell roughly 450 to 490 points, a little under 1 percent, to about 49,500. The S&P 500 and the Nasdaq each lost about 1 percent, with the S&P near 7,260. Tech was the biggest drag, and Nvidia was again the most actively traded stock.
+[andrew] Three things moved markets today. US crude jumped more than 5 and a half percent to around 81 dollars a barrel on the Iran reports. The 10-year Treasury yield rose to about 5.2 percent, its highest in months, as investors priced in more Fed rate hikes. And President Trump set a 15 percent tariff on imports of refined copper starting tomorrow, set to double in a year. Copper prices surged, and miners like Freeport-McMoRan jumped about 13 percent.
+[andrew] For the year, the S&P 500 finished up about 6 percent. That's a fourth straight annual gain, but its smallest since 2022, after double-digit gains the three years before. The Associated Press notes the index also posted a fourth straight monthly loss, its longest monthly losing streak since 2011. The Dow ends 2026 up about 3 percent and the Nasdaq up roughly 5. Markets are closed tomorrow for New Year's Day.
+[ava] Thanks Andrew.
+> source: MetaCap market data as of 4:05 PM ET, isthedow.com as of 3:59 PM ET, Reuters, The Associated Press via The Philadelphia Inquirer, Benzinga, White House copper proclamation fact sheet, Dec 31, 2026
+
+## Technology | sting=tech
+// Story 6: GTA 6
+[andrew] On the tech desk, story six. Grand Theft Auto 6 may already be one of the biggest launches in video game history. The analytics firm Alinea Analytics estimates the game has sold about 65.4 million copies on PlayStation 5 and Xbox Series consoles since it launched November 19, bringing in about 5.7 billion dollars. Those are outside estimates, not figures from Rockstar or its parent Take-Two, which reports its next quarter in the new year.
+> source: Alinea Analytics estimates via iGamesNews and industry press, Dec 29 to 31, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: River-1-Base
+[andrew] On the AI beat, story seven. River AI, the startup led by xAI co-founder Igor Babuschkin, released an open-weight model today called River-1-Base. It has 2.66 trillion parameters, though only about 53 billion are used for each word it processes, and it can take in a million tokens of context. River says a team of four built it in about 60 days on Nvidia GB300 chips. The company says it beats other open models it tested on code and science, but those are its own tests, and independent reviewers note it loses on some benchmarks in River's own tables.
+> source: River AI announcement, i10X News, CellCog, Dec 31, 2026
+
+## Cybersecurity | sting=cyber
+// Story 8: European banks
+[andrew] In cybersecurity, story eight. The Record reports that at least 18 banks in six European countries have restricted their online services over the past two weeks, some after breaches and others as a precaution amid fears of AI-powered attacks. In the Netherlands the state-owned BNG Bank, which handles allowance payments for about 95 percent of Dutch municipalities, confirmed a security incident, and some towns had to hand out cash. In Italy, an IT consortium serving 223 banks says a Christmas cyberattack blocked about five million customers from online banking. Dutch officials say it's not clear whether the incidents are connected.
+> source: The Record via Cybernoz, Reuters, Dec 30 and 31, 2026
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. David Heinemeier Hansson says Omarchy 4.7 will fully integrate a new themes marketplace with more than a thousand themes. Cremieux grumbles that ChatGPT has gone from the best value to the worst, saying the 500 dollar plan runs down in less than a day with moderate use. Autoblog has Ford's new electric pickup, which it says takes aim at the Toyota RAV4. Variety has a streaming guide to tonight's New Year's Eve specials and countdowns. And The Rabbit Hole signed off for the year with thanks for 2026 and a see you in 2027.
+> source: @dhh, @cremieuxrecueil, @therealautoblog, @Variety, @TheRabbitHole
+
+## Local News & Events | sting=local
+// Story 9: Londonderry
+[ava] Checking local news for Londonderry and New Hampshire, story nine. The Londonderry Town Council will hold its second public hearing on the proposed fiscal 2028 town budget on Monday January 11 at 7 PM, in the Moose Hill Conference Room at Town Hall. The town notes the warrant is likely to change around that meeting.
+[ava] And if you want to start 2027 outdoors, New Hampshire State Parks is hosting First Day Hikes tomorrow at eight parks, from the coastal trails at Odiorne Point in Rye to cross-country skiing at Milan Hill, with Monadnock and Miller State Parks also on the list.
+> source: Town of Londonderry legal notice via the Union Leader, NH Department of Natural and Cultural Resources, Dec 16 to 31, 2026
+
+## Uplifting Story | sting=feel
+// Story 10: Tucker
+[ava] Finally, our uplifting story, story ten. A border collie and lab mix named Tucker got separated from his owner Sam Talbot while hiking in New York's Adirondack Mountains over Columbus Day weekend. For three weeks he roamed the woods, and at one point he was spotted traveling with a family of coyotes. Then he showed up on Linda Piper's porch in Newcomb but bolted every time she got close. So she laid a trail of hot dogs, in her words Hansel and Gretel style, all the way into a crate. It worked. Tucker is home, and Good News Network shared the story today as a happy ending to the year.
+> source: Good News Network, Spectrum News, People, Dec 2026
+
+## Close | sting=close
+[ava] That's your Thursday 4 PM update of Gumshoe News Radio, and our last bulletin of 2026. We'll keep watching Iran overnight. Have a wonderful New Year's Eve, and a joyful celebration tonight.
+[andrew] Happy New Year.
