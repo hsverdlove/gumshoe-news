@@ -1,0 +1,72 @@
+// Gumshoe script format: see README.md
+# title: Friday 10 AM Update, Jan 1
+# description: The Friday 10 AM update of Gumshoe News Radio for New Year's Day, January 1, 2027: Morristown, NJ weather for the next 24 hours; President Trump weighs Iran while denying reports of new strikes, California's storm keeps soaking the Rose Bowl, and a busy day of College Football Playoff quarterfinals; Russia and Ukraine trade accusations over the New Year truce, Gaza's deadliest day since Prime Minister Eisenkot took office, and Pope Leo's New Year appeal on technology and peace; new state tech laws take effect; Grok 5 arrives in beta; an iPhone exploit kit built live on the web and a Notion incident; highlights from your X feed; the weekend around Morristown; and the world's largest happiness experiment. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning and happy New Year. This is the Friday 10 AM update of Gumshoe News Radio for January first. I'm Ava, with Andrew at the tech desk.
+[ava] First, the weather where you are in Morristown New Jersey, for the next 24 hours.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Jan 1, 2027
+
+## US News | sting=us
+// Story 1: Iran
+[ava] Our top story, story one. More detail this morning on where things stand with Iran. The Times of Israel reports President Trump met with his national security team on Wednesday but told Axios afterward he had not decided whether to renew strikes. He also said he was briefed on Israeli intelligence that Cuba could fire a drone at Mar-a-Lago. That claim has not been independently confirmed.
+[ava] Overnight there were rumors online of explosions in Iran's southern Hormozgan province near Bandar Abbas. A US official called those reports fake news and said there were no US strikes, and the provincial government in Iran also denied any strikes. So treat those rumors as unverified.
+> source: The Times of Israel, BBC News, Jan 1, 2027
+
+// Story 2: California storm and bowl day
+[ava] Story two. The storm that postponed the Rose Parade is still soaking California today. The National Weather Service put Los Angeles and San Diego under its highest level of flash flood risk for the holiday weekend, with rain rates that could top an inch an hour. The Rose Bowl game is still on tonight in Pasadena, a College Football Playoff quarterfinal between number five Texas and number four Wake Forest at 8 PM Eastern on ESPN. Forecasters expect rain, maybe thunderstorms, and temperatures in the mid 50s at kickoff.
+[ava] It's a full day of playoff football. Number three Notre Dame plays number eleven Iowa in the Cotton Bowl at noon on TNT, and top-ranked Georgia takes on number eight BYU in the Peach Bowl at 4 on ESPN. Utah is already through to the semifinals after beating Miami.
+> source: Reuters, USA Today, NCAA.com, Sporting News, Dec 31, 2026 to Jan 1, 2027
+
+## International | sting=world
+// Story 3: Ukraine truce
+[ava] Turning to the world, story three. The US-brokered New Year truce between Russia and Ukraine is fraying. Ukraine's General Staff says Russian attacks killed six people and wounded 15 after the ceasefire began, and it counts more than 5,700 violations, mostly drones along the front. Russia's Defense Ministry says Ukraine broke the truce more than 4,000 times. The pause runs until midnight Moscow time tonight, and a third truce is planned for Orthodox Christmas, January 6 to 8.
+[ava] In his New Year's address, President Zelenskyy spoke of treachery and injustice in 2026, mentioning intelligence turned into a commodity and Starlink being switched off, though he did not name any country or leader.
+> source: The Associated Press, Reuters, Jan 1, 2027
+
+// Story 4: Gaza
+[ava] Story four. An update to what we told you earlier from Gaza. Palestinian officials now say Israeli strikes killed at least 18 people today. Reuters says that's the highest single-day toll since Gadi Eisenkot became Israel's prime minister on December 10. Hamas accused the new government of continuing the previous one's policies. Israel has said its operations target militants, and it has not given details on today's strikes.
+> source: Reuters, AFP via Al-Monitor, The Associated Press, Jan 1, 2027
+
+// Story 5: Pope Leo
+[ava] Story five. At the Vatican, Pope Leo marked the 60th World Day of Peace. In his homily he said neither the worship of power nor the acceleration of technological progress can guarantee salvation or peace. His peace message this year is about disarming technology, and it urges careful prudence on the military use of artificial intelligence.
+> source: Catholic News Service via USCCB, Vatican News, Aleteia, Jan 1, 2027
+
+## Technology | sting=tech
+// Story 6: New state tech laws
+[andrew] On the tech desk, story six. A batch of state tech and AI laws took effect today, according to The Verge. California now bars large platforms from hosting AI-generated images, video and audio that lack the required disclosures. New York's RAISE Act applies to AI developers with more than 500 million dollars in yearly revenue, with fines of 1 million dollars for a first offense and 3 million after that. Colorado, Virginia and Oregon have new rules too, covering things like algorithmic discrimination and who pays for data center power. New York's limits on algorithmic feeds for teens start January 25.
+> source: The Verge via Tech Bytes, Jan 1, 2027
+
+## Artificial Intelligence | sting=ai
+// Story 7: Grok 5
+[andrew] On the AI beat, story seven. Grok 5 is out in beta as the new flagship model for coding, engineering and knowledge work. The Decoder reports independent tests show big gains over its predecessor, while OpenAI and Anthropic still rank ahead overall. Investor Gavin Baker posted that it looks really strong in outside evaluations. Take early benchmark claims with some caution until more testing is in.
+> source: The Decoder via The AI Drift, @GavinSBaker, Jan 1, 2027
+
+## Cybersecurity | sting=cyber
+// Story 8: d0wnp0ur
+[andrew] In cybersecurity, story eight, and this one is worth acting on if you carry an iPhone. Researchers at iVerify and Report URI found attackers building an exploit kit they call down-pour on live websites. It targets iPhones running iOS 27.0 through 27.2.1, and simply visiting a booby-trapped page in Safari can be enough. The attackers started using a public Safari exploit about 14 hours after it was posted and changed their code at least 449 times in three days. It's still unreliable and tries to steal Safari login cookies, though the researchers haven't seen that succeed yet. The fix is to update to iOS 27.3.1 or later.
+> source: iVerify, BleepingComputer, Dec 31, 2026 to Jan 1, 2027
+
+// Story 9: Notion
+[andrew] Story nine, a quick one. The Hacker News reports Notion has temporarily disabled PDF imports while it works to contain what it calls an incident. Notion hasn't said what happened or whether any data was affected, so details are still unconfirmed.
+[ava] Thanks Andrew.
+> source: The Hacker News on X (@TheHackersNews), Jan 1, 2027
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Mike P posted that Tesla's FSD version 15.2 is the first that feels like something he'd call AGI, starting with how it backed out of his parents' driveway. Autoblog says the 2027 Toyota Tacoma costs more, so buying a leftover 2026 could save you thousands. The 2002 Live account reminds us that on this day in 2002, the euro became legal tender in France, Greece, Ireland and other countries. And Jonathan Slater offers some food for thought: wouldn't it be ironic if Popeyes chicken was fried in olive oil?
+> source: @mikepat711, @therealautoblog, @25YearsAgoLive, @slater57649
+
+## Local News & Events | sting=local
+// Story 10: Morristown
+[ava] Around Morristown, story ten. Morristown Green is kicking off its 20th anniversary year. If you're still in the area this weekend, Vivid Stage's improv troupe The Flip Side plays the Madison Community Arts Center Saturday at 8. On Sunday the Grow It Green winter farmers market runs from 9:30 to 1 at Convent Station, and the New Jersey Jazz Society presents David Ostwald's Hot Four at 3 in Madison.
+> source: Morristown Green, Dec 29, 2026 to Jan 1, 2027
+
+## Uplifting Story | sting=feel
+// Story 11: Big JOY Project
+[ava] Finally, our uplifting story, story eleven. If you're making resolutions, here's an easy one. The Big JOY Project, run with Harvard, UC Berkeley and 15 other universities, has grown into the largest citizen science project on happiness ever, with more than 120,000 people in 221 countries and territories. Participants spend about seven minutes a day on small acts of joy, gratitude and kindness, and scientists study what it does for them. It's free to join online.
+> source: Global Good News, Jan 1, 2027
+
+## Close | sting=close
+[ava] That's your Friday 10 AM update of Gumshoe News Radio. We'll keep an eye on Iran, the California storm and tonight's Rose Bowl. Have a wonderful New Year's Day.
+[andrew] Happy New Year everyone.
