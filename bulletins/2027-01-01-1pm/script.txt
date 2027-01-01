@@ -1,0 +1,95 @@
+// Gumshoe script format: see README.md
+# title: Friday 1 PM Update, Jan 1
+# description: The Friday 1 PM update of Gumshoe News Radio for New Year's Day, January 1, 2027: Morristown, NJ weather for the next 24 hours; Southern California's storm floods highways, a truck explodes in Manhattan's East Village, and newly declassified intelligence on Cuba's drones; Storm Eric knocks out power across France, the Gaza death toll rises, and Britain starts a generational tobacco ban; Google raises Pixel prices and US chip restrictions on China are set to become law; China's draft AI law and Hakeem Jeffries calls for a pause; cyberattacks affecting Virginia benefits and an Italian utility; highlights from your X feed; fresh news and events around Morristown; and a happy ending for a rescued dog in San Antonio. Anchor Ava, with Andrew at the tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon and happy New Year. This is the Friday 1 PM update of Gumshoe News Radio for January first. I'm Ava, with Andrew at the tech desk.
+[andrew] US stock and bond markets are closed today for the New Year's Day holiday, and trading resumes Monday morning.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Jan 1, 2027
+
+## US News | sting=us
+// Story 1: California storm
+[ava] Our top story, story one. The Southern California storm reached its expected peak this morning. Los Angeles Mayor Nithya Raman says overnight rain brought flooding and debris flows, and CBS Los Angeles saw several cars partly submerged in the Hyde Park neighborhood. Flooding shut down Interstate 5 in both directions near East Los Angeles and closed part of the 110 in South Pasadena.
+[ava] This morning the National Weather Service issued a tornado watch for Los Angeles County and neighboring Santa Barbara and Ventura counties. The agency said that's the first tornado watch for Los Angeles County since 2006. The Rose Bowl is still scheduled for tonight in Pasadena.
+> source: CBS News Los Angeles, Jan 1, 2027
+
+// Story 2: Manhattan explosion
+[ava] Story two. A box truck exploded in front of a building in Manhattan's East Village just after 11:30 this morning. NBC New York reports that three people were taken to Bellevue Hospital and that a man who was inside the truck is in critical condition. Two senior law enforcement officials told the station their initial assessment is that the blast was accidental. They said the man may have been living in the truck and cooking with propane. That explanation is preliminary and hasn't been officially confirmed.
+> source: NBC New York, Jan 1, 2027
+
+// Story 3: Cuba drones
+[ava] Story three. Newly declassified US intelligence says Cuba and Nicaragua rely heavily on China to develop military drones. In a letter to congressional intelligence committees dated yesterday, four senior intelligence officials said Cuba has been developing drones for use in the air and at sea, and warned that Havana could put Americans at risk if it felt its government were threatened. The same officials acknowledged their ability to assess Cuba's program is limited, and Fox News reports the documents don't establish that an attack on the US was imminent. Cuba said today that drones made at a military site hit by recent US strikes were strictly for defense.
+> source: Fox News, Reuters, Jan 1, 2027
+
+// Story 4: Canada tariffs
+[ava] Story four. Canada is pushing back after President Trump signed a proclamation Thursday raising tariffs on Canadian passenger cars from 25 to 35 percent, with key auto parts also covered. The White House says the higher duties will protect American industry. No start date has been set yet. Prime Minister Mark Carney calls the move entirely unjustified and a violation of the North American trade agreement. He says Canada won't hesitate to respond if the tariffs go ahead.
+> source: Toronto Sun, Canadian Prime Minister's Office, Reuters, Dec 31, 2026 to Jan 1, 2027
+
+## International | sting=world
+// Story 5: Storm Eric
+[ava] Turning to the world, story five. Storm Eric has cut electricity to hundreds of thousands of customers in France. Electricity network operator Enedis counted about 400,000 customers without power at 9 this morning Eastern time, with Brittany in the northwest especially hard hit. All regional train service was suspended in Brittany and Normandy, and strong winds forced the Eiffel Tower in Paris to close. France's weather service issued its highest red alert for flooding in the southwestern areas of Gironde and Landes, starting this evening there.
+> source: dpa, Reuters, Jan 1, 2027
+
+// Story 6: Gaza
+[ava] Story six. The reported death toll from today's Israeli strikes in Gaza has risen again. Palestinian officials now say at least 20 people were killed, up from 18 when we last reported. Reuters says artillery shelling hit a family home in the Tuffah neighborhood of Gaza City and killed seven people, including a medic and two children. Prime Minister Gadi Eisenkot has said Israel will keep acting against its enemies, while Washington's mediators continue to press Hamas to disarm.
+> source: Reuters, Jan 1, 2027
+
+// Story 7: Britain tobacco
+[ava] Story seven. Britain today became the first country in Europe to enforce a generational ban on tobacco sales. Anyone born on or after January first 2009 can no longer legally be sold tobacco in stores or online. The government says the goal is a smoke-free generation. Campaigners welcomed the change, but Reuters reports critics warn it could feed the illegal tobacco trade.
+> source: Reuters, Xinhua, Jan 1, 2027
+
+## Technology | sting=tech
+// Story 8: Pixel prices
+[andrew] On the tech desk, story eight. Google has raised prices on several Pixel 11 phones, only about four months after they launched. In the US, the base Pixel 11 Pro went from 1099 dollars to 1199. The version with one terabyte of storage rose 350 dollars to 1799. Notebookcheck reports similar increases in Britain, Germany and Japan, with the largest jumps generally on models with more storage.
+> source: Notebookcheck, Jan 1, 2027
+
+// Story 9: Chip restrictions
+[andrew] Story nine. A broad new set of US restrictions on China's access to American chip technology is set to become law today. Congress passed the bill unanimously in December. President Trump has criticized it but says he'll let it take effect without his signature. It would require companies to track chips to prevent smuggling and tighten controls on chipmaking equipment. Reuters says it could hurt sales at companies including AMD, Broadcom and ASML. Beijing says the legislation will severely undermine relations and has threatened countermeasures, even though the two countries extended their trade truce last month.
+> source: Reuters, Jan 1, 2027
+
+## Artificial Intelligence | sting=ai
+// Story 10: China AI law
+[andrew] On the AI beat, story ten. China has proposed a comprehensive draft law on artificial intelligence covering all AI systems provided or used in the country. According to The Guardian, the 81-article proposal targets extreme risks such as models escaping human control and launching autonomous cyberattacks. Officials could interrupt AI systems during major incidents and even destroy models that escape control. It relies largely on companies assessing their own safeguards.
+[andrew] Some AI policy experts see an opening for cooperation between the US and China on safety. President Trump said at the G20 last month that he would consider guardrails if China adopted them, but that the US couldn't do so on its own while competing with China.
+> source: The Guardian, Jan 1, 2027
+
+// Story 11: Jeffries
+[andrew] Story eleven. Incoming House Speaker Hakeem Jeffries wants a temporary pause on developing advanced AI models. In an interview with the Financial Times published today, he pointed to repeated incidents involving rogue AI behavior and cybersecurity weaknesses. The White House has resisted similar federal limits.
+[ava] Thanks Andrew.
+> source: Financial Times via MLQ.ai, Bloomberg, The Guardian, Jan 1, 2027
+
+## Cybersecurity | sting=cyber
+// Story 12: Virginia
+[andrew] In cybersecurity, story twelve. The Virginia Department of Social Services says most of its systems are back online after a cyberattack. The attackers accessed information on food assistance benefit cards as well as personal information belonging to some Virginians. January payments under the federal cash assistance program for families will go out one day late. The department says it will notify affected people. It also reminds everyone that it never asks customers to share their benefit card number or PIN.
+> source: Virginia Department of Social Services, Jan 1, 2027
+
+// Story 13: A2A
+[andrew] Story thirteen. Italian energy and utility company A2A confirmed today that hackers using artificial intelligence stole customer data over Christmas. Most of the stolen data consisted of names, contact details and tax identification codes. A2A says it has no evidence it was specifically targeted and describes the attack as part of a wider wave against Italian companies. La Repubblica reports that Italy recorded more than a hundred cyberattacks between December 23 and 28, compared with six in the same period last year.
+> source: Reuters, la Repubblica, Jan 1, 2027
+
+// Story 14: Foxit
+[andrew] Story fourteen, a practical note for anyone who manages office software. Foxit, best known for its PDF tools, has confirmed a breach of its admin console. Attackers exploited a flaw that allowed access between different customers' accounts and reached some customer integration settings and credentials. Foxit has released an emergency fix, but the company says that fix doesn't cancel credentials that may already have been stolen. Administrators need to revoke and replace those credentials themselves.
+> source: The Hacker News, Jan 1, 2027
+
+## From Your X Feed | sting=x
+[ava] From your X feed. Trail Cams shared footage from Tuscany of wild boars defending their young against a pack of wolves. Tansu Yegen highlighted a sign language interpreter who went viral for her expressive and charismatic style, saying it shows how much personality communication can carry.
+[ava] Brian Roemmele posted a throwback to the time the Ramones appeared on Scooby-Doo. Sandy Petersen, offered some tongue-in-cheek wisdom from video games: if you find mysterious unidentified liquids in strange flasks inside a demon-haunted facility, drink them.
+> source: @Trail_Cams, @TansuYegen, @BrianRoemmele, @SandyofCthulhu
+
+## Local News & Events | sting=local
+// Story 15: Morristown
+[ava] Around Morristown New Jersey, story fifteen. The Morristown girls basketball team is starting the new year on a high note. Nawel Ibazatene Lefebvre scored a career-high 37 points as the Colonials upset number eight Gill Saint Bernard's 67 to 53. The team is now four and two, and it hosts New Providence tomorrow at 1 PM at Morristown High School.
+[ava] Tomorrow morning the Morristown and Morris Township Library has a book sale starting at 10. For live music Saturday night, Bullshark starts at 7:30 at The Laundromat and Mike Connor plays Dublin Pub from 8 to 11.
+[ava] And if you're ready to take down the Christmas tree, Morristown residents can put undecorated trees at the curb throughout January. Leave them unbagged and remove the stands so they can be turned into mulch. Snow emergencies may interrupt collection.
+> source: Patch Morristown, TAPinto Morristown, New Jersey Hills, Daily Record, Dec 31, 2026 to Jan 1, 2027
+
+## Uplifting Story | sting=feel
+// Story 16: Harley
+[ava] Finally, our uplifting story, story sixteen. A senior dog in San Antonio Texas is back home thanks to a watchful neighbor and a team of animal care officers. Late last week a resident spotted a three-legged Labrador named Harley collapsed in a drainage channel and apparently unable to stand. The slope was too steep for one officer to carry him out alone, so a colleague went down into the channel while another held a rope, and together they brought Harley to safety.
+[ava] Harley had no microchip, but when officers arrived back with him his family was already there looking for him. Before going home he received a microchip registered to his family.
+> source: San Antonio Animal Care Services via Pet Rescue Report, KENS 5, Dec 31, 2026 to Jan 1, 2027
+
+## Close | sting=close
+[ava] That's your Friday 1 PM update of Gumshoe News Radio. We'll keep watching the California storm and tonight's Rose Bowl. Have a relaxing New Year's Day.
+[andrew] Happy New Year everyone.
