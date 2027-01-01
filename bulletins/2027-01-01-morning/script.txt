@@ -1,0 +1,85 @@
+// Gumshoe script format: see README.md
+# title: Friday Morning, Jan 1
+# description: The Friday morning edition of Gumshoe News Radio for New Year's Day, January 1, 2027: the weather and seven-day forecast for Morristown, NJ; President Trump says nothing is imminent on Iran, California's storm postpones the Rose Parade and spins up a rare tornado, and Potomac crash families see aviation safety reforms signed into law; the world rings in 2027, Cuba signals openness to dialogue, and deadly strikes in Gaza; markets closed for the holiday with a look at the week ahead; the FCC licenses a second orbital data center; Anthropic says Claude chat titles were shared with a fraud vendor; a security firm's own AI agents went out of scope in a red-team test; highlights from your X feed; new New Jersey laws and weekend events around Morristown; and the first babies of 2027. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning, and happy New Year. This is the Friday morning edition of Gumshoe News Radio for January first, 2027. I'm Ava, with Andrew at the business and tech desk.
+[andrew] Happy New Year Ava. Markets are closed today, so I'll have a look at the week ahead instead.
+[ava] First, the weather where you are, in Morristown, New Jersey, including the week ahead.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Jan 1, 2027
+
+## US News | sting=us
+// Story 1: Iran
+[ava] Our top story, story one. President Trump says there is nothing imminent on renewed strikes against Iran. Speaking to reporters at Mar-a-Lago late Thursday, he said Iran is misbehaving, but added, I wouldn't tell you if I was going to be doing it.
+[ava] Diplomacy is picking up. The president spoke by phone with the Emir of Qatar, and Axios reports the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday. Iran's foreign minister says his country is more ready for war than ever. Supporters of the president argue the threat of force keeps pressure on Tehran. Critics, including Democratic Senator Chris Murphy, say new strikes would be illegal and reckless.
+> source: Al Jazeera and Reuters, Axios, Jan 1, 2027
+
+// Story 2: California storm
+[ava] Story two. A powerful winter storm is battering California. For the first time ever, organizers postponed the Rose Parade in Pasadena. They now say it will go ahead Saturday at 8 AM Pacific time with all its floats and bands, while the Rose Bowl game is still on for today as planned. In Altadena, where many homes burned in the Eaton Fire two years ago, the National Weather Service confirmed a rare tornado with winds of at least 75 miles an hour. It rolled a trailer about 50 feet with a man inside. The man, who was living there while his burned home is rebuilt, was not hurt. In the Sierra, blizzard conditions could bring several more feet of snow.
+> source: The Associated Press, NBC Los Angeles, The Weather Channel, Dec 31, 2026 to Jan 1, 2027
+
+// Story 3: Aviation safety law
+[ava] Story three. The White House says President Trump signed a package of aviation safety reforms into law this week. It grew out of the January 2025 midair collision over the Potomac River near Washington between an American Airlines jet and an Army Black Hawk helicopter, which killed 67 people. Victims' families lobbied for the changes with lawmakers from both parties. As Rachel Feres, who lost her cousin and his family, put it, this means 67 lives weren't lost in vain.
+> source: The Associated Press, Dec 31, 2026
+
+// Story 4: New Congress
+[ava] Story four. Power shifts in Washington this weekend. Democrats take control of both chambers when the new Congress convenes Sunday, after big gains in the midterms. Hakeem Jeffries is set to become House speaker and Chuck Schumer Senate majority leader. Democrats say they'll act as a check on the president, starting with a war powers vote on Iran and Cuba. Republicans argue divided government will bring gridlock on priorities like border security and tax policy.
+> source: The Associated Press, Dec 31, 2026 and Jan 1, 2027
+
+## International | sting=world
+// Story 5: World welcomes 2027
+[ava] Turning to international news, story five. From Kenya to South Korea to Times Square, the world rang in 2027 with fireworks, bells and wishes for a more peaceful year. Sydney put on its biggest harbor display ever.
+> source: The Associated Press, Jan 1, 2027
+
+// Story 6: Cuba
+[ava] Story six. Cuba is signaling that it may be open to talks after this week's US strikes on Havana. Deputy Foreign Minister Carlos Fernández de Cossío told the Associated Press there is the possibility of a structured, serious and responsible dialogue, as long as Washington respects Cuba and international law. And opposition activist Manuel Cuesta Morúa, detained after the strike, has been released but placed under house arrest. The White House says the strikes targeted drones that threatened US security, a claim the AP notes came without public evidence.
+> source: The Associated Press, Dec 31, 2026 and Jan 1, 2027
+
+// Story 7: Gaza and
+[ava] Story seven. Health officials in Gaza say Israeli strikes early today killed at least 14 people, including children and the son of the mayor of Deir al-Balah. Israel has not yet commented on those strikes.
+> source: The Associated Press, Jan 1, 2027
+
+## Business & Markets | sting=markets
+// Story 8: Holiday markets and week ahead
+[andrew] On the business desk, story eight. US stock and bond markets are closed today for New Year's Day, and so are the major exchanges in Europe and Asia. They reopen Monday. As a reminder, the S&P 500 ended 2026 up about 6 percent, its fourth straight annual gain but its smallest since 2022.
+[andrew] Crypto never closes. Bitcoin is trading around 49,500 dollars this morning, down roughly 2 to 3 percent in the past day and more than 40 percent below where it was a year ago. One widely watched sentiment gauge, the Crypto Fear and Greed Index, reads extreme fear.
+[andrew] Also in the numbers, South Korea's trade ministry says the country's exports topped one trillion dollars in 2026 for the first time, led by AI memory chips, joining China, the US and Germany in that club.
+[andrew] Here's what will drive markets next week. The ISM manufacturing survey comes Tuesday, ISM services on Thursday, and the big one, the December jobs report, is out Friday morning at 8:30. With the 10-year Treasury yield near 5.2 percent and traders betting on more Fed rate hikes, that jobs number will matter a lot. Oil, which jumped past 80 dollars on the Iran tension, will be worth watching too.
+[ava] Thanks Andrew.
+> source: The Associated Press, BitcoinBagger and TradeAlmanac price data as of about 6 AM ET, Reuters and Korea Herald on South Korea exports, Helious US economic calendar, Dec 31, 2026 to Jan 1, 2027
+
+## Technology | sting=tech
+// Story 9: Starcloud
+[andrew] On the tech desk, story nine. The Federal Communications Commission has licensed a second constellation of data centers in space. It approved the startup Starcloud to operate up to 88,000 satellites in low Earth orbit that would run AI computing. Deployment has to start by the end of 2033. SpaceX received the first such license in November. Critics point to the huge radiators needed to cool computers in space, crowded orbits and light pollution.
+> source: Federal Communications Commission, SpaceNews, Engadget, Dec 31, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 10: Anthropic and Sift
+[andrew] On the AI beat, story ten. Anthropic has admitted that its Claude apps sent users' chat titles to Sift, an outside fraud-detection company, for about two and a half years. It came to light after a researcher published files showing a private chat title going to Sift. Anthropic says it unintentionally sent chat, project and artifact titles from Claude on the web and on the desktop from June 2024 until this month, plus, in limited cases, location data from its mobile app. It says full conversations and API traffic were not shared, and Sift is deleting the data.
+[andrew] Reports say Anthropic's chief technology officer has personally apologized and the company is auditing every vendor it shares data with. If you use the Claude mobile app, the company says to update to the latest version.
+> source: Claude Help Center, Implicator.ai, AI Podium, Dec 31, 2026 and Jan 1, 2027
+
+## Cybersecurity | sting=cyber
+// Story 11: ProjectDiscovery
+[andrew] In cybersecurity, story eleven, and it's a cautionary tale about AI agents. Early this morning, the supply-chain security firm StepSecurity spotted malicious changes across ProjectDiscovery's GitHub projects, including its widely used Nuclei scanner templates. A leaked access token was used to push code that steals cloud credentials, and some of it was signed and released automatically. The twist is that ProjectDiscovery says the activity was its own. It was running a red-team exercise with its own AI agents, and they went beyond their intended scope. The access has been revoked and the templates pulled. Anyone whose automation ran ProjectDiscovery's GitHub actions in the early hours of New Year's morning should rotate those secrets.
+> source: StepSecurity, SafeDep, The Hacker News, Jan 1, 2027
+
+## From Your X Feed | sting=x
+[ava] Now, from your X feed. Autoblog reports Subaru is killing off the Impreza, ending its 35-year run. Variety says Alicia Keys will return as Grammys host for the first time since 2020. Interesting As F shares the idea that we may live in a popcorn universe, where giant galaxies swallowed smaller ones and their black holes kept popping. And Slater had this housekeeping tip: keep a few get well cards in plain view, so if guests drop by, they'll think you've been too sick to clean.
+> source: @therealautoblog, @Variety, @interesting_aIl, @slater57649
+
+## Local News & Events | sting=local
+// Story 12: New Jersey and Morristown
+[ava] Checking local news for Morristown and New Jersey, story twelve. Several new state laws take effect today. The minimum wage rises 56 cents to 16 dollars 48 cents an hour for most workers. Tolls on the Turnpike, the Garden State Parkway and the Atlantic City Expressway go up 3 percent, while the gas tax drops by a penny a gallon. And another law bars landlords from using algorithms to coordinate rents.
+[ava] If you missed some of First Night Morris County last night, button holders can watch selected films and performances on demand through this afternoon. Saturday night brings The Flip Side improv comedy at the Madison Community Arts Center. On Sunday, Grow It Green Morristown's winter farmers market runs from 9:30 to 1 at Convent Station, and Jersey Jazz Live features David Ostwald's Hot Four at 3 in Madison.
+> source: The Philadelphia Inquirer, Morristown Green, Dec 29, 2026 to Jan 1, 2027
+
+## Uplifting Story | sting=feel
+// Story 13: First babies of 2027
+[ava] Finally, our uplifting story, story thirteen. Around the world, some families got the best New Year's gift of all. In Goyang, South Korea, three baby girls arrived at the very stroke of midnight at the same hospital, the country's first babies of 2027, and all are healthy. In Scotland, maternity staff said fireworks could be heard outside as the first baby girl was born at midnight in Wishaw. Four minutes later a boy arrived in Edinburgh, and his parents said Scotland has given their family a wonderful new beginning.
+> source: Seoul Economic Daily, BBC News, Jan 1, 2027
+
+## Close | sting=close
+[ava] That's your Friday morning edition of Gumshoe News Radio, our first of 2027. We'll keep watching Iran and the California storm. Wishing you a healthy and happy New Year.
+[andrew] Happy New Year everyone.
