@@ -1,5 +1,13 @@
 [
  {
+  "slug": "2027-01-01-4pm",
+  "title": "Friday 4 PM Update, Jan 1",
+  "pub": "2027-01-01T16:54:58.313321-04:00",
+  "duration": 539,
+  "size": 4437766,
+  "description": "The Friday 4 PM update of Gumshoe News Radio for New Year's Day, January 1, 2027: Morristown, NJ weather for the next 24 hours; the Rose Bowl is postponed for the first time as Southern California floods and a tornado hits Oxnard, eight are hurt in the East Village truck blast, and Wisconsin's governor commutes Brendan Dassey's sentence; Storm Eric's outages grow in France and Colombia reports a deadly bombing of an armed group; OpenSSH 10.7 changes its default keys; reports that ChatGPT Desktop uploaded code diffs with analytics off; a 26-year-old Linux root bug is now public; highlights from your X feed; what's ahead around Morristown; and a student-built sailboat that crossed the Atlantic. Anchor Ava, with Andrew at the tech desk.\n\nChapters:\n0:00 Open & Weather\n0:50 US News\n3:13 International\n4:11 Technology\n4:52 Artificial Intelligence\n5:40 Cybersecurity\n6:24 From Your X Feed\n7:17 Local News & Events\n8:03 Uplifting Story\n8:43 Close\n\nSources:\n- NWS forecast for Morristown, NJ\n- National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Jan 1, 2027\n- Associated Press, NBC Los Angeles, FOX 11, CBS Los Angeles, Austin American-Statesman, Jan 1, 2027\n- NBC New York, amNewYork, FDNY, Jan 1, 2027\n- WBAY, Milwaukee Journal Sentinel, WTMJ, Associated Press, Jan 1, 2027\n- dpa, Reuters, Jan 1, 2027\n- Reuters, Colombian media, Jan 1, 2027\n- OpenSSH 10.7 release notes, Linux news sites, Dec 28 to 29, 2026\n- Data Studios, Tech Bytes, Authon, GitHub issue openai/codex, Dec 31, 2026 to Jan 1, 2027\n- glibc security advisory GLIBC-SA-2026-0033, Ubuntu, Red Hat, Tech Bytes, Dec 8 to 30, 2026\n- @theapplianceg, @log4j, @farzyness, @gothburz\n- Project 1777 via Eventbrite, Morristown Green, Mayo Performing Arts Center listings, National Weather Service, Dec 2026 to Jan 1, 2027\n- Good News Network, WCTI 12, Jan 1, 2027"
+ },
+ {
   "slug": "2027-01-01-1pm",
   "title": "Friday 1 PM Update, Jan 1",
   "pub": "2027-01-01T14:08:47.661552-04:00",

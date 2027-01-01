@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Open & Weather"
+  },
+  {
+   "startTime": 50.17,
+   "title": "US News"
+  },
+  {
+   "startTime": 193.8,
+   "title": "International"
+  },
+  {
+   "startTime": 251.49,
+   "title": "Technology"
+  },
+  {
+   "startTime": 292.89,
+   "title": "Artificial Intelligence"
+  },
+  {
+   "startTime": 340.73,
+   "title": "Cybersecurity"
+  },
+  {
+   "startTime": 384.85,
+   "title": "From Your X Feed"
+  },
+  {
+   "startTime": 437.29,
+   "title": "Local News & Events"
+  },
+  {
+   "startTime": 483.22,
+   "title": "Uplifting Story"
+  },
+  {
+   "startTime": 523.96,
+   "title": "Close"
+  }
+ ]
+}

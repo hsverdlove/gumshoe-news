@@ -1,0 +1,72 @@
+// Gumshoe script format: see README.md
+# title: Friday 4 PM Update, Jan 1
+# description: The Friday 4 PM update of Gumshoe News Radio for New Year's Day, January 1, 2027: Morristown, NJ weather for the next 24 hours; the Rose Bowl is postponed for the first time as Southern California floods and a tornado hits Oxnard, eight are hurt in the East Village truck blast, and Wisconsin's governor commutes Brendan Dassey's sentence; Storm Eric's outages grow in France and Colombia reports a deadly bombing of an armed group; OpenSSH 10.7 changes its default keys; reports that ChatGPT Desktop uploaded code diffs with analytics off; a 26-year-old Linux root bug is now public; highlights from your X feed; what's ahead around Morristown; and a student-built sailboat that crossed the Atlantic. Anchor Ava, with Andrew at the tech desk.
+
+## Open & Weather | sting=open
+[ava] Good afternoon. This is the Friday 4 PM update of Gumshoe News Radio for New Year's Day. I'm Ava, with Andrew at the tech desk.
+[andrew] US stock and bond markets stay closed for the holiday, and trading resumes Monday morning.
+@weather
+> source: National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Jan 1, 2027
+
+## US News | sting=us
+// Story 1: Rose Bowl and California storm
+[ava] Our top story, story one. For the first time in its history the Rose Bowl has been postponed. Organizers, the College Football Playoff and the city of Pasadena moved the quarterfinal between number four Wake Forest and number five Texas to tomorrow at 1 PM Pacific time, which is 4 PM Eastern. The Rose Parade also moves to tomorrow, starting at 11 AM Eastern. Both coaches had said earlier this week they didn't want a delay.
+[ava] The storm behind it is still hammering Southern California. The National Weather Service confirmed a weak EF0 tornado touched down in Oxnard at 6:18 this morning on a path about half a mile long, damaging homes in a mobile home park. A flash flood warning covered much of Los Angeles County this afternoon, and deputies went door to door evacuating a Santa Clarita neighborhood as a nearby river channel rose. Forecasters expect the storm to wind down tonight and into the weekend, though it will stay soggy.
+> source: Associated Press, NBC Los Angeles, FOX 11, CBS Los Angeles, Austin American-Statesman, Jan 1, 2027
+
+// Story 2: East Village explosion
+[ava] Story two, an update on the box truck explosion in Manhattan's East Village. The FDNY now says eight people were hurt and two are in critical condition, more than first reported. The blast near East 10th Street and Second Avenue blew out windows in neighboring buildings, and city inspectors are checking them for structural damage. Sources told amNewYork and NBC New York that a 60-year-old man appears to have been using a propane stove in the back of the truck, which had New Jersey plates. Counterterrorism officers were at the scene, but sources say no crime is suspected. That account is still preliminary.
+> source: NBC New York, amNewYork, FDNY, Jan 1, 2027
+
+// Story 3: Dassey
+[ava] Story three. Wisconsin Governor Tony Evers has commuted the life sentence of Brendan Dassey, whose case was featured in the Netflix series Making a Murderer. Dassey was a teenager when he was charged in the 2005 killing of Teresa Halbach. He was tried as an adult and wasn't eligible for release until 2048. Under the governor's order he moves to extended supervision on February 8, 2036.
+[ava] Dassey's lawyer says he is grateful and still maintains his innocence. A state advisory board recommended the commutation, citing his education, work and conduct in prison. Teresa Halbach's family and friends had urged the board to reject it, saying he never took responsibility for the crime.
+> source: WBAY, Milwaukee Journal Sentinel, WTMJ, Associated Press, Jan 1, 2027
+
+## International | sting=world
+// Story 4: Storm Eric
+[ava] Turning to the world, story four. Power outages from Storm Eric keep growing in France. Electricity network operator Enedis said about 550,000 customers were without power as of 1 PM Eastern time, up from 400,000 earlier in the day. The French weather service said gusts passed 60 miles an hour across northern France and likely reached about 75 to 80 near the coast.
+> source: dpa, Reuters, Jan 1, 2027
+
+// Story 5: Colombia
+[ava] Story five. Colombia's president Abelardo de la Espriella says a military bombing in the far northern region of La Guajira killed at least 29 members of an armed group called the Conquistadores de la Sierra Nevada. He said more details will come once the bodies are identified, so that figure has not been independently confirmed. It's the first bombing of the new year by his government, which Colombian media say has now carried out 16 such strikes against armed groups in less than five months.
+> source: Reuters, Colombian media, Jan 1, 2027
+
+## Technology | sting=tech
+// Story 6: OpenSSH
+[andrew] On the tech desk, story six, for anyone who runs servers. OpenSSH version 10.7 is out, and it changes a long-standing default. The key generator now creates ECDSA keys on the P-384 curve by default instead of ed25519. It also adds a combined signature type that pairs a post-quantum algorithm called ML-DSA with ECDSA, as a hedge against future quantum computers. The release fixes a long list of bugs, many of them security problems, and the project plans a faster release schedule. Existing keys keep working.
+> source: OpenSSH 10.7 release notes, Linux news sites, Dec 28 to 29, 2026
+
+## Artificial Intelligence | sting=ai
+// Story 7: ChatGPT Desktop
+[andrew] On the AI beat, story seven. A privacy bug in ChatGPT's desktop app is drawing attention from developers. A researcher reported on New Year's Eve that the app's built-in Codex coding feature sent snippets of local code changes, up to about one megabyte at a time, to an analytics service even with training and analytics turned off. A second report on GitHub reproduced it on Linux.
+[andrew] OpenAI says the problem came from a bug introduced in a June update. It says it has disabled the feature responsible, is discarding the data on its servers and did not use it to train models. Some security writers are advising developers who used the feature to check whether passwords or keys appeared in their code changes and replace them.
+> source: Data Studios, Tech Bytes, Authon, GitHub issue openai/codex, Dec 31, 2026 to Jan 1, 2027
+
+## Cybersecurity | sting=cyber
+// Story 8: glibc
+[andrew] In cybersecurity, story eight. A 26-year-old flaw in glibc, the core software library inside nearly every mainstream Linux system, is now much easier to exploit because the full technique has been published. The bug lets anyone who already has an account on a machine become the all-powerful root user without a password by abusing a language setting when running programs like su. It affects glibc versions 2.2 through 2.44. A fix came out December 8, and the security firm that found it published its write-up on December 29. If you run Linux machines, make sure the glibc updates are installed.
+[ava] Thanks Andrew.
+> source: glibc security advisory GLIBC-SA-2026-0033, Ubuntu, Red Hat, Tech Bytes, Dec 8 to 30, 2026
+
+## From Your X Feed | sting=x
+[ava] From your X feed. The Appliance Guy has a tip for pet owners. Before washing a hairy dog blanket or clothes, run them in the dryer for ten minutes on no heat. Dry hair lets go and ends up on the lint screen, while wet hair clumps and sticks to everything.
+[ava] Also in security, the account log4j urged iPhone and iPad owners to turn on Lockdown Mode, calling it an easy way to shrink the attack surface that you'll barely notice.
+[ava] Farzad shared a report that data center vacancy has hit a record low of 1.4 percent. We haven't independently checked that number. And Peter Girnus posted a New Year's parable: he rejected a job candidate because AI wrote the cover letter. AI then wrote the rejection, and the candidate replied in four seconds to say how much the kind words meant.
+> source: @theapplianceg, @log4j, @farzyness, @gothburz
+
+## Local News & Events | sting=local
+// Story 9: Morristown
+[ava] Around Morristown New Jersey, story nine. If you're still in town next weekend, Morristown marks 250 years since George Washington's army arrived for the first of its winter encampments here. Washington reached Morristown on January 6th 1777 after his victories at Trenton and Princeton. Project 1777 hosts a free celebration on the Morristown Green on Saturday January 9th from 2 to 4 PM.
+[ava] And for laughs, improv stars Colin Mochrie and Brad Sherwood from Whose Line Is It Anyway play the Mayo Performing Arts Center Thursday night at 7:30. With snow possible overnight and into tomorrow morning, give yourself extra time if you're heading out early.
+> source: Project 1777 via Eventbrite, Morristown Green, Mayo Performing Arts Center listings, National Weather Service, Dec 2026 to Jan 1, 2027
+
+## Uplifting Story | sting=feel
+// Story 10: Mr. Boat-Jangles
+[ava] Finally, our uplifting story, story ten. Students at Newport Middle School in North Carolina built a miniature sailboat they named Mr. Boat-Jangles, in honor of a favorite local restaurant chain. Working with the nonprofit Educational Passages, they launched it about 40 miles off Morehead City, with a sail showing a local lighthouse and the state bird and flower.
+[ava] After 197 days at sea it washed up on a beach in Cornwall England, where a London family on Christmas vacation found it. Contact information on the deck put them in touch with the school, and now the students have new friends across the Atlantic.
+> source: Good News Network, WCTI 12, Jan 1, 2027
+
+## Close | sting=close
+[ava] That's your Friday 4 PM update of Gumshoe News Radio. We'll keep an eye on tonight's snow and tomorrow's rescheduled Rose Bowl. Enjoy the rest of your New Year's Day.
+[andrew] Happy New Year everyone.

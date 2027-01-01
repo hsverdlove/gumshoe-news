@@ -6,6 +6,39 @@
 <itunes:author>Gumshoe</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://hsverdlove.github.io/gumshoe-news/cover.jpg"/><image><url>https://hsverdlove.github.io/gumshoe-news/cover.jpg</url><title>Gumshoe News Radio (Harry)</title><link>https://hsverdlove.github.io/gumshoe-news/</link></image>
 <itunes:category text="News"/><itunes:type>episodic</itunes:type>
+<item><title>Friday 4 PM Update, Jan 1</title><description>The Friday 4 PM update of Gumshoe News Radio for New Year's Day, January 1, 2027: Morristown, NJ weather for the next 24 hours; the Rose Bowl is postponed for the first time as Southern California floods and a tornado hits Oxnard, eight are hurt in the East Village truck blast, and Wisconsin's governor commutes Brendan Dassey's sentence; Storm Eric's outages grow in France and Colombia reports a deadly bombing of an armed group; OpenSSH 10.7 changes its default keys; reports that ChatGPT Desktop uploaded code diffs with analytics off; a 26-year-old Linux root bug is now public; highlights from your X feed; what's ahead around Morristown; and a student-built sailboat that crossed the Atlantic. Anchor Ava, with Andrew at the tech desk.
+
+Chapters:
+0:00 Open &amp; Weather
+0:50 US News
+3:13 International
+4:11 Technology
+4:52 Artificial Intelligence
+5:40 Cybersecurity
+6:24 From Your X Feed
+7:17 Local News &amp; Events
+8:03 Uplifting Story
+8:43 Close
+
+Sources:
+- NWS forecast for Morristown, NJ
+- National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Jan 1, 2027
+- Associated Press, NBC Los Angeles, FOX 11, CBS Los Angeles, Austin American-Statesman, Jan 1, 2027
+- NBC New York, amNewYork, FDNY, Jan 1, 2027
+- WBAY, Milwaukee Journal Sentinel, WTMJ, Associated Press, Jan 1, 2027
+- dpa, Reuters, Jan 1, 2027
+- Reuters, Colombian media, Jan 1, 2027
+- OpenSSH 10.7 release notes, Linux news sites, Dec 28 to 29, 2026
+- Data Studios, Tech Bytes, Authon, GitHub issue openai/codex, Dec 31, 2026 to Jan 1, 2027
+- glibc security advisory GLIBC-SA-2026-0033, Ubuntu, Red Hat, Tech Bytes, Dec 8 to 30, 2026
+- @theapplianceg, @log4j, @farzyness, @gothburz
+- Project 1777 via Eventbrite, Morristown Green, Mayo Performing Arts Center listings, National Weather Service, Dec 2026 to Jan 1, 2027
+- Good News Network, WCTI 12, Jan 1, 2027</description>
+<content:encoded><![CDATA[The Friday 4 PM update of Gumshoe News Radio for New Year's Day, January 1, 2027: Morristown, NJ weather for the next 24 hours; the Rose Bowl is postponed for the first time as Southern California floods and a tornado hits Oxnard, eight are hurt in the East Village truck blast, and Wisconsin's governor commutes Brendan Dassey's sentence; Storm Eric's outages grow in France and Colombia reports a deadly bombing of an armed group; OpenSSH 10.7 changes its default keys; reports that ChatGPT Desktop uploaded code diffs with analytics off; a 26-year-old Linux root bug is now public; highlights from your X feed; what's ahead around Morristown; and a student-built sailboat that crossed the Atlantic. Anchor Ava, with Andrew at the tech desk.<br/><br/>Chapters:<br/>0:00 Open & Weather<br/>0:50 US News<br/>3:13 International<br/>4:11 Technology<br/>4:52 Artificial Intelligence<br/>5:40 Cybersecurity<br/>6:24 From Your X Feed<br/>7:17 Local News & Events<br/>8:03 Uplifting Story<br/>8:43 Close<br/><br/>Sources:<br/>- NWS forecast for Morristown, NJ<br/>- National Weather Service forecast for Morristown, NJ (api.weather.gov), retrieved Jan 1, 2027<br/>- Associated Press, NBC Los Angeles, FOX 11, CBS Los Angeles, Austin American-Statesman, Jan 1, 2027<br/>- NBC New York, amNewYork, FDNY, Jan 1, 2027<br/>- WBAY, Milwaukee Journal Sentinel, WTMJ, Associated Press, Jan 1, 2027<br/>- dpa, Reuters, Jan 1, 2027<br/>- Reuters, Colombian media, Jan 1, 2027<br/>- OpenSSH 10.7 release notes, Linux news sites, Dec 28 to 29, 2026<br/>- Data Studios, Tech Bytes, Authon, GitHub issue openai/codex, Dec 31, 2026 to Jan 1, 2027<br/>- glibc security advisory GLIBC-SA-2026-0033, Ubuntu, Red Hat, Tech Bytes, Dec 8 to 30, 2026<br/>- @theapplianceg, @log4j, @farzyness, @gothburz<br/>- Project 1777 via Eventbrite, Morristown Green, Mayo Performing Arts Center listings, National Weather Service, Dec 2026 to Jan 1, 2027<br/>- Good News Network, WCTI 12, Jan 1, 2027]]></content:encoded>
+<enclosure url="https://hsverdlove.github.io/gumshoe-news/episodes/2027-01-01-4pm.mp3?v=20270101T1654" length="4437766" type="audio/mpeg"/>
+<guid isPermaLink="false">gumshoe-2027-01-01-4pm-20270101T1654</guid><pubDate>Fri, 01 Jan 2027 16:54:58 -0400</pubDate>
+<itunes:duration>539</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://hsverdlove.github.io/gumshoe-news/episodes/2027-01-01-4pm.chapters.json?v=20270101T1654" type="application/json+chapters"/></item>
 <item><title>Friday 1 PM Update, Jan 1</title><description>The Friday 1 PM update of Gumshoe News Radio for New Year's Day, January 1, 2027: Morristown, NJ weather for the next 24 hours; Southern California's storm floods highways, a truck explodes in Manhattan's East Village, and newly declassified intelligence on Cuba's drones; Storm Eric knocks out power across France, the Gaza death toll rises, and Britain starts a generational tobacco ban; Google raises Pixel prices and US chip restrictions on China are set to become law; China's draft AI law and Hakeem Jeffries calls for a pause; cyberattacks affecting Virginia benefits and an Italian utility; highlights from your X feed; fresh news and events around Morristown; and a happy ending for a rescued dog in San Antonio. Anchor Ava, with Andrew at the tech desk.
 
 Chapters:
