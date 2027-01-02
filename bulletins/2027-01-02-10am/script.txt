@@ -1,0 +1,74 @@
+// Gumshoe script format: see README.md
+# title: Saturday 10 AM Update, Jan 2
+# description: The Saturday 10 AM update of Gumshoe News Radio for January 2, 2027: Ocean, NJ weather for the next 24 hours; President Trump defends the new Iran strikes at Mar-a-Lago as Iran hits US embassies across the Gulf; Democrats prepare to take Congress; families of the Potomac crash victims see a safety law signed; Tesla's record quarter and BYD's first annual dip; Anthropic's data slip and New York's new AI law; breaches at AlmaLinux and Replicas and stolen WhatsApp business keys; highlights from your X feed; Londonderry, NH reminders; and the first New York City babies of 2027. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is the 10 AM update of Gumshoe News Radio for Saturday January 2nd. I'm Ava, with Andrew at the business and tech desk. The president has just defended last night's strikes on Iran, and Iran's retaliation has now reached American embassies in the Gulf. First, a look at the weather.
+@weather
+> source: National Weather Service forecast for Ocean, NJ (api.weather.gov), retrieved Jan 2, 2027
+
+## US News | sting=us
+// Story 1: Trump news conference
+[ava] President Trump spoke to reporters at Mar-a-Lago this morning, joined by Defense Secretary Pete Hegseth, General Dan Caine and the heads of US intelligence. He said last night's attack dwarfed the strikes that opened the war last February, and he said Iran's attacks on its neighbors were modest because the country is far weaker than it was a year ago.
+[ava] The president repeated his case for the strikes: that Iran plotted to kill American officials, was rapidly developing chemical weapons and planned to use aerosolized fentanyl over big cities. The White House has released four pages of declassified intelligence, but one key page is heavily redacted and the unredacted portion does not mention fentanyl. Iran has long denied having chemical weapons. Mr Trump also confirmed the strikes targeted a meeting between Supreme Leader Mojtaba Khamenei and the head of the Revolutionary Guards. Khamenei's fate is still unknown, and Iran's foreign minister says he is fine.
+> source: Associated Press, AP News Summary at 9:32 a.m. EST, Jan 2, 2027; PinkNews, What did Trump say about Iran? The key points from his news conference, Jan 2, 2027; NPR, Trump holds news conference on renewed attacks on Iran, Jan 2, 2027
+
+// Story 2: Congress
+[ava] The president also took aim at Democrats, saying the war would be over in a week if they backed him. Democrats take control of both chambers of Congress tomorrow. Congressman Ro Khanna says articles of impeachment will be filed on the first day, though party leaders have not agreed to hold a vote. Supporters of the strikes argue the president acted on intelligence about imminent threats, while critics including incoming House Intelligence chairman Jim Himes say they have seen no evidence of an imminent threat.
+> source: PinkNews, Jan 2, 2027; Associated Press, Jan 1 to 2, 2027
+
+// Story 3: Aviation safety law
+[ava] On a different note, families of the 67 people killed in the January 2025 midair collision over the Potomac River near Washington saw their advocacy pay off this week. The president signed a package of aviation safety reforms that addresses every recommendation the National Transportation Safety Board made after the crash between an American Airlines jet and an Army Black Hawk helicopter.
+> source: Associated Press, Families of the 67 people who died in 2025 midair collision become lobbyists for bill Trump signed, Jan 2, 2027
+
+## International | sting=world
+// Story 4: Gulf retaliation
+[ava] Around the world, Iran's retaliation is spreading across the Gulf. Saudi Arabia says two drones from Iran struck the US Embassy in Riyadh without casualties, and that debris from two intercepted ballistic missiles killed 12 people and wounded 13 in the Riyadh region. Witnesses describe broken windows and smoke at the US Embassy in Bahrain. Iraq says two drones targeted the US Embassy in Baghdad, and Iraqi officials say strikes across the country since dawn have killed 42 people. Qatar says a drone damaged the US Embassy in Doha with no casualties.
+[ava] Iran's health ministry still puts the toll inside Iran at 97 dead and 389 wounded. Some Iranian media report a higher number that has not been confirmed. French President Emmanuel Macron called for an immediate halt to the attacks and urged Iran to negotiate over its nuclear program, while Russia condemned the strikes as unprovoked aggression.
+> source: TRT World and agencies, Death toll from Iranian strikes mounts as Tehran hits US embassies, Jan 2, 2027; Associated Press, Jan 2, 2027; Al Jazeera, Jan 2, 2027
+
+// Story 5: Bangladesh
+[ava] In Bangladesh, the toll from last night's shooting of protesters in Gopalganj district has risen. The Associated Press now reports at least nine people killed and 25 wounded. The national police chief called the protesters armed assailants, and authorities have banned all gatherings in the area.
+> source: Associated Press, 9 killed, 25 hurt in latest violence in Bangladesh, Jan 2, 2027
+
+## Business | sting=markets
+// Story 6: Tesla and BYD
+[andrew] On the business desk, US markets are closed until Monday, but Tesla just posted its year-end numbers. The company says it delivered more than 511 thousand vehicles in the fourth quarter, a quarterly record and up about 22 percent from a year earlier. That made 2026 Tesla's best year on record. It also deployed a record 20.7 gigawatt hours of energy storage.
+[andrew] Its Chinese rival BYD went the other way. Its global passenger car sales slipped about three tenths of a percent in 2026, the first annual decline since 2020, as a slump at home offset a sharp jump in sales overseas.
+> source: Tesla via Business Wire, Tesla Fourth Quarter 2026 Production, Deliveries and Deployments, Jan 2, 2027; Bloomberg, Jan 2, 2027; Autoblog, BYD's Global Car Sales Fall for the First Time Since 2020, Jan 2, 2027
+
+## Artificial Intelligence | sting=ai
+// Story 7: Anthropic and RAISE Act
+[andrew] In artificial intelligence, Anthropic says it mistakenly sent the titles of Claude chats, projects and artifacts to Sift, an outside company it uses to detect fraud and fake accounts. Reports say this went on for about two and a half years across every plan, and in limited cases location data from the Claude phone app was shared too. Titles are usually short summaries, but they can quote a user's prompt word for word.
+[andrew] Meanwhile New York's RAISE Act took effect on New Year's Day. Large frontier AI developers must now report serious safety incidents to the state within 72 hours, with penalties of up to one million dollars per violation.
+> source: Claude Help Center, Chat titles and location data erroneously shared with our fraud prevention provider, Jan 1, 2027; The Information, Jan 1, 2027; The Hour Brief citing Wiley Law, Jan 2, 2027
+
+## Cybersecurity | sting=cyber
+// Story 8: AlmaLinux and Replicas
+[andrew] In cybersecurity, hackers broke into the public bug tracker of AlmaLinux, the free server operating system, through what appears to be an unknown flaw in the MantisBT tracking software. Anthropic spotted the intrusion and alerted the project. AlmaLinux took four systems offline and reset passwords for everyone who ever signed in to the tracker. It says its source code server is clean, and its build system stays offline until Monday. There's no patch yet for other MantisBT users.
+[andrew] The AI coding platform Replicas has shut down all services after an attacker used a team member's GitHub credentials and then the company's GitHub app to modify customer repositories and harvest secrets. Replicas is urging users to rotate their credentials and API keys now.
+// Story 9: WhatsApp
+[andrew] And the security firm CloudSEK says attackers have harvested more than 23 thousand access tokens that businesses use to send WhatsApp messages. With one, a scammer could text customers from a real bank or store's verified number, so be wary of unexpected WhatsApp messages asking you to act fast.
+[ava] Thanks Andrew.
+> source: The Hacker News, Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software, Jan 2, 2027; AlmaLinux status page; TokenPost, Replicas Takes Platform Offline After Security Breach, Jan 2, 2027; CloudSEK, Large-scale AI attack on WhatsApp Business partners, Jan 2, 2027; The Hacker News, Jan 2, 2027
+
+## From Your X Feed | sting=x
+[ava] From your X feed. Elon Musk posted that Grok 5 has taken the number one spot on long and complex coding tasks.
+[ava] Autoblog says Hennessey is teasing a 1,000 horsepower version of the Ford Mustang Dark Horse.
+[ava] Trung Phan joked about Einstein's miracle year of 1905. Asked how he did it, the joke goes, Einstein said he simply used his brain with no AI and no Netflix and deleted his social media apps.
+[ava] And 50 Years Ago Live recalled a runway collision between two Czechoslovak airliners at Prague's airport, after an air traffic control mix-up. All 64 people on both planes survived.
+> source: @elonmusk, @therealautoblog, @TrungTPhan, @50YearsAgoLive
+
+## Local News & Events | sting=local
+// Story 10: Londonderry
+[ava] Around Londonderry New Hampshire, it's a quiet Saturday. Derry police say they'll ask the state DMV for immediate action against the driver who hit the Crystal Avenue Dunkin' yesterday, after the same driver struck the property early last month. Tonight LaBelle Winery in Derry holds its WinterFest Fire and Ice event from 4:30 to 9:30, and Londonderry's Town Council holds a budget workshop on Monday.
+> source: Newport Dispatch, Vehicle strikes Dunkin' Donuts in Derry, Jan 2, 2027; LaBelle Winery event listing via Granite State Guide; Town of Londonderry calendar, retrieved Jan 2, 2027
+
+## Uplifting Story | sting=feel
+// Story 11: NYC babies
+[ava] Finally, our uplifting story. New York City's first babies of 2027 arrived just one minute apart at Kings County Hospital in Brooklyn. A baby girl born right at midnight is the first child for her parents, who live in Flatbush and come from Grenada. A minute later another little girl arrived in the same maternity ward to a mother from Haiti. Brooklyn is back on top after a Harlem baby broke its six year streak last year, and all the mothers are reported to be doing fine.
+> source: New York Post, Meet the first NYC babies of 2027 born just seconds apart, Jan 1, 2027; NYC Health and Hospitals
+
+## Close | sting=close
+[ava] That's your Saturday 10 AM update of Gumshoe News Radio. We'll keep following the Middle East throughout the day.
+[andrew] Enjoy the rest of your Saturday.
