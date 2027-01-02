@@ -1,0 +1,94 @@
+// Gumshoe script format: see README.md
+# title: Saturday Morning, Jan 2
+# description: The Saturday morning edition of Gumshoe News Radio for January 2, 2027: the full week of weather for Ocean, NJ; the US and Israel resume major strikes on Iran and Tehran retaliates across the region; Democrats prepare to challenge the war as the new Congress meets; a JetBlue emergency landing in Fort Lauderdale; violence in Bangladesh and the end of the Ukraine truce; a weekend market recap; CES, OpenAI's math claims and a Plaud recording breach; highlights from your X feed; news and events around Londonderry, NH; and an icy plunge that raised thousands for shelter animals. Anchor Ava, with Andrew at the business and tech desk.
+
+## Open & Weather | sting=open
+[ava] Good morning. This is Gumshoe News Radio for Saturday January 2nd. I'm Ava, with Andrew at the business and tech desk. Our top story is the major escalation in the Middle East overnight.
+@weather
+> source: National Weather Service forecast for Ocean, NJ (api.weather.gov), retrieved Jan 2, 2027
+
+## US News | sting=us
+// Story 1: Iran strikes
+[ava] The United States and Israel launched new joint strikes across Iran Friday evening, ending a months-long lull in a war now ten months old. The attacks targeted military and nuclear sites along with senior Iranian leaders, including Supreme Leader Mojtaba Khamenei. It remains unconfirmed whether Khamenei survived. Iran's Health Ministry says at least 97 people were killed and 389 wounded.
+[ava] Iran fired back at Israel and at US positions in the region. Jordan, the United Arab Emirates, Qatar and Kuwait also reported attacks, and Saudi Arabia said it destroyed several ballistic missiles aimed at a US military base. Iran's Revolutionary Guards also threatened tankers using oil terminals in the Gulf starting at 8:30 this morning Eastern time.
+[ava] The administration says it acted because of Iran's nuclear program, alleged chemical weapons and plots against American leaders and troops. Iran denies trying to build a nuclear weapon and its president condemned the offensive. Congressman Jim Himes, the incoming Democratic chairman of the House Intelligence Committee, said he had seen no evidence of an imminent threat. The president is scheduled to hold a press conference at 9 this morning.
+> source: Reuters, US Israel strike Iran in major escalation of 10-month-old war, Jan 2, 2027; Associated Press, Nearly 100 people killed in US and Israeli strikes in Iran, Jan 2, 2027
+
+// Story 2: Congress
+[ava] The escalation comes a day before Democrats take control of both chambers of Congress. Senate Democratic leader Chuck Schumer says his party will use every constitutional tool to rein in the president. The House is expected to vote within its first 100 hours on a resolution directing the withdrawal of US forces from unauthorized hostilities against Iran. Republicans have stood more firmly behind the president on the war: a December Reuters Ipsos poll found 54 percent of Republicans approved of his handling of it, compared with 23 percent of Americans overall.
+[ava] The State Department has issued a worldwide caution for Americans abroad. It warned that the situation could escalate quickly and cause attacks as well as flight cancellations and airspace closures.
+> source: Associated Press, Democrats preparing war powers resolutions to halt Trump in Iran, Cuba, Jan 1, 2027; Reuters; US Embassy in Djibouti, State Department Worldwide Caution, Jan 2, 2027
+
+// Story 3: JetBlue
+[ava] In southern Florida, a JetBlue flight from Cartagena Colombia made an emergency landing at Fort Lauderdale late Friday afternoon after a hydraulic problem kept its nose landing gear from coming down. The Federal Aviation Administration says the Airbus A320 slid partially off the runway, and passengers evacuated using emergency slides. JetBlue says five people were taken to the hospital.
+> source: Reuters, Jan 1, 2027; Newsweek, JetBlue plane lands without nose gear at Florida airport, Jan 1, 2027
+
+// Story 5: California
+[ava] California is still assessing the damage from the New Year's Day storm. Levees failed along the Mojave River, washing away roads and flooding homes in Victorville. Two mobile homes were also swept into the Santa Clara River after their park had been evacuated. In Pasadena, the postponed Rose Bowl between Texas and Wake Forest is set for 4 PM Eastern this afternoon on ABC.
+> source: Associated Press, Storm batters California with flash floods, tornadoes and a blizzard, Jan 2, 2027; Longhorns Wire, Rose Bowl postponed, Jan 1, 2027
+
+## International | sting=world
+// Story 6: Bangladesh
+[ava] Around the world, security forces in central Bangladesh opened fire late Friday on supporters of ousted Prime Minister Sheikh Hasina. At least six people were killed and 20 wounded in Gopalganj. Hasina's Awami League party says eleven people died, a higher figure that hasn't been independently verified. The home minister said officers used only the force necessary.
+> source: Associated Press, 6 killed, 20 hurt in latest violence in Bangladesh, Jan 2, 2027; Reuters, Jan 2, 2027
+
+// Story 7: Ukraine
+[ava] The two-day New Year truce between Russia and Ukraine ended yesterday at 4 PM Eastern, with sirens sounding in Kyiv just before it expired. Ukraine's army said this morning that Russian violations during the pause killed 16 civilians and wounded 44. Moscow said the intensity of fighting had dropped overall and accused Ukraine of its own drone and artillery attacks. Another US-brokered ceasefire is planned from January 6th through the 8th for Orthodox Christmas.
+> source: Agence France-Presse, Fragile New Year truce between Ukraine and Russia comes to an end, Jan 2, 2027
+
+## Markets | sting=markets
+// Story 8: Markets
+[andrew] US markets are closed until Monday. In Thursday's final session of 2026, the S&P 500 fell nine tenths of a percent and the Nasdaq dropped 1 percent. Even so, the S&P 500 finished the year up 6.1 percent, its weakest annual gain since 2022. The ten-year Treasury yield jumped to 5.21 percent on Thursday, and Brent crude settled at about 90 dollars a barrel.
+[andrew] Investors now have to assess the renewed fighting with Iran. Reuters reports that US crude futures jumped nearly 8 percent in limited weekend trading on one brokerage's platform. The week's main economic report is Friday's December jobs report, which could influence expectations for Federal Reserve interest rates.
+> source: Associated Press, Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026, Dec 31, 2026; Reuters, Jan 2, 2027 and Dec 31, 2026 week ahead
+
+## Technology | sting=tech
+// Story 9: CES
+[andrew] On the tech desk, CES in Las Vegas starts its first events Monday night. Press conferences follow on Tuesday, and the main show floor opens Wednesday. The Verge expects a heavy focus on health technology, wearables, robots and AI gadgets. High memory prices are also expected to shape laptop announcements.
+> source: The Verge, What to expect at CES 2027, Jan 1, 2027
+
+// Story 10: Stewart Brand
+[andrew] Stewart Brand, the futurist who created the Whole Earth Catalog in the late 1960s, died Friday at his home in California. He was 88. Apple co-founder Steve Jobs once compared the catalog to Google in paperback. In later years Brand worked on efforts to revive extinct species and on a clock designed to run for ten thousand years.
+> source: Yahoo News, Stewart Brand, visionary futurist whose Whole Earth Catalog inspired a generation, dies, Jan 2, 2027; Wall Street Journal, Jan 2, 2027
+
+## Artificial Intelligence | sting=ai
+// Story 11: OpenAI math
+[andrew] In artificial intelligence, OpenAI has posted a 29-part series of papers developed with its AI systems that it says proves several major mathematical conjectures, including a broad version of the Riemann hypothesis. An MIT mathematician, Andrew Sutherland, independently checked the computer-verified proofs of eleven main results and reported Friday that all eleven passed. He noted that those checks don't confirm whether the formal statements match the papers' claims.
+> source: Unite.AI, OpenAI posts 29-part tensor series claiming Grand Riemann proof, Jan 1, 2027; OpenAI mathematics repository, Dec 31, 2026
+
+// Story 12: Go efficiency
+[andrew] On the opposite end of the scale, Princeton researcher Wenhao Chai published results showing how little computing power it can take to recreate a famous AI milestone. Reproducing DeepMind's AlphaGo Zero on a small nine-by-nine Go board took nearly four days on one graphics processor. After many improvements, Chai says a smaller model reached the same strength in 18 minutes.
+> source: Wenhao Chai, GO Up and Down, Jan 1, 2027
+
+## Cybersecurity | sting=cyber
+// Story 13: Plaud
+[andrew] In cybersecurity, the AI voice recorder company Plaud says that an intruder accessed some customers' recordings as well as transcripts and AI summaries stored in the cloud. The company hasn't said how many customers were affected, and it says it has no evidence so far that the data was misused. Plaud is emailing customers to tell them whether their information was involved.
+> source: Plaud security notice, Plaud Cybersecurity Incident; The Verge, Plaud says a hacker may have accessed your private recordings, Jan 1, 2027
+
+// Story 14: iPhone
+[andrew] The Hacker News reported last night that attackers are using compromised websites to target devices running older versions of iOS 27, without requiring the user to click anything. Apple already fixed the flaw in iOS 27.3 and iPadOS 27.3 last month, so updating your devices is the protection here.
+[ava] Thanks Andrew.
+> source: The Hacker News, New d0wnp0ur exploit kit targets iOS 27 users, Jan 2, 2027; BleepingComputer, Jan 1, 2027
+
+## From Your X Feed | sting=x
+[ava] From your X feed. World of Engineering pointed out that an Airbus A380 is wider than two A320neos placed wingtip to wingtip, with more than 26 feet to spare.
+[ava] Autoblog shared news that a prototype of Porsche's upcoming electric 718 Boxster has been spotted in the US ahead of a February debut.
+[ava] Looking for something to watch? Variety listed its picks for new movies streaming this January, including Hope on Hulu, Forgotten Island on Peacock and Ink on Netflix.
+[ava] And Jonathan Slater joked about how Amazon asks whether he's a robot, then has a robot handle his refund.
+> source: @engineers_feed, @therealautoblog, @Variety, @slater57649
+
+## Local News & Events | sting=local
+// Story 15: Londonderry
+[ava] Now to local news for Londonderry New Hampshire and nearby towns. In neighboring Derry, a driver crashed into the Dunkin' on Crystal Avenue yesterday morning. WMUR reports it was the same driver involved in a crash at that business last month. Nobody was injured, but the building had structural damage and closed for the day. Police say there was no motive and they're asking state motor vehicle officials to take immediate action.
+[ava] The Londonderry Town Council holds a budget workshop Monday, and the town's Drop Off Center has holiday recycling on January 9th and January 16th.
+[ava] For tonight, LaBelle Winery in Derry hosts its WinterFest Fire and Ice event from 4:30 to 9:30, with live ice carving, fire displays and fireworks.
+> source: WMUR, Derry Dunkin' hit by same driver twice in a month, Jan 1, 2027; Town of Londonderry calendar and Public Works alert, retrieved Jan 2, 2027; LaBelle Winery event listing via Granite State Guide
+
+## Uplifting Story | sting=feel
+// Story 16: Penguin Plunge
+[ava] Finally, our uplifting story. More than a hundred people in Harrisburg Pennsylvania started the new year by jumping into the icy Susquehanna River. It was the 30th annual Penguin Plunge for the Humane Society of Harrisburg, and many of the plungers wore costumes. One participant, who owns three rescue dogs, brought his children to show them why the family supports shelters. This year's plunge raised more than 48 thousand dollars for cats and dogs looking for homes.
+> source: WHP, 30th annual Penguin Plunge raises money for Harrisburg shelter animals, Jan 1, 2027
+
+## Close | sting=close
+[ava] That's your Saturday morning edition of Gumshoe News Radio. We'll keep following developments in the Middle East throughout the day.
+[andrew] Have a safe and restful weekend.
